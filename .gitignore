@@ -18,6 +18,9 @@ coverage/
 *.log
 pnpm-debug.log*
 
+# Research experiment logs
+!/reports/**/logs/*.log
+
 # Python
 .venv/
 __pycache__/

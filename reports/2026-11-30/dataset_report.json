@@ -1,0 +1,8 @@
+{
+  "target": 1000,
+  "total_rows_read": 1000,
+  "invalid_rows": 0,
+  "duplicate_rows": 0,
+  "accepted_rows": 1000,
+  "target_reached": true
+}
