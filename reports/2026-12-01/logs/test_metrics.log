@@ -1,0 +1,13 @@
+===== RECALL@5 UNIT TEST =====
+Full recall: expected=1.0, actual=1.0, PASS
+Partial recall: expected=0.5, actual=0.5, PASS
+No match: expected=0.0, actual=0.0, PASS
+Empty labels: expected=None, actual=None, PASS
+Duplicate IDs: expected=1.0, actual=1.0, PASS
+Top K limit: expected=0.0, actual=0.0, PASS
+
+===== SUMMARY =====
+Total: 6
+Passed: 6
+Failed: 0
+PASS: All metric tests
