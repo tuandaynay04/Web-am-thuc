@@ -1,0 +1,61 @@
+===== BASELINE SMOKE TEST =====
+Dataset: Synthetic
+Corpus size: 3
+
+Method: search_tfidf
+
+Query: egg oil
+Expected: test_1
+Actual: test_1
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 0.8048818485777254}
+{'rank': 2, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 0.0}
+
+Query: tomato salad
+Expected: test_2
+Actual: test_2
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 0.8395943322823187}
+{'rank': 2, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 0.0}
+
+Query: apple pie
+Expected: test_3
+Actual: test_3
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 0.9250525887578473}
+{'rank': 2, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 0.0}
+
+Method: search_bm25
+
+Query: egg oil
+Expected: test_1
+Actual: test_1
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 1.317268842112704}
+{'rank': 2, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 0.0}
+
+Query: tomato salad
+Expected: test_2
+Actual: test_2
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 1.3859453401679733}
+{'rank': 2, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 0.0}
+
+Query: apple pie
+Expected: test_3
+Actual: test_3
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 1.484617491633472}
+{'rank': 2, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 0.0}
+
+===== SUMMARY =====
+Total tests: 6
+Passed: 6
+Failed: 0
+PASS: All baseline smoke tests
