@@ -1,0 +1,17 @@
+============================================================
+PILOT EVALUATION DATASET
+============================================================
+Corpus size: 1000
+Total queries: 50
+ingredient_search : 25
+substitution : 10
+nutrition : 5
+cooking_instruction : 10
+Target recipe IDs: 50
+Confirmed relevance labels: 0
+Independent annotations: 0
+Evaluation metric: Hit@5
+Evaluation status: PILOT ONLY
+SHA256: 60595ec650918885c37facc5e0af17a5cb30534e431a0e77c8abf2e2c47ebd9d
+Output: /home/tuannat19/Projects/Web-am-thuc/evaluation/queries/pilot/pilot_queries_50.json
+STRUCTURAL VALIDATION: PASS
