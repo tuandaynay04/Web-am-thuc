@@ -1,0 +1,25 @@
+============================================================
+OFFICIAL EVALUATION
+============================================================
+Corpus: 1000
+Queries: 50
+Corpus SHA256: 196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+Queries SHA256: 29c1e33bd7b3c48d61b2839f4b4d6201e5c09361d8bd346f3e5bd70c997c5437
+Validation errors: 154
+- Q001: annotation not confirmed
+- Q001: no independent annotation
+- Q001: missing relevance labels
+- Q002: annotation not confirmed
+- Q002: no independent annotation
+- Q002: missing relevance labels
+- Q003: annotation not confirmed
+- Q003: no independent annotation
+- Q003: missing relevance labels
+- Q004: annotation not confirmed
+- Q004: no independent annotation
+- Q004: missing relevance labels
+- Q005: annotation not confirmed
+- Q005: no independent annotation
+- Q005: missing relevance labels
+OFFICIAL EVALUATION: BLOCKED
+Models were not initialized.
