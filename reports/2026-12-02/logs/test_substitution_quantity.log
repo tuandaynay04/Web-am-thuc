@@ -1,0 +1,29 @@
+test_cooking_time (test_substitution_negative.TestSubstitutionNegative.test_cooking_time) ... ok
+test_empty_ingredient (test_substitution_negative.TestSubstitutionNegative.test_empty_ingredient) ... ok
+test_false_suffix_expansion (test_substitution_negative.TestSubstitutionNegative.test_false_suffix_expansion) ... ok
+test_negated_alternative (test_substitution_negative.TestSubstitutionNegative.test_negated_alternative) ... ok
+test_no_connector (test_substitution_negative.TestSubstitutionNegative.test_no_connector) ... ok
+test_partial_name (test_substitution_negative.TestSubstitutionNegative.test_partial_name) ... ok
+test_quantity_alternative (test_substitution_negative.TestSubstitutionNegative.test_quantity_alternative) ... ok
+test_unrelated_ingredients (test_substitution_negative.TestSubstitutionNegative.test_unrelated_ingredients) ... ok
+test_cooccurrence (test_substitution_parser.TestSubstitutionParser.test_cooccurrence) ... ok
+test_different_quantities (test_substitution_parser.TestSubstitutionParser.test_different_quantities) ... ok
+test_no_evidence (test_substitution_parser.TestSubstitutionParser.test_no_evidence) ... ok
+test_open_question (test_substitution_parser.TestSubstitutionParser.test_open_question) ... ok
+test_preserve_original_evidence (test_substitution_parser.TestSubstitutionParser.test_preserve_original_evidence) ... ok
+test_reverse_order (test_substitution_parser.TestSubstitutionParser.test_reverse_order) ... ok
+test_same_ingredient (test_substitution_parser.TestSubstitutionParser.test_same_ingredient) ... ok
+test_shared_suffix_cheese (test_substitution_parser.TestSubstitutionParser.test_shared_suffix_cheese) ... ok
+test_shared_suffix_flour (test_substitution_parser.TestSubstitutionParser.test_shared_suffix_flour) ... ok
+test_simple_alternative (test_substitution_parser.TestSubstitutionParser.test_simple_alternative) ... ok
+test_fraction_quantity (test_substitution_quantity.TestSubstitutionQuantity.test_fraction_quantity) ... ok
+test_integer_quantity (test_substitution_quantity.TestSubstitutionQuantity.test_integer_quantity) ... ok
+test_integer_range (test_substitution_quantity.TestSubstitutionQuantity.test_integer_range) ... ok
+test_mixed_quantity (test_substitution_quantity.TestSubstitutionQuantity.test_mixed_quantity) ... ok
+test_mixed_range (test_substitution_quantity.TestSubstitutionQuantity.test_mixed_range) ... ok
+test_shared_suffix_with_range (test_substitution_quantity.TestSubstitutionQuantity.test_shared_suffix_with_range) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.003s
+
+OK
