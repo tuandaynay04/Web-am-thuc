@@ -101,6 +101,113 @@ Còn 5 lượt nguyên liệu được đánh dấu NEEDS_REVIEW.
 
 Quyền phân phối của bản sao Hugging Face và việc chấp nhận điều khoản sử dụng cần được xác nhận.
 
-## 10. Trạng thái
+## 10. Trạng thái thực hiện ngày 02/12/2026
 
-Giao thức đánh giá đang ở phiên bản dự thảo, chưa khóa corpus, chưa hoàn thành bộ 50 truy vấn và chưa chạy thực nghiệm truy hồi.
+- Đã xây dựng corpus 1.000 công thức RecipeNLG.
+- Đã triển khai TF-IDF, BM25 và Matching Retrieval.
+- Đã triển khai Semantic Retrieval và Hybrid Retrieval.
+- Đã triển khai RAG V1 đến V4.
+- Đã xây dựng chương trình tính Recall@5.
+- Đã thực nghiệm sơ bộ trên 50 truy vấn dự thảo.
+- Đã phân tích các trường hợp truy hồi thành công và thất bại.
+- Đã kiểm thử khả năng gợi ý món đủ nguyên liệu trên 90 lượt truy vấn.
+- Đã lưu mã nguồn, commit và log thực nghiệm.
+
+Corpus đã có checksum phục vụ kiểm tra toàn vẹn,
+nhưng chưa được khóa chính thức về điều kiện sử dụng.
+
+Bộ 50 truy vấn hiện tại được xây dựng với sự hỗ trợ
+của AI, phục vụ phát triển và thực nghiệm sơ bộ.
+Bộ này không thay thế bộ truy vấn do hai người
+lập độc lập.
+
+Chưa có nhãn liên quan độc lập được xác nhận.
+Do đó, chưa công bố Recall@5 chính thức.
+
+## 11. Phân biệt Hit@5 và Recall@5
+
+Hit@5 xác định công thức mục tiêu có xuất hiện
+trong năm kết quả đầu tiên hay không.
+
+Recall@5 đo tỷ lệ công thức liên quan được truy hồi
+trong năm kết quả đầu tiên so với toàn bộ công thức
+liên quan đã được xác định trong nhãn chuẩn.
+
+Không sử dụng Hit@5 của bộ thử nghiệm sơ bộ
+để thay thế Recall@5 chính thức.
+
+## 12. Đánh giá khả năng gợi ý món ăn
+
+Ingredient Coverage được tính bằng số tên nguyên liệu
+bắt buộc mà người dùng đang có chia cho tổng số tên
+nguyên liệu bắt buộc của công thức.
+
+Một công thức được xem là đủ tên nguyên liệu khi
+không còn tên nguyên liệu bắt buộc nào bị thiếu.
+
+Name Feasibility Rate được tính bằng số lượt gợi ý
+đủ tên nguyên liệu chia cho tổng số lượt gợi ý.
+
+Query Success Rate được tính bằng số truy vấn tìm
+được ít nhất một công thức đủ tên nguyên liệu
+chia cho tổng số truy vấn.
+
+Các chỉ số này chưa đánh giá đầy đủ định lượng,
+chất lượng nguyên liệu hoặc điều kiện chế biến.
+
+## 13. Kiểm thử có kiểm soát trên corpus
+
+Chọn 30 công thức từ nhóm công thức có ít nhất
+4 tên nguyên liệu bắt buộc, sử dụng random seed 42.
+
+Mỗi công thức được kiểm thử trong ba trường hợp:
+
+- FULL_100: cung cấp toàn bộ tên nguyên liệu.
+- PARTIAL_75: cung cấp khoảng 75% tên nguyên liệu.
+- PARTIAL_50: cung cấp khoảng 50% tên nguyên liệu.
+
+Tổng cộng 90 lượt truy vấn, Top-K bằng 5.
+
+Số nguyên liệu đầu vào được làm tròn xuống.
+Báo cáo tỷ lệ nguyên liệu đầu vào thực tế.
+
+Tiêu chí đạt: cả 30 truy vấn FULL_100 phải tìm
+được ít nhất một công thức có Coverage bằng 1.
+
+Kết quả ngày 02/12/2026: 30/30 truy vấn đạt.
+
+Do đầu vào được tạo từ chính corpus, đây là
+kiểm thử có kiểm soát, không phải đánh giá độc lập.
+
+## 14. Đánh giá chất lượng câu trả lời RAG
+
+Đánh giá riêng các tiêu chí:
+
+- Correctness: tính đúng đắn.
+- Groundedness: mức độ bám sát nguồn.
+- Completeness: tính đầy đủ.
+- Relevance: mức độ phù hợp câu hỏi.
+- Abstention: khả năng từ chối khi thiếu bằng chứng.
+
+Phân biệt câu trả lời trích xuất từ nguồn và
+câu trả lời do mô hình ngôn ngữ sinh ra.
+
+Không mặc định câu trả lời sinh ra là chính xác
+chỉ vì hệ thống đã truy hồi được ngữ cảnh phù hợp.
+
+## 15. Nguyên tắc so sánh cấu hình
+
+Các cấu hình chính thức phải sử dụng cùng corpus,
+bộ truy vấn, nhãn chuẩn và cách tính chỉ số.
+
+Nếu cấu hình bổ sung RAG không thay đổi danh sách
+công thức truy hồi thì Recall@5 có thể bằng
+cấu hình truy hồi trước đó.
+
+RAG V4 sử dụng truy hồi dựa trên bằng chứng
+cho nhóm câu hỏi thay thế nguyên liệu.
+Kết quả của V4 được báo cáo riêng như một
+biến thể thực nghiệm bổ sung.
+
+Không lựa chọn cấu hình dựa trên việc tối ưu
+kết quả của bộ kiểm thử chính thức.
