@@ -1,0 +1,21 @@
+test_case_insensitive (__main__.TestMatchingRetrieval.test_case_insensitive) ... ok
+test_deterministic_tie_break (__main__.TestMatchingRetrieval.test_deterministic_tie_break) ... ok
+test_duplicate_ingredients (__main__.TestMatchingRetrieval.test_duplicate_ingredients) ... ok
+test_empty_pantry (__main__.TestMatchingRetrieval.test_empty_pantry) ... ok
+test_empty_required (__main__.TestMatchingRetrieval.test_empty_required) ... ok
+test_extra_ingredients (__main__.TestMatchingRetrieval.test_extra_ingredients) ... ok
+test_full_coverage (__main__.TestMatchingRetrieval.test_full_coverage) ... ok
+test_invalid_pantry_items (__main__.TestMatchingRetrieval.test_invalid_pantry_items) ... ok
+test_invalid_top_k (__main__.TestMatchingRetrieval.test_invalid_top_k) ... ok
+test_optional_ingredients (__main__.TestMatchingRetrieval.test_optional_ingredients) ... ok
+test_partial_coverage (__main__.TestMatchingRetrieval.test_partial_coverage) ... ok
+test_ranking (__main__.TestMatchingRetrieval.test_ranking) ... ok
+test_top_k_limit (__main__.TestMatchingRetrieval.test_top_k_limit) ... ok
+test_unicode_normalization (__main__.TestMatchingRetrieval.test_unicode_normalization) ... ok
+test_whitespace_normalization (__main__.TestMatchingRetrieval.test_whitespace_normalization) ... ok
+test_zero_coverage (__main__.TestMatchingRetrieval.test_zero_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK
