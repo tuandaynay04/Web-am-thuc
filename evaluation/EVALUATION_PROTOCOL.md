@@ -21,44 +21,108 @@ Corpus chỉ được khóa chính thức sau khi hoàn thành các điều ki�
 
 ## 3. Bộ truy vấn đánh giá
 
-Dự kiến xây dựng 50 truy vấn thuộc bốn nhóm:
+Bộ đánh giá chính thức gồm đúng 50 truy vấn
+tìm kiếm công thức dựa trên nguyên liệu sẵn có.
 
-| Nhóm | Số lượng dự kiến |
+| Nhóm | Số lượng |
 |---|---:|
-| Tra cứu công thức theo nguyên liệu | 25 |
-| Thay thế nguyên liệu | 10 |
-| Giá trị dinh dưỡng | 5 |
-| Hướng dẫn nấu ăn | 10 |
+| Tra cứu công thức theo nguyên liệu | 50 |
 | Tổng cộng | 50 |
 
-Tỷ lệ trên là phương án đề xuất trước thực nghiệm.
+Tất cả truy vấn chính thức có query_type
+bằng ingredient_search.
 
-Hai người lập truy vấn độc lập, không trao đổi nội dung câu hỏi trước khi hoàn thành. Sau đó hợp nhất, loại bỏ câu trùng lặp và thống nhất bộ 50 truy vấn cuối cùng.
+Hai người lập truy vấn độc lập, mỗi người
+đề xuất 25 truy vấn, không trao đổi nội dung
+trước khi hoàn thành.
+
+Sau khi hợp nhất, loại bỏ các truy vấn trùng
+lặp và bổ sung nếu cần để bảo đảm đúng 50
+truy vấn khác nhau.
+
+Không chấp nhận các truy vấn có cùng tập
+nguyên liệu sau khi chuẩn hóa chữ hoa,
+chữ thường, khoảng trắng và thứ tự.
+
+Bộ 50 truy vấn hỗn hợp trước đây gồm:
+25 truy vấn nguyên liệu, 10 truy vấn thay thế,
+5 truy vấn dinh dưỡng và 10 truy vấn hướng dẫn.
+
+Bộ hỗn hợp được giữ lại làm tập thăm dò
+(Pilot Evaluation), không thuộc bộ kiểm thử
+chính thức.
+
+Không sao chép truy vấn từ tập thăm dò
+sang bộ kiểm thử chính thức.
+
+Bộ kiểm thử chính thức dự kiến lưu tại:
+evaluation/queries/official/ingredient_queries_50.json.
 
 ## 4. Tiêu chí xác định công thức liên quan
 
-Một công thức được đánh giá là liên quan nếu nội dung công thức đáp ứng yêu cầu được nêu trong truy vấn.
+Công thức liên quan phải đáp ứng nhu cầu
+tìm kiếm món ăn dựa trên nguyên liệu sẵn có.
 
-- Tra cứu theo nguyên liệu: công thức phù hợp với nguyên liệu và các điều kiện được yêu cầu. Ghi nhận riêng những nguyên liệu còn thiếu.
-- Thay thế nguyên liệu: nội dung nguồn phải có căn cứ hỗ trợ phương án thay thế.
-- Dinh dưỡng: chỉ xác nhận đáp án khi có dữ liệu dinh dưỡng hoặc nguồn thông tin phù hợp.
-- Hướng dẫn nấu: công thức có nội dung hướng dẫn đáp ứng yêu cầu của truy vấn.
+Việc đánh giá phải xem xét:
 
-Không suy diễn hoặc tự tạo thông tin không có căn cứ từ dữ liệu.
+- Mức độ phù hợp của nguyên liệu đầu vào.
+- Vai trò của nguyên liệu trong công thức.
+- Các nguyên liệu bắt buộc còn thiếu.
+- Những điều kiện bổ sung trong truy vấn.
+- Nội dung công thức gốc trong corpus.
+
+Không mặc định một công thức là liên quan
+chỉ vì có một nguyên liệu trùng khớp.
+
+Không giới hạn mỗi truy vấn chỉ có một
+công thức liên quan.
+
+Cần phân biệt công thức liên quan với
+công thức đủ nguyên liệu để chế biến.
+
+Một công thức có thể liên quan nhưng
+vẫn thiếu một số nguyên liệu bắt buộc.
+
+Không tự suy diễn phương án thay thế,
+định lượng hoặc thông tin không có căn cứ.
+
+Hai người gán nhãn phải thống nhất tiêu chí
+chi tiết trước khi thực hiện đánh giá độc lập.
 
 ## 5. Quy trình gán nhãn
 
-1. Hai người lập danh sách truy vấn độc lập.
-2. Hợp nhất và lựa chọn 50 truy vấn.
-3. Hai người đánh giá mức độ liên quan của công thức độc lập.
-4. Lưu kết quả gán nhãn riêng của từng người.
-5. Đối chiếu và giải quyết các trường hợp bất đồng.
-6. Lưu danh sách ID công thức liên quan cho từng truy vấn.
-7. Kiểm tra và khóa bộ truy vấn cùng nhãn chuẩn trước thực nghiệm.
+1. Hai người lập truy vấn độc lập.
+2. Hợp nhất và lựa chọn đúng 50 truy vấn.
+3. Kiểm tra trùng lặp với tập thăm dò.
+4. Thống nhất hướng dẫn gán nhãn.
+5. Hai người đánh giá độc lập trên cùng corpus.
+6. Lưu kết quả gán nhãn riêng của từng người.
+7. Đối chiếu và giải quyết các bất đồng.
+8. Lưu danh sách ID công thức liên quan.
+9. Kiểm tra tính hợp lệ của bộ đánh giá.
+10. Khóa truy vấn và nhãn chuẩn trước thực nghiệm.
 
-Không sử dụng kết quả xếp hạng của hệ thống đang đánh giá làm căn cứ duy nhất để tạo nhãn chuẩn.
+Cần ghi nhận người thực hiện, ngày thực hiện,
+phiên bản corpus và phương pháp gán nhãn.
 
-Các truy vấn không có công thức liên quan hoặc thiếu dữ liệu hỗ trợ phải được ghi nhận riêng. Quy tắc xử lý phải được thống nhất trước khi khóa bộ đánh giá.
+Việc gán nhãn phải hướng tới xác định đầy đủ
+các công thức liên quan trong corpus.
+
+Nếu sử dụng tập ứng viên để giảm công sức
+gán nhãn, phải mô tả cách tạo tập ứng viên
+và hạn chế của nhãn chuẩn chưa đầy đủ.
+
+Không sử dụng kết quả xếp hạng của hệ thống
+đang đánh giá làm căn cứ duy nhất để tạo nhãn.
+
+AI chỉ được sử dụng để hỗ trợ kỹ thuật,
+không thay thế hai người đánh giá độc lập.
+
+Các truy vấn không có công thức liên quan
+phải được ghi nhận riêng.
+
+Không loại bỏ truy vấn chỉ vì hệ thống
+không truy hồi được công thức phù hợp.
 
 ## 6. Phương pháp so sánh
 
@@ -72,13 +136,35 @@ Các phương pháp sử dụng cùng corpus và cùng bộ truy vấn đánh gi
 
 ## 7. Chỉ số đánh giá
 
-Recall@5 của một truy vấn bằng số công thức liên quan xuất hiện trong 5 kết quả đầu tiên chia cho tổng số công thức liên quan đã được xác định trong nhãn chuẩn.
+Hai nhóm chỉ số chính:
 
-Recall@5 trung bình được tính trên các truy vấn có ít nhất một công thức liên quan.
+- Recall@5.
+- Name Feasibility Rate.
 
-Báo cáo riêng số truy vấn không có đáp án được hỗ trợ bởi corpus, không âm thầm loại bỏ chúng.
+Recall@5 của một truy vấn bằng số công thức
+liên quan xuất hiện trong 5 kết quả đầu tiên
+chia cho tổng số công thức liên quan trong
+nhãn chuẩn của truy vấn.
 
-Đối với RAG, Recall@5 được đo trên danh sách công thức truy hồi. Chất lượng câu trả lời sinh ra cần được đánh giá riêng.
+Recall@5 trung bình được tính trên các
+truy vấn có ít nhất một công thức liên quan.
+
+Báo cáo số truy vấn được sử dụng để tính
+Recall@5 và số truy vấn không có nhãn liên quan.
+
+Không âm thầm loại bỏ các truy vấn không
+có công thức liên quan.
+
+Name Feasibility Rate đo tỷ lệ lượt gợi ý
+đủ tên nguyên liệu bắt buộc.
+
+Báo cáo bổ sung Ingredient Coverage và
+Query Success Rate theo định nghĩa tại mục 12.
+
+Đối với RAG, Recall@5 được đo trên danh sách
+công thức truy hồi, không phải văn bản sinh ra.
+
+Chất lượng câu trả lời RAG được đánh giá riêng.
 
 ## 8. Nguyên tắc thực nghiệm
 
@@ -93,13 +179,25 @@ Báo cáo riêng số truy vấn không có đáp án được hỗ trợ bởi 
 
 Corpus chưa được Việt hóa toàn bộ.
 
-Một số tên nguyên liệu vẫn chứa mô tả định lượng hoặc cách sơ chế.
+Một số tên nguyên liệu vẫn chứa mô tả
+định lượng hoặc cách sơ chế.
 
 Dữ liệu chưa có trường dinh dưỡng chuyên biệt.
 
 Còn 5 lượt nguyên liệu được đánh dấu NEEDS_REVIEW.
 
-Quyền phân phối của bản sao Hugging Face và việc chấp nhận điều khoản sử dụng cần được xác nhận.
+Điều khoản sử dụng RecipeNLG cho mục đích
+nghiên cứu và giáo dục phi thương mại
+đã được ghi nhận trong corpus metadata.
+
+Tuy nhiên, quyền phân phối của bản sao
+Mahimas và việc chấp nhận điều khoản
+từ nguồn chính thức chưa được xác nhận.
+
+Corpus chưa đủ điều kiện khóa chính thức.
+
+Việc chuyển sang nguồn dữ liệu chính thức
+đang tạm hoãn do chưa truy cập được trang tải.
 
 ## 10. Trạng thái thực hiện ngày 02/12/2026
 
@@ -108,21 +206,29 @@ Quyền phân phối của bản sao Hugging Face và việc chấp nhận đi�
 - Đã triển khai Semantic Retrieval và Hybrid Retrieval.
 - Đã triển khai RAG V1 đến V4.
 - Đã xây dựng chương trình tính Recall@5.
-- Đã thực nghiệm sơ bộ trên 50 truy vấn dự thảo.
-- Đã phân tích các trường hợp truy hồi thành công và thất bại.
-- Đã kiểm thử khả năng gợi ý món đủ nguyên liệu trên 90 lượt truy vấn.
-- Đã lưu mã nguồn, commit và log thực nghiệm.
+- Đã thực nghiệm sơ bộ trên 50 truy vấn hỗn hợp.
+- Đã phân tích trường hợp truy hồi thành công và thất bại.
+- Đã kiểm thử có kiểm soát trên 90 lượt truy vấn.
+- Đã cập nhật validator yêu cầu đúng 50 truy vấn nguyên liệu.
+- Đã kiểm thử validator thành công 14/14 trường hợp.
+- Đã lưu log kiểm thử phần mềm.
 
-Corpus đã có checksum phục vụ kiểm tra toàn vẹn,
-nhưng chưa được khóa chính thức về điều kiện sử dụng.
+Minh chứng kiểm thử validator:
+reports/2026-12-02/logs/test_validate_official.log.
 
-Bộ 50 truy vấn hiện tại được xây dựng với sự hỗ trợ
-của AI, phục vụ phát triển và thực nghiệm sơ bộ.
-Bộ này không thay thế bộ truy vấn do hai người
-lập độc lập.
+Corpus đã có checksum kiểm tra toàn vẹn,
+nhưng chưa được khóa chính thức về
+điều kiện sử dụng.
 
-Chưa có nhãn liên quan độc lập được xác nhận.
-Do đó, chưa công bố Recall@5 chính thức.
+Bộ 50 truy vấn hỗn hợp có hỗ trợ AI
+chỉ phục vụ phát triển và thực nghiệm sơ bộ.
+
+Bộ 50 truy vấn nguyên liệu chính thức
+đang trong giai đoạn chuẩn bị.
+
+Chưa có nhãn độc lập được xác nhận.
+
+Chưa công bố Recall@5 chính thức.
 
 ## 11. Phân biệt Hit@5 và Recall@5
 
@@ -138,22 +244,41 @@ Không sử dụng Hit@5 của bộ thử nghiệm sơ bộ
 
 ## 12. Đánh giá khả năng gợi ý món ăn
 
-Ingredient Coverage được tính bằng số tên nguyên liệu
-bắt buộc mà người dùng đang có chia cho tổng số tên
-nguyên liệu bắt buộc của công thức.
+Ingredient Coverage được tính bằng số tên
+nguyên liệu bắt buộc người dùng đang có
+chia cho tổng số tên nguyên liệu bắt buộc
+của công thức.
 
-Một công thức được xem là đủ tên nguyên liệu khi
-không còn tên nguyên liệu bắt buộc nào bị thiếu.
+Một công thức đủ tên nguyên liệu khi không
+còn tên nguyên liệu bắt buộc nào bị thiếu.
 
-Name Feasibility Rate được tính bằng số lượt gợi ý
-đủ tên nguyên liệu chia cho tổng số lượt gợi ý.
+Name Feasibility Rate được tính bằng số
+lượt gợi ý đủ tên nguyên liệu chia cho
+tổng số lượt gợi ý thực tế.
 
-Query Success Rate được tính bằng số truy vấn tìm
-được ít nhất một công thức đủ tên nguyên liệu
-chia cho tổng số truy vấn.
+Query Success Rate được tính bằng số
+truy vấn tìm được ít nhất một công thức
+đủ tên nguyên liệu chia cho tổng số truy vấn.
 
-Các chỉ số này chưa đánh giá đầy đủ định lượng,
-chất lượng nguyên liệu hoặc điều kiện chế biến.
+Sử dụng cùng quy tắc chuẩn hóa nguyên liệu
+và cùng tiêu chí xác định nguyên liệu bắt buộc
+cho tất cả cấu hình thực nghiệm.
+
+Không tự động coi nguyên liệu còn thiếu
+là có sẵn hoặc có thể thay thế.
+
+Báo cáo số kết quả thực tế được trả về,
+bao gồm truy vấn không có kết quả.
+
+Các chỉ số trên chỉ đánh giá khả thi
+ở cấp độ tên nguyên liệu.
+
+Chưa đánh giá đầy đủ định lượng,
+chất lượng nguyên liệu, dụng cụ,
+thời gian hoặc điều kiện chế biến.
+
+Không diễn giải Name Feasibility Rate
+là tỷ lệ chắc chắn nấu được món ăn.
 
 ## 13. Kiểm thử có kiểm soát trên corpus
 
@@ -197,17 +322,31 @@ chỉ vì hệ thống đã truy hồi được ngữ cảnh phù hợp.
 
 ## 15. Nguyên tắc so sánh cấu hình
 
-Các cấu hình chính thức phải sử dụng cùng corpus,
-bộ truy vấn, nhãn chuẩn và cách tính chỉ số.
+Các cấu hình chính thức phải sử dụng cùng:
 
-Nếu cấu hình bổ sung RAG không thay đổi danh sách
-công thức truy hồi thì Recall@5 có thể bằng
-cấu hình truy hồi trước đó.
+- Corpus đã khóa.
+- Bộ 50 truy vấn nguyên liệu.
+- Nhãn chuẩn.
+- Tiêu chí đánh giá khả thi.
+- Cách tính chỉ số.
+- Giá trị Top-K bằng 5.
+
+Nếu cấu hình bổ sung RAG không thay đổi
+danh sách công thức truy hồi thì Recall@5
+có thể bằng cấu hình truy hồi trước đó.
+
+Không coi RAG là cải tiến Recall@5 nếu
+không có thay đổi trong kết quả truy hồi.
 
 RAG V4 sử dụng truy hồi dựa trên bằng chứng
 cho nhóm câu hỏi thay thế nguyên liệu.
-Kết quả của V4 được báo cáo riêng như một
-biến thể thực nghiệm bổ sung.
 
-Không lựa chọn cấu hình dựa trên việc tối ưu
-kết quả của bộ kiểm thử chính thức.
+Nhóm câu hỏi thay thế, dinh dưỡng và
+hướng dẫn chế biến được đánh giá riêng
+trong thực nghiệm bổ sung về trợ lý RAG.
+
+Không gộp kết quả các nhóm này vào
+Recall@5 chính thức của 50 truy vấn nguyên liệu.
+
+Không lựa chọn cấu hình hoặc tối ưu tham số
+dựa trên bộ kiểm thử chính thức.

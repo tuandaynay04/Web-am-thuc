@@ -17,15 +17,12 @@ METADATA = (
 
 ANNOTATIONS = (
     ROOT
-    / "evaluation/queries/annotations"
-    / "annotations_draft.json"
+    / "evaluation/queries/official"
+    / "ingredient_queries_50.json"
 )
 
 EXPECTED_TYPES = {
-    "ingredient_search": 25,
-    "substitution": 10,
-    "nutrition": 5,
-    "cooking_instruction": 10,
+    "ingredient_search": 50,
 }
 
 
@@ -47,6 +44,7 @@ def validate_queries(queries, recipe_ids):
 
     seen_ids = set()
     seen_questions = set()
+    seen_pantries = set()
     types = Counter()
 
     for index, query in enumerate(queries, 1):
@@ -156,21 +154,27 @@ def validate_queries(queries, recipe_ids):
                     f"{query_id}: invalid pantry"
                 )
 
-        if query_type == "substitution":
+            else:
+                normalized_ingredients = [
+                    " ".join(value.casefold().split())
+                    for value in ingredients
+                ]
 
-            pair = query.get("substitution_pair")
-
-            if not isinstance(pair, list) \
-                    or len(pair) not in (1, 2) \
-                    or not all(
-                        isinstance(value, str)
-                        and value.strip()
-                        for value in pair
-                    ):
-
-                errors.append(
-                    f"{query_id}: invalid substitution input"
+                pantry_key = tuple(
+                    sorted(set(normalized_ingredients))
                 )
+
+                if len(normalized_ingredients) != len(pantry_key):
+                    errors.append(
+                        f"{query_id}: duplicate ingredients"
+                    )
+
+                if pantry_key in seen_pantries:
+                    errors.append(
+                        f"{query_id}: duplicate pantry"
+                    )
+
+                seen_pantries.add(pantry_key)
 
     if dict(types) != EXPECTED_TYPES:
         errors.append(
@@ -181,6 +185,12 @@ def validate_queries(queries, recipe_ids):
 
 
 def main():
+
+    if not ANNOTATIONS.is_file():
+        print("OFFICIAL QUERY FILE: NOT FOUND")
+        print("Expected:", ANNOTATIONS)
+        print("OFFICIAL EVALUATION: BLOCKED")
+        raise SystemExit(1)
 
     recipes = json.loads(
         CORPUS.read_text(encoding="utf-8")
