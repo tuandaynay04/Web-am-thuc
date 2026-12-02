@@ -1,0 +1,15 @@
+test_empty_pantry (__main__.TestMatching.test_empty_pantry) ... ok
+test_empty_required (__main__.TestMatching.test_empty_required) ... ok
+test_feasible (__main__.TestMatching.test_feasible) ... ok
+test_full_coverage (__main__.TestMatching.test_full_coverage) ... ok
+test_missing_ingredients (__main__.TestMatching.test_missing_ingredients) ... ok
+test_no_overlap (__main__.TestMatching.test_no_overlap) ... ok
+test_normalization (__main__.TestMatching.test_normalization) ... ok
+test_partial_coverage (__main__.TestMatching.test_partial_coverage) ... ok
+test_ranking (__main__.TestMatching.test_ranking) ... ok
+test_top_k (__main__.TestMatching.test_top_k) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

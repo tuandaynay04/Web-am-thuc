@@ -1,0 +1,23 @@
+============================================================
+ANNOTATION PREPARATION
+============================================================
+Corpus size: 1000
+Total queries: 50
+
+Query distribution:
+ingredient_search: 25
+substitution: 10
+nutrition: 5
+cooking_instruction: 10
+
+Candidate annotations: 50
+Confirmed relevance labels: 0
+Pending reviews: 50
+Structural validation: PASS
+
+Annotation file: /home/tuannat19/Projects/Web-am-thuc/evaluation/queries/annotations/annotations_draft.json
+Review file: /home/tuannat19/Projects/Web-am-thuc/data/processed/annotation_review.csv
+
+Independent annotation: NOT VERIFIED
+Freeze status: NOT FROZEN
+Preparation completed.

@@ -1,0 +1,13 @@
+============================================================
+QUERY CANDIDATE EXPORT
+============================================================
+Random seed: 42
+Corpus size: 1000
+ingredient_search: 992 candidates, 40 selected
+substitution: 276 candidates, 20 selected
+nutrition: 7 candidates, 7 selected
+cooking_instruction: 890 candidates, 20 selected
+
+Total exported: 87
+Output: /home/tuannat19/Projects/Web-am-thuc/data/processed/query_candidates.csv
+Export completed.
