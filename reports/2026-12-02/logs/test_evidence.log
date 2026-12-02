@@ -1,0 +1,13 @@
+test_cooccurrence_not_substitution (__main__.TestEvidence.test_cooccurrence_not_substitution) ... ok
+test_cooking_steps (__main__.TestEvidence.test_cooking_steps) ... ok
+test_full_coverage (__main__.TestEvidence.test_full_coverage) ... ok
+test_missing_ingredient (__main__.TestEvidence.test_missing_ingredient) ... ok
+test_no_nutrition (__main__.TestEvidence.test_no_nutrition) ... ok
+test_nutrition (__main__.TestEvidence.test_nutrition) ... ok
+test_substitution (__main__.TestEvidence.test_substitution) ... ok
+test_unsupported_substitution (__main__.TestEvidence.test_unsupported_substitution) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
