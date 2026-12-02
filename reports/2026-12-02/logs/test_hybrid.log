@@ -1,0 +1,12 @@
+test_duplicate_recipe (__main__.TestHybrid.test_duplicate_recipe) ... ok
+test_empty_rankings (__main__.TestHybrid.test_empty_rankings) ... ok
+test_id_normalization (__main__.TestHybrid.test_id_normalization) ... ok
+test_invalid_k (__main__.TestHybrid.test_invalid_k) ... ok
+test_normalized_maximum (__main__.TestHybrid.test_normalized_maximum) ... ok
+test_shared_recipe (__main__.TestHybrid.test_shared_recipe) ... ok
+test_single_ranking (__main__.TestHybrid.test_single_ranking) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

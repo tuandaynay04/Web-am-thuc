@@ -1,0 +1,25 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+============================================================
+EMBEDDING ENVIRONMENT TEST
+============================================================
+Model: sentence-transformers/all-MiniLM-L6-v2
+Device: CPU
+Model revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2367.09it/s]
+Number of documents: 3
+Embedding shape: (3, 384)
+Max sequence length: 256
+Vector dimension: PASS
+Finite values: PASS
+L2 normalization: PASS
+Related similarity: 0.8499409556388855
+Unrelated similarity: 0.03739933669567108
+Semantic comparison: PASS
+ChromaDB document count: 3
+Query: How can I make pancakes?
+{"rank": 1, "document_id": "doc_2", "document": "A recipe for making pancakes.", "cosine_distance": 0.11548757553100586, "cosine_similarity": 0.8845124244689941}
+{"rank": 2, "document_id": "doc_1", "document": "Pancakes made with eggs, flour and milk.", "cosine_distance": 0.21700948476791382, "cosine_similarity": 0.7829905152320862}
+{"rank": 3, "document_id": "doc_3", "document": "A computer network uses routers and switches.", "cosine_distance": 0.9394417405128479, "cosine_similarity": 0.0605582594871521}
+ChromaDB retrieval: PASS
+Elapsed seconds: 21.622
+OVERALL RESULT: PASS
