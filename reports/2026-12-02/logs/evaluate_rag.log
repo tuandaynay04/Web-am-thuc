@@ -1,0 +1,93 @@
+============================================================
+C3 RAG V2 PILOT EVALUATION
+============================================================
+Corpus: 1000
+Queries: 50
+Corpus SHA256: 196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+Queries SHA256: 60595ec650918885c37facc5e0af17a5cb30534e431a0e77c8abf2e2c47ebd9d
+Status: PILOT ONLY
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2148.76it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 132/282 [00:00<00:00, 1318.14it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 1933.27it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Initialization seconds: 34.22712639500014
+RAG signature: (question, query_type, ingredients=None, substitution_pair=None, top_k=5)
+[01/50] Q001 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0498
+[02/50] Q002 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0519
+[03/50] Q003 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0515
+[04/50] Q004 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0495
+[05/50] Q005 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0445
+[06/50] Q006 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0466
+[07/50] Q007 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0456
+[08/50] Q008 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0509
+[09/50] Q009 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0491
+[10/50] Q010 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0486
+[11/50] Q011 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0466
+[12/50] Q012 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.047
+[13/50] Q013 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0499
+[14/50] Q014 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0466
+[15/50] Q015 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0513
+[16/50] Q016 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0469
+[17/50] Q017 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.049
+[18/50] Q018 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.054
+[19/50] Q019 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0477
+[20/50] Q020 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0506
+[21/50] Q021 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0487
+[22/50] Q022 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0484
+[23/50] Q023 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0513
+[24/50] Q024 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0504
+[25/50] Q025 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0508
+[26/50] Q026 Hit: 1 Same Top5: True Status: NO_SUPPORTED_EVIDENCE Seconds: 0.0469
+[27/50] Q027 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.4453
+[28/50] Q028 Hit: 1 Same Top5: True Status: NO_SUPPORTED_EVIDENCE Seconds: 0.0528
+[29/50] Q029 Hit: 1 Same Top5: True Status: NO_SUPPORTED_EVIDENCE Seconds: 0.0488
+[30/50] Q030 Hit: 1 Same Top5: True Status: NO_SUPPORTED_EVIDENCE Seconds: 0.0703
+[31/50] Q031 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.3141
+[32/50] Q032 Hit: 1 Same Top5: True Status: NO_SUPPORTED_EVIDENCE Seconds: 0.0538
+[33/50] Q033 Hit: 1 Same Top5: True Status: NO_SUPPORTED_EVIDENCE Seconds: 0.0577
+[34/50] Q034 Hit: 1 Same Top5: True Status: NO_SUPPORTED_EVIDENCE Seconds: 0.0601
+[35/50] Q035 Hit: 1 Same Top5: True Status: NO_SUPPORTED_EVIDENCE Seconds: 0.0505
+[36/50] Q036 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.2089
+[37/50] Q037 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.2433
+[38/50] Q038 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.5992
+[39/50] Q039 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.346
+[40/50] Q040 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.2806
+[41/50] Q041 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.9156
+[42/50] Q042 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.4333
+[43/50] Q043 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.3221
+[44/50] Q044 Hit: 0 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.5079
+[45/50] Q045 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.4831
+[46/50] Q046 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.3777
+[47/50] Q047 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.4791
+[48/50] Q048 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.5195
+[49/50] Q049 Hit: 1 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.3194
+[50/50] Q050 Hit: 0 Same Top5: True Status: EXTRACTED_FROM_SOURCE Seconds: 0.2902
+
+============================================================
+C3 PILOT RESULTS
+============================================================
+{
+  "queries": 50,
+  "hits": 42,
+  "hit_at_5": 0.84,
+  "same_top5_count": 50,
+  "different_top5_count": 0,
+  "answer_status_distribution": {
+    "COMPUTED_FROM_INGREDIENTS": 25,
+    "NO_SUPPORTED_EVIDENCE": 8,
+    "EXTRACTED_FROM_SOURCE": 17
+  },
+  "generated_answers": 17,
+  "verified_generated_answers": 0,
+  "mean_retrieval_seconds": 0.05419219065999187,
+  "mean_generation_seconds": 0.3540789911764397,
+  "mean_total_seconds": 0.17506653652001206,
+  "answer_quality": "PENDING MANUAL REVIEW"
+}
+JSON: /home/tuannat19/Projects/Web-am-thuc/reports/2026-12-02/pilot/rag_results.json
+CSV: /home/tuannat19/Projects/Web-am-thuc/reports/2026-12-02/pilot/rag_answer_review.csv
+C3 PILOT EVALUATION COMPLETED

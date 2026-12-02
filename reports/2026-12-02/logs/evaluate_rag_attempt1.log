@@ -1,0 +1,52 @@
+============================================================
+C3 RAG V2 PILOT EVALUATION
+============================================================
+Corpus: 1000
+Queries: 50
+Corpus SHA256: 196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+Queries SHA256: 60595ec650918885c37facc5e0af17a5cb30534e431a0e77c8abf2e2c47ebd9d
+Status: PILOT ONLY
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2210.14it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  38%|███▊      | 106/282 [00:00<00:00, 1052.89it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 1579.79it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Initialization seconds: 35.53801012300005
+RAG signature: (question, query_type, ingredients=None, substitution_pair=None, top_k=5)
+[01/50] Q001 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0659
+[02/50] Q002 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0636
+[03/50] Q003 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0604
+[04/50] Q004 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0743
+[05/50] Q005 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0796
+[06/50] Q006 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0738
+[07/50] Q007 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0508
+[08/50] Q008 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0578
+[09/50] Q009 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0635
+[10/50] Q010 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0615
+[11/50] Q011 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0577
+[12/50] Q012 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0512
+[13/50] Q013 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0524
+[14/50] Q014 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0842
+[15/50] Q015 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0687
+[16/50] Q016 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0623
+[17/50] Q017 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0925
+[18/50] Q018 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.051
+[19/50] Q019 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0544
+[20/50] Q020 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0509
+[21/50] Q021 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.051
+[22/50] Q022 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0614
+[23/50] Q023 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0517
+[24/50] Q024 Hit: 1 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0526
+[25/50] Q025 Hit: 0 Same Top5: True Status: COMPUTED_FROM_INGREDIENTS Seconds: 0.0533
+Traceback (most recent call last):
+  File "/home/tuannat19/Projects/Web-am-thuc/evaluation/scripts/evaluate_rag.py", line 259, in <module>
+    main()
+  File "/home/tuannat19/Projects/Web-am-thuc/evaluation/scripts/evaluate_rag.py", line 105, in main
+    result = rag.ask(**kwargs)
+             ^^^^^^^^^^^^^^^^^
+  File "/home/tuannat19/Projects/Web-am-thuc/evaluation/scripts/rag_pipeline_v2.py", line 80, in ask
+    raise ValueError(
+ValueError: Substitution pair is required
