@@ -1,0 +1,35 @@
+============================================================
+OFFICIAL EVALUATION READINESS CHECK
+============================================================
+Corpus size: 1000
+Unique recipe IDs: 1000
+Corpus SHA256: 196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+Queries: 50
+Review status: {'PENDING': 50}
+Independent annotations: 0
+Queries with relevance labels: 0
+
+Corpus metadata keys:
+['corpus_version', 'created_at', 'dataset', 'source', 'sampling', 'statistics', 'evaluation']
+
+Validation errors: 185
+- Q001: annotation not confirmed
+- Q001: no independent annotation
+- Q001: missing relevance labels
+- Q001: invalid pantry
+- Q002: annotation not confirmed
+- Q002: no independent annotation
+- Q002: missing relevance labels
+- Q002: invalid pantry
+- Q003: annotation not confirmed
+- Q003: no independent annotation
+- Q003: missing relevance labels
+- Q003: invalid pantry
+- Q004: annotation not confirmed
+- Q004: no independent annotation
+- Q004: missing relevance labels
+... 170 additional errors
+
+QUERY VALIDATION: BLOCKED
+OFFICIAL EVALUATION: NOT AUTHORIZED
+Corpus permission and frozen manifest must be verified separately.
