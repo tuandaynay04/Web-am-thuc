@@ -1,0 +1,6582 @@
+{
+  "status": "RERUN_WITHOUT_LABELS",
+  "note": "Recall@5/Hit@5 not computed: draft qrels from 2026-12-03 are missing",
+  "input_checksums": {
+    "data/processed/recipenlg_canonical.json": "196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8",
+    "evaluation/queries/ai_assisted/new_ingredient_queries/queries_50.json": "42758e8531c24bf070dcaea7db7d7410dd45f5ae8a072dd628f5d9be1caeb549"
+  },
+  "summaries": {
+    "TFIDF": {
+      "queries": 50,
+      "suggestions": 250,
+      "empty_results": 0,
+      "coverage": 0.13518507048507047,
+      "name_feasible_rate": 0,
+      "mean_retrieval_ms": 1.4038175001041964
+    },
+    "C1": {
+      "queries": 50,
+      "suggestions": 250,
+      "empty_results": 0,
+      "coverage": 0.20515125985125984,
+      "name_feasible_rate": 0,
+      "mean_retrieval_ms": 2.2320366406347603
+    },
+    "C2": {
+      "queries": 50,
+      "suggestions": 250,
+      "empty_results": 0,
+      "coverage": 0.17628938838938837,
+      "name_feasible_rate": 0,
+      "mean_retrieval_ms": 27.90636254067067
+    },
+    "C3": {
+      "queries": 50,
+      "suggestions": 250,
+      "empty_results": 0,
+      "coverage": 0.17628938838938837,
+      "name_feasible_rate": 0,
+      "mean_retrieval_ms": 27.578244936303236
+    }
+  },
+  "rag_summary": {
+    "answer_status": {
+      "COMPUTED_FROM_INGREDIENTS": 49,
+      "NO_SUPPORTED_EVIDENCE": 1
+    },
+    "no_evidence_queries": [
+      "N004"
+    ],
+    "same_top5_c2_c3": 50
+  },
+  "reported_top5_check": {
+    "N016": {
+      "C1": {
+        "reported": [
+          "188",
+          "100",
+          "203",
+          "485",
+          "6"
+        ],
+        "rerun": [
+          "188",
+          "100",
+          "203",
+          "485",
+          "6"
+        ],
+        "match": true
+      },
+      "C2": {
+        "reported": [
+          "100",
+          "865",
+          "326",
+          "884",
+          "904"
+        ],
+        "rerun": [
+          "100",
+          "865",
+          "326",
+          "884",
+          "904"
+        ],
+        "match": true
+      }
+    },
+    "N029": {
+      "C1": {
+        "reported": [
+          "173",
+          "394",
+          "563",
+          "453",
+          "983"
+        ],
+        "rerun": [
+          "173",
+          "394",
+          "563",
+          "453",
+          "983"
+        ],
+        "match": true
+      },
+      "C2": {
+        "reported": [
+          "563",
+          "258",
+          "557",
+          "363",
+          "516"
+        ],
+        "rerun": [
+          "563",
+          "258",
+          "557",
+          "363",
+          "516"
+        ],
+        "match": true
+      }
+    },
+    "N045": {
+      "C1": {
+        "reported": [
+          "267",
+          "476",
+          "554",
+          "549",
+          "96"
+        ],
+        "rerun": [
+          "267",
+          "476",
+          "554",
+          "549",
+          "96"
+        ],
+        "match": true
+      },
+      "C2": {
+        "reported": [
+          "267",
+          "302",
+          "657",
+          "554",
+          "476"
+        ],
+        "rerun": [
+          "267",
+          "302",
+          "657",
+          "554",
+          "476"
+        ],
+        "match": true
+      }
+    }
+  },
+  "records": {
+    "TFIDF": [
+      {
+        "query_id": "N001",
+        "ingredients": [
+          "egg",
+          "spinach"
+        ],
+        "retrieved_recipe_ids": [
+          "536",
+          "624",
+          "893",
+          "769",
+          "428"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.125,
+          0.09090909090909091,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0021069580106996
+      },
+      {
+        "query_id": "N002",
+        "ingredients": [
+          "banana",
+          "yogurt"
+        ],
+        "retrieved_recipe_ids": [
+          "404",
+          "194",
+          "513",
+          "516",
+          "218"
+        ],
+        "coverage_values": [
+          0.125,
+          0.0,
+          0.0,
+          0.1111111111111111,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0015500409936066717
+      },
+      {
+        "query_id": "N003",
+        "ingredients": [
+          "carrot",
+          "ginger"
+        ],
+        "retrieved_recipe_ids": [
+          "218",
+          "476",
+          "214",
+          "213",
+          "363"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013795410050079226
+      },
+      {
+        "query_id": "N004",
+        "ingredients": [
+          "chickpeas"
+        ],
+        "retrieved_recipe_ids": [
+          "218",
+          "448",
+          "172",
+          "174",
+          "777"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.002155207999749109
+      },
+      {
+        "query_id": "N005",
+        "ingredients": [
+          "mushrooms",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "218",
+          "353",
+          "101",
+          "484",
+          "661"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.2222222222222222,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001523874991107732
+      },
+      {
+        "query_id": "N006",
+        "ingredients": [
+          "chicken",
+          "lemon",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "862",
+          "711",
+          "425",
+          "31",
+          "509"
+        ],
+        "coverage_values": [
+          0.0,
+          0.125,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001312457985477522
+      },
+      {
+        "query_id": "N007",
+        "ingredients": [
+          "rice",
+          "egg",
+          "green onion"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "708",
+          "643",
+          "94",
+          "578"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012814590008929372
+      },
+      {
+        "query_id": "N008",
+        "ingredients": [
+          "potato",
+          "cheddar cheese",
+          "milk"
+        ],
+        "retrieved_recipe_ids": [
+          "71",
+          "218",
+          "832",
+          "835",
+          "676"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.14285714285714285,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013006250082980841
+      },
+      {
+        "query_id": "N009",
+        "ingredients": [
+          "tomato",
+          "cucumber",
+          "olive oil"
+        ],
+        "retrieved_recipe_ids": [
+          "553",
+          "269",
+          "211",
+          "565",
+          "886"
+        ],
+        "coverage_values": [
+          0.07142857142857142,
+          0.2,
+          0.14285714285714285,
+          0.14285714285714285,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013198750093579292
+      },
+      {
+        "query_id": "N010",
+        "ingredients": [
+          "apple",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "973",
+          "562",
+          "299",
+          "222",
+          "561"
+        ],
+        "coverage_values": [
+          0.0,
+          0.125,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.08333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001396375009790063
+      },
+      {
+        "query_id": "N011",
+        "ingredients": [
+          "oats",
+          "milk",
+          "blueberries"
+        ],
+        "retrieved_recipe_ids": [
+          "124",
+          "992",
+          "246",
+          "574",
+          "272"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.3333333333333333,
+          0.1111111111111111,
+          0.16666666666666666,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013290840142872185
+      },
+      {
+        "query_id": "N012",
+        "ingredients": [
+          "ground beef",
+          "onion",
+          "tomato sauce"
+        ],
+        "retrieved_recipe_ids": [
+          "318",
+          "856",
+          "456",
+          "712",
+          "736"
+        ],
+        "coverage_values": [
+          0.18181818181818182,
+          0.25,
+          0.5,
+          0.2,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013330840156413615
+      },
+      {
+        "query_id": "N013",
+        "ingredients": [
+          "salmon",
+          "lemon",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "944",
+          "372",
+          "503",
+          "218",
+          "745"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.14285714285714285,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012334579951129854
+      },
+      {
+        "query_id": "N014",
+        "ingredients": [
+          "pasta",
+          "mushrooms",
+          "cream"
+        ],
+        "retrieved_recipe_ids": [
+          "932",
+          "719",
+          "761",
+          "949",
+          "735"
+        ],
+        "coverage_values": [
+          0.0,
+          0.05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001226708001922816
+      },
+      {
+        "query_id": "N015",
+        "ingredients": [
+          "cabbage",
+          "carrot",
+          "mayonnaise"
+        ],
+        "retrieved_recipe_ids": [
+          "393",
+          "51",
+          "56",
+          "626",
+          "102"
+        ],
+        "coverage_values": [
+          0.0,
+          0.1111111111111111,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012902090093120933
+      },
+      {
+        "query_id": "N016",
+        "ingredients": [
+          "flour",
+          "egg",
+          "buttermilk"
+        ],
+        "retrieved_recipe_ids": [
+          "865",
+          "6",
+          "100",
+          "326",
+          "203"
+        ],
+        "coverage_values": [
+          0.2,
+          0.3333333333333333,
+          0.42857142857142855,
+          0.2857142857142857,
+          0.375
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013132499880157411
+      },
+      {
+        "query_id": "N017",
+        "ingredients": [
+          "pumpkin",
+          "milk",
+          "nutmeg"
+        ],
+        "retrieved_recipe_ids": [
+          "777",
+          "694",
+          "589",
+          "266",
+          "739"
+        ],
+        "coverage_values": [
+          0.16666666666666666,
+          0.1,
+          0.07142857142857142,
+          0.09090909090909091,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012824579898733646
+      },
+      {
+        "query_id": "N018",
+        "ingredients": [
+          "black beans",
+          "corn",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "40",
+          "738",
+          "265",
+          "793",
+          "947"
+        ],
+        "coverage_values": [
+          0.07692307692307693,
+          0.0,
+          0.0,
+          0.1,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013342500024009496
+      },
+      {
+        "query_id": "N019",
+        "ingredients": [
+          "bread",
+          "egg",
+          "vanilla"
+        ],
+        "retrieved_recipe_ids": [
+          "641",
+          "777",
+          "218",
+          "661",
+          "421"
+        ],
+        "coverage_values": [
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001418875006493181
+      },
+      {
+        "query_id": "N020",
+        "ingredients": [
+          "shrimp",
+          "garlic",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "346",
+          "831",
+          "719",
+          "218",
+          "661"
+        ],
+        "coverage_values": [
+          0.0,
+          0.1111111111111111,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001275625021662563
+      },
+      {
+        "query_id": "N021",
+        "ingredients": [
+          "broccoli",
+          "cheddar cheese",
+          "cream"
+        ],
+        "retrieved_recipe_ids": [
+          "632",
+          "36",
+          "179",
+          "823",
+          "607"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.14285714285714285,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012521669850684702
+      },
+      {
+        "query_id": "N022",
+        "ingredients": [
+          "pork chops",
+          "apple",
+          "onion"
+        ],
+        "retrieved_recipe_ids": [
+          "706",
+          "623",
+          "538",
+          "973",
+          "822"
+        ],
+        "coverage_values": [
+          0.2,
+          0.0,
+          0.0,
+          0.0,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013893750146962702
+      },
+      {
+        "query_id": "N023",
+        "ingredients": [
+          "peanut butter",
+          "banana",
+          "oats"
+        ],
+        "retrieved_recipe_ids": [
+          "366",
+          "185",
+          "980",
+          "681",
+          "195"
+        ],
+        "coverage_values": [
+          0.125,
+          0.1,
+          0.2857142857142857,
+          0.25,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001290374988457188
+      },
+      {
+        "query_id": "N024",
+        "ingredients": [
+          "cauliflower",
+          "milk",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "963",
+          "218",
+          "328",
+          "732",
+          "320"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.2857142857142857
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001376958010951057
+      },
+      {
+        "query_id": "N025",
+        "ingredients": [
+          "lentils",
+          "carrot",
+          "celery",
+          "onion"
+        ],
+        "retrieved_recipe_ids": [
+          "218",
+          "481",
+          "51",
+          "408",
+          "213"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.1111111111111111,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012730410089716315
+      },
+      {
+        "query_id": "N026",
+        "ingredients": [
+          "cucumber",
+          "yogurt",
+          "dill",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "120",
+          "714",
+          "142",
+          "319",
+          "194"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0014199999859556556
+      },
+      {
+        "query_id": "N027",
+        "ingredients": [
+          "chocolate",
+          "flour",
+          "egg",
+          "sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "917",
+          "218",
+          "207",
+          "149",
+          "966"
+        ],
+        "coverage_values": [
+          0.1,
+          0.0,
+          0.15384615384615385,
+          0.0,
+          0.25
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012308329751249403
+      },
+      {
+        "query_id": "N028",
+        "ingredients": [
+          "chicken",
+          "rice",
+          "celery",
+          "carrot"
+        ],
+        "retrieved_recipe_ids": [
+          "302",
+          "862",
+          "823",
+          "63",
+          "447"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.14285714285714285,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012447499902918935
+      },
+      {
+        "query_id": "N029",
+        "ingredients": [
+          "pineapple",
+          "coconut",
+          "milk",
+          "sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "173",
+          "983",
+          "62",
+          "819",
+          "394"
+        ],
+        "coverage_values": [
+          0.42857142857142855,
+          0.2,
+          0.0,
+          0.14285714285714285,
+          0.42857142857142855
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0017980420088861138
+      },
+      {
+        "query_id": "N030",
+        "ingredients": [
+          "tuna",
+          "celery",
+          "mayonnaise",
+          "lemon"
+        ],
+        "retrieved_recipe_ids": [
+          "34",
+          "967",
+          "111",
+          "827",
+          "965"
+        ],
+        "coverage_values": [
+          0.0,
+          0.125,
+          0.1111111111111111,
+          0.0,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012856250104960054
+      },
+      {
+        "query_id": "N031",
+        "ingredients": [
+          "potato",
+          "egg",
+          "onion",
+          "mustard",
+          "mayonnaise"
+        ],
+        "retrieved_recipe_ids": [
+          "957",
+          "835",
+          "218",
+          "186",
+          "592"
+        ],
+        "coverage_values": [
+          0.125,
+          0.14285714285714285,
+          0.0,
+          0.25,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013855419820174575
+      },
+      {
+        "query_id": "N032",
+        "ingredients": [
+          "flour",
+          "butter",
+          "sugar",
+          "egg",
+          "vanilla"
+        ],
+        "retrieved_recipe_ids": [
+          "185",
+          "218",
+          "971",
+          "357",
+          "463"
+        ],
+        "coverage_values": [
+          0.2,
+          0.0,
+          0.4444444444444444,
+          0.3333333333333333,
+          0.5714285714285714
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001293249981245026
+      },
+      {
+        "query_id": "N033",
+        "ingredients": [
+          "chicken",
+          "tomato",
+          "onion",
+          "garlic",
+          "paprika"
+        ],
+        "retrieved_recipe_ids": [
+          "862",
+          "131",
+          "312",
+          "353",
+          "31"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.125,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.002803125011269003
+      },
+      {
+        "query_id": "N034",
+        "ingredients": [
+          "rice",
+          "shrimp",
+          "peas",
+          "carrot",
+          "egg"
+        ],
+        "retrieved_recipe_ids": [
+          "346",
+          "831",
+          "549",
+          "502",
+          "643"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.1111111111111111,
+          0.13333333333333333,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001330957980826497
+      },
+      {
+        "query_id": "N035",
+        "ingredients": [
+          "apple",
+          "oats",
+          "butter",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "325",
+          "814",
+          "691",
+          "556",
+          "688"
+        ],
+        "coverage_values": [
+          0.23076923076923078,
+          0.3,
+          0.2857142857142857,
+          0.2,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013264580047689378
+      },
+      {
+        "query_id": "N036",
+        "ingredients": [
+          "ground beef",
+          "rice",
+          "bell pepper",
+          "onion",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "856",
+          "95",
+          "578",
+          "302",
+          "390"
+        ],
+        "coverage_values": [
+          0.25,
+          0.3333333333333333,
+          0.25,
+          0.16666666666666666,
+          0.2727272727272727
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012500000011641532
+      },
+      {
+        "query_id": "N037",
+        "ingredients": [
+          "pasta",
+          "spinach",
+          "garlic",
+          "parmesan cheese",
+          "olive oil"
+        ],
+        "retrieved_recipe_ids": [
+          "949",
+          "761",
+          "269",
+          "719",
+          "775"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.2,
+          0.05,
+          0.2222222222222222
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001240790996234864
+      },
+      {
+        "query_id": "N038",
+        "ingredients": [
+          "banana",
+          "flour",
+          "egg",
+          "milk",
+          "walnuts",
+          "baking powder"
+        ],
+        "retrieved_recipe_ids": [
+          "928",
+          "863",
+          "404",
+          "545",
+          "595"
+        ],
+        "coverage_values": [
+          0.18181818181818182,
+          0.36363636363636365,
+          0.5,
+          0.3333333333333333,
+          0.4
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0016240830009337515
+      },
+      {
+        "query_id": "N039",
+        "ingredients": [
+          "carrot",
+          "potato",
+          "celery",
+          "onion",
+          "chicken broth",
+          "thyme"
+        ],
+        "retrieved_recipe_ids": [
+          "428",
+          "302",
+          "862",
+          "104",
+          "787"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.5,
+          0.14285714285714285,
+          0.2857142857142857,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012210000131744891
+      },
+      {
+        "query_id": "N040",
+        "ingredients": [
+          "corn",
+          "black beans",
+          "avocado",
+          "lime",
+          "cilantro",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "531",
+          "291",
+          "40",
+          "738",
+          "265"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.125,
+          0.07692307692307693,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013962499797344208
+      },
+      {
+        "query_id": "N041",
+        "ingredients": [
+          "chicken",
+          "potato",
+          "carrot",
+          "onion",
+          "celery",
+          "garlic",
+          "chicken broth"
+        ],
+        "retrieved_recipe_ids": [
+          "428",
+          "862",
+          "302",
+          "630",
+          "412"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.14285714285714285,
+          0.5,
+          0.3333333333333333,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001316792011493817
+      },
+      {
+        "query_id": "N042",
+        "ingredients": [
+          "flour",
+          "egg",
+          "milk",
+          "butter",
+          "lemon",
+          "blueberries",
+          "baking powder"
+        ],
+        "retrieved_recipe_ids": [
+          "124",
+          "622",
+          "246",
+          "992",
+          "745"
+        ],
+        "coverage_values": [
+          0.5714285714285714,
+          0.2,
+          0.3333333333333333,
+          0.6666666666666666,
+          0.375
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012874170206487179
+      },
+      {
+        "query_id": "N043",
+        "ingredients": [
+          "ground beef",
+          "tomato",
+          "onion",
+          "garlic",
+          "pasta",
+          "oregano",
+          "parmesan cheese"
+        ],
+        "retrieved_recipe_ids": [
+          "892",
+          "55",
+          "785",
+          "856",
+          "761"
+        ],
+        "coverage_values": [
+          0.2,
+          0.375,
+          0.3,
+          0.16666666666666666,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001272333989618346
+      },
+      {
+        "query_id": "N044",
+        "ingredients": [
+          "oats",
+          "raisins",
+          "walnuts",
+          "flour",
+          "butter",
+          "egg",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "783",
+          "325",
+          "296",
+          "613",
+          "814"
+        ],
+        "coverage_values": [
+          0.2727272727272727,
+          0.46153846153846156,
+          0.3076923076923077,
+          0.14285714285714285,
+          0.5
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0014838339993730187
+      },
+      {
+        "query_id": "N045",
+        "ingredients": [
+          "rice",
+          "chicken",
+          "peas",
+          "carrot",
+          "egg",
+          "soy sauce",
+          "green onion"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "302",
+          "476",
+          "554",
+          "549"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.0,
+          0.07692307692307693,
+          0.08333333333333333,
+          0.13333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0012215839815326035
+      },
+      {
+        "query_id": "N046",
+        "ingredients": [
+          "lettuce",
+          "tomato",
+          "cucumber",
+          "carrot",
+          "onion",
+          "olive oil",
+          "lemon"
+        ],
+        "retrieved_recipe_ids": [
+          "553",
+          "211",
+          "565",
+          "269",
+          "345"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.14285714285714285,
+          0.14285714285714285,
+          0.2,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013695420057047158
+      },
+      {
+        "query_id": "N047",
+        "ingredients": [
+          "potato",
+          "broccoli",
+          "milk",
+          "cheddar cheese",
+          "butter",
+          "onion",
+          "flour"
+        ],
+        "retrieved_recipe_ids": [
+          "632",
+          "179",
+          "823",
+          "898",
+          "621"
+        ],
+        "coverage_values": [
+          0.2,
+          0.16666666666666666,
+          0.2857142857142857,
+          0.14285714285714285,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001366709009744227
+      },
+      {
+        "query_id": "N048",
+        "ingredients": [
+          "pumpkin",
+          "flour",
+          "egg",
+          "sugar",
+          "cinnamon",
+          "nutmeg",
+          "milk",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "777",
+          "694",
+          "311",
+          "266",
+          "589"
+        ],
+        "coverage_values": [
+          0.5,
+          0.5,
+          0.5,
+          0.45454545454545453,
+          0.2857142857142857
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0014360409986693412
+      },
+      {
+        "query_id": "N049",
+        "ingredients": [
+          "shrimp",
+          "rice",
+          "garlic",
+          "onion",
+          "bell pepper",
+          "tomato",
+          "paprika"
+        ],
+        "retrieved_recipe_ids": [
+          "346",
+          "578",
+          "302",
+          "490",
+          "661"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.25,
+          0.16666666666666666,
+          0.1,
+          0.18181818181818182
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0013418750022538006
+      },
+      {
+        "query_id": "N050",
+        "ingredients": [
+          "apple",
+          "banana",
+          "orange",
+          "grapes",
+          "yogurt",
+          "honey",
+          "walnuts"
+        ],
+        "retrieved_recipe_ids": [
+          "563",
+          "197",
+          "513",
+          "82",
+          "863"
+        ],
+        "coverage_values": [
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0,
+          0.09090909090909091
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.00129870799719356
+      }
+    ],
+    "C1": [
+      {
+        "query_id": "N001",
+        "ingredients": [
+          "egg",
+          "spinach"
+        ],
+        "retrieved_recipe_ids": [
+          "188",
+          "893",
+          "218",
+          "769",
+          "536"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.125,
+          0.0,
+          0.09090909090909091,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0020665000192821026
+      },
+      {
+        "query_id": "N002",
+        "ingredients": [
+          "banana",
+          "yogurt"
+        ],
+        "retrieved_recipe_ids": [
+          "404",
+          "371",
+          "218",
+          "513",
+          "516"
+        ],
+        "coverage_values": [
+          0.125,
+          0.2,
+          0.0,
+          0.0,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001963040995178744
+      },
+      {
+        "query_id": "N003",
+        "ingredients": [
+          "carrot",
+          "ginger"
+        ],
+        "retrieved_recipe_ids": [
+          "96",
+          "218",
+          "476",
+          "80",
+          "816"
+        ],
+        "coverage_values": [
+          0.07142857142857142,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0019798749999608845
+      },
+      {
+        "query_id": "N004",
+        "ingredients": [
+          "chickpeas"
+        ],
+        "retrieved_recipe_ids": [
+          "218",
+          "448",
+          "172",
+          "188",
+          "174"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0017500839894637465
+      },
+      {
+        "query_id": "N005",
+        "ingredients": [
+          "mushrooms",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "484",
+          "101",
+          "218",
+          "353",
+          "920"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.08333333333333333,
+          0.0,
+          0.0,
+          0.09090909090909091
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0017363329825457186
+      },
+      {
+        "query_id": "N006",
+        "ingredients": [
+          "chicken",
+          "lemon",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "711",
+          "993",
+          "218",
+          "862",
+          "661"
+        ],
+        "coverage_values": [
+          0.125,
+          0.16666666666666666,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0017808330012485385
+      },
+      {
+        "query_id": "N007",
+        "ingredients": [
+          "rice",
+          "egg",
+          "green onion"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "183",
+          "218",
+          "549",
+          "657"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.25,
+          0.0,
+          0.06666666666666667,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0018827079911716282
+      },
+      {
+        "query_id": "N008",
+        "ingredients": [
+          "potato",
+          "cheddar cheese",
+          "milk"
+        ],
+        "retrieved_recipe_ids": [
+          "71",
+          "365",
+          "327",
+          "377",
+          "676"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.25,
+          0.3333333333333333,
+          0.14285714285714285,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0018990840180777013
+      },
+      {
+        "query_id": "N009",
+        "ingredients": [
+          "tomato",
+          "cucumber",
+          "olive oil"
+        ],
+        "retrieved_recipe_ids": [
+          "886",
+          "993",
+          "269",
+          "553",
+          "211"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.16666666666666666,
+          0.2,
+          0.07142857142857142,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0024922500015236437
+      },
+      {
+        "query_id": "N010",
+        "ingredients": [
+          "apple",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "79",
+          "744",
+          "691",
+          "659",
+          "562"
+        ],
+        "coverage_values": [
+          0.2,
+          0.21428571428571427,
+          0.2857142857142857,
+          0.07692307692307693,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0020112500060349703
+      },
+      {
+        "query_id": "N011",
+        "ingredients": [
+          "oats",
+          "milk",
+          "blueberries"
+        ],
+        "retrieved_recipe_ids": [
+          "992",
+          "980",
+          "681",
+          "124",
+          "574"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.2857142857142857,
+          0.25,
+          0.14285714285714285,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0018187079986091703
+      },
+      {
+        "query_id": "N012",
+        "ingredients": [
+          "ground beef",
+          "onion",
+          "tomato sauce"
+        ],
+        "retrieved_recipe_ids": [
+          "456",
+          "433",
+          "523",
+          "386",
+          "318"
+        ],
+        "coverage_values": [
+          0.5,
+          0.5,
+          0.4,
+          0.3333333333333333,
+          0.18181818181818182
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0022084579977672547
+      },
+      {
+        "query_id": "N013",
+        "ingredients": [
+          "salmon",
+          "lemon",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "503",
+          "811",
+          "944",
+          "218",
+          "372"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.125,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0017843339883256704
+      },
+      {
+        "query_id": "N014",
+        "ingredients": [
+          "pasta",
+          "mushrooms",
+          "cream"
+        ],
+        "retrieved_recipe_ids": [
+          "719",
+          "218",
+          "932",
+          "114",
+          "743"
+        ],
+        "coverage_values": [
+          0.05,
+          0.0,
+          0.0,
+          0.0,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0018329169834032655
+      },
+      {
+        "query_id": "N015",
+        "ingredients": [
+          "cabbage",
+          "carrot",
+          "mayonnaise"
+        ],
+        "retrieved_recipe_ids": [
+          "431",
+          "51",
+          "912",
+          "218",
+          "393"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.1111111111111111,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0019410419918131083
+      },
+      {
+        "query_id": "N016",
+        "ingredients": [
+          "flour",
+          "egg",
+          "buttermilk"
+        ],
+        "retrieved_recipe_ids": [
+          "188",
+          "100",
+          "203",
+          "485",
+          "6"
+        ],
+        "coverage_values": [
+          0.6666666666666666,
+          0.42857142857142855,
+          0.375,
+          0.42857142857142855,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0018928750068880618
+      },
+      {
+        "query_id": "N017",
+        "ingredients": [
+          "pumpkin",
+          "milk",
+          "nutmeg"
+        ],
+        "retrieved_recipe_ids": [
+          "777",
+          "739",
+          "694",
+          "217",
+          "589"
+        ],
+        "coverage_values": [
+          0.16666666666666666,
+          0.125,
+          0.1,
+          0.18181818181818182,
+          0.07142857142857142
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0017423340177629143
+      },
+      {
+        "query_id": "N018",
+        "ingredients": [
+          "black beans",
+          "corn",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "291",
+          "40",
+          "880",
+          "793",
+          "154"
+        ],
+        "coverage_values": [
+          0.125,
+          0.07692307692307693,
+          0.16666666666666666,
+          0.1,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001981292007258162
+      },
+      {
+        "query_id": "N019",
+        "ingredients": [
+          "bread",
+          "egg",
+          "vanilla"
+        ],
+        "retrieved_recipe_ids": [
+          "777",
+          "188",
+          "763",
+          "363",
+          "421"
+        ],
+        "coverage_values": [
+          0.16666666666666666,
+          0.3333333333333333,
+          0.16666666666666666,
+          0.18181818181818182,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0021263749804347754
+      },
+      {
+        "query_id": "N020",
+        "ingredients": [
+          "shrimp",
+          "garlic",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "831",
+          "218",
+          "346",
+          "775",
+          "719"
+        ],
+        "coverage_values": [
+          0.1111111111111111,
+          0.0,
+          0.0,
+          0.2222222222222222,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0018635830201674253
+      },
+      {
+        "query_id": "N021",
+        "ingredients": [
+          "broccoli",
+          "cheddar cheese",
+          "cream"
+        ],
+        "retrieved_recipe_ids": [
+          "823",
+          "218",
+          "36",
+          "801",
+          "632"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.14285714285714285,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0019933750154450536
+      },
+      {
+        "query_id": "N022",
+        "ingredients": [
+          "pork chops",
+          "apple",
+          "onion"
+        ],
+        "retrieved_recipe_ids": [
+          "706",
+          "822",
+          "496",
+          "538",
+          "623"
+        ],
+        "coverage_values": [
+          0.2,
+          0.2,
+          0.09090909090909091,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0019501249771565199
+      },
+      {
+        "query_id": "N023",
+        "ingredients": [
+          "peanut butter",
+          "banana",
+          "oats"
+        ],
+        "retrieved_recipe_ids": [
+          "980",
+          "681",
+          "11",
+          "366",
+          "59"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.25,
+          0.2,
+          0.125,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0019804160110652447
+      },
+      {
+        "query_id": "N024",
+        "ingredients": [
+          "cauliflower",
+          "milk",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "328",
+          "963",
+          "218",
+          "862",
+          "142"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.001758083002641797
+      },
+      {
+        "query_id": "N025",
+        "ingredients": [
+          "lentils",
+          "carrot",
+          "celery",
+          "onion"
+        ],
+        "retrieved_recipe_ids": [
+          "218",
+          "51",
+          "492",
+          "661",
+          "810"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.25,
+          0.09090909090909091,
+          0.045454545454545456
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0019661250116769224
+      },
+      {
+        "query_id": "N026",
+        "ingredients": [
+          "cucumber",
+          "yogurt",
+          "dill",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "920",
+          "886",
+          "120",
+          "218",
+          "714"
+        ],
+        "coverage_values": [
+          0.18181818181818182,
+          0.16666666666666666,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0018979589804075658
+      },
+      {
+        "query_id": "N027",
+        "ingredients": [
+          "chocolate",
+          "flour",
+          "egg",
+          "sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "188",
+          "45",
+          "966",
+          "190",
+          "174"
+        ],
+        "coverage_values": [
+          0.6666666666666666,
+          0.6,
+          0.25,
+          0.375,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0023769160034134984
+      },
+      {
+        "query_id": "N028",
+        "ingredients": [
+          "chicken",
+          "rice",
+          "celery",
+          "carrot"
+        ],
+        "retrieved_recipe_ids": [
+          "823",
+          "302",
+          "698",
+          "862",
+          "476"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.0,
+          0.1111111111111111,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0021054169919807464
+      },
+      {
+        "query_id": "N029",
+        "ingredients": [
+          "pineapple",
+          "coconut",
+          "milk",
+          "sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "173",
+          "394",
+          "563",
+          "453",
+          "983"
+        ],
+        "coverage_values": [
+          0.42857142857142855,
+          0.42857142857142855,
+          0.125,
+          0.2857142857142857,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.003775624994887039
+      },
+      {
+        "query_id": "N030",
+        "ingredients": [
+          "tuna",
+          "celery",
+          "mayonnaise",
+          "lemon"
+        ],
+        "retrieved_recipe_ids": [
+          "967",
+          "117",
+          "539",
+          "111",
+          "418"
+        ],
+        "coverage_values": [
+          0.125,
+          0.1,
+          0.2,
+          0.1111111111111111,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0018827090098056942
+      },
+      {
+        "query_id": "N031",
+        "ingredients": [
+          "potato",
+          "egg",
+          "onion",
+          "mustard",
+          "mayonnaise"
+        ],
+        "retrieved_recipe_ids": [
+          "57",
+          "179",
+          "137",
+          "957",
+          "302"
+        ],
+        "coverage_values": [
+          0.4,
+          0.5,
+          0.2222222222222222,
+          0.125,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.002335708006285131
+      },
+      {
+        "query_id": "N032",
+        "ingredients": [
+          "flour",
+          "butter",
+          "sugar",
+          "egg",
+          "vanilla"
+        ],
+        "retrieved_recipe_ids": [
+          "188",
+          "6",
+          "107",
+          "811",
+          "320"
+        ],
+        "coverage_values": [
+          0.6666666666666666,
+          0.5555555555555556,
+          0.625,
+          0.5,
+          0.42857142857142855
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0021223330113571137
+      },
+      {
+        "query_id": "N033",
+        "ingredients": [
+          "chicken",
+          "tomato",
+          "onion",
+          "garlic",
+          "paprika"
+        ],
+        "retrieved_recipe_ids": [
+          "166",
+          "218",
+          "383",
+          "784",
+          "549"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.2,
+          0.13333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.004092125018360093
+      },
+      {
+        "query_id": "N034",
+        "ingredients": [
+          "rice",
+          "shrimp",
+          "peas",
+          "carrot",
+          "egg"
+        ],
+        "retrieved_recipe_ids": [
+          "346",
+          "549",
+          "831",
+          "213",
+          "218"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.13333333333333333,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0021016249957028776
+      },
+      {
+        "query_id": "N035",
+        "ingredients": [
+          "apple",
+          "oats",
+          "butter",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "691",
+          "814",
+          "325",
+          "556",
+          "79"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.3,
+          0.23076923076923078,
+          0.2,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0025747090112417936
+      },
+      {
+        "query_id": "N036",
+        "ingredients": [
+          "ground beef",
+          "rice",
+          "bell pepper",
+          "onion",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "174",
+          "456",
+          "856",
+          "95",
+          "390"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.25,
+          0.3333333333333333,
+          0.2727272727272727
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.002443666977342218
+      },
+      {
+        "query_id": "N037",
+        "ingredients": [
+          "pasta",
+          "spinach",
+          "garlic",
+          "parmesan cheese",
+          "olive oil"
+        ],
+        "retrieved_recipe_ids": [
+          "775",
+          "667",
+          "269",
+          "196",
+          "988"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.18181818181818182,
+          0.2,
+          0.14285714285714285,
+          0.1
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0023035830236040056
+      },
+      {
+        "query_id": "N038",
+        "ingredients": [
+          "banana",
+          "flour",
+          "egg",
+          "milk",
+          "walnuts",
+          "baking powder"
+        ],
+        "retrieved_recipe_ids": [
+          "404",
+          "595",
+          "863",
+          "660",
+          "545"
+        ],
+        "coverage_values": [
+          0.5,
+          0.4,
+          0.36363636363636365,
+          0.4444444444444444,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.003117374988505617
+      },
+      {
+        "query_id": "N039",
+        "ingredients": [
+          "carrot",
+          "potato",
+          "celery",
+          "onion",
+          "chicken broth",
+          "thyme"
+        ],
+        "retrieved_recipe_ids": [
+          "302",
+          "104",
+          "630",
+          "428",
+          "862"
+        ],
+        "coverage_values": [
+          0.5,
+          0.2857142857142857,
+          0.3333333333333333,
+          0.2857142857142857,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0023580410052090883
+      },
+      {
+        "query_id": "N040",
+        "ingredients": [
+          "corn",
+          "black beans",
+          "avocado",
+          "lime",
+          "cilantro",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "531",
+          "291",
+          "40",
+          "880",
+          "961"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.125,
+          0.07692307692307693,
+          0.16666666666666666,
+          0.1
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.002402209007414058
+      },
+      {
+        "query_id": "N041",
+        "ingredients": [
+          "chicken",
+          "potato",
+          "carrot",
+          "onion",
+          "celery",
+          "garlic",
+          "chicken broth"
+        ],
+        "retrieved_recipe_ids": [
+          "302",
+          "630",
+          "837",
+          "428",
+          "104"
+        ],
+        "coverage_values": [
+          0.5,
+          0.3333333333333333,
+          0.375,
+          0.2857142857142857,
+          0.21428571428571427
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.002660124999238178
+      },
+      {
+        "query_id": "N042",
+        "ingredients": [
+          "flour",
+          "egg",
+          "milk",
+          "butter",
+          "lemon",
+          "blueberries",
+          "baking powder"
+        ],
+        "retrieved_recipe_ids": [
+          "124",
+          "992",
+          "811",
+          "175",
+          "246"
+        ],
+        "coverage_values": [
+          0.5714285714285714,
+          0.6666666666666666,
+          0.5,
+          0.42857142857142855,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0022992500162217766
+      },
+      {
+        "query_id": "N043",
+        "ingredients": [
+          "ground beef",
+          "tomato",
+          "onion",
+          "garlic",
+          "pasta",
+          "oregano",
+          "parmesan cheese"
+        ],
+        "retrieved_recipe_ids": [
+          "55",
+          "785",
+          "553",
+          "846",
+          "386"
+        ],
+        "coverage_values": [
+          0.375,
+          0.3,
+          0.21428571428571427,
+          0.2222222222222222,
+          0.2222222222222222
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.002561290981248021
+      },
+      {
+        "query_id": "N044",
+        "ingredients": [
+          "oats",
+          "raisins",
+          "walnuts",
+          "flour",
+          "butter",
+          "egg",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "325",
+          "744",
+          "296",
+          "783",
+          "814"
+        ],
+        "coverage_values": [
+          0.46153846153846156,
+          0.35714285714285715,
+          0.3076923076923077,
+          0.2727272727272727,
+          0.5
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0027725409890990704
+      },
+      {
+        "query_id": "N045",
+        "ingredients": [
+          "rice",
+          "chicken",
+          "peas",
+          "carrot",
+          "egg",
+          "soy sauce",
+          "green onion"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "476",
+          "554",
+          "549",
+          "96"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.07692307692307693,
+          0.08333333333333333,
+          0.13333333333333333,
+          0.07142857142857142
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.002462375006871298
+      },
+      {
+        "query_id": "N046",
+        "ingredients": [
+          "lettuce",
+          "tomato",
+          "cucumber",
+          "carrot",
+          "onion",
+          "olive oil",
+          "lemon"
+        ],
+        "retrieved_recipe_ids": [
+          "886",
+          "211",
+          "553",
+          "565",
+          "765"
+        ],
+        "coverage_values": [
+          0.5,
+          0.14285714285714285,
+          0.14285714285714285,
+          0.14285714285714285,
+          0.375
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0024480840074829757
+      },
+      {
+        "query_id": "N047",
+        "ingredients": [
+          "potato",
+          "broccoli",
+          "milk",
+          "cheddar cheese",
+          "butter",
+          "onion",
+          "flour"
+        ],
+        "retrieved_recipe_ids": [
+          "328",
+          "801",
+          "621",
+          "392",
+          "632"
+        ],
+        "coverage_values": [
+          0.5555555555555556,
+          0.42857142857142855,
+          0.3333333333333333,
+          0.5,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0028457079897634685
+      },
+      {
+        "query_id": "N048",
+        "ingredients": [
+          "pumpkin",
+          "flour",
+          "egg",
+          "sugar",
+          "cinnamon",
+          "nutmeg",
+          "milk",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "777",
+          "217",
+          "694",
+          "266",
+          "606"
+        ],
+        "coverage_values": [
+          0.5,
+          0.5454545454545454,
+          0.5,
+          0.45454545454545453,
+          0.6
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0025128749839495867
+      },
+      {
+        "query_id": "N049",
+        "ingredients": [
+          "shrimp",
+          "rice",
+          "garlic",
+          "onion",
+          "bell pepper",
+          "tomato",
+          "paprika"
+        ],
+        "retrieved_recipe_ids": [
+          "793",
+          "578",
+          "661",
+          "346",
+          "218"
+        ],
+        "coverage_values": [
+          0.3,
+          0.25,
+          0.18181818181818182,
+          0.14285714285714285,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0025031660043168813
+      },
+      {
+        "query_id": "N050",
+        "ingredients": [
+          "apple",
+          "banana",
+          "orange",
+          "grapes",
+          "yogurt",
+          "honey",
+          "walnuts"
+        ],
+        "retrieved_recipe_ids": [
+          "593",
+          "707",
+          "197",
+          "289",
+          "563"
+        ],
+        "coverage_values": [
+          0.5,
+          0.3333333333333333,
+          0.16666666666666666,
+          0.25,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.002244416013127193
+      }
+    ],
+    "C2": [
+      {
+        "query_id": "N001",
+        "ingredients": [
+          "egg",
+          "spinach"
+        ],
+        "retrieved_recipe_ids": [
+          "893",
+          "624",
+          "536",
+          "952",
+          "428"
+        ],
+        "coverage_values": [
+          0.125,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.029054291982902214
+      },
+      {
+        "query_id": "N002",
+        "ingredients": [
+          "banana",
+          "yogurt"
+        ],
+        "retrieved_recipe_ids": [
+          "728",
+          "404",
+          "371",
+          "750",
+          "421"
+        ],
+        "coverage_values": [
+          0.25,
+          0.125,
+          0.2,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.028428792022168636
+      },
+      {
+        "query_id": "N003",
+        "ingredients": [
+          "carrot",
+          "ginger"
+        ],
+        "retrieved_recipe_ids": [
+          "476",
+          "816",
+          "213",
+          "363",
+          "96"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.07142857142857142
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02781699999468401
+      },
+      {
+        "query_id": "N004",
+        "ingredients": [
+          "chickpeas"
+        ],
+        "retrieved_recipe_ids": [
+          "993",
+          "80",
+          "218",
+          "554",
+          "448"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.03004008301650174
+      },
+      {
+        "query_id": "N005",
+        "ingredients": [
+          "mushrooms",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "484",
+          "719",
+          "353",
+          "673",
+          "253"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.05,
+          0.0,
+          0.0,
+          0.1
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02723308399436064
+      },
+      {
+        "query_id": "N006",
+        "ingredients": [
+          "chicken",
+          "lemon",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "31",
+          "425",
+          "117",
+          "711",
+          "509"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.125,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.026648250001017004
+      },
+      {
+        "query_id": "N007",
+        "ingredients": [
+          "rice",
+          "egg",
+          "green onion"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "708",
+          "302",
+          "78",
+          "801"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.25,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027286625001579523
+      },
+      {
+        "query_id": "N008",
+        "ingredients": [
+          "potato",
+          "cheddar cheese",
+          "milk"
+        ],
+        "retrieved_recipe_ids": [
+          "365",
+          "835",
+          "5",
+          "33",
+          "71"
+        ],
+        "coverage_values": [
+          0.25,
+          0.14285714285714285,
+          0.1111111111111111,
+          0.0,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02635229198494926
+      },
+      {
+        "query_id": "N009",
+        "ingredients": [
+          "tomato",
+          "cucumber",
+          "olive oil"
+        ],
+        "retrieved_recipe_ids": [
+          "886",
+          "807",
+          "765",
+          "120",
+          "158"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.16666666666666666,
+          0.25,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.026959167007589713
+      },
+      {
+        "query_id": "N010",
+        "ingredients": [
+          "apple",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "659",
+          "79",
+          "562",
+          "187",
+          "691"
+        ],
+        "coverage_values": [
+          0.07692307692307693,
+          0.2,
+          0.125,
+          0.16666666666666666,
+          0.2857142857142857
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.026068792009027675
+      },
+      {
+        "query_id": "N011",
+        "ingredients": [
+          "oats",
+          "milk",
+          "blueberries"
+        ],
+        "retrieved_recipe_ids": [
+          "980",
+          "992",
+          "124",
+          "482",
+          "783"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.3333333333333333,
+          0.14285714285714285,
+          0.14285714285714285,
+          0.09090909090909091
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025255207990994677
+      },
+      {
+        "query_id": "N012",
+        "ingredients": [
+          "ground beef",
+          "onion",
+          "tomato sauce"
+        ],
+        "retrieved_recipe_ids": [
+          "523",
+          "386",
+          "318",
+          "856",
+          "174"
+        ],
+        "coverage_values": [
+          0.4,
+          0.3333333333333333,
+          0.18181818181818182,
+          0.25,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025852124992525205
+      },
+      {
+        "query_id": "N013",
+        "ingredients": [
+          "salmon",
+          "lemon",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "503",
+          "944",
+          "372",
+          "518",
+          "380"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.030918832984752953
+      },
+      {
+        "query_id": "N014",
+        "ingredients": [
+          "pasta",
+          "mushrooms",
+          "cream"
+        ],
+        "retrieved_recipe_ids": [
+          "719",
+          "735",
+          "743",
+          "949",
+          "946"
+        ],
+        "coverage_values": [
+          0.05,
+          0.0,
+          0.1111111111111111,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02538149998872541
+      },
+      {
+        "query_id": "N015",
+        "ingredients": [
+          "cabbage",
+          "carrot",
+          "mayonnaise"
+        ],
+        "retrieved_recipe_ids": [
+          "431",
+          "51",
+          "560",
+          "807",
+          "912"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.1111111111111111,
+          0.14285714285714285,
+          0.16666666666666666,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02582283300580457
+      },
+      {
+        "query_id": "N016",
+        "ingredients": [
+          "flour",
+          "egg",
+          "buttermilk"
+        ],
+        "retrieved_recipe_ids": [
+          "100",
+          "865",
+          "326",
+          "884",
+          "904"
+        ],
+        "coverage_values": [
+          0.42857142857142855,
+          0.2,
+          0.2857142857142857,
+          0.25,
+          0.2222222222222222
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025723625003593042
+      },
+      {
+        "query_id": "N017",
+        "ingredients": [
+          "pumpkin",
+          "milk",
+          "nutmeg"
+        ],
+        "retrieved_recipe_ids": [
+          "777",
+          "217",
+          "739",
+          "694",
+          "589"
+        ],
+        "coverage_values": [
+          0.16666666666666666,
+          0.18181818181818182,
+          0.125,
+          0.1,
+          0.07142857142857142
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027893291000509635
+      },
+      {
+        "query_id": "N018",
+        "ingredients": [
+          "black beans",
+          "corn",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "793",
+          "572",
+          "947",
+          "896",
+          "657"
+        ],
+        "coverage_values": [
+          0.1,
+          0.125,
+          0.0,
+          0.2,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027407958987168968
+      },
+      {
+        "query_id": "N019",
+        "ingredients": [
+          "bread",
+          "egg",
+          "vanilla"
+        ],
+        "retrieved_recipe_ids": [
+          "151",
+          "777",
+          "987",
+          "81",
+          "413"
+        ],
+        "coverage_values": [
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.125,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02595962499617599
+      },
+      {
+        "query_id": "N020",
+        "ingredients": [
+          "shrimp",
+          "garlic",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "831",
+          "346",
+          "719",
+          "378",
+          "448"
+        ],
+        "coverage_values": [
+          0.1111111111111111,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025415249983780086
+      },
+      {
+        "query_id": "N021",
+        "ingredients": [
+          "broccoli",
+          "cheddar cheese",
+          "cream"
+        ],
+        "retrieved_recipe_ids": [
+          "823",
+          "801",
+          "36",
+          "632",
+          "963"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027448124979855493
+      },
+      {
+        "query_id": "N022",
+        "ingredients": [
+          "pork chops",
+          "apple",
+          "onion"
+        ],
+        "retrieved_recipe_ids": [
+          "706",
+          "538",
+          "822",
+          "262",
+          "565"
+        ],
+        "coverage_values": [
+          0.2,
+          0.0,
+          0.2,
+          0.07142857142857142,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02680191700346768
+      },
+      {
+        "query_id": "N023",
+        "ingredients": [
+          "peanut butter",
+          "banana",
+          "oats"
+        ],
+        "retrieved_recipe_ids": [
+          "980",
+          "366",
+          "681",
+          "482",
+          "458"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.125,
+          0.25,
+          0.14285714285714285,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.030693250009790063
+      },
+      {
+        "query_id": "N024",
+        "ingredients": [
+          "cauliflower",
+          "milk",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "328",
+          "963",
+          "560",
+          "732",
+          "987"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025340207997942343
+      },
+      {
+        "query_id": "N025",
+        "ingredients": [
+          "lentils",
+          "carrot",
+          "celery",
+          "onion"
+        ],
+        "retrieved_recipe_ids": [
+          "572",
+          "408",
+          "492",
+          "964",
+          "56"
+        ],
+        "coverage_values": [
+          0.25,
+          0.1111111111111111,
+          0.25,
+          0.2222222222222222,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02604366699233651
+      },
+      {
+        "query_id": "N026",
+        "ingredients": [
+          "cucumber",
+          "yogurt",
+          "dill",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "886",
+          "120",
+          "920",
+          "807",
+          "142"
+        ],
+        "coverage_values": [
+          0.16666666666666666,
+          0.0,
+          0.18181818181818182,
+          0.16666666666666666,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.029942791996290907
+      },
+      {
+        "query_id": "N027",
+        "ingredients": [
+          "chocolate",
+          "flour",
+          "egg",
+          "sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "991",
+          "138",
+          "188",
+          "207",
+          "613"
+        ],
+        "coverage_values": [
+          0.3,
+          0.25,
+          0.6666666666666666,
+          0.15384615384615385,
+          0.07142857142857142
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027588166994974017
+      },
+      {
+        "query_id": "N028",
+        "ingredients": [
+          "chicken",
+          "rice",
+          "celery",
+          "carrot"
+        ],
+        "retrieved_recipe_ids": [
+          "823",
+          "698",
+          "302",
+          "408",
+          "801"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.1111111111111111,
+          0.0,
+          0.0,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02909299999009818
+      },
+      {
+        "query_id": "N029",
+        "ingredients": [
+          "pineapple",
+          "coconut",
+          "milk",
+          "sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "563",
+          "258",
+          "557",
+          "363",
+          "516"
+        ],
+        "coverage_values": [
+          0.125,
+          0.25,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.03313054202590138
+      },
+      {
+        "query_id": "N030",
+        "ingredients": [
+          "tuna",
+          "celery",
+          "mayonnaise",
+          "lemon"
+        ],
+        "retrieved_recipe_ids": [
+          "967",
+          "117",
+          "111",
+          "34",
+          "965"
+        ],
+        "coverage_values": [
+          0.125,
+          0.1,
+          0.1111111111111111,
+          0.0,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.03132533299503848
+      },
+      {
+        "query_id": "N031",
+        "ingredients": [
+          "potato",
+          "egg",
+          "onion",
+          "mustard",
+          "mayonnaise"
+        ],
+        "retrieved_recipe_ids": [
+          "807",
+          "302",
+          "741",
+          "560",
+          "957"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.07142857142857142,
+          0.14285714285714285,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.028166208998300135
+      },
+      {
+        "query_id": "N032",
+        "ingredients": [
+          "flour",
+          "butter",
+          "sugar",
+          "egg",
+          "vanilla"
+        ],
+        "retrieved_recipe_ids": [
+          "320",
+          "107",
+          "463",
+          "606",
+          "795"
+        ],
+        "coverage_values": [
+          0.42857142857142855,
+          0.625,
+          0.5714285714285714,
+          0.4,
+          0.2857142857142857
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.03870983299566433
+      },
+      {
+        "query_id": "N033",
+        "ingredients": [
+          "chicken",
+          "tomato",
+          "onion",
+          "garlic",
+          "paprika"
+        ],
+        "retrieved_recipe_ids": [
+          "784",
+          "549",
+          "667",
+          "504",
+          "531"
+        ],
+        "coverage_values": [
+          0.2,
+          0.13333333333333333,
+          0.09090909090909091,
+          0.125,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02724041699548252
+      },
+      {
+        "query_id": "N034",
+        "ingredients": [
+          "rice",
+          "shrimp",
+          "peas",
+          "carrot",
+          "egg"
+        ],
+        "retrieved_recipe_ids": [
+          "346",
+          "549",
+          "213",
+          "267",
+          "363"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.13333333333333333,
+          0.1111111111111111,
+          0.14285714285714285,
+          0.09090909090909091
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.026623332989402115
+      },
+      {
+        "query_id": "N035",
+        "ingredients": [
+          "apple",
+          "oats",
+          "butter",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "691",
+          "814",
+          "783",
+          "325",
+          "659"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.3,
+          0.09090909090909091,
+          0.23076923076923078,
+          0.07692307692307693
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027088709000963718
+      },
+      {
+        "query_id": "N036",
+        "ingredients": [
+          "ground beef",
+          "rice",
+          "bell pepper",
+          "onion",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "183",
+          "174",
+          "390",
+          "456",
+          "856"
+        ],
+        "coverage_values": [
+          0.375,
+          0.3333333333333333,
+          0.2727272727272727,
+          0.3333333333333333,
+          0.25
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025461041019298136
+      },
+      {
+        "query_id": "N037",
+        "ingredients": [
+          "pasta",
+          "spinach",
+          "garlic",
+          "parmesan cheese",
+          "olive oil"
+        ],
+        "retrieved_recipe_ids": [
+          "775",
+          "719",
+          "667",
+          "448",
+          "949"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.05,
+          0.18181818181818182,
+          0.07692307692307693,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027740666992031038
+      },
+      {
+        "query_id": "N038",
+        "ingredients": [
+          "banana",
+          "flour",
+          "egg",
+          "milk",
+          "walnuts",
+          "baking powder"
+        ],
+        "retrieved_recipe_ids": [
+          "404",
+          "545",
+          "863",
+          "595",
+          "928"
+        ],
+        "coverage_values": [
+          0.5,
+          0.3333333333333333,
+          0.36363636363636365,
+          0.4,
+          0.18181818181818182
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.03561337498831563
+      },
+      {
+        "query_id": "N039",
+        "ingredients": [
+          "carrot",
+          "potato",
+          "celery",
+          "onion",
+          "chicken broth",
+          "thyme"
+        ],
+        "retrieved_recipe_ids": [
+          "302",
+          "428",
+          "572",
+          "741",
+          "823"
+        ],
+        "coverage_values": [
+          0.5,
+          0.2857142857142857,
+          0.375,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.028005750005831942
+      },
+      {
+        "query_id": "N040",
+        "ingredients": [
+          "corn",
+          "black beans",
+          "avocado",
+          "lime",
+          "cilantro",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "793",
+          "531",
+          "572",
+          "291",
+          "896"
+        ],
+        "coverage_values": [
+          0.1,
+          0.2222222222222222,
+          0.125,
+          0.125,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.028178917011246085
+      },
+      {
+        "query_id": "N041",
+        "ingredients": [
+          "chicken",
+          "potato",
+          "carrot",
+          "onion",
+          "celery",
+          "garlic",
+          "chicken broth"
+        ],
+        "retrieved_recipe_ids": [
+          "302",
+          "428",
+          "40",
+          "823",
+          "504"
+        ],
+        "coverage_values": [
+          0.5,
+          0.2857142857142857,
+          0.15384615384615385,
+          0.14285714285714285,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02593141599209048
+      },
+      {
+        "query_id": "N042",
+        "ingredients": [
+          "flour",
+          "egg",
+          "milk",
+          "butter",
+          "lemon",
+          "blueberries",
+          "baking powder"
+        ],
+        "retrieved_recipe_ids": [
+          "992",
+          "124",
+          "175",
+          "545",
+          "606"
+        ],
+        "coverage_values": [
+          0.6666666666666666,
+          0.5714285714285714,
+          0.42857142857142855,
+          0.25,
+          0.4
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.028418458008673042
+      },
+      {
+        "query_id": "N043",
+        "ingredients": [
+          "ground beef",
+          "tomato",
+          "onion",
+          "garlic",
+          "pasta",
+          "oregano",
+          "parmesan cheese"
+        ],
+        "retrieved_recipe_ids": [
+          "553",
+          "55",
+          "712",
+          "314",
+          "234"
+        ],
+        "coverage_values": [
+          0.21428571428571427,
+          0.375,
+          0.1,
+          0.25,
+          0.08333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.026891459012404084
+      },
+      {
+        "query_id": "N044",
+        "ingredients": [
+          "oats",
+          "raisins",
+          "walnuts",
+          "flour",
+          "butter",
+          "egg",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "814",
+          "783",
+          "325",
+          "357",
+          "296"
+        ],
+        "coverage_values": [
+          0.5,
+          0.2727272727272727,
+          0.46153846153846156,
+          0.3333333333333333,
+          0.3076923076923077
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.028388500009896234
+      },
+      {
+        "query_id": "N045",
+        "ingredients": [
+          "rice",
+          "chicken",
+          "peas",
+          "carrot",
+          "egg",
+          "soy sauce",
+          "green onion"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "302",
+          "657",
+          "554",
+          "476"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.0,
+          0.09090909090909091,
+          0.08333333333333333,
+          0.07692307692307693
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0258471250126604
+      },
+      {
+        "query_id": "N046",
+        "ingredients": [
+          "lettuce",
+          "tomato",
+          "cucumber",
+          "carrot",
+          "onion",
+          "olive oil",
+          "lemon"
+        ],
+        "retrieved_recipe_ids": [
+          "886",
+          "905",
+          "345",
+          "807",
+          "880"
+        ],
+        "coverage_values": [
+          0.5,
+          0.2857142857142857,
+          0.0,
+          0.3333333333333333,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02683941600844264
+      },
+      {
+        "query_id": "N047",
+        "ingredients": [
+          "potato",
+          "broccoli",
+          "milk",
+          "cheddar cheese",
+          "butter",
+          "onion",
+          "flour"
+        ],
+        "retrieved_recipe_ids": [
+          "328",
+          "801",
+          "621",
+          "823",
+          "963"
+        ],
+        "coverage_values": [
+          0.5555555555555556,
+          0.42857142857142855,
+          0.3333333333333333,
+          0.2857142857142857,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027817541995318606
+      },
+      {
+        "query_id": "N048",
+        "ingredients": [
+          "pumpkin",
+          "flour",
+          "egg",
+          "sugar",
+          "cinnamon",
+          "nutmeg",
+          "milk",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "777",
+          "217",
+          "694",
+          "266",
+          "606"
+        ],
+        "coverage_values": [
+          0.5,
+          0.5454545454545454,
+          0.5,
+          0.45454545454545453,
+          0.6
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027400042017688975
+      },
+      {
+        "query_id": "N049",
+        "ingredients": [
+          "shrimp",
+          "rice",
+          "garlic",
+          "onion",
+          "bell pepper",
+          "tomato",
+          "paprika"
+        ],
+        "retrieved_recipe_ids": [
+          "346",
+          "166",
+          "302",
+          "549",
+          "784"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.3333333333333333,
+          0.16666666666666666,
+          0.2,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02861970802769065
+      },
+      {
+        "query_id": "N050",
+        "ingredients": [
+          "apple",
+          "banana",
+          "orange",
+          "grapes",
+          "yogurt",
+          "honey",
+          "walnuts"
+        ],
+        "retrieved_recipe_ids": [
+          "593",
+          "707",
+          "197",
+          "563",
+          "863"
+        ],
+        "coverage_values": [
+          0.5,
+          0.3333333333333333,
+          0.16666666666666666,
+          0.0,
+          0.09090909090909091
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027410583017626777
+      }
+    ],
+    "C3": [
+      {
+        "query_id": "N001",
+        "ingredients": [
+          "egg",
+          "spinach"
+        ],
+        "retrieved_recipe_ids": [
+          "893",
+          "624",
+          "536",
+          "952",
+          "428"
+        ],
+        "coverage_values": [
+          0.125,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02744024997809902,
+        "answer": "Spinach Squares [Recipe 893]: coverage=12.5%; missing ingredients: all-purpose flour, baking powder, melted butter or margarine, milk, onion, shredded cheddar cheese, spinach, thawed and drained.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N002",
+        "ingredients": [
+          "banana",
+          "yogurt"
+        ],
+        "retrieved_recipe_ids": [
+          "728",
+          "404",
+          "371",
+          "750",
+          "421"
+        ],
+        "coverage_values": [
+          0.25,
+          0.125,
+          0.2,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02686162499594502,
+        "answer": "Sauteed Bananas [Recipe 728]: coverage=25.0%; missing ingredients: butter, confectioners sugar, flour.\nCandle Salad [Recipe 371]: coverage=20.0%; missing ingredients: cherries, lettuce, mayonnaise, pineapple slices.\nWaldrop Banana Pudding [Recipe 404]: coverage=12.5%; missing ingredients: egg, flour, milk, salt, sugar, vanilla, vanilla wafers.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N003",
+        "ingredients": [
+          "carrot",
+          "ginger"
+        ],
+        "retrieved_recipe_ids": [
+          "476",
+          "816",
+          "213",
+          "363",
+          "96"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.07142857142857142
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02950662499642931,
+        "answer": "Sweet-N-Sour Chicken [Recipe 96]: coverage=7.1%; missing ingredients: carrot chunks, catsup, chicken bouillon cubes, cooked chicken, cornstarch, green pepper (large chunks), onion (large chunks), packed brown sugar, pineapple chunks, shortening, soy sauce, vinegar, water.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N004",
+        "ingredients": [
+          "chickpeas"
+        ],
+        "retrieved_recipe_ids": [
+          "993",
+          "80",
+          "218",
+          "554",
+          "448"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027473666006699204,
+        "answer": "Insufficient information in the retrieved recipes.",
+        "answer_status": "NO_SUPPORTED_EVIDENCE",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N005",
+        "ingredients": [
+          "mushrooms",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "484",
+          "719",
+          "353",
+          "673",
+          "253"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.05,
+          0.0,
+          0.0,
+          0.1
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02601458301069215,
+        "answer": "No Fat Rice And Vegetable Dish [Recipe 484]: coverage=22.2%; missing ingredients: basil, fresh tomato, lemon pepper and salt to taste, onion, rice, cooked, summer squash, zucchini.\nStir Fried Veggies Medley [Recipe 253]: coverage=10.0%; missing ingredients: bunch broccoli, carrots, celery stalks, or 2 small onions, pepper, salad or olive oil, salt, sugar, water.\n\"Glop\" [Recipe 719]: coverage=5.0%; missing ingredients: beef bouillon, celery, cloves garlic, corn or potato starch, dry basil, crumbled, dry macaroni, cooked, frozen or fresh corn, grated parmesan cheese, green pepper, cut into short, thin strips, ketchup, lean hamburg, medium shrimp, peeled and deveined, olive oil, onion, picante sauce, rigatoni or other favorite pasta, tomatoes, coarsely chopped, worcestershire sauce, yellow or red pepper, cut into short, thin strips.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N006",
+        "ingredients": [
+          "chicken",
+          "lemon",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "31",
+          "425",
+          "117",
+          "711",
+          "509"
+        ],
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.125,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02675566598190926,
+        "answer": "Chicken Breasts In Lemon Sauce [Recipe 711]: coverage=12.5%; missing ingredients: all-purpose flour, boneless, skinless chicken breast halves (about 1 1/2 lb.), butter, dry white wine or apple juice, large capers, drained (if desired), lemon juice, pepper.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N007",
+        "ingredients": [
+          "rice",
+          "egg",
+          "green onion"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "708",
+          "302",
+          "78",
+          "801"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.25,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02571154199540615,
+        "answer": "Egg Drop Soup [Recipe 78]: coverage=25.0%; missing ingredients: chicken broth, cornstarch, well beaten egg.\nFried Rice [Recipe 267]: coverage=14.3%; missing ingredients: cooked rice, green pepper, mushrooms, onion, salad oil, soy sauce.\nBroccoli And Rice Casserole [Recipe 801]: coverage=14.3%; missing ingredients: broccoli, cheez whiz, cream of chicken soup, milk, onion, pimentos.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N008",
+        "ingredients": [
+          "potato",
+          "cheddar cheese",
+          "milk"
+        ],
+        "retrieved_recipe_ids": [
+          "365",
+          "835",
+          "5",
+          "33",
+          "71"
+        ],
+        "coverage_values": [
+          0.25,
+          0.14285714285714285,
+          0.1111111111111111,
+          0.0,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02860399999190122,
+        "answer": "\"Delicious\" Scalloped Potatoes(Without Cheese) [Recipe 365]: coverage=25.0%; missing ingredients: evaporated milk, salt and pepper, stick margarine.\nSweet Potato Casserole [Recipe 835]: coverage=14.3%; missing ingredients: cooked sweet potatoes, mashed, egg, salt, stick margarine, melted, sugar, vanilla.\nPotato Casserole [Recipe 71]: coverage=14.3%; missing ingredients: cream of chicken soup, crushed cornflakes, grated cheddar cheese, melted butter, onion, sour cream.\nCheeseburger Potato Soup [Recipe 5]: coverage=11.1%; missing ingredients: bacon, cooked, crumbled and divided, baking potatoes, butter or margarine, green onion, chopped and divided, of extra lean ground beef, pepper, salt, shredded cheddar cheese, divided.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N009",
+        "ingredients": [
+          "tomato",
+          "cucumber",
+          "olive oil"
+        ],
+        "retrieved_recipe_ids": [
+          "886",
+          "807",
+          "765",
+          "120",
+          "158"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.16666666666666666,
+          0.25,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.026593332993797958,
+        "answer": "Linguine Salad [Recipe 886]: coverage=33.3%; missing ingredients: italian dressing (16 oz.), linguine, cooked, onion, salad supreme.\nSpaghetti Salad [Recipe 765]: coverage=25.0%; missing ingredients: cooked spaghetti, green pepper, low calorie italian dressing, onion, salad seasonings, stalks diced celery.\nVegetable Spread [Recipe 807]: coverage=16.7%; missing ingredients: carrots, cream cheese, mayonnaise, onion, salt/red pepper.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N010",
+        "ingredients": [
+          "apple",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "659",
+          "79",
+          "562",
+          "187",
+          "691"
+        ],
+        "coverage_values": [
+          0.07692307692307693,
+          0.2,
+          0.125,
+          0.16666666666666666,
+          0.2857142857142857
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.024736791994655505,
+        "answer": "Easy \"Apple Festival\" Pie(Microwave) [Recipe 691]: coverage=28.6%; missing ingredients: apples, nutmeg, plain flour, quick cooking oats, stick butter.\nMulled Cider [Recipe 79]: coverage=20.0%; missing ingredients: allspice, cinnamon stick, gal. apple juice, whole cloves.\nApple Bread [Recipe 187]: coverage=16.7%; missing ingredients: applesauce, baking soda, egg, flour, ground cloves, ground nutmeg, margarine or butter, pecans, raisins, salt.\nApple Crunch [Recipe 562]: coverage=12.5%; missing ingredients: apples, pared and sliced, egg, flour, melted margarine, packed brown sugar, salt, white sugar.\nApple Hermits [Recipe 659]: coverage=7.7%; missing ingredients: baking soda, egg, finely chopped, peeled apple, ground cinnamon, ground cloves, ground nutmeg, molasses, nuts, plain flour, salt, seedless raisins, shortening.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N011",
+        "ingredients": [
+          "oats",
+          "milk",
+          "blueberries"
+        ],
+        "retrieved_recipe_ids": [
+          "980",
+          "992",
+          "124",
+          "482",
+          "783"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.3333333333333333,
+          0.14285714285714285,
+          0.14285714285714285,
+          0.09090909090909091
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025762499979464337,
+        "answer": "Blue Muffins [Recipe 992]: coverage=33.3%; missing ingredients: egg, flour, melted shortening, sugar.\nChocolate Oatmeal Cookies [Recipe 980]: coverage=28.6%; missing ingredients: cocoa, peanut butter, stick margarine, sugar, vanilla.\nGood Sweet Muffins [Recipe 124]: coverage=14.3%; missing ingredients: baking powder, egg, flour, salt, sugar, vegetable oil.\nNo Bake Chocolate Cookies [Recipe 482]: coverage=14.3%; missing ingredients: cocoa, peanut butter, quick oats, stick oleo, sugar, vanilla.\nChewy Oatmeal Cookies [Recipe 783]: coverage=9.1%; missing ingredients: all-purpose flour, baking soda, butter flavor crisco shortening, cinnamon, coarsely chopped walnuts, egg, firmly packed light brown sugar, quaker oats (quick or old fashioned, uncooked), raisins, vanilla flavor.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N012",
+        "ingredients": [
+          "ground beef",
+          "onion",
+          "tomato sauce"
+        ],
+        "retrieved_recipe_ids": [
+          "523",
+          "386",
+          "318",
+          "856",
+          "174"
+        ],
+        "coverage_values": [
+          0.4,
+          0.3333333333333333,
+          0.18181818181818182,
+          0.25,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.024918375012930483,
+        "answer": "Chili Spaghetti [Recipe 523]: coverage=40.0%; missing ingredients: chili powder, hamburger, mango, chopped (green pepper).\nBullets [Recipe 174]: coverage=33.3%; missing ingredients: flour, salt and pepper to taste.\nTaco Casserole [Recipe 386]: coverage=33.3%; missing ingredients: cottage cheese, crushed tortilla chips, envelope taco seasoning mix, garlic powder, shredded cheddar or monterey jack cheese, sour cream.\nGround Beef Casserole [Recipe 856]: coverage=25.0%; missing ingredients: bell pepper, celery, clove garlic, creamed corn, egg noodles, mushrooms (stems and pieces), olives, stick sharp cheese, tomato paste.\nFive Way Chili [Recipe 318]: coverage=18.2%; missing ingredients: bay leaves, chili powder, ground allspice, ground cinnamon, ground cumin, salt, vinegar, water, worcestershire sauce.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N013",
+        "ingredients": [
+          "salmon",
+          "lemon",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "503",
+          "944",
+          "372",
+          "518",
+          "380"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02637508398038335,
+        "answer": "Baked Salmon Loaf [Recipe 503]: coverage=14.3%; missing ingredients: bread crumbs or oat bran cereal, celery, egg whites or egg substitute to equal 1 egg, evaporated skim milk, fresh mushrooms, onion.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N014",
+        "ingredients": [
+          "pasta",
+          "mushrooms",
+          "cream"
+        ],
+        "retrieved_recipe_ids": [
+          "719",
+          "735",
+          "743",
+          "949",
+          "946"
+        ],
+        "coverage_values": [
+          0.05,
+          0.0,
+          0.1111111111111111,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02466708398424089,
+        "answer": "Chicken Fettucini [Recipe 743]: coverage=11.1%; missing ingredients: butter, chicken bouillon cubes, chicken, cooked, deboned and sliced or chopped, fettucini, cooked and drained, parmesan cheese, pepper, shallots, whipping cream.\n\"Glop\" [Recipe 719]: coverage=5.0%; missing ingredients: beef bouillon, celery, cloves garlic, corn or potato starch, dry basil, crumbled, dry macaroni, cooked, frozen or fresh corn, grated parmesan cheese, green pepper, cut into short, thin strips, ketchup, lean hamburg, medium shrimp, peeled and deveined, olive oil, onion, picante sauce, rigatoni or other favorite pasta, tomatoes, coarsely chopped, worcestershire sauce, yellow or red pepper, cut into short, thin strips.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N015",
+        "ingredients": [
+          "cabbage",
+          "carrot",
+          "mayonnaise"
+        ],
+        "retrieved_recipe_ids": [
+          "431",
+          "51",
+          "560",
+          "807",
+          "912"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.1111111111111111,
+          0.14285714285714285,
+          0.16666666666666666,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02596200001426041,
+        "answer": "Slaw [Recipe 431]: coverage=22.2%; missing ingredients: apple cider vinegar, celery seed, clove garlic, pepper, prepared mustard, salt, sugar.\nVegetable Spread [Recipe 807]: coverage=16.7%; missing ingredients: carrots, cream cheese, cucumber, onion, salt/red pepper.\nLayered Salad [Recipe 560]: coverage=14.3%; missing ingredients: bacon, fried crisp and crumbled, head cauliflower, separated into small pieces, head lettuce, parmesan cheese, red onion, sugar.\nCreamy Coleslaw(Better Homes And Gardens) [Recipe 51]: coverage=11.1%; missing ingredients: celery seed, finely chopped green pepper, finely chopped onion, salt, shredded cabbage, shredded carrots, sugar, vinegar.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N016",
+        "ingredients": [
+          "flour",
+          "egg",
+          "buttermilk"
+        ],
+        "retrieved_recipe_ids": [
+          "100",
+          "865",
+          "326",
+          "884",
+          "904"
+        ],
+        "coverage_values": [
+          0.42857142857142855,
+          0.2,
+          0.2857142857142857,
+          0.25,
+          0.2222222222222222
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.026770333002787083,
+        "answer": "Pancakes [Recipe 100]: coverage=42.9%; missing ingredients: margarine, melted, salt, soda, sugar.\nOld Time Buttermilk Pie [Recipe 326]: coverage=28.6%; missing ingredients: butter, flour, rounded, inch unbaked pie shell, sugar, vanilla.\nPancakes [Recipe 884]: coverage=25.0%; missing ingredients: all-purpose flour, baking powder, baking soda, oil, salt, sugar.\nButtermilk Brownie Cake [Recipe 904]: coverage=22.2%; missing ingredients: butter, cocoa, salt, slightly beaten eggs, soda, sugar, vanilla.\nButtermilk Cake [Recipe 865]: coverage=20.0%; missing ingredients: all-purpose flour, almond flavoring, baking powder, baking soda, crisco, salt, sugar, vanilla.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N017",
+        "ingredients": [
+          "pumpkin",
+          "milk",
+          "nutmeg"
+        ],
+        "retrieved_recipe_ids": [
+          "777",
+          "217",
+          "739",
+          "694",
+          "589"
+        ],
+        "coverage_values": [
+          0.16666666666666666,
+          0.18181818181818182,
+          0.125,
+          0.1,
+          0.07142857142857142
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027000292000593618,
+        "answer": "Do-Unkles Pumpkin Cake [Recipe 217]: coverage=18.2%; missing ingredients: baking powder, cinnamon, egg, flour, oil, salt, soda, sugar, walnuts.\nPumpkin Bread [Recipe 777]: coverage=16.7%; missing ingredients: baking soda, cinnamon, cloves, egg, flour, oil, salt, sugar, vanilla, water.\nCrustless Pumpkin Pie [Recipe 739]: coverage=12.5%; missing ingredients: canned milk, cinnamon, egg, ginger, honey, pumpkin or sweetened squash, salt.\nPumpkin Bread [Recipe 694]: coverage=10.0%; missing ingredients: baking soda, canned pumpkin, cinnamon, egg, flour, oil, salt, sugar, water.\nSweet Potato Or Pumpkin Cake [Recipe 589]: coverage=7.1%; missing ingredients: baked sweet potatoes or can pumpkin, baking powder, brown sugar, butter, cinnamon, crushed pineapple with juice, egg, ginger, pecans, raisins, soda, unbleached flour, vanilla.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N018",
+        "ingredients": [
+          "black beans",
+          "corn",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "793",
+          "572",
+          "947",
+          "896",
+          "657"
+        ],
+        "coverage_values": [
+          0.1,
+          0.125,
+          0.0,
+          0.2,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.030340208002598956,
+        "answer": "Mexican Bean Salad [Recipe 896]: coverage=20.0%; missing ingredients: grated cheese (cheddar), onion, pepper to taste, ranch style red beans, washed and dried in colander.\nWayne'S Cajun Bean Soup [Recipe 572]: coverage=12.5%; missing ingredients: celery, chili powder, northern beans, onion, or 2 cans tomato soup, potato, smoked sausage, sliced thin.\nTaco Beans [Recipe 793]: coverage=10.0%; missing ingredients: bell pepper, chili powder, cumin, garlic buds, ground meat, onion, pinto beans, roasted green chilies, taco sauce.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N019",
+        "ingredients": [
+          "bread",
+          "egg",
+          "vanilla"
+        ],
+        "retrieved_recipe_ids": [
+          "151",
+          "777",
+          "987",
+          "81",
+          "413"
+        ],
+        "coverage_values": [
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.125,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02558975000283681,
+        "answer": "Baked French Toast [Recipe 151]: coverage=16.7%; missing ingredients: eggs, slightly beaten, ground nutmeg, half and half cream, orange juice, sugar.\nFrench Toast And Sauce [Recipe 987]: coverage=16.7%; missing ingredients: butter, divided, frozen lemonade, thawed, milk, salt, slices day-old bread.\nPumpkin Bread [Recipe 777]: coverage=16.7%; missing ingredients: baking soda, cinnamon, cloves, flour, nutmeg, oil, pumpkin, salt, sugar, water.\nEgg Casserole [Recipe 81]: coverage=12.5%; missing ingredients: clove garlic, fresh mushrooms, green pepper, milk (as much as you would like; to fluff eggs), olive oil, pieces bread (buttered with either butter or margarine), vidalia onion.\nOld-Time Bread Pudding [Recipe 413]: coverage=11.1%; missing ingredients: boiling water, cinnamon, eggs, slightly beaten, pet milk, salt, seedless raisins, slices buttered toast, sugar.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N020",
+        "ingredients": [
+          "shrimp",
+          "garlic",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "831",
+          "346",
+          "719",
+          "378",
+          "448"
+        ],
+        "coverage_values": [
+          0.1111111111111111,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02528708300087601,
+        "answer": "Seafood Casserole [Recipe 831]: coverage=11.1%; missing ingredients: butter or margarine, buttered ritz crackers, flour, light cream, onion, scallops, water, white wine.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N021",
+        "ingredients": [
+          "broccoli",
+          "cheddar cheese",
+          "cream"
+        ],
+        "retrieved_recipe_ids": [
+          "823",
+          "801",
+          "36",
+          "632",
+          "963"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.03217550000408664,
+        "answer": "Broccoli Casserole [Recipe 823]: coverage=14.3%; missing ingredients: butter, celery, cooked rice, cream of chicken soup, grated cheese, onion, chopped fine.\nBroccoli And Rice Casserole [Recipe 801]: coverage=14.3%; missing ingredients: cheez whiz, cream of chicken soup, milk, onion, pimentos, rice.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N022",
+        "ingredients": [
+          "pork chops",
+          "apple",
+          "onion"
+        ],
+        "retrieved_recipe_ids": [
+          "706",
+          "538",
+          "822",
+          "262",
+          "565"
+        ],
+        "coverage_values": [
+          0.2,
+          0.0,
+          0.2,
+          0.07142857142857142,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025391040981048718,
+        "answer": "Coca-Cola Pork Chops [Recipe 706]: coverage=20.0%; missing ingredients: brown sugar, catsup, coca-cola, salt and pepper to taste.\nSkillet Barbecue Beans [Recipe 822]: coverage=20.0%; missing ingredients: envelope barbecue flavored seasoning and coating mix (for pork), green pepper, ground pork sausage, pork and beans.\nEgg Drop Soup [Recipe 262]: coverage=7.1%; missing ingredients: bamboo shoots, drained, chicken broth, eggs, well beaten, frozen pea pods, garlic, ginger root, lean pork, cut in strips, peanut oil, pepper, sesame oil, soy sauce, thinly sliced carrots, water chestnuts, drained.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N023",
+        "ingredients": [
+          "peanut butter",
+          "banana",
+          "oats"
+        ],
+        "retrieved_recipe_ids": [
+          "980",
+          "366",
+          "681",
+          "482",
+          "458"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.125,
+          0.25,
+          0.14285714285714285,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027807583013782278,
+        "answer": "Chocolate Oatmeal Cookies [Recipe 980]: coverage=28.6%; missing ingredients: cocoa, milk, stick margarine, sugar, vanilla.\nNo Bake Cookies [Recipe 681]: coverage=25.0%; missing ingredients: cocoa, margarine, milk, nuts, sugar, vanilla.\nPeanut Butter Twinkies [Recipe 458]: coverage=16.7%; missing ingredients: light karo syrup, stick oleo, sugar, to 8 c. cornflakes, vanilla.\nNo Bake Chocolate Cookies [Recipe 482]: coverage=14.3%; missing ingredients: cocoa, milk, quick oats, stick oleo, sugar, vanilla.\nPeanut Butter Oat Cookies [Recipe 366]: coverage=12.5%; missing ingredients: butter, chocolate chips, corn syrup, packed brown sugar, quick cooking oats, salt, vanilla.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N024",
+        "ingredients": [
+          "cauliflower",
+          "milk",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "328",
+          "963",
+          "560",
+          "732",
+          "987"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.14285714285714285,
+          0.0,
+          0.0,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025754125003004447,
+        "answer": "Broccoli-Cauliflower Soup [Recipe 328]: coverage=33.3%; missing ingredients: black pepper, broccoli, chicken broth, water or bouillon, flour, grated sharp cheddar cheese, onion.\nFrench Toast And Sauce [Recipe 987]: coverage=16.7%; missing ingredients: butter, divided, egg, frozen lemonade, thawed, salt, slices day-old bread.\nCauliflower-Broccoli Casserole [Recipe 963]: coverage=14.3%; missing ingredients: cooked rice, cream of mushroom soup, frozen broccoli, frozen cauliflower, stick butter, velveeta cheese.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N025",
+        "ingredients": [
+          "lentils",
+          "carrot",
+          "celery",
+          "onion"
+        ],
+        "retrieved_recipe_ids": [
+          "572",
+          "408",
+          "492",
+          "964",
+          "56"
+        ],
+        "coverage_values": [
+          0.25,
+          0.1111111111111111,
+          0.25,
+          0.2222222222222222,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02680666698142886,
+        "answer": "Wayne'S Cajun Bean Soup [Recipe 572]: coverage=25.0%; missing ingredients: chili powder, northern beans, or 2 cans tomato soup, potato, smoked sausage, sliced thin, tomato.\nSauerkraut Salad [Recipe 492]: coverage=25.0%; missing ingredients: green bell pepper, oil, pimento, sauerkraut, drained, sugar, vinegar.\nCabbage Casserole [Recipe 964]: coverage=22.2%; missing ingredients: bell pepper, cream of celery soup, margarine, pepperidge farm herb stuffing, pimento, shredded cabbage, water.\nCorned Beef And Cabbage Casserole [Recipe 56]: coverage=20.0%; missing ingredients: cabbage, shredded, corned beef, flaked, cream of celery soup, dry mustard.\nBroccoli Rice Casserole [Recipe 408]: coverage=11.1%; missing ingredients: cheez whiz, condensed cream of chicken soup, cooked rice, frozen broccoli, cooked and well drained, pepper to taste, rib chopped celery, stick butter, tabasco.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N026",
+        "ingredients": [
+          "cucumber",
+          "yogurt",
+          "dill",
+          "garlic"
+        ],
+        "retrieved_recipe_ids": [
+          "886",
+          "120",
+          "920",
+          "807",
+          "142"
+        ],
+        "coverage_values": [
+          0.16666666666666666,
+          0.0,
+          0.18181818181818182,
+          0.16666666666666666,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025729291985044256,
+        "answer": "Chicken Stroganoff [Recipe 920]: coverage=18.2%; missing ingredients: chicken breasts, chicken broth, cornstarch, hot cooked noodles, mushrooms (2 c.), thinly sliced, onion, pepper, vegetable oil, water.\nLinguine Salad [Recipe 886]: coverage=16.7%; missing ingredients: italian dressing (16 oz.), linguine, cooked, onion, salad supreme, tomato.\nVegetable Spread [Recipe 807]: coverage=16.7%; missing ingredients: carrots, cream cheese, mayonnaise, onion, salt/red pepper.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N027",
+        "ingredients": [
+          "chocolate",
+          "flour",
+          "egg",
+          "sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "991",
+          "138",
+          "188",
+          "207",
+          "613"
+        ],
+        "coverage_values": [
+          0.3,
+          0.25,
+          0.6666666666666666,
+          0.15384615384615385,
+          0.07142857142857142
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027984583022771403,
+        "answer": "Homemade Noodles [Recipe 188]: coverage=66.7%; missing ingredients: water.\nFavorite Chocolate Cake [Recipe 991]: coverage=30.0%; missing ingredients: baking powder, buttermilk, cocoa, red food coloring, salt, shortening, soda.\nChocolate Pie [Recipe 138]: coverage=25.0%; missing ingredients: boiling water, clump (2 tbsp.) butter, cocoa, egg yolks, milk, vanilla.\nChicago Crunchy Chocolate Chip Cookies [Recipe 207]: coverage=15.4%; missing ingredients: baking soda, butter, chocolate pieces (semi-sweet), cornflakes, granulated sugar, milk, packed brown sugar, quick oats, salt, vanilla, vegetable oil.\nPower Cookies [Recipe 613]: coverage=7.1%; missing ingredients: all-purpose flour, baking soda, butter, softened, chocolate chips, coconut, dark brown sugar, granulated sugar, nuts, raisins, salt, uncooked oats, vanilla, vegetable shortening.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N028",
+        "ingredients": [
+          "chicken",
+          "rice",
+          "celery",
+          "carrot"
+        ],
+        "retrieved_recipe_ids": [
+          "823",
+          "698",
+          "302",
+          "408",
+          "801"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.1111111111111111,
+          0.0,
+          0.0,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.03082416599499993,
+        "answer": "Broccoli Casserole [Recipe 823]: coverage=14.3%; missing ingredients: broccoli, butter, cooked rice, cream of chicken soup, grated cheese, onion, chopped fine.\nBroccoli And Rice Casserole [Recipe 801]: coverage=14.3%; missing ingredients: broccoli, cheez whiz, cream of chicken soup, milk, onion, pimentos.\nRice-Broccoli Casserole [Recipe 698]: coverage=11.1%; missing ingredients: cheez whiz, cream of chicken soup, cream of mushroom soup, frozen broccoli florets, frozen cut broccoli, margarine, onion, rice (1 pkg. success rice).",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N029",
+        "ingredients": [
+          "pineapple",
+          "coconut",
+          "milk",
+          "sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "563",
+          "258",
+          "557",
+          "363",
+          "516"
+        ],
+        "coverage_values": [
+          0.125,
+          0.25,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02809537498978898,
+        "answer": "Pineapple Souffle [Recipe 258]: coverage=25.0%; missing ingredients: butter, cinnamon, egg, pineapple, drained, roasted pecans, slices bread, cubed.\nAmbrosia [Recipe 563]: coverage=12.5%; missing ingredients: flaked coconut, mandarin orange segments, drained, miniature marshmallows, nuts, pineapple chunks, drained, seedless grapes, sour cream or vanilla yogurt.\nLayered Banana Pineapple Dessert [Recipe 516]: coverage=11.1%; missing ingredients: banana, cold milk, cream cheese, softened, crushed pineapple, drained, graham cracker crumbs, margarine or butter, melted, tub cool whip, thawed, vanilla instant pudding and pie filling.\nSkillet Pineapple Upside-Down Cake [Recipe 557]: coverage=9.1%; missing ingredients: baking powder, brown sugar, butter, cake flour, sifted, egg, maraschino cherries, salt, scalded milk, slices canned pineapple, vanilla.\nCarrot-Pineapple Bread [Recipe 363]: coverage=9.1%; missing ingredients: cinnamon, crushed pineapple, egg, flour, grated carrots, nuts, oil, salt, soda, vanilla.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N030",
+        "ingredients": [
+          "tuna",
+          "celery",
+          "mayonnaise",
+          "lemon"
+        ],
+        "retrieved_recipe_ids": [
+          "967",
+          "117",
+          "111",
+          "34",
+          "965"
+        ],
+        "coverage_values": [
+          0.125,
+          0.1,
+          0.1111111111111111,
+          0.0,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027357208979083225,
+        "answer": "Tuna Casserole [Recipe 967]: coverage=12.5%; missing ingredients: cream of mushroom soup, frozen or canned peas, drained, kraft macaroni and cheese dinner, onion, salt and pepper to taste, tuna fish, water.\nSouper Tuna Crunch [Recipe 111]: coverage=11.1%; missing ingredients: campbell's cream of mushroom soup, cashews or peanuts, chicken of the sea tuna, drained and broken in chunks, chinese noodles, cooked peas, finely chopped onion, soy sauce, water.\nBest Ever Salad [Recipe 965]: coverage=11.1%; missing ingredients: amount of mayonnaise, cream of celery, curry, fine spaghetti, broken into bits or 7 oz. mexican angel hair pieces, green pepper, onion, salt and pepper, tomato.\nChicken Salad [Recipe 117]: coverage=10.0%; missing ingredients: chunk white chicken, curry powder to caste, lemon juice, nonfat mayonnaise, pepper, salt, slivered almonds, water chestnuts, white grapes.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N031",
+        "ingredients": [
+          "potato",
+          "egg",
+          "onion",
+          "mustard",
+          "mayonnaise"
+        ],
+        "retrieved_recipe_ids": [
+          "807",
+          "302",
+          "741",
+          "560",
+          "957"
+        ],
+        "coverage_values": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.07142857142857142,
+          0.14285714285714285,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.03035333298612386,
+        "answer": "Vegetable Spread [Recipe 807]: coverage=33.3%; missing ingredients: carrots, cream cheese, cucumber, salt/red pepper.\nChicken Over Rice [Recipe 302]: coverage=33.3%; missing ingredients: bell peppers, bunch celery, chicken broth, little soy sauce and cornstarch.\nLayered Salad [Recipe 560]: coverage=14.3%; missing ingredients: bacon, fried crisp and crumbled, head cauliflower, separated into small pieces, head lettuce, parmesan cheese, red onion, sugar.\nLoris'S Egg Salad [Recipe 957]: coverage=12.5%; missing ingredients: green pepper, hard-boiled eggs, miracle whip, paprika, pimento, salt, sweet gherkin pickle.\nPicnic Potato Salad [Recipe 741]: coverage=7.1%; missing ingredients: bacon bits or shredded cheese, celery, celery seed, cooked potatoes, cucumbers, grated carrots, hard-boiled eggs, pepper, prepared mustard, salad dressing, salt, sweet pickles/relish, tomato, wedged.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N032",
+        "ingredients": [
+          "flour",
+          "butter",
+          "sugar",
+          "egg",
+          "vanilla"
+        ],
+        "retrieved_recipe_ids": [
+          "320",
+          "107",
+          "463",
+          "606",
+          "795"
+        ],
+        "coverage_values": [
+          0.42857142857142855,
+          0.625,
+          0.5714285714285714,
+          0.4,
+          0.2857142857142857
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.035909208992961794,
+        "answer": "Cutout Cookie [Recipe 107]: coverage=62.5%; missing ingredients: baking powder, salt, shortening.\nButternut Cookies [Recipe 463]: coverage=57.1%; missing ingredients: confectioners sugar, finely chopped walnuts, salt.\nFluffy White Icing [Recipe 320]: coverage=42.9%; missing ingredients: 10x sugar, crisco, egg white, milk.\nDoughnuts [Recipe 606]: coverage=40.0%; missing ingredients: baking powder, cinnamon, margarine, milk, nutmeg, salt.\nVanilla Pudding [Recipe 795]: coverage=28.6%; missing ingredients: butter or margarine, eggs, slightly beaten, milk, scalded, round tbsp. flour, salt.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N033",
+        "ingredients": [
+          "chicken",
+          "tomato",
+          "onion",
+          "garlic",
+          "paprika"
+        ],
+        "retrieved_recipe_ids": [
+          "784",
+          "549",
+          "667",
+          "504",
+          "531"
+        ],
+        "coverage_values": [
+          0.2,
+          0.13333333333333333,
+          0.09090909090909091,
+          0.125,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.028898166987346485,
+        "answer": "Flavorful Fish [Recipe 784]: coverage=20.0%; missing ingredients: fish fillet, garlic powder, lemon juice, parsley.\nChicken With Rice(Arroz Con Pollo) [Recipe 549]: coverage=13.3%; missing ingredients: achiote coloring or bijol, capers, cloves garlic, green pepper, olives, oregano, peas, pimentos, ready to cook chicken, cut up, rice, salt, tomato sauce, water or broth.\nFavorite Vegetable Soup(Low-Fat) [Recipe 504]: coverage=12.5%; missing ingredients: basil leaves, each thinly sliced carrots and chopped seeded tomato, fresh parsley, garlic cloves, packets instant chicken broth and seasoning mix, pepper, thinly sliced zucchini.\nFresh Tomato Salsa [Recipe 531]: coverage=11.1%; missing ingredients: cilantro, cloves garlic, lime juice, or 2 small jalapeno peppers, seeded and minced, oregano, purple onion, finely chopped, salt, tomato sauce.\nEasy Chicken Cacciatore [Recipe 667]: coverage=9.1%; missing ingredients: boneless, skinless chicken breasts, butter, garlic powder to taste, italian seasoning to taste, mushrooms, drained, olive oil, olives, drained, onion powder to taste, parmesan cheese, pasta of your choice.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N034",
+        "ingredients": [
+          "rice",
+          "shrimp",
+          "peas",
+          "carrot",
+          "egg"
+        ],
+        "retrieved_recipe_ids": [
+          "346",
+          "549",
+          "213",
+          "267",
+          "363"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.13333333333333333,
+          0.1111111111111111,
+          0.14285714285714285,
+          0.09090909090909091
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02588787497370504,
+        "answer": "Shrimp Batter [Recipe 346]: coverage=14.3%; missing ingredients: baking powder, cornstarch, flour, paprika, soda, to 1 c. cold water.\nFried Rice [Recipe 267]: coverage=14.3%; missing ingredients: cooked rice, green pepper, mushrooms, onion, salad oil, soy sauce.\nChicken With Rice(Arroz Con Pollo) [Recipe 549]: coverage=13.3%; missing ingredients: achiote coloring or bijol, capers, cloves garlic, green pepper, olives, onion, oregano, pimentos, ready to cook chicken, cut up, salt, tomato, tomato sauce, water or broth.\nCarrot Bread [Recipe 213]: coverage=11.1%; missing ingredients: baking powder, baking soda, cinnamon, flour, junior strained carrots (baby food), nuts, oil, sugar.\nCarrot-Pineapple Bread [Recipe 363]: coverage=9.1%; missing ingredients: cinnamon, crushed pineapple, flour, grated carrots, nuts, oil, salt, soda, sugar, vanilla.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N035",
+        "ingredients": [
+          "apple",
+          "oats",
+          "butter",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "691",
+          "814",
+          "783",
+          "325",
+          "659"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.3,
+          0.09090909090909091,
+          0.23076923076923078,
+          0.07692307692307693
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02609237498836592,
+        "answer": "Oatmeal Cake [Recipe 814]: coverage=30.0%; missing ingredients: boiling water, egg, flour, salt, soda, stick margarine, white sugar.\nEasy \"Apple Festival\" Pie(Microwave) [Recipe 691]: coverage=28.6%; missing ingredients: apples, nutmeg, plain flour, quick cooking oats, stick butter.\nPumpkin Squares [Recipe 325]: coverage=23.1%; missing ingredients: cloves, egg, evaporated milk, flour, ginger, margarine, pumpkin, quick oats, sugar, walnuts.\nChewy Oatmeal Cookies [Recipe 783]: coverage=9.1%; missing ingredients: all-purpose flour, baking soda, butter flavor crisco shortening, coarsely chopped walnuts, egg, firmly packed light brown sugar, milk, quaker oats (quick or old fashioned, uncooked), raisins, vanilla flavor.\nApple Hermits [Recipe 659]: coverage=7.7%; missing ingredients: baking soda, egg, finely chopped, peeled apple, ground cinnamon, ground cloves, ground nutmeg, molasses, nuts, plain flour, salt, seedless raisins, shortening.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N036",
+        "ingredients": [
+          "ground beef",
+          "rice",
+          "bell pepper",
+          "onion",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "183",
+          "174",
+          "390",
+          "456",
+          "856"
+        ],
+        "coverage_values": [
+          0.375,
+          0.3333333333333333,
+          0.2727272727272727,
+          0.3333333333333333,
+          0.25
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.026184874994214624,
+        "answer": "Hungarian-Stuffed Peppers [Recipe 183]: coverage=37.5%; missing ingredients: egg, garlic powder, peppers, salt to taste, v-8.\nBullets [Recipe 174]: coverage=33.3%; missing ingredients: flour, salt and pepper to taste.\nHot Taco Rice [Recipe 456]: coverage=33.3%; missing ingredients: chicken bouillon cube, minute rice, salsa sauce, tomato sauce.\nSouthwestern Skillet [Recipe 390]: coverage=27.3%; missing ingredients: chili powder, garlic salt, green pepper, minute rice, salt, shredded cheddar cheese, stuffed olives, water.\nGround Beef Casserole [Recipe 856]: coverage=25.0%; missing ingredients: celery, clove garlic, creamed corn, egg noodles, mushrooms (stems and pieces), olives, stick sharp cheese, tomato paste, tomato sauce.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N037",
+        "ingredients": [
+          "pasta",
+          "spinach",
+          "garlic",
+          "parmesan cheese",
+          "olive oil"
+        ],
+        "retrieved_recipe_ids": [
+          "775",
+          "719",
+          "667",
+          "448",
+          "949"
+        ],
+        "coverage_values": [
+          0.2222222222222222,
+          0.05,
+          0.18181818181818182,
+          0.07692307692307693,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.03143787497538142,
+        "answer": "Judy'S Vegetable Tortellini [Recipe 775]: coverage=22.2%; missing ingredients: bag frozen chopped onions, box dry tortellini, butter, creamed spinach, softened, heavy cream, oil, romano cheese.\nEasy Chicken Cacciatore [Recipe 667]: coverage=18.2%; missing ingredients: boneless, skinless chicken breasts, butter, garlic powder to taste, italian seasoning to taste, mushrooms, drained, olives, drained, onion powder to taste, pasta of your choice, tomato.\nMinestrone Soup [Recipe 448]: coverage=7.7%; missing ingredients: beef bouillon cubes, celery, chef boyardee beefogetti, chickpeas, drained, clove garlic, crushed basil, margarine, onion, pepper, salt, thinly sliced carrots, water.\n\"Glop\" [Recipe 719]: coverage=5.0%; missing ingredients: beef bouillon, celery, cloves garlic, corn or potato starch, dry basil, crumbled, dry macaroni, cooked, frozen or fresh corn, grated parmesan cheese, green pepper, cut into short, thin strips, ketchup, lean hamburg, medium shrimp, peeled and deveined, mushrooms, onion, picante sauce, rigatoni or other favorite pasta, tomatoes, coarsely chopped, worcestershire sauce, yellow or red pepper, cut into short, thin strips.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N038",
+        "ingredients": [
+          "banana",
+          "flour",
+          "egg",
+          "milk",
+          "walnuts",
+          "baking powder"
+        ],
+        "retrieved_recipe_ids": [
+          "404",
+          "545",
+          "863",
+          "595",
+          "928"
+        ],
+        "coverage_values": [
+          0.5,
+          0.3333333333333333,
+          0.36363636363636365,
+          0.4,
+          0.18181818181818182
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027812749991426244,
+        "answer": "Waldrop Banana Pudding [Recipe 404]: coverage=50.0%; missing ingredients: salt, sugar, vanilla, vanilla wafers.\nBanana Bread [Recipe 595]: coverage=40.0%; missing ingredients: margarine, mashed bananas, pecans, salt, sugar, vanilla.\nApple-Banana Bread [Recipe 863]: coverage=36.4%; missing ingredients: apple, baking soda, brown sugar, packed, mashed bananas, nuts, oil, salt.\nBanana Nut Muffins [Recipe 545]: coverage=33.3%; missing ingredients: brown sugar, cinnamon, ground nutmeg, melted butter, ripe bananas, mashed, salt, toasted wheat germ, whole-wheat flour.\nBanana Walnut Cake [Recipe 928]: coverage=18.2%; missing ingredients: banana pulp, cake flour, sifted, eggs, beaten well, salt, shortening (butter), soda, sour milk, sugar, vanilla.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N039",
+        "ingredients": [
+          "carrot",
+          "potato",
+          "celery",
+          "onion",
+          "chicken broth",
+          "thyme"
+        ],
+        "retrieved_recipe_ids": [
+          "302",
+          "428",
+          "572",
+          "741",
+          "823"
+        ],
+        "coverage_values": [
+          0.5,
+          0.2857142857142857,
+          0.375,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.032229875010671094,
+        "answer": "Chicken Over Rice [Recipe 302]: coverage=50.0%; missing ingredients: bell peppers, bunch celery, little soy sauce and cornstarch.\nWayne'S Cajun Bean Soup [Recipe 572]: coverage=37.5%; missing ingredients: chili powder, northern beans, or 2 cans tomato soup, smoked sausage, sliced thin, tomato.\nChicken Casserole [Recipe 428]: coverage=28.6%; missing ingredients: chicken breasts, boiled (save 1 c. broth for mixture), green pepper, mushroom soup, spinach noodles, cooked in broth, velveeta cheese.\nBroccoli Casserole [Recipe 823]: coverage=14.3%; missing ingredients: broccoli, butter, cooked rice, cream of chicken soup, grated cheese, onion, chopped fine.\nPicnic Potato Salad [Recipe 741]: coverage=14.3%; missing ingredients: bacon bits or shredded cheese, celery seed, cooked potatoes, cucumbers, grated carrots, hard-boiled eggs, pepper, prepared mustard, salad dressing, salt, sweet pickles/relish, tomato, wedged.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N040",
+        "ingredients": [
+          "corn",
+          "black beans",
+          "avocado",
+          "lime",
+          "cilantro",
+          "tomato"
+        ],
+        "retrieved_recipe_ids": [
+          "793",
+          "531",
+          "572",
+          "291",
+          "896"
+        ],
+        "coverage_values": [
+          0.1,
+          0.2222222222222222,
+          0.125,
+          0.125,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027438207995146513,
+        "answer": "Fresh Tomato Salsa [Recipe 531]: coverage=22.2%; missing ingredients: cloves garlic, lime juice, or 2 small jalapeno peppers, seeded and minced, oregano, purple onion, finely chopped, salt, tomato sauce.\nMexican Bean Salad [Recipe 896]: coverage=20.0%; missing ingredients: grated cheese (cheddar), onion, pepper to taste, ranch style red beans, washed and dried in colander.\nWayne'S Cajun Bean Soup [Recipe 572]: coverage=12.5%; missing ingredients: celery, chili powder, northern beans, onion, or 2 cans tomato soup, potato, smoked sausage, sliced thin.\nTaco Soup [Recipe 291]: coverage=12.5%; missing ingredients: butter beans, dry taco seasoning, hamburger, kidney beans, onion, tomato juice or v-8 juice, tomato sauce.\nTaco Beans [Recipe 793]: coverage=10.0%; missing ingredients: bell pepper, chili powder, cumin, garlic buds, ground meat, onion, pinto beans, roasted green chilies, taco sauce.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N041",
+        "ingredients": [
+          "chicken",
+          "potato",
+          "carrot",
+          "onion",
+          "celery",
+          "garlic",
+          "chicken broth"
+        ],
+        "retrieved_recipe_ids": [
+          "302",
+          "428",
+          "40",
+          "823",
+          "504"
+        ],
+        "coverage_values": [
+          0.5,
+          0.2857142857142857,
+          0.15384615384615385,
+          0.14285714285714285,
+          0.125
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025818041001912206,
+        "answer": "Chicken Over Rice [Recipe 302]: coverage=50.0%; missing ingredients: bell peppers, bunch celery, little soy sauce and cornstarch.\nChicken Casserole [Recipe 428]: coverage=28.6%; missing ingredients: chicken breasts, boiled (save 1 c. broth for mixture), green pepper, mushroom soup, spinach noodles, cooked in broth, velveeta cheese.\nChicken Stew [Recipe 40]: coverage=15.4%; missing ingredients: black pepper, butter beans, chicken, boiled, creamed corn, english peas, field peas, macaroni, salt, sugar, tomato, tomato juice.\nBroccoli Casserole [Recipe 823]: coverage=14.3%; missing ingredients: broccoli, butter, cooked rice, cream of chicken soup, grated cheese, onion, chopped fine.\nFavorite Vegetable Soup(Low-Fat) [Recipe 504]: coverage=12.5%; missing ingredients: basil leaves, each thinly sliced carrots and chopped seeded tomato, fresh parsley, garlic cloves, packets instant chicken broth and seasoning mix, pepper, thinly sliced zucchini.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N042",
+        "ingredients": [
+          "flour",
+          "egg",
+          "milk",
+          "butter",
+          "lemon",
+          "blueberries",
+          "baking powder"
+        ],
+        "retrieved_recipe_ids": [
+          "992",
+          "124",
+          "175",
+          "545",
+          "606"
+        ],
+        "coverage_values": [
+          0.6666666666666666,
+          0.5714285714285714,
+          0.42857142857142855,
+          0.25,
+          0.4
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02688108300208114,
+        "answer": "Blue Muffins [Recipe 992]: coverage=66.7%; missing ingredients: melted shortening, sugar.\nGood Sweet Muffins [Recipe 124]: coverage=57.1%; missing ingredients: salt, sugar, vegetable oil.\nMom'S Pancakes [Recipe 175]: coverage=42.9%; missing ingredients: butter or margarine, melted, salt, sifted all-purpose flour, sugar.\nDoughnuts [Recipe 606]: coverage=40.0%; missing ingredients: cinnamon, margarine, nutmeg, salt, sugar, vanilla.\nBanana Nut Muffins [Recipe 545]: coverage=25.0%; missing ingredients: brown sugar, cinnamon, ground nutmeg, melted butter, ripe bananas, mashed, salt, toasted wheat germ, walnuts, whole-wheat flour.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N043",
+        "ingredients": [
+          "ground beef",
+          "tomato",
+          "onion",
+          "garlic",
+          "pasta",
+          "oregano",
+          "parmesan cheese"
+        ],
+        "retrieved_recipe_ids": [
+          "553",
+          "55",
+          "712",
+          "314",
+          "234"
+        ],
+        "coverage_values": [
+          0.21428571428571427,
+          0.375,
+          0.1,
+          0.25,
+          0.08333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.026362790988059714,
+        "answer": "Casserole Italiano [Recipe 55]: coverage=37.5%; missing ingredients: cheese, cooked wide noodles, salt, tomato soup, water.\nPepperoni Spaghetti [Recipe 314]: coverage=25.0%; missing ingredients: grated parmesan cheese, green pepper, pepperoni, shredded mozzarella cheese, spaghetti, spaghetti sauce with mushrooms.\nEasy Spaghetti [Recipe 553]: coverage=21.4%; missing ingredients: (no. 2 can) tomato juice, brown sugar, clove garlic, olive oil, parsley, pepper, salt, spaghetti, spatini, tomato paste (2/3 c.), worcestershire sauce.\nSpaghetti Meat Sauce [Recipe 712]: coverage=10.0%; missing ingredients: dried onion flakes, garlic powder, grated parmesan cheese, pepper, spaghetti, spaghetti sauce, tomato sauce, water, worcestershire sauce.\nBaked Spaghetti [Recipe 234]: coverage=8.3%; missing ingredients: butter, condensed cream of mushroom soup (undiluted), dried oregano, grated parmesan cheese, green pepper, mushroom stems and pieces, drained, ripe olives, drained, shredded cheddar cheese, spaghetti, cooked and drained, tomatoes with liquid, cut up, water.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N044",
+        "ingredients": [
+          "oats",
+          "raisins",
+          "walnuts",
+          "flour",
+          "butter",
+          "egg",
+          "cinnamon",
+          "brown sugar"
+        ],
+        "retrieved_recipe_ids": [
+          "814",
+          "783",
+          "325",
+          "357",
+          "296"
+        ],
+        "coverage_values": [
+          0.5,
+          0.2727272727272727,
+          0.46153846153846156,
+          0.3333333333333333,
+          0.3076923076923077
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.025767583021661267,
+        "answer": "Oatmeal Cake [Recipe 814]: coverage=50.0%; missing ingredients: boiling water, salt, soda, stick margarine, white sugar.\nPumpkin Squares [Recipe 325]: coverage=46.2%; missing ingredients: cloves, evaporated milk, ginger, margarine, pumpkin, quick oats, sugar.\nRaisin Walnut Shortbread Bars [Recipe 357]: coverage=33.3%; missing ingredients: all-purpose flour, baking soda, butter or margarine, firmly packed brown sugar, sugar, vanilla.\nApplesauce Cake [Recipe 296]: coverage=30.8%; missing ingredients: applesauce, cloves, ground raisins, oil, salt, soda, stick margarine, walnuts or pecans, white sugar.\nChewy Oatmeal Cookies [Recipe 783]: coverage=27.3%; missing ingredients: all-purpose flour, baking soda, butter flavor crisco shortening, coarsely chopped walnuts, firmly packed light brown sugar, milk, quaker oats (quick or old fashioned, uncooked), vanilla flavor.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N045",
+        "ingredients": [
+          "rice",
+          "chicken",
+          "peas",
+          "carrot",
+          "egg",
+          "soy sauce",
+          "green onion"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "302",
+          "657",
+          "554",
+          "476"
+        ],
+        "coverage_values": [
+          0.2857142857142857,
+          0.0,
+          0.09090909090909091,
+          0.08333333333333333,
+          0.07692307692307693
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02766975000849925,
+        "answer": "Fried Rice [Recipe 267]: coverage=28.6%; missing ingredients: cooked rice, green pepper, mushrooms, onion, salad oil.\nBeef And Green Beans [Recipe 657]: coverage=9.1%; missing ingredients: beef, cloves garlic, pressed, green beans (french-cut), hot cooked rice, oil, onion, quartered, pepper (black), salt, tomato, quartered, water.\nCashew Chicken [Recipe 554]: coverage=8.3%; missing ingredients: blanched cashews, chicken bouillon cube, chicken breast, cornstarch, frozen snow peas, green pepper, peanut oil, pineapple rings, powdered ginger, sherry, water.\nTurkey Vegetable Stir-Fry [Recipe 476]: coverage=7.7%; missing ingredients: brown rice, cooked, carrot, cut into julienne strips, chicken broth, coarsely chopped, cooked turkey breast, cornstarch, green onions, ground ginger, mushrooms, slivered almonds, toasted, snow peas, thawed, stalk celery, diagonally sliced, vegetable oil.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N046",
+        "ingredients": [
+          "lettuce",
+          "tomato",
+          "cucumber",
+          "carrot",
+          "onion",
+          "olive oil",
+          "lemon"
+        ],
+        "retrieved_recipe_ids": [
+          "886",
+          "905",
+          "345",
+          "807",
+          "880"
+        ],
+        "coverage_values": [
+          0.5,
+          0.2857142857142857,
+          0.0,
+          0.3333333333333333,
+          0.16666666666666666
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.03148370800772682,
+        "answer": "Linguine Salad [Recipe 886]: coverage=50.0%; missing ingredients: italian dressing (16 oz.), linguine, cooked, salad supreme.\nVegetable Spread [Recipe 807]: coverage=33.3%; missing ingredients: carrots, cream cheese, mayonnaise, salt/red pepper.\nSeven Layer Salad [Recipe 905]: coverage=28.6%; missing ingredients: bacon bits, boiled eggs, cut, english peas, drained, grated cheese, miracle whip mayonnaise.\nFrito Salad [Recipe 880]: coverage=16.7%; missing ingredients: bag fritos, catalina dressing, grated cheese, head lettuce, ranch style beans.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N047",
+        "ingredients": [
+          "potato",
+          "broccoli",
+          "milk",
+          "cheddar cheese",
+          "butter",
+          "onion",
+          "flour"
+        ],
+        "retrieved_recipe_ids": [
+          "328",
+          "801",
+          "621",
+          "823",
+          "963"
+        ],
+        "coverage_values": [
+          0.5555555555555556,
+          0.42857142857142855,
+          0.3333333333333333,
+          0.2857142857142857,
+          0.14285714285714285
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.027515333000337705,
+        "answer": "Broccoli-Cauliflower Soup [Recipe 328]: coverage=55.6%; missing ingredients: black pepper, cauliflower, chicken broth, water or bouillon, grated sharp cheddar cheese.\nBroccoli And Rice Casserole [Recipe 801]: coverage=42.9%; missing ingredients: cheez whiz, cream of chicken soup, pimentos, rice.\nBroccoli Almond [Recipe 621]: coverage=33.3%; missing ingredients: bread crumbs, eggs, well beaten, frozen chopped broccoli, melted butter, pasteurized process cheese spread, pepper, salt, toasted slivered almonds.\nBroccoli Casserole [Recipe 823]: coverage=28.6%; missing ingredients: celery, cooked rice, cream of chicken soup, grated cheese, onion, chopped fine.\nCauliflower-Broccoli Casserole [Recipe 963]: coverage=14.3%; missing ingredients: cooked rice, cream of mushroom soup, frozen broccoli, frozen cauliflower, stick butter, velveeta cheese.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N048",
+        "ingredients": [
+          "pumpkin",
+          "flour",
+          "egg",
+          "sugar",
+          "cinnamon",
+          "nutmeg",
+          "milk",
+          "butter"
+        ],
+        "retrieved_recipe_ids": [
+          "777",
+          "217",
+          "694",
+          "266",
+          "606"
+        ],
+        "coverage_values": [
+          0.5,
+          0.5454545454545454,
+          0.5,
+          0.45454545454545453,
+          0.6
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.02737629201146774,
+        "answer": "Doughnuts [Recipe 606]: coverage=60.0%; missing ingredients: baking powder, margarine, salt, vanilla.\nDo-Unkles Pumpkin Cake [Recipe 217]: coverage=54.5%; missing ingredients: baking powder, oil, salt, soda, walnuts.\nPumpkin Bread [Recipe 694]: coverage=50.0%; missing ingredients: baking soda, canned pumpkin, oil, salt, water.\nPumpkin Bread [Recipe 777]: coverage=50.0%; missing ingredients: baking soda, cloves, oil, salt, vanilla, water.\nPumpkin Bread [Recipe 266]: coverage=45.5%; missing ingredients: baking powder, baking soda, canned pumpkin, cloves, salad oil, salt.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N049",
+        "ingredients": [
+          "shrimp",
+          "rice",
+          "garlic",
+          "onion",
+          "bell pepper",
+          "tomato",
+          "paprika"
+        ],
+        "retrieved_recipe_ids": [
+          "346",
+          "166",
+          "302",
+          "549",
+          "784"
+        ],
+        "coverage_values": [
+          0.14285714285714285,
+          0.3333333333333333,
+          0.16666666666666666,
+          0.2,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.028372291999403387,
+        "answer": "Creole Green Beans [Recipe 166]: coverage=33.3%; missing ingredients: bacon drippings, flour, green peas, green pepper, salt, sugar.\nFlavorful Fish [Recipe 784]: coverage=20.0%; missing ingredients: fish fillet, garlic powder, lemon juice, parsley.\nChicken With Rice(Arroz Con Pollo) [Recipe 549]: coverage=20.0%; missing ingredients: achiote coloring or bijol, capers, cloves garlic, green pepper, olives, oregano, peas, pimentos, ready to cook chicken, cut up, salt, tomato sauce, water or broth.\nChicken Over Rice [Recipe 302]: coverage=16.7%; missing ingredients: bell peppers, bunch celery, chicken broth, little soy sauce and cornstarch, potato.\nShrimp Batter [Recipe 346]: coverage=14.3%; missing ingredients: baking powder, cornstarch, egg, flour, soda, to 1 c. cold water.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      },
+      {
+        "query_id": "N050",
+        "ingredients": [
+          "apple",
+          "banana",
+          "orange",
+          "grapes",
+          "yogurt",
+          "honey",
+          "walnuts"
+        ],
+        "retrieved_recipe_ids": [
+          "593",
+          "707",
+          "197",
+          "563",
+          "863"
+        ],
+        "coverage_values": [
+          0.5,
+          0.3333333333333333,
+          0.16666666666666666,
+          0.0,
+          0.09090909090909091
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.029124499997124076,
+        "answer": "Orange Julius [Recipe 593]: coverage=50.0%; missing ingredients: couple of oranges.\nFruit Salad [Recipe 707]: coverage=33.3%; missing ingredients: mandarin oranges, pineapple chunks, strawberries, vanilla pudding.\nFestive Fruit Salad [Recipe 197]: coverage=16.7%; missing ingredients: apples, peeled if desired, cornstarch, lemon juice, mandarin oranges, miniature marshmallows, nuts (pecans), orange juice, pineapple chunks, drained (reserve juice), strawberries, sugar.\nApple-Banana Bread [Recipe 863]: coverage=9.1%; missing ingredients: baking powder, baking soda, brown sugar, packed, egg, flour, mashed bananas, milk, nuts, oil, salt.",
+        "answer_status": "COMPUTED_FROM_INGREDIENTS",
+        "same_top5_as_c2": true
+      }
+    ]
+  }
+}

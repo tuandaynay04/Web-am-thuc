@@ -1,0 +1,54 @@
+{
+  "status": "PENDING_TWO_ANNOTATOR_LABELING",
+  "pooling_depth": 10,
+  "sources": [
+    "MATCH",
+    "TFIDF",
+    "C1",
+    "C2"
+  ],
+  "total_pairs": 1224,
+  "pairs_per_query": {
+    "min": 16,
+    "max": 30
+  },
+  "source_overlap": {
+    "from_MATCH+C1+C2": 25,
+    "from_MATCH": 357,
+    "from_TFIDF+C1+C2": 149,
+    "from_TFIDF+C1": 112,
+    "from_TFIDF+C2": 50,
+    "from_TFIDF": 125,
+    "from_C1": 83,
+    "from_C2": 172,
+    "from_MATCH+TFIDF+C1+C2": 43,
+    "from_MATCH+C2": 17,
+    "from_C1+C2": 43,
+    "from_MATCH+C1": 27,
+    "from_MATCH+TFIDF": 2,
+    "from_MATCH+TFIDF+C1": 18,
+    "from_MATCH+TFIDF+C2": 1
+  },
+  "blind": {
+    "sources_hidden": true,
+    "ranks_hidden": true,
+    "scores_hidden": true,
+    "shuffle_seeds": {
+      "A": 101,
+      "B": 202
+    }
+  },
+  "label_values": {
+    "1": "RELEVANT",
+    "0": "NOT_RELEVANT"
+  },
+  "input_checksums": {
+    "data/processed/recipenlg_canonical.json": "196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8",
+    "evaluation/queries/ai_assisted/new_ingredient_queries/queries_50.json": "42758e8531c24bf070dcaea7db7d7410dd45f5ae8a072dd628f5d9be1caeb549"
+  },
+  "output_checksums": {
+    "candidate_pool.json": "e3f1166306fbf19533768d429275592c9c8505cfa7104b3ee1774ecf9380b4ee",
+    "label_sheet_A.csv": "048d428d4374ed262d203612621a166f214d15a17a53c575fe78136f38836a19",
+    "label_sheet_B.csv": "8a0818b32c5520c9ab53e1ec16f51802bb489cf02dedc6e002b5618e53d0e226"
+  }
+}

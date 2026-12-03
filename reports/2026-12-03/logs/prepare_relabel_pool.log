@@ -1,0 +1,25 @@
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+===== RELABEL POOL =====
+Queries: 50
+Pairs: 1224 | per query min/max: 16 30
+  from_C1: 83
+  from_C1+C2: 43
+  from_C2: 172
+  from_MATCH: 357
+  from_MATCH+C1: 27
+  from_MATCH+C1+C2: 25
+  from_MATCH+C2: 17
+  from_MATCH+TFIDF: 2
+  from_MATCH+TFIDF+C1: 18
+  from_MATCH+TFIDF+C1+C2: 43
+  from_MATCH+TFIDF+C2: 1
+  from_TFIDF: 125
+  from_TFIDF+C1: 112
+  from_TFIDF+C1+C2: 149
+  from_TFIDF+C2: 50
+Top-5 consistency (C1, C2): PASS
+Sheets: label_sheet_A.csv, label_sheet_B.csv
+Output: evaluation/queries/ai_assisted/new_ingredient_queries/relabel_v2

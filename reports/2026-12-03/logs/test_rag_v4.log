@@ -1,0 +1,50 @@
+Corpus size: 1000
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9650.48it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 5195.74it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+test_all_purpose_flour (__main__.TestRAGV4.test_all_purpose_flour) ... ok
+test_butter (__main__.TestRAGV4.test_butter) ... ok
+test_cooking_instruction (__main__.TestRAGV4.test_cooking_instruction) ... ok
+test_explicit_pair (__main__.TestRAGV4.test_explicit_pair) ... ok
+test_fresh_dill (__main__.TestRAGV4.test_fresh_dill) ... ok
+test_ingredient_search (__main__.TestRAGV4.test_ingredient_search) ... ok
+test_invalid_substitution_pair (__main__.TestRAGV4.test_invalid_substitution_pair) ... ok
+test_nutrition (__main__.TestRAGV4.test_nutrition) ... ok
+test_swiss_cheese (__main__.TestRAGV4.test_swiss_cheese) ... ok
+test_unknown_ingredient (__main__.TestRAGV4.test_unknown_ingredient) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 13.880s
+
+OK
+Initialization seconds: 9.37
+
+Question: What can replace all-purpose flour?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['690']
+
+Question: What can replace butter?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['769', '287', '495', '185', '688']
+
+Question: Can dried dill replace fresh dill?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['319']
+
+Question: What can replace fresh dill?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['319']
+
+Question: What can replace Swiss cheese?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['489']

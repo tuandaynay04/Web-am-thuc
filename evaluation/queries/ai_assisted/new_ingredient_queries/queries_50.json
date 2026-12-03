@@ -1,0 +1,917 @@
+[
+  {
+    "query_id": "N001",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: egg, spinach.",
+    "ingredients": [
+      "egg",
+      "spinach"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N002",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: banana, yogurt.",
+    "ingredients": [
+      "banana",
+      "yogurt"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N003",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: carrot, ginger.",
+    "ingredients": [
+      "carrot",
+      "ginger"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N004",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: chickpeas.",
+    "ingredients": [
+      "chickpeas"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N005",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: mushrooms, garlic.",
+    "ingredients": [
+      "mushrooms",
+      "garlic"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N006",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: chicken, lemon, garlic.",
+    "ingredients": [
+      "chicken",
+      "lemon",
+      "garlic"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N007",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: rice, egg, green onion.",
+    "ingredients": [
+      "rice",
+      "egg",
+      "green onion"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N008",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: potato, cheddar cheese, milk.",
+    "ingredients": [
+      "potato",
+      "cheddar cheese",
+      "milk"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N009",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: tomato, cucumber, olive oil.",
+    "ingredients": [
+      "tomato",
+      "cucumber",
+      "olive oil"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N010",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: apple, cinnamon, brown sugar.",
+    "ingredients": [
+      "apple",
+      "cinnamon",
+      "brown sugar"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N011",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: oats, milk, blueberries.",
+    "ingredients": [
+      "oats",
+      "milk",
+      "blueberries"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N012",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: ground beef, onion, tomato sauce.",
+    "ingredients": [
+      "ground beef",
+      "onion",
+      "tomato sauce"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N013",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: salmon, lemon, butter.",
+    "ingredients": [
+      "salmon",
+      "lemon",
+      "butter"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N014",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: pasta, mushrooms, cream.",
+    "ingredients": [
+      "pasta",
+      "mushrooms",
+      "cream"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N015",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: cabbage, carrot, mayonnaise.",
+    "ingredients": [
+      "cabbage",
+      "carrot",
+      "mayonnaise"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N016",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+    "ingredients": [
+      "flour",
+      "egg",
+      "buttermilk"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N017",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: pumpkin, milk, nutmeg.",
+    "ingredients": [
+      "pumpkin",
+      "milk",
+      "nutmeg"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N018",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: black beans, corn, tomato.",
+    "ingredients": [
+      "black beans",
+      "corn",
+      "tomato"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N019",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: bread, egg, vanilla.",
+    "ingredients": [
+      "bread",
+      "egg",
+      "vanilla"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N020",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: shrimp, garlic, butter.",
+    "ingredients": [
+      "shrimp",
+      "garlic",
+      "butter"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N021",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: broccoli, cheddar cheese, cream.",
+    "ingredients": [
+      "broccoli",
+      "cheddar cheese",
+      "cream"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N022",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: pork chops, apple, onion.",
+    "ingredients": [
+      "pork chops",
+      "apple",
+      "onion"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N023",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: peanut butter, banana, oats.",
+    "ingredients": [
+      "peanut butter",
+      "banana",
+      "oats"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N024",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: cauliflower, milk, butter.",
+    "ingredients": [
+      "cauliflower",
+      "milk",
+      "butter"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N025",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: lentils, carrot, celery, onion.",
+    "ingredients": [
+      "lentils",
+      "carrot",
+      "celery",
+      "onion"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N026",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: cucumber, yogurt, dill, garlic.",
+    "ingredients": [
+      "cucumber",
+      "yogurt",
+      "dill",
+      "garlic"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N027",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: chocolate, flour, egg, sugar.",
+    "ingredients": [
+      "chocolate",
+      "flour",
+      "egg",
+      "sugar"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N028",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: chicken, rice, celery, carrot.",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "celery",
+      "carrot"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N029",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: pineapple, coconut, milk, sugar.",
+    "ingredients": [
+      "pineapple",
+      "coconut",
+      "milk",
+      "sugar"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N030",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: tuna, celery, mayonnaise, lemon.",
+    "ingredients": [
+      "tuna",
+      "celery",
+      "mayonnaise",
+      "lemon"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N031",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: potato, egg, onion, mustard, mayonnaise.",
+    "ingredients": [
+      "potato",
+      "egg",
+      "onion",
+      "mustard",
+      "mayonnaise"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N032",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: flour, butter, sugar, egg, vanilla.",
+    "ingredients": [
+      "flour",
+      "butter",
+      "sugar",
+      "egg",
+      "vanilla"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N033",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: chicken, tomato, onion, garlic, paprika.",
+    "ingredients": [
+      "chicken",
+      "tomato",
+      "onion",
+      "garlic",
+      "paprika"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N034",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: rice, shrimp, peas, carrot, egg.",
+    "ingredients": [
+      "rice",
+      "shrimp",
+      "peas",
+      "carrot",
+      "egg"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N035",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: apple, oats, butter, cinnamon, brown sugar.",
+    "ingredients": [
+      "apple",
+      "oats",
+      "butter",
+      "cinnamon",
+      "brown sugar"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N036",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: ground beef, rice, bell pepper, onion, tomato.",
+    "ingredients": [
+      "ground beef",
+      "rice",
+      "bell pepper",
+      "onion",
+      "tomato"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N037",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: pasta, spinach, garlic, parmesan cheese, olive oil.",
+    "ingredients": [
+      "pasta",
+      "spinach",
+      "garlic",
+      "parmesan cheese",
+      "olive oil"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N038",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: banana, flour, egg, milk, walnuts, baking powder.",
+    "ingredients": [
+      "banana",
+      "flour",
+      "egg",
+      "milk",
+      "walnuts",
+      "baking powder"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N039",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: carrot, potato, celery, onion, chicken broth, thyme.",
+    "ingredients": [
+      "carrot",
+      "potato",
+      "celery",
+      "onion",
+      "chicken broth",
+      "thyme"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N040",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: corn, black beans, avocado, lime, cilantro, tomato.",
+    "ingredients": [
+      "corn",
+      "black beans",
+      "avocado",
+      "lime",
+      "cilantro",
+      "tomato"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N041",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: chicken, potato, carrot, onion, celery, garlic, chicken broth.",
+    "ingredients": [
+      "chicken",
+      "potato",
+      "carrot",
+      "onion",
+      "celery",
+      "garlic",
+      "chicken broth"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N042",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: flour, egg, milk, butter, lemon, blueberries, baking powder.",
+    "ingredients": [
+      "flour",
+      "egg",
+      "milk",
+      "butter",
+      "lemon",
+      "blueberries",
+      "baking powder"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N043",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: ground beef, tomato, onion, garlic, pasta, oregano, parmesan cheese.",
+    "ingredients": [
+      "ground beef",
+      "tomato",
+      "onion",
+      "garlic",
+      "pasta",
+      "oregano",
+      "parmesan cheese"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N044",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: oats, raisins, walnuts, flour, butter, egg, cinnamon, brown sugar.",
+    "ingredients": [
+      "oats",
+      "raisins",
+      "walnuts",
+      "flour",
+      "butter",
+      "egg",
+      "cinnamon",
+      "brown sugar"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N045",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: rice, chicken, peas, carrot, egg, soy sauce, green onion.",
+    "ingredients": [
+      "rice",
+      "chicken",
+      "peas",
+      "carrot",
+      "egg",
+      "soy sauce",
+      "green onion"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N046",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: lettuce, tomato, cucumber, carrot, onion, olive oil, lemon.",
+    "ingredients": [
+      "lettuce",
+      "tomato",
+      "cucumber",
+      "carrot",
+      "onion",
+      "olive oil",
+      "lemon"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N047",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: potato, broccoli, milk, cheddar cheese, butter, onion, flour.",
+    "ingredients": [
+      "potato",
+      "broccoli",
+      "milk",
+      "cheddar cheese",
+      "butter",
+      "onion",
+      "flour"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N048",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: pumpkin, flour, egg, sugar, cinnamon, nutmeg, milk, butter.",
+    "ingredients": [
+      "pumpkin",
+      "flour",
+      "egg",
+      "sugar",
+      "cinnamon",
+      "nutmeg",
+      "milk",
+      "butter"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N049",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: shrimp, rice, garlic, onion, bell pepper, tomato, paprika.",
+    "ingredients": [
+      "shrimp",
+      "rice",
+      "garlic",
+      "onion",
+      "bell pepper",
+      "tomato",
+      "paprika"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  },
+  {
+    "query_id": "N050",
+    "query_type": "ingredient_search",
+    "query_text": "Find recipes using these available ingredients: apple, banana, orange, grapes, yogurt, honey, walnuts.",
+    "ingredients": [
+      "apple",
+      "banana",
+      "orange",
+      "grapes",
+      "yogurt",
+      "honey",
+      "walnuts"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "annotation_method": "AI_ASSISTED",
+    "independent_annotation": false,
+    "previously_evaluated": false,
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "supervisor_approval": "PENDING",
+    "relevant_recipe_ids": []
+  }
+]

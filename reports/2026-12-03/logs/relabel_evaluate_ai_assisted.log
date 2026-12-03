@@ -1,0 +1,5 @@
+Tag: ai_assisted | relevant pairs: 323 | eligible queries: 47/50
+metric                TFIDF       C1       C2       C3
+recall_at_5          48.85%   48.51%   51.64%   51.64%
+hit_at_5             93.62%   89.36%   91.49%   91.49%
+Output: /Users/khang/Desktop/Web-am-thuc/reports/2026-12-03/relabel_ai_assisted

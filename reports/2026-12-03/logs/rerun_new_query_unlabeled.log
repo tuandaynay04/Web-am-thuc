@@ -1,0 +1,70 @@
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Initialization seconds: 10.126
+[01/50] N001 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[02/50] N002 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[03/50] N003 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[04/50] N004 status=NO_SUPPORTED_EVIDENCE same_c2_c3=True
+[05/50] N005 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[06/50] N006 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[07/50] N007 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[08/50] N008 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[09/50] N009 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[10/50] N010 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[11/50] N011 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[12/50] N012 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[13/50] N013 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[14/50] N014 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[15/50] N015 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[16/50] N016 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[17/50] N017 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[18/50] N018 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[19/50] N019 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[20/50] N020 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[21/50] N021 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[22/50] N022 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[23/50] N023 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[24/50] N024 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[25/50] N025 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[26/50] N026 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[27/50] N027 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[28/50] N028 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[29/50] N029 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[30/50] N030 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[31/50] N031 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[32/50] N032 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[33/50] N033 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[34/50] N034 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[35/50] N035 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[36/50] N036 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[37/50] N037 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[38/50] N038 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[39/50] N039 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[40/50] N040 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[41/50] N041 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[42/50] N042 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[43/50] N043 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[44/50] N044 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[45/50] N045 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[46/50] N046 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[47/50] N047 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[48/50] N048 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[49/50] N049 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+[50/50] N050 status=COMPUTED_FROM_INGREDIENTS same_c2_c3=True
+
+===== SUMMARY (không có nhãn: chưa tính Recall@5/Hit@5) =====
+metric                   TFIDF        C1        C2        C3
+queries                50.0000   50.0000   50.0000   50.0000
+suggestions           250.0000  250.0000  250.0000  250.0000
+empty_results           0.0000    0.0000    0.0000    0.0000
+coverage                0.1352    0.2052    0.1763    0.1763
+name_feasible_rate      0.0000    0.0000    0.0000    0.0000
+mean_retrieval_ms       1.4038    2.2320   27.9064   27.5782
+RAG: {'answer_status': {'COMPUTED_FROM_INGREDIENTS': 49, 'NO_SUPPORTED_EVIDENCE': 1}, 'no_evidence_queries': ['N004'], 'same_top5_c2_c3': 50}
+Top 5 so với báo cáo T12:
+  N016 {'C1': True, 'C2': True}
+  N029 {'C1': True, 'C2': True}
+  N045 {'C1': True, 'C2': True}

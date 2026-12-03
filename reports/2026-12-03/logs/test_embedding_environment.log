@@ -1,0 +1,24 @@
+============================================================
+EMBEDDING ENVIRONMENT TEST
+============================================================
+Model: sentence-transformers/all-MiniLM-L6-v2
+Device: CPU
+Model revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2959.00it/s]
+Number of documents: 3
+Embedding shape: (3, 384)
+Max sequence length: 256
+Vector dimension: PASS
+Finite values: PASS
+L2 normalization: PASS
+Related similarity: 0.8499408960342407
+Unrelated similarity: 0.03739926591515541
+Semantic comparison: PASS
+ChromaDB document count: 3
+Query: How can I make pancakes?
+{"rank": 1, "document_id": "doc_2", "document": "A recipe for making pancakes.", "cosine_distance": 0.11548775434494019, "cosine_similarity": 0.8845122456550598}
+{"rank": 2, "document_id": "doc_1", "document": "Pancakes made with eggs, flour and milk.", "cosine_distance": 0.2170093059539795, "cosine_similarity": 0.7829906940460205}
+{"rank": 3, "document_id": "doc_3", "document": "A computer network uses routers and switches.", "cosine_distance": 0.9394418597221375, "cosine_similarity": 0.06055814027786255}
+ChromaDB retrieval: PASS
+Elapsed seconds: 4.381
+OVERALL RESULT: PASS
