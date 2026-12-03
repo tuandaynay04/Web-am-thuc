@@ -27,7 +27,7 @@ export function AdminRecipes() {
 
         const data =
           await apiFetch<Recipe[]>(
-            '/recipes',
+            '/recipes?limit=25',
           );
 
         setRecipes(data);

@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/Users/khang/Desktop/Web-am-thuc/evaluation/scripts/demo_new_query_live.py", line 442, in <module>
+    main()
+  File "/Users/khang/Desktop/Web-am-thuc/evaluation/scripts/demo_new_query_live.py", line 172, in main
+    verify_inputs()
+  File "/Users/khang/Desktop/Web-am-thuc/evaluation/scripts/evaluate_new_query_draft.py", line 83, in verify_inputs
+    if sha256(path) != digest:
+       ^^^^^^^^^^^^
+  File "/Users/khang/Desktop/Web-am-thuc/evaluation/scripts/evaluate_new_query_draft.py", line 58, in sha256
+    path.read_bytes()
+  File "/Users/khang/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/khang/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/khang/Desktop/Web-am-thuc/evaluation/queries/ai_assisted/new_ingredient_queries/label_review_final_draft.csv'

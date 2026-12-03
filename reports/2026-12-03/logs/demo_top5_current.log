@@ -1,0 +1,147 @@
+===== DEMO TOP-5 TRÊN DỮ LIỆU HIỆN HÀNH =====
+  corpus    : data/processed/recipenlg_canonical.json (sha256=196ee9ba05bc07c7...)
+  queries   : evaluation/queries/ai_assisted/new_ingredient_queries/queries_50.json (sha256=42758e8531c24bf0...)
+  labels_ai : evaluation/queries/ai_assisted/new_ingredient_queries/relabel_v2/label_sheet_AI.csv (sha256=1155714a250cd55f...)
+  rerun     : reports/2026-12-03/rerun_without_labels/rerun_results.json (sha256=2e2f37915ac109d9...)
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13640.66it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 4835.07it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Initialization seconds: 9.999
+
+===========================================================================
+N016 | ingredients=['flour', 'egg', 'buttermilk'] | AI_relevant=['6', '42', '100', '203', '326', '485', '514', '601', '855', '865', '884', '904']
+Latency (ms): TFIDF=2.44 | C1=2.11 | C2=33.85 | C3=27.86
+Matches saved rerun_results: C1=True, C2=True
+  [TF-IDF]
+    #1 [REL] ID=865  cov= 20.0% | Buttermilk Cake
+    #2 [REL] ID=6    cov= 33.3% | Rhubarb Coffee Cake
+    #3 [REL] ID=100  cov= 42.9% | Pancakes
+    #4 [REL] ID=326  cov= 28.6% | Old Time Buttermilk Pie
+    #5 [REL] ID=203  cov= 37.5% | Nana'S Cornbread(For 9-Inch Iron Skillet Or 8 X 8-Inch Pan)
+  [C1 (BM25+Cov)]
+    #1 [NON] ID=188  cov= 66.7% | Homemade Noodles
+    #2 [REL] ID=100  cov= 42.9% | Pancakes
+    #3 [REL] ID=203  cov= 37.5% | Nana'S Cornbread(For 9-Inch Iron Skillet Or 8 X 8-Inch Pan)
+    #4 [REL] ID=485  cov= 42.9% | Oyster Fritters
+    #5 [REL] ID=6    cov= 33.3% | Rhubarb Coffee Cake
+  [C2 (Hybrid+Cov)]
+    #1 [REL] ID=100  cov= 42.9% | Pancakes
+    #2 [REL] ID=865  cov= 20.0% | Buttermilk Cake
+    #3 [REL] ID=326  cov= 28.6% | Old Time Buttermilk Pie
+    #4 [REL] ID=884  cov= 25.0% | Pancakes
+    #5 [REL] ID=904  cov= 22.2% | Buttermilk Brownie Cake
+  [C3 Assistant] status=COMPUTED_FROM_INGREDIENTS
+    Pancakes [Recipe 100]: coverage=42.9%; missing ingredients: margarine, melted, salt, soda, sugar.
+    Old Time Buttermilk Pie [Recipe 326]: coverage=28.6%; missing ingredients: butter, flour, rounded, inch unbaked pie shell, sugar, vanilla.
+    Pancakes [Recipe 884]: coverage=25.0%; missing ingredients: all-purpose flour, baking powder, baking soda, oil, salt, sugar.
+
+===========================================================================
+N031 | ingredients=['potato', 'egg', 'onion', 'mustard', 'mayonnaise'] | AI_relevant=['594', '741']
+Latency (ms): TFIDF=1.52 | C1=2.68 | C2=29.68 | C3=33.39
+Matches saved rerun_results: C1=True, C2=True
+  [TF-IDF]
+    #1 [NON] ID=957  cov= 12.5% | Loris'S Egg Salad
+    #2 [NON] ID=835  cov= 14.3% | Sweet Potato Casserole
+    #3 [NON] ID=218  cov=  0.0% | Colonial Cheese Biscuits
+    #4 [NON] ID=186  cov= 25.0% | Egg Cheese Souffle
+    #5 [NON] ID=592  cov= 12.5% | Ham Cheese Ball
+  [C1 (BM25+Cov)]
+    #1 [NON] ID=57   cov= 40.0% | Crab Cakes
+    #2 [NON] ID=179  cov= 50.0% | Broccoli Casserole
+    #3 [NON] ID=137  cov= 22.2% | Corned Beef Dip
+    #4 [NON] ID=957  cov= 12.5% | Loris'S Egg Salad
+    #5 [NON] ID=302  cov= 33.3% | Chicken Over Rice
+  [C2 (Hybrid+Cov)]
+    #1 [NON] ID=807  cov= 33.3% | Vegetable Spread
+    #2 [NON] ID=302  cov= 33.3% | Chicken Over Rice
+    #3 [REL] ID=741  cov=  7.1% | Picnic Potato Salad
+    #4 [NON] ID=560  cov= 14.3% | Layered Salad
+    #5 [NON] ID=957  cov= 12.5% | Loris'S Egg Salad
+  [C3 Assistant] status=COMPUTED_FROM_INGREDIENTS
+    Vegetable Spread [Recipe 807]: coverage=33.3%; missing ingredients: carrots, cream cheese, cucumber, salt/red pepper.
+    Chicken Over Rice [Recipe 302]: coverage=33.3%; missing ingredients: bell peppers, bunch celery, chicken broth, little soy sauce and cornstarch.
+    Layered Salad [Recipe 560]: coverage=14.3%; missing ingredients: bacon, fried crisp and crumbled, head cauliflower, separated into small pieces, head lettuce, parmesan cheese, red onion, sugar.
+
+===========================================================================
+N018 | ingredients=['black beans', 'corn', 'tomato'] | AI_relevant=['40']
+Latency (ms): TFIDF=1.37 | C1=2.15 | C2=28.29 | C3=27.32
+Matches saved rerun_results: C1=True, C2=True
+  [TF-IDF]
+    #1 [REL] ID=40   cov=  7.7% | Chicken Stew
+    #2 [NON] ID=738  cov=  0.0% | Salad Luncheon Beans
+    #3 [NON] ID=265  cov=  0.0% | Baked Bean Casserole
+    #4 [NON] ID=793  cov= 10.0% | Taco Beans
+    #5 [NON] ID=947  cov=  0.0% | Calico Beans
+  [C1 (BM25+Cov)]
+    #1 [NON] ID=291  cov= 12.5% | Taco Soup
+    #2 [REL] ID=40   cov=  7.7% | Chicken Stew
+    #3 [NON] ID=880  cov= 16.7% | Frito Salad
+    #4 [NON] ID=793  cov= 10.0% | Taco Beans
+    #5 [NON] ID=154  cov=  0.0% | Taco Dip
+  [C2 (Hybrid+Cov)]
+    #1 [NON] ID=793  cov= 10.0% | Taco Beans
+    #2 [NON] ID=572  cov= 12.5% | Wayne'S Cajun Bean Soup
+    #3 [NON] ID=947  cov=  0.0% | Calico Beans
+    #4 [NON] ID=896  cov= 20.0% | Mexican Bean Salad
+    #5 [NON] ID=657  cov=  0.0% | Beef And Green Beans
+  [C3 Assistant] status=COMPUTED_FROM_INGREDIENTS
+    Mexican Bean Salad [Recipe 896]: coverage=20.0%; missing ingredients: grated cheese (cheddar), onion, pepper to taste, ranch style red beans, washed and dried in colander.
+    Wayne'S Cajun Bean Soup [Recipe 572]: coverage=12.5%; missing ingredients: celery, chili powder, northern beans, onion, or 2 cans tomato soup, potato, smoked sausage, sliced thin.
+    Taco Beans [Recipe 793]: coverage=10.0%; missing ingredients: bell pepper, chili powder, cumin, garlic buds, ground meat, onion, pinto beans, roasted green chilies, taco sauce.
+
+===========================================================================
+N022 | ingredients=['pork chops', 'apple', 'onion'] | AI_relevant=['623']
+Latency (ms): TFIDF=1.29 | C1=1.94 | C2=28.08 | C3=28.63
+Matches saved rerun_results: C1=True, C2=True
+  [TF-IDF]
+    #1 [NON] ID=706  cov= 20.0% | Coca-Cola Pork Chops
+    #2 [REL] ID=623  cov=  0.0% | Baked Pork Tenderloin
+    #3 [NON] ID=538  cov=  0.0% | Pork Chop Dinner
+    #4 [NON] ID=973  cov=  0.0% | Slinky(Apple Flavored, Low Calorie Quencher)
+    #5 [NON] ID=822  cov= 20.0% | Skillet Barbecue Beans
+  [C1 (BM25+Cov)]
+    #1 [NON] ID=706  cov= 20.0% | Coca-Cola Pork Chops
+    #2 [NON] ID=822  cov= 20.0% | Skillet Barbecue Beans
+    #3 [NON] ID=496  cov=  9.1% | Indian Meat Loaf
+    #4 [NON] ID=538  cov=  0.0% | Pork Chop Dinner
+    #5 [REL] ID=623  cov=  0.0% | Baked Pork Tenderloin
+  [C2 (Hybrid+Cov)]
+    #1 [NON] ID=706  cov= 20.0% | Coca-Cola Pork Chops
+    #2 [NON] ID=538  cov=  0.0% | Pork Chop Dinner
+    #3 [NON] ID=822  cov= 20.0% | Skillet Barbecue Beans
+    #4 [NON] ID=262  cov=  7.1% | Egg Drop Soup
+    #5 [NON] ID=565  cov=  0.0% | Pork Medallions
+  [C3 Assistant] status=COMPUTED_FROM_INGREDIENTS
+    Coca-Cola Pork Chops [Recipe 706]: coverage=20.0%; missing ingredients: brown sugar, catsup, coca-cola, salt and pepper to taste.
+    Skillet Barbecue Beans [Recipe 822]: coverage=20.0%; missing ingredients: envelope barbecue flavored seasoning and coating mix (for pork), green pepper, ground pork sausage, pork and beans.
+    Egg Drop Soup [Recipe 262]: coverage=7.1%; missing ingredients: bamboo shoots, drained, chicken broth, eggs, well beaten, frozen pea pods, garlic, ginger root, lean pork, cut in strips, peanut oil, pepper, sesame oil, soy sauce, thinly sliced carrots, water chestnuts, drained.
+
+===========================================================================
+N004 | ingredients=['chickpeas'] | AI_relevant=['448']
+Latency (ms): TFIDF=1.23 | C1=1.49 | C2=26.91 | C3=27.41
+Matches saved rerun_results: C1=True, C2=True
+  [TF-IDF]
+    #1 [NON] ID=218  cov=  0.0% | Colonial Cheese Biscuits
+    #2 [REL] ID=448  cov=  0.0% | Minestrone Soup
+    #3 [NON] ID=172  cov=  0.0% | German Potato Salad
+    #4 [NON] ID=174  cov=  0.0% | Bullets
+    #5 [NON] ID=777  cov=  0.0% | Pumpkin Bread
+  [C1 (BM25+Cov)]
+    #1 [NON] ID=218  cov=  0.0% | Colonial Cheese Biscuits
+    #2 [REL] ID=448  cov=  0.0% | Minestrone Soup
+    #3 [NON] ID=172  cov=  0.0% | German Potato Salad
+    #4 [NON] ID=188  cov=  0.0% | Homemade Noodles
+    #5 [NON] ID=174  cov=  0.0% | Bullets
+  [C2 (Hybrid+Cov)]
+    #1 [NON] ID=993  cov=  0.0% | Devils Chicken(Pollo Alla Diavola)
+    #2 [NON] ID=80   cov=  0.0% | Sesame Ginger Chicken
+    #3 [NON] ID=218  cov=  0.0% | Colonial Cheese Biscuits
+    #4 [NON] ID=554  cov=  0.0% | Cashew Chicken
+    #5 [REL] ID=448  cov=  0.0% | Minestrone Soup
+  [C3 Assistant] status=NO_SUPPORTED_EVIDENCE
+    Insufficient information in the retrieved recipes.

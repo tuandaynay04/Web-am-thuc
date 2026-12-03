@@ -9,14 +9,14 @@
     "revision": "38412addeaba309879c96f3129c47cb2f3d53791",
     "filename": "RecipeNLG.csv",
     "original_file_bytes": 2294981083,
-    "license_status": "TERMS_DOCUMENTED_PERMISSION_PENDING",
-    "license_evidence_date": "2026-12-02",
+    "license_status": "NON_COMMERCIAL_ACADEMIC_LOCAL_ONLY",
+    "license_evidence_date": "2026-12-03",
     "license_evidence_url": "https://huggingface.co/datasets/mbien/recipe_nlg/blob/3ca7a639a546e8c584c3eda485a75859a49c1612/README.md",
     "usage_purpose": "Non-commercial graduation thesis research",
-    "license_type": "Non-commercial research and educational use",
+    "license_type": "Non-commercial research and educational use (HF card: unknown)",
     "license_url": "https://recipenlg.cs.put.poznan.pl/dataset",
     "mirror_redistribution_verified": false,
-    "researcher_acceptance_confirmed": false
+    "researcher_acceptance_confirmed": true
   },
   "sampling": {
     "method": "first_1000_valid_unique_recipes",
@@ -44,6 +44,6 @@
     "ingredient_field": "canonical_name",
     "language": "en",
     "sha256": "196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8",
-    "freeze_status": "PENDING_LICENSE_VERIFICATION"
+    "freeze_status": "LOCAL_ACADEMIC_LOCKED_NO_REDISTRIBUTION"
   }
 }

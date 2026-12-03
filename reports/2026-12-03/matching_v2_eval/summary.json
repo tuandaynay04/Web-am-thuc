@@ -1,0 +1,38 @@
+{
+  "C1_V1": {
+    "config": "C1_V1",
+    "coverage": 0.20515125985125984,
+    "name_feasibility_rate": 0,
+    "recall_at_5": 0.4850597416556224,
+    "hit_at_5": 0.8936170212765957,
+    "eligible_queries": 47,
+    "mean_ms": 2.3122282954864204
+  },
+  "C1_V2": {
+    "config": "C1_V2",
+    "coverage": 0.21332185592185593,
+    "name_feasibility_rate": 0,
+    "recall_at_5": 0.4850597416556224,
+    "hit_at_5": 0.8936170212765957,
+    "eligible_queries": 47,
+    "mean_ms": 2.166465880582109
+  },
+  "C2_V1": {
+    "config": "C2_V1",
+    "coverage": 0.17628938838938837,
+    "name_feasibility_rate": 0,
+    "recall_at_5": 0.5164250858909943,
+    "hit_at_5": 0.9148936170212766,
+    "eligible_queries": 47,
+    "mean_ms": 27.87436496349983
+  },
+  "C2_V2": {
+    "config": "C2_V2",
+    "coverage": 0.18452089022089022,
+    "name_feasibility_rate": 0,
+    "recall_at_5": 0.5164250858909943,
+    "hit_at_5": 0.9148936170212766,
+    "eligible_queries": 47,
+    "mean_ms": 28.85584834497422
+  }
+}

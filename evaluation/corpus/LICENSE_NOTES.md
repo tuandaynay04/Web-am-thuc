@@ -56,27 +56,32 @@ Bień, M. và cộng sự (2020). RecipeNLG: A Cooking Recipes Dataset for Semi-
 https://aclanthology.org/2020.inlg-1.4/
 ## 7. Xác nhận mục đích và phạm vi sử dụng
 
-Ngày cập nhật: 02/12/2026.
+Ngày cập nhật: 03/12/2026.
 
 Dữ liệu RecipeNLG được sử dụng chỉ cho mục đích
 nghiên cứu và thực hiện đồ án tốt nghiệp, không nhằm mục
 đích thương mại.
 
-Điều khoản sử dụng được đối chiếu tại mục Licensing
-Information của kho dữ liệu mbien/recipe_nlg trên Hugging Face.
+Điều khoản sử dụng được đối chiếu từ trang chính thức của
+RecipeNLG (Poznań University of Technology — `recipenlg.cs.put.poznan.pl/dataset`)
+và kho dữ liệu `mbien/recipe_nlg` trên Hugging Face:
+
+- Trang chính thức PUT quy định rõ: chỉ cho phép sử dụng cho mục đích
+  nghiên cứu phi thương mại và giáo dục; cung cấp theo nguyên trạng
+  (*as is*), không kèm bảo đảm; người nghiên cứu chịu hoàn toàn
+  trách nhiệm pháp lý khi sử dụng dữ liệu.
+- Trên Hugging Face (`mbien/recipe_nlg` và bản sao `Mahimas/recipenlg`),
+  trường metadata `license` ghi nhận trạng thái `unknown` do dữ liệu
+  được tổng hợp từ nhiều trang công thức web bên ngoài.
+- Kết luận áp dụng trong đồ án: toàn bộ dữ liệu thô (`data/raw/`) và
+  dữ liệu đã xử lý (`data/processed/`) được giữ **lưu trữ cục bộ,
+  không công khai hay phân phối lại trên GitHub**, chỉ phục vụ nghiên
+  cứu học thuật nội bộ của đồ án tốt nghiệp.
 
 Nguồn đối chiếu:
-https://huggingface.co/datasets/mbien/recipe_nlg
+- https://recipenlg.cs.put.poznan.pl/dataset
+- https://huggingface.co/datasets/mbien/recipe_nlg
 
-Minh chứng: ảnh chụp nội dung 5 điều khoản sử dụng
-ngày 02/12/2026.
-
-Dữ liệu được lưu trữ cục bộ, không công khai toàn bộ
-dữ liệu gốc hoặc dữ liệu đã xử lý trên GitHub.
-
-Mục đích sử dụng phù hợp với phạm vi nghiên cứu và
-giáo dục phi thương mại.
-
-Giới hạn xác minh: chưa có xác nhận cấp quyền trực tiếp
-từ PUT và chưa xác minh quyền phân phối lại của bản sao
-Mahimas/recipenlg.
+Giới hạn xác minh: chưa có văn bản cấp phép riêng từ PUT và bản sao
+`Mahimas/recipenlg` không gắn giấy phép phân phối lại (`mirror_redistribution_verified = false`),
+nên corpus chỉ khóa dùng nội bộ cục bộ.

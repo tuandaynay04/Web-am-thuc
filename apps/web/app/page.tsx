@@ -1,10 +1,14 @@
+import Link from 'next/link';
+
 import { RecipeGrid } from '@/components/recipes/recipe-grid';
 import { apiFetch } from '@/lib/api';
 import type { Recipe } from '@/types/recipe';
 
+export const dynamic = 'force-dynamic';
+
 export default async function HomePage() {
   const recipes =
-    await apiFetch<Recipe[]>('/recipes');
+    await apiFetch<Recipe[]>('/recipes?limit=24');
 
   return (
     <main className="min-h-screen">
@@ -25,6 +29,15 @@ export default async function HomePage() {
             Khám phá công thức, quản lý nguyên liệu trong bếp
             và tìm món phù hợp với những gì bạn đang có.
           </p>
+
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link
+              href="/recommend"
+              className="rounded-2xl bg-orange-500 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-orange-600"
+            >
+              Gợi ý món từ nguyên liệu →
+            </Link>
+          </div>
         </div>
       </section>
 

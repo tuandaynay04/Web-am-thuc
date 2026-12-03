@@ -104,6 +104,13 @@ export function Header() {
             Món ăn
           </Link>
 
+          <Link
+            href="/recommend"
+            className="rounded-xl px-4 py-2 text-sm font-semibold text-orange-700 transition hover:bg-orange-50"
+          >
+            Gợi ý món
+          </Link>
+
           {user && (
             <>
               <Link

@@ -3,16 +3,45 @@ import {
   ConflictException,
   Injectable,
   NotFoundException,
+  ServiceUnavailableException,
 } from '@nestjs/common';
+import { ConfigService } from '@nestjs/config';
 
 import { Prisma } from '../../generated/prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { CreateRecipeDto } from './dto/create-recipe.dto';
+import { RecommendByIngredientsDto } from './dto/recommend-by-ingredients.dto';
 import { UpdateRecipeDto } from './dto/update-recipe.dto';
+
+type PythonRetrievalItem = {
+  rank: number;
+  recipe_id: string;
+  title: string;
+  score: number | null;
+  rrf_score: number | null;
+  coverage: number;
+  matched_ingredients: string[];
+  missing_ingredients: string[];
+  name_feasible: boolean;
+  directions: string[];
+};
+
+type PythonRetrievalResponse = {
+  query: string;
+  ingredients: string[];
+  retrieval_method: string;
+  answer_status: string;
+  answer: string;
+  retrieval_seconds: number;
+  results: PythonRetrievalItem[];
+};
 
 @Injectable()
 export class RecipesService {
-  constructor(private readonly prisma: PrismaService) {}
+  constructor(
+    private readonly prisma: PrismaService,
+    private readonly configService: ConfigService,
+  ) {}
 
   async create(dto: CreateRecipeDto) {
     await this.validateRelations(dto);
@@ -63,15 +92,25 @@ this.validateDuplicateSteps(dto.steps);
     }
   }
 
-    findAll() {
+  findAll(options?: { limit?: number; search?: string }) {
+    const search = options?.search?.trim();
     return this.prisma.recipe.findMany({
       where: {
         status: 'PUBLISHED',
+        ...(search
+          ? {
+              title: {
+                contains: search,
+                mode: 'insensitive',
+              },
+            }
+          : {}),
       },
       include: this.recipeInclude,
       orderBy: {
         createdAt: 'desc',
       },
+      ...(options?.limit ? { take: options.limit } : {}),
     });
   }
 
@@ -705,4 +744,155 @@ availableIngredients.push({
       b.matchPercentage - a.matchPercentage,
   );
 }
+
+  async recommendHybrid(dto: RecommendByIngredientsDto) {
+    const ingredients = dto.ingredients
+      .map((item) => item.trim())
+      .filter(Boolean);
+
+    if (ingredients.length === 0) {
+      throw new BadRequestException(
+        'Vui lòng nhập ít nhất một nguyên liệu',
+      );
+    }
+
+    const baseUrl =
+      this.configService.get<string>('RETRIEVAL_SERVICE_URL') ??
+      'http://127.0.0.1:8000';
+
+    let payload: PythonRetrievalResponse;
+    try {
+      const response = await fetch(`${baseUrl}/recommend`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          ingredients,
+          question: dto.question,
+          top_k: dto.topK ?? 5,
+        }),
+        signal: AbortSignal.timeout(10000),
+      });
+
+      if (!response.ok) {
+        const errBody = await response.text().catch(() => '');
+        throw new BadRequestException(
+          `Lỗi dịch vụ truy hồi (${response.status}): ${errBody}`,
+        );
+      }
+
+      payload = (await response.json()) as PythonRetrievalResponse;
+    } catch (error) {
+      if (error instanceof BadRequestException) {
+        throw error;
+      }
+      throw new ServiceUnavailableException(
+        'Dịch vụ truy hồi Python chưa sẵn sàng. Hãy khởi chạy retrieval_service.py.',
+      );
+    }
+
+    const slugs = payload.results.map(
+      (item) => `recipenlg-${item.recipe_id}`,
+    );
+
+    const dbRecipes = await this.prisma.recipe.findMany({
+      where: {
+        slug: {
+          in: slugs,
+        },
+        status: 'PUBLISHED',
+      },
+      include: {
+        category: true,
+      },
+    });
+
+    const recipeBySlug = new Map(
+      dbRecipes.map((recipe) => [recipe.slug, recipe]),
+    );
+
+    return {
+      query: payload.query,
+      ingredients: payload.ingredients,
+      retrievalMethod: payload.retrieval_method,
+      answerStatus: payload.answer_status,
+      answer: payload.answer,
+      retrievalSeconds: payload.retrieval_seconds,
+      results: payload.results.map((item) => {
+        const slug = `recipenlg-${item.recipe_id}`;
+        const dbRecipe = recipeBySlug.get(slug) ?? null;
+        return {
+          rank: item.rank,
+          corpusId: item.recipe_id,
+          title: dbRecipe?.title ?? item.title,
+          slug: dbRecipe?.slug ?? null,
+          recipe: dbRecipe,
+          score: item.score,
+          rrfScore: item.rrf_score,
+          coverage: Number((item.coverage * 100).toFixed(2)),
+          matchedIngredients: item.matched_ingredients,
+          missingIngredients: item.missing_ingredients,
+          nameFeasible: item.name_feasible,
+          directions: item.directions,
+        };
+      }),
+    };
+  }
+
+  async recommendHybridByPantry(userId: number) {
+    const user = await this.prisma.user.findUnique({
+      where: { id: userId },
+      select: {
+        id: true,
+        isActive: true,
+      },
+    });
+
+    if (!user) {
+      throw new NotFoundException(
+        `Không tìm thấy người dùng có ID ${userId}`,
+      );
+    }
+
+    if (!user.isActive) {
+      throw new BadRequestException(
+        'Tài khoản người dùng đã bị khóa',
+      );
+    }
+
+    const pantryItems = await this.prisma.pantryItem.findMany({
+      where: {
+        userId,
+        OR: [
+          { expiresAt: null },
+          { expiresAt: { gt: new Date() } },
+        ],
+      },
+      include: {
+        ingredient: true,
+      },
+    });
+
+    if (pantryItems.length === 0) {
+      return {
+        query: '',
+        ingredients: [],
+        retrievalMethod: 'HYBRID_RRF',
+        answerStatus: 'NO_SUPPORTED_EVIDENCE',
+        answer: 'Bếp của bạn chưa có nguyên liệu khả dụng để gợi ý.',
+        retrievalSeconds: 0,
+        results: [],
+      };
+    }
+
+    const ingredients = pantryItems.map(
+      (item) => item.ingredient.name,
+    );
+
+    return this.recommendHybrid({
+      ingredients,
+      topK: 5,
+    });
+  }
 }

@@ -7,6 +7,7 @@ import {
   ParseIntPipe,
   Patch,
   Post,
+  Query,
   UseGuards,
 } from '@nestjs/common';
 
@@ -17,11 +18,14 @@ import {
 } from '@nestjs/swagger';
 
 import { Role } from '../../generated/prisma/enums';
+import { CurrentUser } from '../auth/decorators/current-user.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
+import type { AuthenticatedUser } from '../auth/types/jwt-payload.type';
 
 import { CreateRecipeDto } from './dto/create-recipe.dto';
+import { RecommendByIngredientsDto } from './dto/recommend-by-ingredients.dto';
 import { UpdateRecipeDto } from './dto/update-recipe.dto';
 import { RecipesService } from './recipes.service';
 
@@ -45,12 +49,22 @@ export class RecipesController {
     return this.recipesService.create(dto);
   }
 
-    @Get()
+  @Get()
   @ApiOperation({
     summary: 'Lấy danh sách món ăn',
   })
-  findAll() {
-    return this.recipesService.findAll();
+  findAll(
+    @Query('limit') limit?: string,
+    @Query('q') q?: string,
+  ) {
+    const parsedLimit = limit ? Number(limit) : undefined;
+    return this.recipesService.findAll({
+      limit:
+        parsedLimit && Number.isInteger(parsedLimit) && parsedLimit > 0
+          ? parsedLimit
+          : undefined,
+      search: q,
+    });
   }
 
   // ADMIN: lấy tất cả món kể cả DRAFT và ARCHIVED
@@ -65,17 +79,38 @@ export class RecipesController {
     return this.recipesService.findAllForAdmin();
   }
 
-
-  @Get('recommendations/by-pantry/:userId')
+  @Post('recommendations/retrieve')
   @ApiOperation({
-    summary: 'Gợi ý món ăn dựa trên nguyên liệu trong bếp',
+    summary: 'Gợi ý Top-K món ăn qua pipeline truy hồi lai Python (BM25 + Semantic + RRF + Coverage)',
   })
-  recommendByPantry(
-    @Param('userId', ParseIntPipe) userId: number,
+  recommendHybrid(
+    @Body() dto: RecommendByIngredientsDto,
   ) {
-    return this.recipesService.recommendByPantry(
-      userId,
-    );
+    return this.recipesService.recommendHybrid(dto);
+  }
+
+  @Get('recommendations/by-pantry/me/hybrid')
+  @UseGuards(JwtAuthGuard)
+  @ApiBearerAuth()
+  @ApiOperation({
+    summary: 'Gợi ý món ăn từ Bếp của tôi bằng pipeline truy hồi lai Python',
+  })
+  recommendHybridByMyPantry(
+    @CurrentUser() user: AuthenticatedUser,
+  ) {
+    return this.recipesService.recommendHybridByPantry(user.id);
+  }
+
+  @Get('recommendations/by-pantry/me')
+  @UseGuards(JwtAuthGuard)
+  @ApiBearerAuth()
+  @ApiOperation({
+    summary: 'Gợi ý món ăn dựa trên nguyên liệu trong bếp của người dùng đang đăng nhập',
+  })
+  recommendByMyPantry(
+    @CurrentUser() user: AuthenticatedUser,
+  ) {
+    return this.recipesService.recommendByPantry(user.id);
   }
 
     @Get('slug/:slug')

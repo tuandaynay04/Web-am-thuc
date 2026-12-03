@@ -1,0 +1,412 @@
+=== 2. Python Test Suite ===
+--- Running test_baseline.py ---
+===== BASELINE SMOKE TEST =====
+Dataset: Synthetic
+Corpus size: 3
+
+Method: search_tfidf
+
+Query: egg oil
+Expected: test_1
+Actual: test_1
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 0.8048818485777254}
+{'rank': 2, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 0.0}
+
+Query: tomato salad
+Expected: test_2
+Actual: test_2
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 0.8395943322823187}
+{'rank': 2, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 0.0}
+
+Query: apple pie
+Expected: test_3
+Actual: test_3
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 0.9250525887578473}
+{'rank': 2, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 0.0}
+
+Method: search_bm25
+
+Query: egg oil
+Expected: test_1
+Actual: test_1
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 1.317268842112704}
+{'rank': 2, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 0.0}
+
+Query: tomato salad
+Expected: test_2
+Actual: test_2
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 1.3859453401679733}
+{'rank': 2, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 0.0}
+
+Query: apple pie
+Expected: test_3
+Actual: test_3
+Status: PASS
+{'rank': 1, 'recipe_id': 'test_3', 'title': 'Apple Pie', 'score': 1.484617491633472}
+{'rank': 2, 'recipe_id': 'test_1', 'title': 'Fried Egg', 'score': 0.0}
+{'rank': 3, 'recipe_id': 'test_2', 'title': 'Tomato Salad', 'score': 0.0}
+
+===== SUMMARY =====
+Total tests: 6
+Passed: 6
+Failed: 0
+PASS: All baseline smoke tests
+PASS: test_baseline.py
+--- Running test_embedding_environment.py ---
+============================================================
+EMBEDDING ENVIRONMENT TEST
+============================================================
+Model: sentence-transformers/all-MiniLM-L6-v2
+Device: CPU
+Model revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11604.21it/s]
+Number of documents: 3
+Embedding shape: (3, 384)
+Max sequence length: 256
+Vector dimension: PASS
+Finite values: PASS
+L2 normalization: PASS
+Related similarity: 0.8499408960342407
+Unrelated similarity: 0.03739926591515541
+Semantic comparison: PASS
+ChromaDB document count: 3
+Query: How can I make pancakes?
+{"rank": 1, "document_id": "doc_2", "document": "A recipe for making pancakes.", "cosine_distance": 0.11548775434494019, "cosine_similarity": 0.8845122456550598}
+{"rank": 2, "document_id": "doc_1", "document": "Pancakes made with eggs, flour and milk.", "cosine_distance": 0.2170093059539795, "cosine_similarity": 0.7829906940460205}
+{"rank": 3, "document_id": "doc_3", "document": "A computer network uses routers and switches.", "cosine_distance": 0.9394418597221375, "cosine_similarity": 0.06055814027786255}
+ChromaDB retrieval: PASS
+Elapsed seconds: 1.735
+OVERALL RESULT: PASS
+PASS: test_embedding_environment.py
+--- Running test_evidence.py ---
+test_cooccurrence_not_substitution (__main__.TestEvidence.test_cooccurrence_not_substitution) ... ok
+test_cooking_steps (__main__.TestEvidence.test_cooking_steps) ... ok
+test_full_coverage (__main__.TestEvidence.test_full_coverage) ... ok
+test_missing_ingredient (__main__.TestEvidence.test_missing_ingredient) ... ok
+test_no_nutrition (__main__.TestEvidence.test_no_nutrition) ... ok
+test_nutrition (__main__.TestEvidence.test_nutrition) ... ok
+test_substitution (__main__.TestEvidence.test_substitution) ... ok
+test_unsupported_substitution (__main__.TestEvidence.test_unsupported_substitution) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+PASS: test_evidence.py
+--- Running test_evidence_retrieval.py ---
+Corpus size: 1000
+test_all_purpose_flour (__main__.TestEvidenceRetrieval.test_all_purpose_flour) ... 
+Ingredient: all-purpose flour
+Results: 1
+Elapsed seconds: 0.0231
+Rank: 1 | Recipe ID: 690 | Evidence count: 1
+ok
+test_butter (__main__.TestEvidenceRetrieval.test_butter) ... 
+Ingredient: butter
+Results: 5
+Elapsed seconds: 0.0222
+Rank: 1 | Recipe ID: 769 | Evidence count: 1
+Rank: 2 | Recipe ID: 287 | Evidence count: 1
+Rank: 3 | Recipe ID: 495 | Evidence count: 1
+Rank: 4 | Recipe ID: 185 | Evidence count: 1
+Rank: 5 | Recipe ID: 688 | Evidence count: 2
+ok
+test_explicit_substitution_pair (__main__.TestEvidenceRetrieval.test_explicit_substitution_pair) ... ok
+test_fresh_dill (__main__.TestEvidenceRetrieval.test_fresh_dill) ... 
+Ingredient: fresh dill
+Results: 1
+Elapsed seconds: 0.0224
+Rank: 1 | Recipe ID: 319 | Evidence count: 1
+ok
+test_invalid_top_k (__main__.TestEvidenceRetrieval.test_invalid_top_k) ... ok
+test_swiss_cheese (__main__.TestEvidenceRetrieval.test_swiss_cheese) ... 
+Ingredient: Swiss cheese
+Results: 1
+Elapsed seconds: 0.022
+Rank: 1 | Recipe ID: 489 | Evidence count: 1
+ok
+test_unknown_ingredient (__main__.TestEvidenceRetrieval.test_unknown_ingredient) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.198s
+
+OK
+PASS: test_evidence_retrieval.py
+--- Running test_hybrid.py ---
+test_duplicate_recipe (__main__.TestHybrid.test_duplicate_recipe) ... ok
+test_empty_rankings (__main__.TestHybrid.test_empty_rankings) ... ok
+test_id_normalization (__main__.TestHybrid.test_id_normalization) ... ok
+test_invalid_k (__main__.TestHybrid.test_invalid_k) ... ok
+test_normalized_maximum (__main__.TestHybrid.test_normalized_maximum) ... ok
+test_shared_recipe (__main__.TestHybrid.test_shared_recipe) ... ok
+test_single_ranking (__main__.TestHybrid.test_single_ranking) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
+PASS: test_hybrid.py
+--- Running test_matching.py ---
+test_empty_pantry (__main__.TestMatching.test_empty_pantry) ... ok
+test_empty_required (__main__.TestMatching.test_empty_required) ... ok
+test_feasible (__main__.TestMatching.test_feasible) ... ok
+test_full_coverage (__main__.TestMatching.test_full_coverage) ... ok
+test_missing_ingredients (__main__.TestMatching.test_missing_ingredients) ... ok
+test_no_overlap (__main__.TestMatching.test_no_overlap) ... ok
+test_normalization (__main__.TestMatching.test_normalization) ... ok
+test_partial_coverage (__main__.TestMatching.test_partial_coverage) ... ok
+test_ranking (__main__.TestMatching.test_ranking) ... ok
+test_top_k (__main__.TestMatching.test_top_k) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.000s
+
+OK
+PASS: test_matching.py
+--- Running test_matching_retrieval.py ---
+test_case_insensitive (__main__.TestMatchingRetrieval.test_case_insensitive) ... ok
+test_deterministic_tie_break (__main__.TestMatchingRetrieval.test_deterministic_tie_break) ... ok
+test_duplicate_ingredients (__main__.TestMatchingRetrieval.test_duplicate_ingredients) ... ok
+test_empty_pantry (__main__.TestMatchingRetrieval.test_empty_pantry) ... ok
+test_empty_required (__main__.TestMatchingRetrieval.test_empty_required) ... ok
+test_extra_ingredients (__main__.TestMatchingRetrieval.test_extra_ingredients) ... ok
+test_full_coverage (__main__.TestMatchingRetrieval.test_full_coverage) ... ok
+test_invalid_pantry_items (__main__.TestMatchingRetrieval.test_invalid_pantry_items) ... ok
+test_invalid_top_k (__main__.TestMatchingRetrieval.test_invalid_top_k) ... ok
+test_optional_ingredients (__main__.TestMatchingRetrieval.test_optional_ingredients) ... ok
+test_partial_coverage (__main__.TestMatchingRetrieval.test_partial_coverage) ... ok
+test_ranking (__main__.TestMatchingRetrieval.test_ranking) ... ok
+test_top_k_limit (__main__.TestMatchingRetrieval.test_top_k_limit) ... ok
+test_unicode_normalization (__main__.TestMatchingRetrieval.test_unicode_normalization) ... ok
+test_whitespace_normalization (__main__.TestMatchingRetrieval.test_whitespace_normalization) ... ok
+test_zero_coverage (__main__.TestMatchingRetrieval.test_zero_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK
+PASS: test_matching_retrieval.py
+--- Running test_metrics.py ---
+===== RECALL@5 UNIT TEST =====
+Full recall: expected=1.0, actual=1.0, PASS
+Partial recall: expected=0.5, actual=0.5, PASS
+No match: expected=0.0, actual=0.0, PASS
+Empty labels: expected=None, actual=None, PASS
+Duplicate IDs: expected=1.0, actual=1.0, PASS
+Top K limit: expected=0.0, actual=0.0, PASS
+
+===== SUMMARY =====
+Total: 6
+Passed: 6
+Failed: 0
+PASS: All metric tests
+PASS: test_metrics.py
+--- Running test_rag_v3_open.py ---
+============================================================
+RAG V3 OPEN SUBSTITUTION TEST
+============================================================
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9746.49it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 5444.97it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Corpus size: 1000
+Initialization seconds: 8.696
+
+============================================================
+Case: OPEN01
+Question: What can replace butter?
+Input ingredient: butter
+Answer: Spanakopeta(Spinach Squares) [Recipe 769]:
+melted butter or margarine
+Status: EXTRACTED_FROM_SOURCE
+Evidence count: 1
+Generated answer: margarine
+Retrieval seconds: 0.0283
+Generation seconds: 2.0456
+
+============================================================
+Case: OPEN02
+Question: What can replace Swiss cheese?
+Input ingredient: Swiss cheese
+Answer: Insufficient information in the retrieved recipes.
+Status: NO_SUPPORTED_EVIDENCE
+Evidence count: 0
+Generated answer: None
+Retrieval seconds: 0.1552
+Generation seconds: 0.0
+
+============================================================
+Case: OPEN03
+Question: What can replace fresh dill?
+Input ingredient: fresh dill
+Answer: Insufficient information in the retrieved recipes.
+Status: NO_SUPPORTED_EVIDENCE
+Evidence count: 0
+Generated answer: None
+Retrieval seconds: 0.0253
+Generation seconds: 0.0
+
+============================================================
+Case: OPEN04
+Question: What can replace all-purpose flour?
+Input ingredient: all-purpose flour
+Answer: Insufficient information in the retrieved recipes.
+Status: NO_SUPPORTED_EVIDENCE
+Evidence count: 0
+Generated answer: None
+Retrieval seconds: 0.0251
+Generation seconds: 0.0
+
+============================================================
+Case: OPEN05
+Question: What can replace an unknown ingredient xyz?
+Input ingredient: unknown ingredient xyz
+Answer: Insufficient information in the retrieved recipes.
+Status: NO_SUPPORTED_EVIDENCE
+Evidence count: 0
+Generated answer: None
+Retrieval seconds: 0.0257
+Generation seconds: 0.0
+Unknown ingredient rejection: PASS
+
+============================================================
+SUMMARY
+============================================================
+Total cases: 5
+Supported cases: 1
+Unsupported cases: 4
+RAG V3 OPEN TEST COMPLETED
+PASS: test_rag_v3_open.py
+--- Running test_rag_v4.py ---
+Corpus size: 1000
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13225.17it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 11030.75it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Initialization seconds: 8.748
+test_all_purpose_flour (__main__.TestRAGV4.test_all_purpose_flour) ... 
+Question: What can replace all-purpose flour?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['690']
+ok
+test_butter (__main__.TestRAGV4.test_butter) ... 
+Question: What can replace butter?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['769', '287', '495', '185', '688']
+ok
+test_cooking_instruction (__main__.TestRAGV4.test_cooking_instruction) ... ok
+test_explicit_pair (__main__.TestRAGV4.test_explicit_pair) ... 
+Question: Can dried dill replace fresh dill?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['319']
+ok
+test_fresh_dill (__main__.TestRAGV4.test_fresh_dill) ... 
+Question: What can replace fresh dill?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['319']
+ok
+test_ingredient_search (__main__.TestRAGV4.test_ingredient_search) ... ok
+test_invalid_substitution_pair (__main__.TestRAGV4.test_invalid_substitution_pair) ... ok
+test_nutrition (__main__.TestRAGV4.test_nutrition) ... ok
+test_swiss_cheese (__main__.TestRAGV4.test_swiss_cheese) ... 
+Question: What can replace Swiss cheese?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['489']
+ok
+test_unknown_ingredient (__main__.TestRAGV4.test_unknown_ingredient) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 11.643s
+
+OK
+PASS: test_rag_v4.py
+--- Running test_substitution_negative.py ---
+test_cooking_time (__main__.TestSubstitutionNegative.test_cooking_time) ... ok
+test_empty_ingredient (__main__.TestSubstitutionNegative.test_empty_ingredient) ... ok
+test_false_suffix_expansion (__main__.TestSubstitutionNegative.test_false_suffix_expansion) ... ok
+test_negated_alternative (__main__.TestSubstitutionNegative.test_negated_alternative) ... ok
+test_no_connector (__main__.TestSubstitutionNegative.test_no_connector) ... ok
+test_partial_name (__main__.TestSubstitutionNegative.test_partial_name) ... ok
+test_quantity_alternative (__main__.TestSubstitutionNegative.test_quantity_alternative) ... ok
+test_unrelated_ingredients (__main__.TestSubstitutionNegative.test_unrelated_ingredients) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+PASS: test_substitution_negative.py
+--- Running test_substitution_parser.py ---
+test_cooccurrence (__main__.TestSubstitutionParser.test_cooccurrence) ... ok
+test_different_quantities (__main__.TestSubstitutionParser.test_different_quantities) ... ok
+test_no_evidence (__main__.TestSubstitutionParser.test_no_evidence) ... ok
+test_open_question (__main__.TestSubstitutionParser.test_open_question) ... ok
+test_preserve_original_evidence (__main__.TestSubstitutionParser.test_preserve_original_evidence) ... ok
+test_reverse_order (__main__.TestSubstitutionParser.test_reverse_order) ... ok
+test_same_ingredient (__main__.TestSubstitutionParser.test_same_ingredient) ... ok
+test_shared_suffix_cheese (__main__.TestSubstitutionParser.test_shared_suffix_cheese) ... ok
+test_shared_suffix_flour (__main__.TestSubstitutionParser.test_shared_suffix_flour) ... ok
+test_simple_alternative (__main__.TestSubstitutionParser.test_simple_alternative) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
+PASS: test_substitution_parser.py
+--- Running test_substitution_quantity.py ---
+test_fraction_quantity (__main__.TestSubstitutionQuantity.test_fraction_quantity) ... ok
+test_integer_quantity (__main__.TestSubstitutionQuantity.test_integer_quantity) ... ok
+test_integer_range (__main__.TestSubstitutionQuantity.test_integer_range) ... ok
+test_mixed_quantity (__main__.TestSubstitutionQuantity.test_mixed_quantity) ... ok
+test_mixed_range (__main__.TestSubstitutionQuantity.test_mixed_range) ... ok
+test_shared_suffix_with_range (__main__.TestSubstitutionQuantity.test_shared_suffix_with_range) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+PASS: test_substitution_quantity.py
+--- Running test_validate_official.py ---
+test_01_valid_50_queries (__main__.TestOfficialValidator.test_01_valid_50_queries) ... ok
+test_02_only_25_queries (__main__.TestOfficialValidator.test_02_only_25_queries) ... ok
+test_03_more_than_50_queries (__main__.TestOfficialValidator.test_03_more_than_50_queries) ... ok
+test_04_invalid_query_type (__main__.TestOfficialValidator.test_04_invalid_query_type) ... ok
+test_05_duplicate_query_id (__main__.TestOfficialValidator.test_05_duplicate_query_id) ... ok
+test_06_duplicate_question (__main__.TestOfficialValidator.test_06_duplicate_question) ... ok
+test_07_empty_pantry (__main__.TestOfficialValidator.test_07_empty_pantry) ... ok
+test_08_duplicate_ingredients (__main__.TestOfficialValidator.test_08_duplicate_ingredients) ... ok
+test_09_duplicate_pantry (__main__.TestOfficialValidator.test_09_duplicate_pantry) ... ok
+test_10_unconfirmed_annotation (__main__.TestOfficialValidator.test_10_unconfirmed_annotation) ... ok
+test_11_missing_independent_annotation (__main__.TestOfficialValidator.test_11_missing_independent_annotation) ... ok
+test_12_unknown_recipe_id (__main__.TestOfficialValidator.test_12_unknown_recipe_id) ... ok
+test_13_missing_relevance_labels (__main__.TestOfficialValidator.test_13_missing_relevance_labels) ... ok
+test_14_duplicate_relevance_labels (__main__.TestOfficialValidator.test_14_duplicate_relevance_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.004s
+
+OK
+PASS: test_validate_official.py
+SUMMARY: 14/14 Python test files passed

@@ -116,7 +116,7 @@ def usecase():
         ("Khách", ["Xem danh sách công thức", "Xem chi tiết công thức", "Xem đánh giá và điểm tổng hợp",
                    "Đăng ký tài khoản", "Đăng nhập"]),
         ("Người dùng", ["Quản lý Bếp của tôi", "Quản lý món yêu thích", "Viết, sửa, xoá đánh giá",
-                        "Gợi ý món theo nguyên liệu*"]),
+                        "Gợi ý món theo nguyên liệu"]),
         ("Quản trị viên", ["Quản lý công thức", "Quản lý nguyên liệu", "Quản lý danh mục*", "Quản lý người dùng*"]),
     ]
     y, cx, rx = 100, 760, 230
@@ -155,11 +155,11 @@ def rbox(x, y, w, h, title, lines, dashed=False, fill="#fff"):
 
 def arch():
     out = []
-    out.append(rbox(20, 60, 260, 170, "Giao diện (trình duyệt)", ["Next.js 16, React 19", "apps/web", "apiFetch, token JWT",
-                                                                 "lưu trong localStorage"]))
+    out.append(rbox(20, 60, 260, 170, "Giao diện (trình duyệt)", ["Next.js 16, React 19", "apps/web (/recommend, /pantry)", "apiFetch / authApiFetch",
+                                                                 "JWT lưu trong localStorage"]))
     out.append(rbox(380, 40, 300, 210, "API NestJS 11", ["apps/api, tiền tố /api/v1", "helmet, CORS, ValidationPipe",
                                                          "JwtAuthGuard, RolesGuard", "controller → service", "Swagger /api/docs"]))
-    out.append(rbox(780, 60, 200, 170, "Prisma ORM 7", ["schema.prisma", "9 bảng", "migrations"]))
+    out.append(rbox(780, 60, 200, 170, "Prisma ORM 7", ["schema.prisma", "9 bảng", "migrations + seed.cjs"]))
     out.append(rbox(1060, 60, 200, 170, "PostgreSQL 17", ["users, recipes,", "ingredients, pantry_items,", "favorites, reviews, ..."]))
     out.append(line(280, 130, 380, 130, marker="arr", width=1.6))
     out.append(line(380, 165, 280, 165, marker="arr", width=1.6))
@@ -168,20 +168,22 @@ def arch():
     out.append(line(680, 145, 780, 145, marker="arr", width=1.6))
     out.append(line(980, 145, 1060, 145, marker="arr", width=1.6))
     # pipeline
-    out.append(f'<rect x="20" y="330" width="1240" height="330" rx="10" fill="#f4f4f4" stroke="#000" stroke-width="1.5" stroke-dasharray="8,5"/>')
-    out.append(text(40, 356, "Pipeline truy hồi Python (evaluation/scripts, chạy độc lập)", 15, weight="bold"))
+    out.append(f'<rect x="20" y="330" width="1240" height="330" rx="10" fill="#f4f4f4" stroke="#000" stroke-width="1.5"/>')
+    out.append(text(40, 356, "Dịch vụ truy hồi Python (evaluation/scripts/retrieval_service.py, HTTP nội bộ :8000)", 15, weight="bold"))
     out.append(rbox(40, 445, 220, 110, "Corpus", ["recipenlg_canonical.json", "1.000 công thức"]))
     out.append(rbox(330, 375, 260, 110, "Truy hồi từ khoá", ["BM25 (C1, C2, C3), TF-IDF", "Top 50 ứng viên"]))
     out.append(rbox(330, 515, 260, 110, "Truy hồi ngữ nghĩa (C2, C3)", ["all-MiniLM-L6-v2", "ChromaDB EphemeralClient"]))
     out.append(rbox(660, 445, 260, 110, "Kết hợp và xếp hạng", ["RRF k = 60 (C2, C3)", "0,6 × truy hồi + 0,4 × coverage"]))
-    out.append(rbox(990, 445, 250, 110, "Kết quả", ["Top 5 + nguyên liệu thiếu", "C3: trả lời theo mẫu"]))
+    out.append(rbox(990, 445, 250, 110, "Kết quả", ["Top 5 + nguyên liệu thiếu", "RAGPipelineV4 theo minh chứng"]))
     out.append(line(260, 485, 330, 430, marker="arr", width=1.4))
     out.append(line(260, 515, 330, 570, marker="arr", width=1.4))
     out.append(line(590, 430, 660, 485, marker="arr", width=1.4))
     out.append(line(590, 570, 660, 515, marker="arr", width=1.4))
     out.append(line(920, 500, 990, 500, marker="arr", width=1.4))
-    out.append(line(530, 250, 530, 330, dash=True, marker="arr", width=1.4))
-    out.append(text(545, 290, "chưa tích hợp (mốc MVP 20/12)", 13, style="italic"))
+    out.append(line(505, 250, 505, 330, marker="arr", width=1.6))
+    out.append(line(555, 330, 555, 250, marker="arr", width=1.6))
+    out.append(text(490, 294, "POST /recommend", 12, "end"))
+    out.append(text(570, 294, "JSON Top 5 + minh chứng (ánh xạ slug PostgreSQL)", 12, "start"))
     return svg(1280, 680, "".join(out))
 
 

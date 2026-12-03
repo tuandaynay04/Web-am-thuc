@@ -1,149 +1,170 @@
 # Web-am-thuc
 
-Hệ thống gợi ý công thức món ăn dựa trên nguyên liệu sẵn có, sử dụng kỹ thuật truy hồi thông tin.
+Hệ thống gợi ý công thức món ăn dựa trên nguyên liệu sẵn có, tích hợp kỹ thuật truy hồi thông tin lai (BM25 + Semantic RRF) và tổng hợp bằng chứng.
 
-Đồ án tốt nghiệp — Khoa Công nghệ Thông tin, Trường Đại học Thủy Lợi.
-Sinh viên: Nguyễn Anh Tuấn (64HTTT4). GVHD: ThS. Tạ Chí Hiếu.
+Đồ án tốt nghiệp — Khoa Công nghệ Thông tin, Trường Đại học Thủy Lợi.  
+Sinh viên: **Nguyễn Anh Tuấn (64HTTT4)**. GVHD: **ThS. Tạ Chí Hiếu**.
 
-Người dùng nhập các nguyên liệu đang có; hệ thống truy hồi công thức phù hợp, trả về Top 5 món kèm nguyên liệu đã có và nguyên liệu còn thiếu, đồng thời trả lời dựa trên minh chứng truy hồi.
+Người dùng nhập các nguyên liệu đang có hoặc lấy trực tiếp từ **Bếp của tôi** (`/pantry`); hệ thống truy hồi công thức phù hợp, trả về **Top 5** món kèm tỷ lệ độ phủ (`coverage`), nguyên liệu đã có, nguyên liệu còn thiếu và phần tổng hợp chỉ dựa trên bằng chứng từ công thức (không gọi LLM bịa thông tin, không đưa ra khẳng định về an toàn thực phẩm).
 
 ## Mục lục
 
 1. [Kiến trúc và hiện trạng](#1-kiến-trúc-và-hiện-trạng)
 2. [Cấu trúc thư mục](#2-cấu-trúc-thư-mục)
-3. [Chạy ứng dụng web](#3-chạy-ứng-dụng-web)
-4. [Dữ liệu](#4-dữ-liệu)
+3. [Hướng dẫn cài đặt và chạy toàn hệ thống (End-to-End)](#3-hướng-dẫn-cài-đặt-và-chạy-toàn-hệ-thống-end-to-end)
+4. [Dữ liệu & Giấy phép](#4-dữ-liệu--giấy-phép)
 5. [Pipeline truy hồi và đánh giá](#5-pipeline-truy-hồi-và-đánh-giá)
-6. [Kết quả thực nghiệm](#6-kết-quả-thực-nghiệm)
+6. [Kết quả kiểm thử & Thực nghiệm](#6-kết-quả-kiểm-thử--thực-nghiệm)
 7. [Tái lập kết quả](#7-tái-lập-kết-quả)
-8. [Giới hạn hiện tại và kế hoạch](#8-giới-hạn-hiện-tại-và-kế-hoạch)
+8. [Hạn chế hiện tại](#8-hạn-chế-hiện-tại)
 
 ## 1. Kiến trúc và hiện trạng
 
-Kiến trúc monolith module hóa:
+Hệ thống sử dụng kiến trúc gọn nhẹ gồm 4 thành phần chính:
 
 | Thành phần | Công nghệ | Vị trí |
 |---|---|---|
-| Giao diện | Next.js 16, React 19 | `apps/web` |
-| API | NestJS 11, Swagger, JWT | `apps/api` |
-| Cơ sở dữ liệu | PostgreSQL 17, Prisma ORM 7 | `apps/api/prisma`, `compose.yaml` |
-| Truy hồi và đánh giá | Python 3.12, rank-bm25, Sentence-Transformers, ChromaDB | `evaluation/`, `scripts/` |
+| Giao diện web | Next.js 16, React 19, Tailwind CSS | `apps/web` |
+| Backend API | NestJS 11, Swagger, JWT (`JwtAuthGuard`, `RolesGuard`) | `apps/api` |
+| Cơ sở dữ liệu | PostgreSQL 17, Prisma ORM 7 (9 bảng) | `apps/api/prisma`, `compose.yaml` |
+| Dịch vụ truy hồi Python | Python 3.12, `rank-bm25`, `sentence-transformers` (`all-MiniLM-L6-v2`), ChromaDB | `evaluation/scripts/retrieval_service.py` |
 
-Các phân hệ web đã có: xác thực người dùng, quản lý công thức, quản lý nguyên liệu, danh mục, Bếp của tôi (pantry), yêu thích, đánh giá, quản trị.
-
-Hiện trạng: ứng dụng web và pipeline truy hồi Python đang chạy tách biệt. Việc tích hợp pipeline vào API, đồng bộ cơ sở dữ liệu và kiểm thử đầu cuối thuộc mốc MVP 20/12/2026 (xem [mục 8](#8-giới-hạn-hiện-tại-và-kế-hoạch)).
+Hệ thống đã tích hợp hoàn chỉnh **End-to-End**:
+- Web (`apps/web`): `/`, `/recommend`, `/recipes/[slug]`, `/pantry`, `/favorites`, `/login`, `/register`, `/admin/recipes`, `/admin/ingredients`.
+- API (`apps/api`): bảo vệ nhánh cá nhân `/recipes/recommendations/by-pantry/me` và `/recipes/recommendations/by-pantry/me/hybrid` bằng `JwtAuthGuard` + `@CurrentUser()`; tích hợp endpoint `POST /recipes/recommendations/retrieve` gọi dịch vụ HTTP Python tại `RETRIEVAL_SERVICE_URL` (`http://127.0.0.1:8000`) và ánh xạ `recipenlg-<id>` về bảng `recipes` trong PostgreSQL.
 
 ## 2. Cấu trúc thư mục
 
-```
+```text
 apps/
   api/                 NestJS API (auth, recipes, ingredients, categories, pantry, favorites, reviews, users)
-    prisma/            schema.prisma và migrations
-  web/                 Next.js (trang chủ, recipes, pantry, favorites, admin, login, register)
+    prisma/            schema.prisma, migrations và seed.cjs
+    test/              Kiểm thử tích hợp E2E (app.e2e-spec.ts, api-flow.e2e-spec.ts)
+  web/                 Next.js App Router (/, /recommend, /recipes/[slug], /pantry, /favorites, /admin/*)
 scripts/               Chuẩn bị và chuẩn hóa dữ liệu RecipeNLG
 evaluation/
   EVALUATION_PROTOCOL.md   Giao thức đánh giá
-  corpus/                  Metadata, ghi chú giấy phép, checksum corpus
-  scripts/                 Truy hồi (BM25, semantic, hybrid), trợ lý, đánh giá, demo, unit test
+  corpus/                  Metadata, ghi chú giấy phép (LICENSE_NOTES.md), checksum SHA-256
+  queries/                 Bộ 50 truy vấn N001–N050 và bộ nhãn đánh giá
+  scripts/                 Truy hồi, retrieval_service.py, matching V2, RAGPipelineV4, unit test Python
   requirements*.txt        Thư viện Python
-reports/<ngày>/        Log và kết quả thực nghiệm theo ngày
+reports/<ngày>/        Log kiểm thử và kết quả thực nghiệm theo ngày
+evidence/              Ảnh chụp màn hình (Hình 3.1–3.5), kịch bản demo và video dự phòng
 data/                  Dữ liệu thô và đã xử lý (không commit, xem mục 4)
-compose.yaml           PostgreSQL và Redis cho môi trường phát triển
+compose.yaml           PostgreSQL 17 phục vụ phát triển cục bộ
 ```
 
-## 3. Chạy ứng dụng web
+## 3. Hướng dẫn cài đặt và chạy toàn hệ thống (End-to-End)
 
-Yêu cầu: Node.js 20+, pnpm 11, Docker.
+Yêu cầu: **Node.js 20+**, **pnpm 11**, **Docker** (hoặc Colima trên macOS), **Python 3.12**.
 
 ### 3.1 Biến môi trường
 
-Tạo tệp `.env` ở thư mục gốc (dùng cho `compose.yaml`):
+1. Tạo tệp `.env` ở thư mục gốc (cho PostgreSQL trong `compose.yaml`):
 
-```
+```env
 POSTGRES_DB=web_am_thuc
-POSTGRES_USER=<user>
+POSTGRES_USER=web_am_thuc
 POSTGRES_PASSWORD=<mật khẩu>
 POSTGRES_PORT=5432
-REDIS_PASSWORD=<mật khẩu>
-REDIS_PORT=6379
 ```
 
-Tạo tệp `apps/api/.env`:
+2. Tạo tệp `apps/api/.env`:
 
-```
-DATABASE_URL=postgresql://<user>:<mật khẩu>@localhost:5432/web_am_thuc
+```env
+DATABASE_URL=postgresql://web_am_thuc:<mật khẩu>@localhost:5432/web_am_thuc
 JWT_ACCESS_SECRET=<chuỗi bí mật ngẫu nhiên>
 API_PORT=3001
 FRONTEND_URL=http://localhost:3000
+RETRIEVAL_SERVICE_URL=http://127.0.0.1:8000
 ```
 
-Tùy chọn cho web (`apps/web/.env.local`), mặc định là `http://localhost:3001/api/v1`:
+3. Tạo tệp `apps/web/.env.local`:
 
-```
+```env
 NEXT_PUBLIC_API_URL=http://localhost:3001/api/v1
 ```
 
-Các tệp `.env` không được commit.
+*(Các tệp `.env*` đã được loại trừ trong `.gitignore` và không commit lên Git.)*
 
-### 3.2 Khởi động
+### 3.2 Cài đặt Python, Node & Nạp dữ liệu PostgreSQL
 
 ```bash
+# 1. Cài môi trường Python (.venv)
+python3.12 -m venv .venv
+source .venv/bin/activate
+pip install -r evaluation/requirements-lock.txt
+
+# 2. Khởi động PostgreSQL 17
 docker compose up -d
-```
 
-```bash
+# 3. Cài dependencies Node & build API để sinh mã Prisma Client
 pnpm install
+pnpm --filter api build
+
+# 4. Chạy migration & seed 1.000 công thức RecipeNLG vào PostgreSQL
+cd apps/api
+npx prisma migrate deploy
+npx prisma generate
+node prisma/seed.cjs
+cd ../..
 ```
 
+Script `seed.cjs` tạo sẵn 2 tài khoản demo:
+- Tài khoản người dùng: `tuan@bepviet.local` / `User123456` (có sẵn 6 nguyên liệu trong `Bếp của tôi`: `egg`, `flour`, `milk`, `sugar`, `butter`, `onion`)
+- Tài khoản quản trị: `admin@bepviet.local` / `Admin123456`
+
+### 3.3 Khởi chạy 3 dịch vụ (3 terminal riêng biệt)
+
+1. **Dịch vụ truy hồi Python (cổng `8000`):**
+
 ```bash
-cd apps/api && pnpm exec prisma migrate deploy && cd ../..
+.venv/bin/python evaluation/scripts/retrieval_service.py --host 127.0.0.1 --port 8000
 ```
 
+2. **Backend API NestJS (cổng `3001`):**
+
 ```bash
-pnpm dev:api
+pnpm --filter api build
+cd apps/api && node dist/src/main.js
 ```
 
+3. **Frontend Next.js (cổng `3000`):**
+
 ```bash
-pnpm dev:web
+pnpm --filter web build
+pnpm --filter web start
 ```
 
-- Web: http://localhost:3000
-- API: http://localhost:3001/api/v1
-- Swagger: http://localhost:3001/api/docs
+Địa chỉ truy cập:
+- Giao diện Web: `http://localhost:3000` (Trang gợi ý: `http://localhost:3000/recommend`)
+- API Backend: `http://localhost:3001/api/v1`
+- Swagger UI: `http://localhost:3001/api/docs`
+- Health Check Python Service: `http://127.0.0.1:8000/health`
 
-### 3.3 Kiểm thử API
+### 3.4 Kiểm thử tự động
 
 ```bash
+# Kiểm thử unit test + E2E cho NestJS API (cần PostgreSQL và dịch vụ Python đang chạy)
 pnpm --filter api test
+pnpm --filter api test:e2e
+
+# Kiểm thử toàn vẹn corpus và 14 bộ unit test Python
+shasum -a 256 -c evaluation/corpus/checksums.sha256
+for f in evaluation/scripts/test_*.py; do .venv/bin/python -u "$f"; done
 ```
 
-## 4. Dữ liệu
+## 4. Dữ liệu & Giấy phép
 
 | Mục | Giá trị |
 |---|---|
 | Bộ dữ liệu | RecipeNLG (Poznań University of Technology) |
 | Nguồn tải | Hugging Face `Mahimas/recipenlg`, revision `38412addeaba309879c96f3129c47cb2f3d53791`, tệp `RecipeNLG.csv` |
-| Cách lấy mẫu | 1.000 công thức hợp lệ, duy nhất đầu tiên (tuần tự, không ngẫu nhiên) |
+| Cách lấy mẫu | 1.000 công thức hợp lệ, duy nhất đầu tiên (tuần tự) |
 | Quy mô | 1.000 công thức / 7.467 lượt nguyên liệu; 2.652 → 2.512 tên nguyên liệu sau chuẩn hóa |
-| Ngôn ngữ | Tiếng Anh |
 | Điều khoản | Nghiên cứu và giáo dục phi thương mại — https://recipenlg.cs.put.poznan.pl/dataset |
 
-Trạng thái giấy phép: điều khoản đã ghi nhận, quyền phân phối lại của bản mirror chưa được xác minh (`TERMS_DOCUMENTED_PERMISSION_PENDING`). Vì vậy thư mục `data/raw/` và `data/processed/` không được commit; chỉ commit metadata và checksum tại `evaluation/corpus/`. Chi tiết: [`evaluation/corpus/LICENSE_NOTES.md`](evaluation/corpus/LICENSE_NOTES.md), [`evaluation/corpus/metadata.json`](evaluation/corpus/metadata.json).
-
-Quy trình tạo corpus (chạy từ thư mục gốc, sau khi đặt tệp mẫu vào `data/raw/recipenlg_sample.csv`):
-
-```
-data/raw/recipenlg_sample.csv
-  └─ scripts/prepare_dataset.py         → data/processed/recipenlg_dataset.json
-     └─ scripts/normalize_dataset.py    → data/processed/recipenlg_normalized.json
-        └─ scripts/apply_ingredient_names.py → data/processed/recipenlg_canonical.json  (corpus v1.0)
-```
-
-Kiểm tra toàn vẹn:
-
-```bash
-sha256sum -c evaluation/corpus/checksums.sha256
-```
+Trạng thái giấy phép: `NON_COMMERCIAL_ACADEMIC_LOCAL_ONLY` (lưu trữ và thực nghiệm cục bộ phục vụ học thuật, không phân phối lại `data/raw/` và `data/processed/` lên kho Git). Chi tiết xem tại [`evaluation/corpus/LICENSE_NOTES.md`](evaluation/corpus/LICENSE_NOTES.md) và [`evaluation/corpus/metadata.json`](evaluation/corpus/metadata.json).
 
 ## 5. Pipeline truy hồi và đánh giá
 
@@ -151,145 +172,56 @@ sha256sum -c evaluation/corpus/checksums.sha256
 
 | Cấu hình | Mô tả |
 |---|---|
-| C1 — BM25 + Coverage | BM25 (k1 = 1,5; b = 0,75) lấy Top 50, điểm thứ hạng chuẩn hóa 61/(60 + r) |
-| C2 — Hybrid RRF + Coverage | Top 50 BM25 + Top 50 truy hồi ngữ nghĩa, gộp bằng Reciprocal Rank Fusion (k = 60), chuẩn hóa theo 2/61 |
-| C3 — Hybrid + trợ lý trích xuất minh chứng | Dùng chung tầng truy hồi với C2, trích minh chứng và phản hồi bằng mẫu câu xác định; không gọi LLM |
+| C1 — BM25 + Coverage | BM25 (`k1 = 1,5`; `b = 0,75`) lấy Top 50, chuẩn hóa thứ hạng `61/(60 + r)` |
+| C2 — Hybrid RRF + Coverage | Top 50 BM25 + Top 50 truy hồi ngữ nghĩa (`all-MiniLM-L6-v2` + ChromaDB), trộn Reciprocal Rank Fusion (`k = 60`), chuẩn hóa `2/61` |
+| C3 — Hybrid + Trợ lý minh chứng | Dùng chung tầng truy hồi với C2 (`RAGPipelineV4`), trích xuất nguyên liệu khớp/thiếu và sinh câu trả lời theo mẫu xác định; không gọi LLM |
 
-C1 và C2 tái xếp hạng theo `0,6 × điểm truy hồi + 0,4 × coverage`.
+Công thức tái xếp hạng: `0,6 × điểm truy hồi + 0,4 × coverage`.
 
-- Coverage = |P ∩ R| / |R|, với P là tập nguyên liệu người dùng có, R là tập nguyên liệu bắt buộc của công thức (không tính nguyên liệu tùy chọn; R rỗng thì coverage = 0).
-- Khả thi theo tên: R không rỗng và không thiếu nguyên liệu nào.
-- Truy hồi ngữ nghĩa: `sentence-transformers/all-MiniLM-L6-v2` + ChromaDB (cosine), chia đoạn 200 từ, chồng lặp 30 từ, seed = 42.
+### 5.2 Bộ truy vấn và bộ nhãn cố định
 
-Mã nguồn chính trong `evaluation/scripts/`: `baseline_retrieval.py`, `semantic_retrieval.py`, `hybrid_retrieval.py`, `matching_retrieval.py`, `ingredient_matching_v2.py`, `evidence_retrieval.py`, `rag_pipeline_v4.py`, `evaluate_new_query_draft.py`, `demo_new_query_live.py`.
+- **50 truy vấn chuẩn hóa (`N001–N050`, `ingredient_search`)**: lưu tại `evaluation/queries/ai_assisted/new_ingredient_queries/queries_50.json`.
+- **Bộ nhãn đánh giá khóa cuối (`label_sheet_AI.csv`)**: theo chỉ đạo của GVHD cho phép sử dụng bộ nhãn quy tắc AI hỗ trợ (`323` cặp liên quan / `901` cặp không liên quan trên `1.224` cặp đánh giá thuộc `47/50` truy vấn có mẫu dương).
 
-### 5.2 Bộ truy vấn và nhãn
+## 6. Kết quả kiểm thử & Thực nghiệm
 
-- 50 truy vấn tìm kiếm theo nguyên liệu N001–N050 (`ingredient_search`), lập với sự hỗ trợ của AI; không có tập nguyên liệu trùng sau chuẩn hóa.
-- Pooling: 1.313 cặp ứng viên ban đầu + Top 10 của C1 và C2 → 1.806 cặp truy vấn – công thức.
-- Nhãn dự thảo (ẩn thứ hạng, điểm và nguồn khi rà soát): 86 cặp liên quan, 1.720 cặp chưa chắc chắn. Trạng thái `FROZEN_EXPLORATORY_DRAFT`.
+### 6.1 Kết quả thực nghiệm truy hồi trên `N001–N050`
 
-Giao thức đầy đủ: [`evaluation/EVALUATION_PROTOCOL.md`](evaluation/EVALUATION_PROTOCOL.md).
+So sánh giữa bộ đối sánh cơ bản (`Matching V1`) và chuẩn hóa nguyên liệu cải tiến (`Matching V2` — `evaluate_matching_v2.py`, xem log trong `reports/2026-12-03/matching_v2_eval/`):
 
-### 5.3 Cài môi trường Python
+| Chỉ số | C1 (V1 → V2) | C2 (V1 → V2) | C3 (Hybrid + RAG V4) |
+|---|---|---|---|
+| Recall@5 (macro, 47 truy vấn) | 48,51% → 48,51% | 51,64% → 51,64% | 51,64% |
+| Hit@5 | 89,36% → 89,36% | 91,49% → 91,49% | 91,49% |
+| Coverage trung bình (250 lượt) | 20,52% → **21,33%** | 17,63% → **18,45%** | **18,45%** |
+| Tỷ lệ khả thi theo tên | 0,00% | 0,00% | 0,00% |
 
-Thực nghiệm chạy trên Ubuntu 24.04 (WSL2), Python 3.12, PyTorch CPU.
+### 6.2 Kết quả kiểm thử phần mềm chốt cuối (`reports/2026-12-03/logs/`)
 
-```bash
-python3.12 -m venv .venv
-```
-
-```bash
-source .venv/bin/activate
-```
-
-```bash
-pip install -r evaluation/requirements-lock.txt
-```
-
-`requirements-lock.txt` chứa phiên bản cố định của toàn bộ gói (gồm `torch==2.15.0+cpu`, `sentence-transformers==6.3.0`, `chromadb==1.5.9`, `rank-bm25==0.2.2`). Nếu pip không tìm thấy bản `+cpu` của torch, thêm `--extra-index-url https://download.pytorch.org/whl/cpu`.
-
-### 5.4 Unit test
-
-Chạy từ thư mục gốc, ví dụ:
-
-```bash
-python evaluation/scripts/test_metrics.py
-```
-
-```bash
-python evaluation/scripts/test_hybrid.py
-```
-
-Các test khác: `test_baseline.py`, `test_matching.py`, `test_matching_retrieval.py`, `test_evidence.py`, `test_evidence_retrieval.py`, `test_rag_v4.py`, `test_substitution_parser.py`, `test_embedding_environment.py`. Log đã chạy nằm trong `reports/2026-12-01/logs/` và `reports/2026-12-02/logs/`.
-
-## 6. Kết quả thực nghiệm
-
-Kết quả thăm dò trên N001–N050, commit thực nghiệm `de49f18ad5e2069a66efa66887ed54474a144f80`. Recall@5 lấy trung bình macro trên 19 truy vấn có nhãn dương; Coverage, tỷ lệ khả thi và tỷ lệ chưa phán xét tính trên 250 lượt gợi ý mỗi cấu hình.
-
-| Chỉ số | C1 | C2 | C3 |
-|---|---:|---:|---:|
-| Số truy vấn | 50 | 50 | 50 |
-| Số truy vấn tính Recall@5 | 19 | 19 | 19 |
-| Recall@5 | 51,03% | 43,45% | 43,45% |
-| Hit@5 | 84,21% | 73,68% | 73,68% |
-| Coverage | 20,52% | 17,63% | 17,63% |
-| Tỷ lệ khả thi theo tên | 0% | 0% | 0% |
-| Tỷ lệ Top 5 chưa có nhãn | 88,40% | 88,80% | 88,80% |
-| Thời gian truy hồi trung bình | 5,70 ms | 54,79 ms | 50,54 ms |
-
-Nhận xét:
-
-- C1 cao hơn C2 khoảng 7,58 điểm phần trăm Recall@5. Trên 19 truy vấn: C2 tốt hơn ở 4, kém hơn ở 6, bằng nhau ở 9.
-- C2 và C3 trả về cùng danh sách và thứ tự Top 5 trên cả 50 truy vấn vì dùng chung tầng truy hồi.
-- Trợ lý: 49 truy vấn ở trạng thái `COMPUTED_FROM_INGREDIENTS`, 1 truy vấn `NO_SUPPORTED_EVIDENCE` (N004 – chickpeas).
-- Ca thắng/thua tiêu biểu: N016 (C2 thắng, 25% → 75%), N029 và N045 (C2 làm rơi công thức mục tiêu khỏi Top 5).
-- Bộ nhãn còn sơ bộ và khoảng 88% kết quả Top 5 chưa được phán xét, nên chưa đủ cơ sở khẳng định C1 ưu thế trong mọi trường hợp.
-
-Tệp kết quả (thư mục `reports/2026-12-03/`):
-
-| Tệp | Nội dung |
-|---|---|
-| `new_query_draft/new_query_draft_results.json` | 750 lượt gợi ý Top 5 và kết quả từng truy vấn |
-| `new_query_draft/new_query_draft_summary.csv` | Bảng chỉ số ba cấu hình |
-| `new_query_draft/new_query_rag_answer_review.csv` | Phản hồi và trạng thái của trợ lý |
-| `final_evidence/` | Môi trường, phiên bản mã nguồn, checksum, log kiểm tra |
-| `new_query_live_demo/` | Log demo Top-K trực tiếp |
+- Kiểm tra toàn vẹn 4 tệp corpus (`checksums_verify.log`): **4/4 OK**.
+- Bộ kiểm thử Python (`python_all_tests.log`): **14/14** tệp `evaluation/scripts/test_*.py` đạt (`PASS`).
+- Unit test NestJS API (`api_unit_test.log`): **3/3 suite, 11/11 test** đạt (`PASS`).
+- E2E test NestJS API + PostgreSQL + Python Service (`api_e2e_test.log`): **2/2 suite, 7/7 test** đạt (`PASS`).
 
 ## 7. Tái lập kết quả
 
-Chạy từ thư mục gốc, sau khi đã tạo corpus (mục 4) và cài môi trường Python (mục 5.3):
-
 ```bash
 source .venv/bin/activate
+shasum -a 256 -c evaluation/corpus/checksums.sha256
+.venv/bin/python -u evaluation/scripts/evaluate_matching_v2.py
+.venv/bin/python -u evaluation/scripts/demo_top5_current.py
 ```
-
-```bash
-sha256sum -c reports/2026-12-03/final_evidence/source_checksums.sha256
-```
-
-```bash
-sha256sum -c reports/2026-12-03/final_evidence/result_checksums.sha256
-```
-
-```bash
-(cd evaluation/queries/ai_assisted/new_ingredient_queries/draft_qrels && sha256sum -c checksums.sha256)
-```
-
-```bash
-python -u evaluation/scripts/evaluate_new_query_draft.py
-```
-
-Demo Top-K trực tiếp (commit `2a92913`):
-
-```bash
-python -u evaluation/scripts/demo_new_query_live.py
-```
-
-Khi chạy lại cần khớp: 50 truy vấn, 19 truy vấn có nhãn dương, 250 lượt mỗi cấu hình, các chỉ số và thứ tự ID trong Top 5. Thời gian đo có thể khác. Checksum kết quả cũ chỉ dùng kiểm tra toàn vẹn; tệp chạy lại không cần cùng hash vì có chứa thời gian đo.
 
 SHA-256 các tệp cốt lõi:
 
 | Tệp | SHA-256 |
 |---|---|
 | Corpus `recipenlg_canonical.json` | `196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8` |
-| Bộ truy vấn | `42758e8531c24bf070dcaea7db7d7410dd45f5ae8a072dd628f5d9be1caeb549` |
-| Bộ nhãn `qrels.json` | `cbaea232ab5ea675ef6892fc2efb03e0ae3e7756c2240e6d1c2c24b01d6f4a0c` |
+| Bộ truy vấn `queries_50.json` | `42758e8531c24bf070dcaea7db7d7410dd45f5ae8a072dd628f5d9be1caeb549` |
+| Bộ nhãn `label_sheet_AI.csv` | `1155714a250cd55fa1fe223b5e1326c89d9e9b71c61d4026b6e5f5a57eb1f3b4` |
 
-## 8. Giới hạn hiện tại và kế hoạch
+## 8. Hạn chế hiện tại
 
-Giới hạn:
-
-- Bộ nhãn là dự thảo: 95,24% cặp ở trạng thái chưa chắc chắn, chưa có nhãn "không liên quan".
-- Tỷ lệ khả thi theo tên bằng 0% ở cả ba cấu hình.
-- Chương trình đánh giá vẫn dùng `ingredient_metrics` của `evaluate_pilot.py`; `ingredient_matching_v2.py` chưa được đưa vào đánh giá.
-- Chưa tách tập truy vấn phát triển khỏi tập kiểm thử.
-- Quyền phân phối lại của bản mirror RecipeNLG chưa được xác minh.
-- Ứng dụng web chưa gọi pipeline truy hồi.
-
-| Mốc | Công việc |
-|---|---|
-| 05/12/2026 | Nộp báo cáo tiến độ, kết quả so sánh và hồ sơ minh chứng |
-| 06/12/2026 | Hoàn tất xác minh điều khoản dữ liệu hoặc chọn nguồn thay thế |
-| 13/12/2026 | Hoàn thiện nhãn hai chiều, tách tập phát triển; kiểm thử đối sánh nguyên liệu V2; demo trên N001–N050 |
-| 20/12/2026 (MVP) | Tích hợp pipeline truy hồi và trợ lý vào web, kiểm thử đầu cuối, chốt kết quả đánh giá |
+- Corpus thử nghiệm gồm 1.000 công thức tiếng Anh (RecipeNLG), chưa mở rộng sang dữ liệu công thức tiếng Việt bản địa có chuẩn định lượng thống nhất.
+- Bộ nhãn đánh giá hiện sử dụng quy tắc AI hỗ trợ (`label_sheet_AI.csv`) chứ chưa phải đối chiếu độc lập 2 người chấm tay (có thể bổ sung qua `evaluation/scripts/label_ui.py` khi cần).
+- Độ phủ trung bình (~18,45%–21,33%) và tỷ lệ khả thi theo tên (`0%`) vẫn bị giới hạn bởi sự khác biệt cách viết định lượng/tên chi tiết nguyên liệu trong công thức gốc (ví dụ `butter or margarine, melted` so với `butter`).

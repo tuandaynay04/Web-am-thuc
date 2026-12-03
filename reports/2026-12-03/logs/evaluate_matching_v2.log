@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5525.17it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+===== MATCHING V1 vs V2 ON N001-N050 (AI LABELS) =====
+C1_V1  | Cov=20.52% | Feasible= 0.00% | Recall@5=48.51% | Hit@5=89.36% | Latency= 2.31 ms
+C1_V2  | Cov=21.33% | Feasible= 0.00% | Recall@5=48.51% | Hit@5=89.36% | Latency= 2.17 ms
+C2_V1  | Cov=17.63% | Feasible= 0.00% | Recall@5=51.64% | Hit@5=91.49% | Latency=27.87 ms
+C2_V2  | Cov=18.45% | Feasible= 0.00% | Recall@5=51.64% | Hit@5=91.49% | Latency=28.86 ms

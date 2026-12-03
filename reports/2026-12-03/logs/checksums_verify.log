@@ -1,0 +1,5 @@
+=== 1. Checksums ===
+data/raw/recipenlg_sample.csv: OK
+data/processed/recipenlg_dataset.json: OK
+data/processed/recipenlg_normalized.json: OK
+data/processed/recipenlg_canonical.json: OK
