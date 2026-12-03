@@ -1,0 +1,74 @@
+===== NORMALIZATION V3 AUDIT =====
+Total recipes: 1000
+Total ingredients: 7467
+
+VALID_COOKING_UNIT: 4235 (56.72%)
+  - 1 c. firmly packed brown sugar
+  - 1/2 c. evaporated milk
+  - 1/2 tsp. vanilla
+  - 1/2 c. broken nuts (pecans)
+  - 2 Tbsp. butter or margarine
+
+VALID_COUNT: 1268 (16.98%)
+  - 4 boned chicken breasts
+  - 1 large whole chicken
+  - 6 baking potatoes
+  - 12 sliced bacon, cooked, crumbled and divided
+  - 4 green onion, chopped and divided
+
+STANDARDIZED: 816 (10.93%)
+  - 2 (16 oz.) pkg. frozen corn
+  - 1 (8 oz.) pkg. cream cheese, cubed
+  - 2 (10 1/2 oz.) cans chicken gravy
+  - 1 (10 1/2 oz.) can cream of mushroom soup
+  - 1 (6 oz.) box Stove Top stuffing
+
+VALID_PACKAGE_UNIT: 640 (8.57%)
+  - 1 small jar chipped beef, cut up
+  - 1 can cream of mushroom soup
+  - 1 carton sour cream
+  - 1 large pkg. chocolate chips
+  - 1 can cream-style corn
+
+NO_QUANTITY: 434 (5.81%)
+  - pepper to taste
+  - paraffin
+  - chicken wings (as many as you need for dinner)
+  - flour
+  - barbecue sauce (your choice)
+
+QUALITATIVE_QUANTITY: 69 (0.92%)
+  - dash of vanilla
+  - dash of salt
+  - dash of Tabasco sauce
+  - dash of salt
+  - dash of Worcestershire sauce
+
+NEEDS_REVIEW: 5 (0.07%)
+  - 1 - 12 oz. can beer
+  - 1 large and 1 small pkg. cream cheese
+  - 1- 8 oz. pkg. cream cheese
+  - 2-3 oz boxes Peach Jello
+  - 1-8 oz pkg. cream cheese, softened
+
+===== NEEDS REVIEW =====
+1. 1 - 12 oz. can beer
+   Recipe: Beer Bread
+   Source ID: 46
+2. 1 large and 1 small pkg. cream cheese
+   Recipe: Jane'S Cheese Cake
+   Source ID: 644
+3. 1- 8 oz. pkg. cream cheese
+   Recipe: Fruit Pizza
+   Source ID: 954
+4. 2-3 oz boxes Peach Jello
+   Recipe: Peach Salad
+   Source ID: 999
+5. 1-8 oz pkg. cream cheese, softened
+   Recipe: Peach Salad
+   Source ID: 999
+
+Empty ingredient names: 0
+Schema errors: 0
+Needs review: 5
+Report: data/processed/normalization_audit.json

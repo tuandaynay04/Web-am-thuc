@@ -1,0 +1,13 @@
+Corpus: PASS
+Expected: 196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+Actual:   196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+
+Queries: PASS
+Expected: 5a437947b534c159c7cee83ad70e389e93a3dabc1a70cc16e30925a765991def
+Actual:   5a437947b534c159c7cee83ad70e389e93a3dabc1a70cc16e30925a765991def
+
+Merged labels: PASS
+Expected: 1c1eeda4d53f4f78bf3af0d1579140c810ed240e9787262cebd8d641b12a31fa
+Actual:   1c1eeda4d53f4f78bf3af0d1579140c810ed240e9787262cebd8d641b12a31fa
+
+OVERALL: PASS

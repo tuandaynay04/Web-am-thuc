@@ -1,0 +1,3542 @@
+This file is a merged representation of a subset of the codebase, containing files not matching ignore patterns, combined into a single document by Repomix.
+The content has been processed where content has been compressed (code blocks are separated by ⋮---- delimiter).
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of a subset of the repository's contents that is considered the most important context.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching these patterns are excluded: **/*.csv, **/*.json, evaluation/**, reports/**, backups/**
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Content has been compressed - code blocks are separated by ⋮---- delimiter
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+apps/
+  api/
+    prisma/
+      migrations/
+        20260815170854_init_core_schema/
+          migration.sql
+        20260815194633_add_reviews/
+          migration.sql
+        migration_lock.toml
+      schema.prisma
+    src/
+      auth/
+        decorators/
+          current-user.decorator.ts
+          roles.decorator.ts
+        dto/
+          login.dto.ts
+          register.dto.ts
+        guards/
+          jwt-auth.guard.ts
+          roles.guard.ts
+        strategies/
+          jwt.strategy.ts
+        types/
+          jwt-payload.type.ts
+        auth.controller.ts
+        auth.module.ts
+        auth.service.ts
+      categories/
+        dto/
+          create-category.dto.ts
+          update-category.dto.ts
+        categories.controller.ts
+        categories.module.ts
+        categories.service.ts
+      favorites/
+        dto/
+          create-favorite.dto.ts
+        favorites.controller.ts
+        favorites.module.ts
+        favorites.service.ts
+      ingredients/
+        dto/
+          create-ingredient.dto.ts
+          update-ingredient.dto.ts
+        ingredients.controller.ts
+        ingredients.module.ts
+        ingredients.service.ts
+      pantry/
+        dto/
+          create-pantry-item.dto.ts
+          update-pantry-item.dto.ts
+        pantry.controller.ts
+        pantry.module.ts
+        pantry.service.ts
+      prisma/
+        prisma.module.ts
+        prisma.service.ts
+      recipes/
+        dto/
+          create-recipe.dto.ts
+          recipe-ingredient.dto.ts
+          recipe-step.dto.ts
+          update-recipe.dto.ts
+        recipes.controller.ts
+        recipes.module.ts
+        recipes.service.ts
+      reviews/
+        dto/
+          create-review.dto.ts
+          update-review.dto.ts
+        reviews.controller.ts
+        reviews.module.ts
+        reviews.service.ts
+      users/
+        dto/
+          create-user.dto.ts
+        users.controller.ts
+        users.module.ts
+        users.service.ts
+      app.controller.spec.ts
+      app.controller.ts
+      app.module.ts
+      app.service.ts
+      main.ts
+    test/
+      app.e2e-spec.ts
+    .gitignore
+    .prettierrc
+    eslint.config.mjs
+    prisma.config.ts
+    README.md
+  web/
+    app/
+      admin/
+        ingredients/
+          page.tsx
+        recipes/
+          [id]/
+            edit/
+              page.tsx
+          new/
+            page.tsx
+          page.tsx
+        layout.tsx
+        page.tsx
+      favorites/
+        page.tsx
+      login/
+        page.tsx
+      pantry/
+        page.tsx
+      recipes/
+        [slug]/
+          page.tsx
+      register/
+        page.tsx
+      favicon.ico
+      globals.css
+      layout.tsx
+      page.tsx
+    components/
+      admin/
+        admin-ingredients.tsx
+        admin-recipes.tsx
+        admin-shell.tsx
+        edit-recipe-form.tsx
+        recipe-form.tsx
+      auth/
+        login-form.tsx
+        register-form.tsx
+      favorites/
+        favorites-list.tsx
+      layout/
+        header.tsx
+      pantry/
+        add-pantry-item-form.tsx
+        pantry-list.tsx
+      recipes/
+        favorite-button.tsx
+        recipe-card.tsx
+        recipe-grid.tsx
+      reviews/
+        reviews-section.tsx
+    lib/
+      auth/
+        token.ts
+      api.ts
+    public/
+      file.svg
+      globe.svg
+      next.svg
+      vercel.svg
+      window.svg
+    types/
+      recipe.ts
+    .gitignore
+    AGENTS.md
+    CLAUDE.md
+    eslint.config.mjs
+    next.config.ts
+    postcss.config.mjs
+    README.md
+scripts/
+  analyze_dataset.py
+  apply_ingredient_names.py
+  audit_normalization.py
+  export_review.py
+  extract_sample.py
+  inspect_ingredients.py
+  normalize_dataset.py
+  normalize_ingredient_names.py
+  normalize_ingredients.py
+  prepare_dataset.py
+  test_ingredient_names.py
+  test_normalization.py
+.gitignore
+compose.yaml
+pnpm-workspace.yaml
+README.md
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="apps/api/prisma/migrations/20260815170854_init_core_schema/migration.sql">
+-- CreateEnum
+CREATE TYPE "Role" AS ENUM ('USER', 'ADMIN');
+
+-- CreateEnum
+CREATE TYPE "RecipeDifficulty" AS ENUM ('EASY', 'MEDIUM', 'HARD');
+
+-- CreateEnum
+CREATE TYPE "RecipeStatus" AS ENUM ('DRAFT', 'PUBLISHED', 'ARCHIVED');
+
+-- CreateTable
+CREATE TABLE "users" (
+    "id" SERIAL NOT NULL,
+    "email" VARCHAR(255) NOT NULL,
+    "password_hash" VARCHAR(255) NOT NULL,
+    "full_name" VARCHAR(150) NOT NULL,
+    "avatar_url" VARCHAR(500),
+    "role" "Role" NOT NULL DEFAULT 'USER',
+    "is_active" BOOLEAN NOT NULL DEFAULT true,
+    "created_at" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updated_at" TIMESTAMP(3) NOT NULL,
+
+    CONSTRAINT "users_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateTable
+CREATE TABLE "categories" (
+    "id" SERIAL NOT NULL,
+    "name" VARCHAR(100) NOT NULL,
+    "slug" VARCHAR(120) NOT NULL,
+    "description" TEXT,
+    "created_at" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updated_at" TIMESTAMP(3) NOT NULL,
+
+    CONSTRAINT "categories_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateTable
+CREATE TABLE "ingredients" (
+    "id" SERIAL NOT NULL,
+    "name" VARCHAR(150) NOT NULL,
+    "slug" VARCHAR(170) NOT NULL,
+    "description" TEXT,
+    "image_url" VARCHAR(500),
+    "created_at" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updated_at" TIMESTAMP(3) NOT NULL,
+
+    CONSTRAINT "ingredients_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateTable
+CREATE TABLE "recipes" (
+    "id" SERIAL NOT NULL,
+    "title" VARCHAR(200) NOT NULL,
+    "slug" VARCHAR(220) NOT NULL,
+    "description" TEXT,
+    "image_url" VARCHAR(500),
+    "servings" INTEGER NOT NULL DEFAULT 1,
+    "prep_minutes" INTEGER,
+    "cook_minutes" INTEGER,
+    "difficulty" "RecipeDifficulty" NOT NULL DEFAULT 'EASY',
+    "status" "RecipeStatus" NOT NULL DEFAULT 'DRAFT',
+    "category_id" INTEGER NOT NULL,
+    "author_id" INTEGER,
+    "created_at" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updated_at" TIMESTAMP(3) NOT NULL,
+
+    CONSTRAINT "recipes_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateTable
+CREATE TABLE "recipe_ingredients" (
+    "id" SERIAL NOT NULL,
+    "recipe_id" INTEGER NOT NULL,
+    "ingredient_id" INTEGER NOT NULL,
+    "quantity" DECIMAL(10,2),
+    "unit" VARCHAR(50),
+    "note" VARCHAR(255),
+
+    CONSTRAINT "recipe_ingredients_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateTable
+CREATE TABLE "recipe_steps" (
+    "id" SERIAL NOT NULL,
+    "recipe_id" INTEGER NOT NULL,
+    "step_number" INTEGER NOT NULL,
+    "instruction" TEXT NOT NULL,
+    "image_url" VARCHAR(500),
+
+    CONSTRAINT "recipe_steps_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateTable
+CREATE TABLE "pantry_items" (
+    "id" SERIAL NOT NULL,
+    "user_id" INTEGER NOT NULL,
+    "ingredient_id" INTEGER NOT NULL,
+    "quantity" DECIMAL(10,2),
+    "unit" VARCHAR(50),
+    "expires_at" TIMESTAMP(3),
+    "created_at" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updated_at" TIMESTAMP(3) NOT NULL,
+
+    CONSTRAINT "pantry_items_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateTable
+CREATE TABLE "favorites" (
+    "id" SERIAL NOT NULL,
+    "user_id" INTEGER NOT NULL,
+    "recipe_id" INTEGER NOT NULL,
+    "created_at" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+    CONSTRAINT "favorites_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateIndex
+CREATE UNIQUE INDEX "users_email_key" ON "users"("email");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "categories_name_key" ON "categories"("name");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "categories_slug_key" ON "categories"("slug");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "ingredients_name_key" ON "ingredients"("name");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "ingredients_slug_key" ON "ingredients"("slug");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "recipes_slug_key" ON "recipes"("slug");
+
+-- CreateIndex
+CREATE INDEX "recipes_category_id_idx" ON "recipes"("category_id");
+
+-- CreateIndex
+CREATE INDEX "recipes_author_id_idx" ON "recipes"("author_id");
+
+-- CreateIndex
+CREATE INDEX "recipes_status_idx" ON "recipes"("status");
+
+-- CreateIndex
+CREATE INDEX "recipe_ingredients_ingredient_id_idx" ON "recipe_ingredients"("ingredient_id");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "recipe_ingredients_recipe_id_ingredient_id_key" ON "recipe_ingredients"("recipe_id", "ingredient_id");
+
+-- CreateIndex
+CREATE INDEX "recipe_steps_recipe_id_idx" ON "recipe_steps"("recipe_id");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "recipe_steps_recipe_id_step_number_key" ON "recipe_steps"("recipe_id", "step_number");
+
+-- CreateIndex
+CREATE INDEX "pantry_items_ingredient_id_idx" ON "pantry_items"("ingredient_id");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "pantry_items_user_id_ingredient_id_key" ON "pantry_items"("user_id", "ingredient_id");
+
+-- CreateIndex
+CREATE INDEX "favorites_recipe_id_idx" ON "favorites"("recipe_id");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "favorites_user_id_recipe_id_key" ON "favorites"("user_id", "recipe_id");
+
+-- AddForeignKey
+ALTER TABLE "recipes" ADD CONSTRAINT "recipes_category_id_fkey" FOREIGN KEY ("category_id") REFERENCES "categories"("id") ON DELETE RESTRICT ON UPDATE CASCADE;
+
+-- AddForeignKey
+ALTER TABLE "recipes" ADD CONSTRAINT "recipes_author_id_fkey" FOREIGN KEY ("author_id") REFERENCES "users"("id") ON DELETE SET NULL ON UPDATE CASCADE;
+
+-- AddForeignKey
+ALTER TABLE "recipe_ingredients" ADD CONSTRAINT "recipe_ingredients_recipe_id_fkey" FOREIGN KEY ("recipe_id") REFERENCES "recipes"("id") ON DELETE CASCADE ON UPDATE CASCADE;
+
+-- AddForeignKey
+ALTER TABLE "recipe_ingredients" ADD CONSTRAINT "recipe_ingredients_ingredient_id_fkey" FOREIGN KEY ("ingredient_id") REFERENCES "ingredients"("id") ON DELETE RESTRICT ON UPDATE CASCADE;
+
+-- AddForeignKey
+ALTER TABLE "recipe_steps" ADD CONSTRAINT "recipe_steps_recipe_id_fkey" FOREIGN KEY ("recipe_id") REFERENCES "recipes"("id") ON DELETE CASCADE ON UPDATE CASCADE;
+
+-- AddForeignKey
+ALTER TABLE "pantry_items" ADD CONSTRAINT "pantry_items_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "users"("id") ON DELETE CASCADE ON UPDATE CASCADE;
+
+-- AddForeignKey
+ALTER TABLE "pantry_items" ADD CONSTRAINT "pantry_items_ingredient_id_fkey" FOREIGN KEY ("ingredient_id") REFERENCES "ingredients"("id") ON DELETE CASCADE ON UPDATE CASCADE;
+
+-- AddForeignKey
+ALTER TABLE "favorites" ADD CONSTRAINT "favorites_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "users"("id") ON DELETE CASCADE ON UPDATE CASCADE;
+
+-- AddForeignKey
+ALTER TABLE "favorites" ADD CONSTRAINT "favorites_recipe_id_fkey" FOREIGN KEY ("recipe_id") REFERENCES "recipes"("id") ON DELETE CASCADE ON UPDATE CASCADE;
+</file>
+
+<file path="apps/api/prisma/migrations/20260815194633_add_reviews/migration.sql">
+-- CreateTable
+CREATE TABLE "reviews" (
+    "id" SERIAL NOT NULL,
+    "user_id" INTEGER NOT NULL,
+    "recipe_id" INTEGER NOT NULL,
+    "rating" INTEGER NOT NULL,
+    "comment" TEXT,
+    "created_at" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updated_at" TIMESTAMP(3) NOT NULL,
+
+    CONSTRAINT "reviews_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateIndex
+CREATE INDEX "reviews_recipe_id_idx" ON "reviews"("recipe_id");
+
+-- CreateIndex
+CREATE INDEX "reviews_rating_idx" ON "reviews"("rating");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "reviews_user_id_recipe_id_key" ON "reviews"("user_id", "recipe_id");
+
+-- AddForeignKey
+ALTER TABLE "reviews" ADD CONSTRAINT "reviews_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "users"("id") ON DELETE CASCADE ON UPDATE CASCADE;
+
+-- AddForeignKey
+ALTER TABLE "reviews" ADD CONSTRAINT "reviews_recipe_id_fkey" FOREIGN KEY ("recipe_id") REFERENCES "recipes"("id") ON DELETE CASCADE ON UPDATE CASCADE;
+</file>
+
+<file path="apps/api/prisma/migrations/migration_lock.toml">
+# Please do not edit this file manually
+# It should be added in your version-control system (e.g., Git)
+provider = "postgresql"
+</file>
+
+<file path="apps/api/prisma/schema.prisma">
+generator client {
+  provider     = "prisma-client"
+  output       = "../generated/prisma"
+  moduleFormat = "cjs"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum RecipeDifficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+enum RecipeStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+model User {
+  id           Int      @id @default(autoincrement())
+  email        String   @unique @db.VarChar(255)
+  passwordHash String   @map("password_hash") @db.VarChar(255)
+  fullName     String   @map("full_name") @db.VarChar(150)
+  avatarUrl    String?  @map("avatar_url") @db.VarChar(500)
+  role         Role     @default(USER)
+  isActive     Boolean  @default(true) @map("is_active")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  recipes     Recipe[]
+  pantryItems PantryItem[]
+  favorites   Favorite[]
+  reviews     Review[]
+
+  @@map("users")
+}
+
+model Category {
+  id          Int      @id @default(autoincrement())
+  name        String   @unique @db.VarChar(100)
+  slug        String   @unique @db.VarChar(120)
+  description String?  @db.Text
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  recipes Recipe[]
+
+  @@map("categories")
+}
+
+model Ingredient {
+  id          Int      @id @default(autoincrement())
+  name        String   @unique @db.VarChar(150)
+  slug        String   @unique @db.VarChar(170)
+  description String?  @db.Text
+  imageUrl    String?  @map("image_url") @db.VarChar(500)
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  recipeIngredients RecipeIngredient[]
+  pantryItems       PantryItem[]
+
+  @@map("ingredients")
+}
+
+model Recipe {
+  id          Int     @id @default(autoincrement())
+  title       String  @db.VarChar(200)
+  slug        String  @unique @db.VarChar(220)
+  description String? @db.Text
+  imageUrl    String? @map("image_url") @db.VarChar(500)
+
+  servings    Int              @default(1)
+  prepMinutes Int?             @map("prep_minutes")
+  cookMinutes Int?             @map("cook_minutes")
+  difficulty  RecipeDifficulty @default(EASY)
+  status      RecipeStatus     @default(DRAFT)
+
+  categoryId Int  @map("category_id")
+  authorId   Int? @map("author_id")
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  category Category @relation(fields: [categoryId], references: [id])
+  author   User?    @relation(fields: [authorId], references: [id], onDelete: SetNull)
+
+  ingredients RecipeIngredient[]
+  steps       RecipeStep[]
+  favorites   Favorite[]
+  reviews     Review[]
+
+  @@index([categoryId])
+  @@index([authorId])
+  @@index([status])
+  @@map("recipes")
+}
+
+model RecipeIngredient {
+  id           Int @id @default(autoincrement())
+  recipeId     Int @map("recipe_id")
+  ingredientId Int @map("ingredient_id")
+
+  quantity Decimal? @db.Decimal(10, 2)
+  unit     String?  @db.VarChar(50)
+  note     String?  @db.VarChar(255)
+
+  recipe     Recipe     @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+  ingredient Ingredient @relation(fields: [ingredientId], references: [id])
+
+  @@unique([recipeId, ingredientId])
+  @@index([ingredientId])
+  @@map("recipe_ingredients")
+}
+
+model RecipeStep {
+  id          Int     @id @default(autoincrement())
+  recipeId    Int     @map("recipe_id")
+  stepNumber  Int     @map("step_number")
+  instruction String  @db.Text
+  imageUrl    String? @map("image_url") @db.VarChar(500)
+
+  recipe Recipe @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+
+  @@unique([recipeId, stepNumber])
+  @@index([recipeId])
+  @@map("recipe_steps")
+}
+
+model PantryItem {
+  id           Int @id @default(autoincrement())
+  userId       Int @map("user_id")
+  ingredientId Int @map("ingredient_id")
+
+  quantity  Decimal?  @db.Decimal(10, 2)
+  unit      String?   @db.VarChar(50)
+  expiresAt DateTime? @map("expires_at")
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  ingredient Ingredient @relation(fields: [ingredientId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, ingredientId])
+  @@index([ingredientId])
+  @@map("pantry_items")
+}
+
+model Favorite {
+  id        Int      @id @default(autoincrement())
+  userId    Int      @map("user_id")
+  recipeId  Int      @map("recipe_id")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  recipe Recipe @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, recipeId])
+  @@index([recipeId])
+  @@map("favorites")
+}
+
+model Review {
+  id       Int @id @default(autoincrement())
+  userId   Int @map("user_id")
+  recipeId Int @map("recipe_id")
+
+  rating  Int
+  comment String? @db.Text
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  recipe Recipe @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, recipeId])
+  @@index([recipeId])
+  @@index([rating])
+  @@map("reviews")
+}
+</file>
+
+<file path="apps/api/src/auth/decorators/current-user.decorator.ts">
+import {
+  createParamDecorator,
+  ExecutionContext,
+} from '@nestjs/common';
+import { Request } from 'express';
+⋮----
+import { AuthenticatedUser } from '../types/jwt-payload.type';
+⋮----
+type AuthenticatedRequest = Request & {
+  user: AuthenticatedUser;
+};
+</file>
+
+<file path="apps/api/src/auth/decorators/roles.decorator.ts">
+import { SetMetadata } from '@nestjs/common';
+import { Role } from '../../../generated/prisma/enums';
+⋮----
+export const Roles = (...roles: Role[]) =>
+</file>
+
+<file path="apps/api/src/auth/dto/login.dto.ts">
+import { ApiProperty } from '@nestjs/swagger';
+import {
+  IsEmail,
+  IsString,
+  MinLength,
+} from 'class-validator';
+⋮----
+export class LoginDto
+</file>
+
+<file path="apps/api/src/auth/dto/register.dto.ts">
+import { ApiProperty } from '@nestjs/swagger';
+import {
+  IsEmail,
+  IsNotEmpty,
+  IsString,
+  MaxLength,
+  MinLength,
+} from 'class-validator';
+⋮----
+export class RegisterDto
+</file>
+
+<file path="apps/api/src/auth/guards/jwt-auth.guard.ts">
+import { Injectable } from '@nestjs/common';
+import { AuthGuard } from '@nestjs/passport';
+⋮----
+export class JwtAuthGuard extends AuthGuard('jwt')
+</file>
+
+<file path="apps/api/src/auth/guards/roles.guard.ts">
+import {
+  CanActivate,
+  ExecutionContext,
+  Injectable,
+} from '@nestjs/common';
+import { Reflector } from '@nestjs/core';
+⋮----
+import { Role } from '../../../generated/prisma/enums';
+import { ROLES_KEY } from '../decorators/roles.decorator';
+import type { AuthenticatedUser } from '../types/jwt-payload.type';
+⋮----
+export class RolesGuard implements CanActivate
+⋮----
+constructor(
+    private readonly reflector: Reflector,
+  )
+⋮----
+canActivate(context: ExecutionContext): boolean
+</file>
+
+<file path="apps/api/src/auth/strategies/jwt.strategy.ts">
+import {
+  Injectable,
+  UnauthorizedException,
+} from '@nestjs/common';
+import { ConfigService } from '@nestjs/config';
+import { PassportStrategy } from '@nestjs/passport';
+import {
+  ExtractJwt,
+  Strategy,
+} from 'passport-jwt';
+⋮----
+import { PrismaService } from '../../prisma/prisma.service';
+import {
+  AuthenticatedUser,
+  JwtPayload,
+} from '../types/jwt-payload.type';
+⋮----
+export class JwtStrategy extends PassportStrategy(
+⋮----
+constructor(
+    configService: ConfigService,
+    private readonly prisma: PrismaService,
+  )
+⋮----
+async validate(
+    payload: JwtPayload,
+  ): Promise<AuthenticatedUser>
+</file>
+
+<file path="apps/api/src/auth/types/jwt-payload.type.ts">
+import { Role } from '../../../generated/prisma/enums';
+⋮----
+export type JwtPayload = {
+  sub: number;
+  email: string;
+  role: Role;
+};
+⋮----
+export type AuthenticatedUser = {
+  id: number;
+  email: string;
+  role: Role;
+};
+</file>
+
+<file path="apps/api/src/auth/auth.controller.ts">
+import {
+  Body,
+  Controller,
+  Get,
+  Post,
+  UseGuards,
+} from '@nestjs/common';
+⋮----
+import {
+  ApiBearerAuth,
+  ApiOperation,
+  ApiTags,
+} from '@nestjs/swagger';
+⋮----
+import { Role } from '../../generated/prisma/enums';
+⋮----
+import { AuthService } from './auth.service';
+import { CurrentUser } from './decorators/current-user.decorator';
+import { Roles } from './decorators/roles.decorator';
+import { LoginDto } from './dto/login.dto';
+import { RegisterDto } from './dto/register.dto';
+import { JwtAuthGuard } from './guards/jwt-auth.guard';
+import { RolesGuard } from './guards/roles.guard';
+⋮----
+import type { AuthenticatedUser } from './types/jwt-payload.type';
+⋮----
+export class AuthController
+⋮----
+constructor(
+    private readonly authService: AuthService,
+  )
+⋮----
+register(
+    @Body() dto: RegisterDto,
+  )
+⋮----
+login(
+    @Body() dto: LoginDto,
+  )
+⋮----
+getMe(
+    @CurrentUser() user: AuthenticatedUser,
+  )
+⋮----
+adminTest()
+</file>
+
+<file path="apps/api/src/auth/auth.module.ts">
+import { Module } from '@nestjs/common';
+import { JwtModule } from '@nestjs/jwt';
+import { PassportModule } from '@nestjs/passport';
+⋮----
+import { AuthController } from './auth.controller';
+import { AuthService } from './auth.service';
+import { JwtStrategy } from './strategies/jwt.strategy';
+⋮----
+export class AuthModule
+</file>
+
+<file path="apps/api/src/auth/auth.service.ts">
+import {
+    ConflictException,
+  Injectable,
+  UnauthorizedException,
+} from '@nestjs/common';
+import { ConfigService } from '@nestjs/config';
+import { JwtService } from '@nestjs/jwt';
+⋮----
+import { PrismaService } from '../prisma/prisma.service';
+import { LoginDto } from './dto/login.dto';
+import { RegisterDto } from './dto/register.dto';
+⋮----
+export class AuthService
+⋮----
+constructor(
+    private readonly prisma: PrismaService,
+    private readonly jwtService: JwtService,
+    private readonly configService: ConfigService,
+  )
+⋮----
+async login(dto: LoginDto)
+async register(dto: RegisterDto)
+</file>
+
+<file path="apps/api/src/categories/dto/create-category.dto.ts">
+import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import {
+  IsNotEmpty,
+  IsOptional,
+  IsString,
+  MaxLength,
+} from 'class-validator';
+⋮----
+export class CreateCategoryDto
+</file>
+
+<file path="apps/api/src/categories/dto/update-category.dto.ts">
+import { PartialType } from '@nestjs/mapped-types';
+import { CreateCategoryDto } from './create-category.dto';
+⋮----
+export class UpdateCategoryDto extends PartialType(
+</file>
+
+<file path="apps/api/src/categories/categories.controller.ts">
+import {
+  Body,
+  Controller,
+  Delete,
+  Get,
+  Param,
+  ParseIntPipe,
+  Patch,
+  Post,
+  UseGuards,
+} from '@nestjs/common';
+⋮----
+import {
+  ApiBearerAuth,
+  ApiOperation,
+  ApiTags,
+} from '@nestjs/swagger';
+⋮----
+import { Role } from '../../generated/prisma/enums';
+import { Roles } from '../auth/decorators/roles.decorator';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import { RolesGuard } from '../auth/guards/roles.guard';
+⋮----
+import { CategoriesService } from './categories.service';
+import { CreateCategoryDto } from './dto/create-category.dto';
+import { UpdateCategoryDto } from './dto/update-category.dto';
+⋮----
+export class CategoriesController
+⋮----
+constructor(
+    private readonly categoriesService: CategoriesService,
+  )
+⋮----
+create(
+    @Body() dto: CreateCategoryDto,
+  )
+⋮----
+findAll()
+⋮----
+findOne(
+    @Param('id', ParseIntPipe) id: number,
+  )
+⋮----
+update(
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: UpdateCategoryDto,
+  )
+⋮----
+remove(
+    @Param('id', ParseIntPipe) id: number,
+  )
+</file>
+
+<file path="apps/api/src/categories/categories.module.ts">
+import { Module } from '@nestjs/common';
+import { CategoriesController } from './categories.controller';
+import { CategoriesService } from './categories.service';
+⋮----
+export class CategoriesModule
+</file>
+
+<file path="apps/api/src/categories/categories.service.ts">
+import {
+  ConflictException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+import { Prisma } from '../../generated/prisma/client';
+import { PrismaService } from '../prisma/prisma.service';
+import { CreateCategoryDto } from './dto/create-category.dto';
+import { UpdateCategoryDto } from './dto/update-category.dto';
+⋮----
+export class CategoriesService
+⋮----
+constructor(private readonly prisma: PrismaService)
+⋮----
+async create(dto: CreateCategoryDto)
+⋮----
+findAll()
+⋮----
+async findOne(id: number)
+⋮----
+async update(id: number, dto: UpdateCategoryDto)
+⋮----
+async remove(id: number)
+⋮----
+private handlePrismaError(error: unknown): void
+</file>
+
+<file path="apps/api/src/favorites/dto/create-favorite.dto.ts">
+import { ApiProperty } from '@nestjs/swagger';
+import {
+  IsInt,
+  IsPositive,
+} from 'class-validator';
+⋮----
+export class CreateFavoriteDto
+</file>
+
+<file path="apps/api/src/favorites/favorites.controller.ts">
+import {
+  Body,
+  Controller,
+  Delete,
+  Get,
+  Param,
+  ParseIntPipe,
+  Post,
+  UseGuards,
+} from '@nestjs/common';
+⋮----
+import {
+  ApiBearerAuth,
+  ApiOperation,
+  ApiTags,
+} from '@nestjs/swagger';
+⋮----
+import { CurrentUser } from '../auth/decorators/current-user.decorator';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import type { AuthenticatedUser } from '../auth/types/jwt-payload.type';
+⋮----
+import { CreateFavoriteDto } from './dto/create-favorite.dto';
+import { FavoritesService } from './favorites.service';
+⋮----
+export class FavoritesController
+⋮----
+constructor(
+    private readonly favoritesService: FavoritesService,
+  )
+⋮----
+create(
+    @CurrentUser() user: AuthenticatedUser,
+    @Body() dto: CreateFavoriteDto,
+  )
+⋮----
+findMine(
+    @CurrentUser() user: AuthenticatedUser,
+  )
+⋮----
+remove(
+    @CurrentUser() user: AuthenticatedUser,
+    @Param('recipeId', ParseIntPipe) recipeId: number,
+  )
+</file>
+
+<file path="apps/api/src/favorites/favorites.module.ts">
+import { Module } from '@nestjs/common';
+import { FavoritesController } from './favorites.controller';
+import { FavoritesService } from './favorites.service';
+⋮----
+export class FavoritesModule
+</file>
+
+<file path="apps/api/src/favorites/favorites.service.ts">
+import {
+  BadRequestException,
+  ConflictException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+⋮----
+import { Prisma } from '../../generated/prisma/client';
+import { PrismaService } from '../prisma/prisma.service';
+import { CreateFavoriteDto } from './dto/create-favorite.dto';
+⋮----
+export class FavoritesService
+⋮----
+constructor(
+    private readonly prisma: PrismaService,
+  )
+⋮----
+async create(
+    userId: number,
+    dto: CreateFavoriteDto,
+  )
+⋮----
+async findMine(userId: number)
+⋮----
+async remove(
+    userId: number,
+    recipeId: number,
+  )
+⋮----
+private async validateUser(
+    userId: number,
+  )
+⋮----
+private async validateRecipe(
+    recipeId: number,
+  )
+</file>
+
+<file path="apps/api/src/ingredients/dto/create-ingredient.dto.ts">
+import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import {
+  IsNotEmpty,
+  IsOptional,
+  IsString,
+  IsUrl,
+  MaxLength,
+} from 'class-validator';
+⋮----
+export class CreateIngredientDto
+</file>
+
+<file path="apps/api/src/ingredients/dto/update-ingredient.dto.ts">
+import { PartialType } from '@nestjs/mapped-types';
+import { CreateIngredientDto } from './create-ingredient.dto';
+⋮----
+export class UpdateIngredientDto extends PartialType(
+</file>
+
+<file path="apps/api/src/ingredients/ingredients.controller.ts">
+import {
+  Body,
+  Controller,
+  Delete,
+  Get,
+  Param,
+  ParseIntPipe,
+  Patch,
+  Post,
+  UseGuards,
+} from '@nestjs/common';
+⋮----
+import {
+  ApiBearerAuth,
+  ApiOperation,
+  ApiTags,
+} from '@nestjs/swagger';
+⋮----
+import { Role } from '../../generated/prisma/enums';
+import { Roles } from '../auth/decorators/roles.decorator';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import { RolesGuard } from '../auth/guards/roles.guard';
+⋮----
+import { CreateIngredientDto } from './dto/create-ingredient.dto';
+import { UpdateIngredientDto } from './dto/update-ingredient.dto';
+import { IngredientsService } from './ingredients.service';
+⋮----
+export class IngredientsController
+⋮----
+constructor(
+    private readonly ingredientsService: IngredientsService,
+  )
+⋮----
+create(
+    @Body() dto: CreateIngredientDto,
+  )
+⋮----
+findAll()
+⋮----
+findOne(
+    @Param('id', ParseIntPipe) id: number,
+  )
+⋮----
+update(
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: UpdateIngredientDto,
+  )
+⋮----
+remove(
+    @Param('id', ParseIntPipe) id: number,
+  )
+</file>
+
+<file path="apps/api/src/ingredients/ingredients.module.ts">
+import { Module } from '@nestjs/common';
+import { IngredientsController } from './ingredients.controller';
+import { IngredientsService } from './ingredients.service';
+⋮----
+export class IngredientsModule
+</file>
+
+<file path="apps/api/src/ingredients/ingredients.service.ts">
+import {
+  ConflictException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+import { Prisma } from '../../generated/prisma/client';
+import { PrismaService } from '../prisma/prisma.service';
+import { CreateIngredientDto } from './dto/create-ingredient.dto';
+import { UpdateIngredientDto } from './dto/update-ingredient.dto';
+⋮----
+export class IngredientsService
+⋮----
+constructor(private readonly prisma: PrismaService)
+⋮----
+async create(dto: CreateIngredientDto)
+⋮----
+findAll()
+⋮----
+async findOne(id: number)
+⋮----
+async update(id: number, dto: UpdateIngredientDto)
+⋮----
+async remove(id: number)
+⋮----
+private handlePrismaError(error: unknown): void
+</file>
+
+<file path="apps/api/src/pantry/dto/create-pantry-item.dto.ts">
+import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import { Type } from 'class-transformer';
+import {
+  IsDate,
+  IsInt,
+  IsNotEmpty,
+  IsNumber,
+  IsOptional,
+  IsPositive,
+  IsString,
+  MaxLength,
+} from 'class-validator';
+⋮----
+export class CreatePantryItemDto
+</file>
+
+<file path="apps/api/src/pantry/dto/update-pantry-item.dto.ts">
+import { PartialType } from '@nestjs/mapped-types';
+import { CreatePantryItemDto } from './create-pantry-item.dto';
+⋮----
+export class UpdatePantryItemDto extends PartialType(
+</file>
+
+<file path="apps/api/src/pantry/pantry.controller.ts">
+import {
+  Body,
+  Controller,
+  Delete,
+  Get,
+  Param,
+  ParseIntPipe,
+  Patch,
+  Post,
+  UseGuards,
+} from '@nestjs/common';
+⋮----
+import {
+  ApiBearerAuth,
+  ApiOperation,
+  ApiTags,
+} from '@nestjs/swagger';
+⋮----
+import { CurrentUser } from '../auth/decorators/current-user.decorator';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import type { AuthenticatedUser } from '../auth/types/jwt-payload.type';
+⋮----
+import { CreatePantryItemDto } from './dto/create-pantry-item.dto';
+import { UpdatePantryItemDto } from './dto/update-pantry-item.dto';
+import { PantryService } from './pantry.service';
+⋮----
+export class PantryController
+⋮----
+constructor(
+    private readonly pantryService: PantryService,
+  )
+⋮----
+create(
+    @CurrentUser() user: AuthenticatedUser,
+    @Body() dto: CreatePantryItemDto,
+  )
+⋮----
+findMine(
+    @CurrentUser() user: AuthenticatedUser,
+  )
+⋮----
+findOne(
+    @CurrentUser() user: AuthenticatedUser,
+    @Param('id', ParseIntPipe) id: number,
+  )
+⋮----
+update(
+    @CurrentUser() user: AuthenticatedUser,
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: UpdatePantryItemDto,
+  )
+⋮----
+remove(
+    @CurrentUser() user: AuthenticatedUser,
+    @Param('id', ParseIntPipe) id: number,
+  )
+</file>
+
+<file path="apps/api/src/pantry/pantry.module.ts">
+import { Module } from '@nestjs/common';
+import { PantryController } from './pantry.controller';
+import { PantryService } from './pantry.service';
+⋮----
+export class PantryModule
+</file>
+
+<file path="apps/api/src/pantry/pantry.service.ts">
+import {
+  BadRequestException,
+  ConflictException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+⋮----
+import { Prisma } from '../../generated/prisma/client';
+import { PrismaService } from '../prisma/prisma.service';
+import { CreatePantryItemDto } from './dto/create-pantry-item.dto';
+import { UpdatePantryItemDto } from './dto/update-pantry-item.dto';
+⋮----
+export class PantryService
+⋮----
+constructor(
+    private readonly prisma: PrismaService,
+  )
+⋮----
+async create(
+    userId: number,
+    dto: CreatePantryItemDto,
+  )
+⋮----
+async findMine(userId: number)
+⋮----
+async findOne(
+    userId: number,
+    id: number,
+  )
+⋮----
+async update(
+    userId: number,
+    id: number,
+    dto: UpdatePantryItemDto,
+  )
+⋮----
+async remove(
+    userId: number,
+    id: number,
+  )
+⋮----
+private async validateUser(
+    userId: number,
+  ): Promise<void>
+⋮----
+private async validateIngredient(
+    ingredientId: number,
+  ): Promise<void>
+⋮----
+private handlePrismaError(error: unknown): void
+</file>
+
+<file path="apps/api/src/prisma/prisma.module.ts">
+import { Global, Module } from '@nestjs/common';
+import { PrismaService } from './prisma.service';
+⋮----
+export class PrismaModule
+</file>
+
+<file path="apps/api/src/prisma/prisma.service.ts">
+import {
+  Injectable,
+  OnModuleDestroy,
+  OnModuleInit,
+} from '@nestjs/common';
+import { ConfigService } from '@nestjs/config';
+import { PrismaPg } from '@prisma/adapter-pg';
+import { PrismaClient } from '../../generated/prisma/client';
+⋮----
+export class PrismaService
+extends PrismaClient
+⋮----
+constructor(configService: ConfigService)
+⋮----
+async onModuleInit(): Promise<void>
+⋮----
+async onModuleDestroy(): Promise<void>
+</file>
+
+<file path="apps/api/src/recipes/dto/create-recipe.dto.ts">
+import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import { Type } from 'class-transformer';
+import {
+  ArrayMinSize,
+  IsArray,
+  IsEnum,
+  IsInt,
+  IsNotEmpty,
+  IsOptional,
+  IsPositive,
+  IsString,
+  IsUrl,
+  MaxLength,
+  ValidateNested,
+} from 'class-validator';
+⋮----
+import {
+  RecipeDifficulty,
+  RecipeStatus,
+} from '../../../generated/prisma/client';
+⋮----
+import { RecipeIngredientDto } from './recipe-ingredient.dto';
+import { RecipeStepDto } from './recipe-step.dto';
+⋮----
+export class CreateRecipeDto
+</file>
+
+<file path="apps/api/src/recipes/dto/recipe-ingredient.dto.ts">
+import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import {
+  IsInt,
+  IsNotEmpty,
+  IsNumber,
+  IsOptional,
+  IsPositive,
+  IsString,
+  MaxLength,
+} from 'class-validator';
+⋮----
+export class RecipeIngredientDto
+</file>
+
+<file path="apps/api/src/recipes/dto/recipe-step.dto.ts">
+import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import {
+  IsInt,
+  IsNotEmpty,
+  IsOptional,
+  IsPositive,
+  IsString,
+} from 'class-validator';
+⋮----
+export class RecipeStepDto
+</file>
+
+<file path="apps/api/src/recipes/dto/update-recipe.dto.ts">
+import { PartialType } from '@nestjs/mapped-types';
+⋮----
+import { CreateRecipeDto } from './create-recipe.dto';
+⋮----
+export class UpdateRecipeDto extends PartialType(
+</file>
+
+<file path="apps/api/src/recipes/recipes.controller.ts">
+import {
+  Body,
+  Controller,
+  Delete,
+  Get,
+  Param,
+  ParseIntPipe,
+  Patch,
+  Post,
+  UseGuards,
+} from '@nestjs/common';
+⋮----
+import {
+  ApiBearerAuth,
+  ApiOperation,
+  ApiTags,
+} from '@nestjs/swagger';
+⋮----
+import { Role } from '../../generated/prisma/enums';
+import { Roles } from '../auth/decorators/roles.decorator';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import { RolesGuard } from '../auth/guards/roles.guard';
+⋮----
+import { CreateRecipeDto } from './dto/create-recipe.dto';
+import { UpdateRecipeDto } from './dto/update-recipe.dto';
+import { RecipesService } from './recipes.service';
+⋮----
+export class RecipesController
+⋮----
+constructor(
+    private readonly recipesService: RecipesService,
+  )
+⋮----
+create(
+    @Body() dto: CreateRecipeDto,
+  )
+⋮----
+findAll()
+⋮----
+// ADMIN: lấy tất cả món kể cả DRAFT và ARCHIVED
+⋮----
+findAllForAdmin()
+⋮----
+recommendByPantry(
+    @Param('userId', ParseIntPipe) userId: number,
+  )
+⋮----
+findBySlug(
+    @Param('slug') slug: string,
+    )
+⋮----
+findOne(
+    @Param('id', ParseIntPipe) id: number,
+  )
+⋮----
+update(
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: UpdateRecipeDto,
+  )
+⋮----
+remove(
+    @Param('id', ParseIntPipe) id: number,
+  )
+</file>
+
+<file path="apps/api/src/recipes/recipes.module.ts">
+import { Module } from '@nestjs/common';
+import { RecipesController } from './recipes.controller';
+import { RecipesService } from './recipes.service';
+⋮----
+export class RecipesModule
+</file>
+
+<file path="apps/api/src/recipes/recipes.service.ts">
+import {
+  BadRequestException,
+  ConflictException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+⋮----
+import { Prisma } from '../../generated/prisma/client';
+import { PrismaService } from '../prisma/prisma.service';
+import { CreateRecipeDto } from './dto/create-recipe.dto';
+import { UpdateRecipeDto } from './dto/update-recipe.dto';
+⋮----
+export class RecipesService
+⋮----
+constructor(private readonly prisma: PrismaService)
+⋮----
+async create(dto: CreateRecipeDto)
+⋮----
+findAll()
+⋮----
+findAllForAdmin()
+⋮----
+async findOne(id: number)
+⋮----
+async update(id: number, dto: UpdateRecipeDto)
+async findBySlug(slug: string)
+async remove(id: number)
+⋮----
+private async validateRelations(
+    dto: CreateRecipeDto,
+  ): Promise<void>
+⋮----
+private async validateIngredients(
+    ingredients: CreateRecipeDto['ingredients'],
+  ): Promise<void>
+⋮----
+private validateDuplicateIngredients(
+  ingredients: CreateRecipeDto['ingredients'],
+): void
+⋮----
+private validateDuplicateSteps(
+  steps: CreateRecipeDto['steps'],
+): void
+private normalizeQuantity(
+  quantity: number,
+  unit: string | null,
+): {
+  quantity: number;
+  unit: string | null;
+}
+⋮----
+private compareQuantity(
+  requiredQuantity: number | null,
+  requiredUnit: string | null,
+  availableQuantity: number | null,
+  availableUnit: string | null,
+): {
+  compatible: boolean;
+  enough: boolean;
+  normalizedRequiredQuantity: number | null;
+  normalizedAvailableQuantity: number | null;
+  normalizedUnit: string | null;
+}
+private handlePrismaError(error: unknown): void
+async recommendByPantry(userId: number)
+</file>
+
+<file path="apps/api/src/reviews/dto/create-review.dto.ts">
+import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import {
+  IsInt,
+  IsOptional,
+  IsPositive,
+  IsString,
+  Max,
+  MaxLength,
+  Min,
+} from 'class-validator';
+⋮----
+export class CreateReviewDto
+</file>
+
+<file path="apps/api/src/reviews/dto/update-review.dto.ts">
+import { ApiPropertyOptional } from '@nestjs/swagger';
+import {
+  IsInt,
+  IsOptional,
+  IsString,
+  Max,
+  MaxLength,
+  Min,
+} from 'class-validator';
+⋮----
+export class UpdateReviewDto
+</file>
+
+<file path="apps/api/src/reviews/reviews.controller.ts">
+import {
+  Body,
+  Controller,
+  Delete,
+  Get,
+  Param,
+  ParseIntPipe,
+  Patch,
+  Post,
+  UseGuards,
+} from '@nestjs/common';
+⋮----
+import {
+  ApiBearerAuth,
+  ApiOperation,
+  ApiTags,
+} from '@nestjs/swagger';
+⋮----
+import { CurrentUser } from '../auth/decorators/current-user.decorator';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import type { AuthenticatedUser } from '../auth/types/jwt-payload.type';
+⋮----
+import { CreateReviewDto } from './dto/create-review.dto';
+import { UpdateReviewDto } from './dto/update-review.dto';
+import { ReviewsService } from './reviews.service';
+⋮----
+export class ReviewsController
+⋮----
+constructor(
+    private readonly reviewsService: ReviewsService,
+  )
+⋮----
+create(
+    @CurrentUser() user: AuthenticatedUser,
+    @Body() dto: CreateReviewDto,
+  )
+⋮----
+findByRecipe(
+    @Param('recipeId', ParseIntPipe) recipeId: number,
+  )
+⋮----
+getSummary(
+    @Param('recipeId', ParseIntPipe) recipeId: number,
+  )
+⋮----
+update(
+    @CurrentUser() user: AuthenticatedUser,
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: UpdateReviewDto,
+  )
+⋮----
+remove(
+    @CurrentUser() user: AuthenticatedUser,
+    @Param('id', ParseIntPipe) id: number,
+  )
+</file>
+
+<file path="apps/api/src/reviews/reviews.module.ts">
+import { Module } from '@nestjs/common';
+import { ReviewsController } from './reviews.controller';
+import { ReviewsService } from './reviews.service';
+⋮----
+export class ReviewsModule
+</file>
+
+<file path="apps/api/src/reviews/reviews.service.ts">
+import {
+  BadRequestException,
+  ConflictException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+⋮----
+import { Prisma } from '../../generated/prisma/client';
+import { PrismaService } from '../prisma/prisma.service';
+import { CreateReviewDto } from './dto/create-review.dto';
+import { UpdateReviewDto } from './dto/update-review.dto';
+⋮----
+export class ReviewsService
+⋮----
+constructor(
+    private readonly prisma: PrismaService,
+  )
+⋮----
+async create(
+    userId: number,
+    dto: CreateReviewDto,
+  )
+⋮----
+async findByRecipe(recipeId: number)
+⋮----
+async getSummary(recipeId: number)
+⋮----
+async update(
+    userId: number,
+    id: number,
+    dto: UpdateReviewDto,
+  )
+⋮----
+async remove(
+    userId: number,
+    id: number,
+  )
+⋮----
+private async validateUser(
+    userId: number,
+  )
+⋮----
+private async validateRecipe(
+    recipeId: number,
+  )
+</file>
+
+<file path="apps/api/src/users/dto/create-user.dto.ts">
+import { ApiProperty } from '@nestjs/swagger';
+import {
+  IsEmail,
+  IsNotEmpty,
+  IsString,
+  MaxLength,
+  MinLength,
+} from 'class-validator';
+⋮----
+export class CreateUserDto
+</file>
+
+<file path="apps/api/src/users/users.controller.ts">
+import {
+  Body,
+  Controller,
+  Get,
+  Post,
+  UseGuards,
+} from '@nestjs/common';
+⋮----
+import {
+  ApiBearerAuth,
+  ApiOperation,
+  ApiTags,
+} from '@nestjs/swagger';
+⋮----
+import { Role } from '../../generated/prisma/enums';
+import { Roles } from '../auth/decorators/roles.decorator';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import { RolesGuard } from '../auth/guards/roles.guard';
+⋮----
+import { CreateUserDto } from './dto/create-user.dto';
+import { UsersService } from './users.service';
+⋮----
+export class UsersController
+⋮----
+constructor(
+    private readonly usersService: UsersService,
+  )
+⋮----
+create(
+    @Body() dto: CreateUserDto,
+    )
+⋮----
+findAll()
+</file>
+
+<file path="apps/api/src/users/users.module.ts">
+import { Module } from '@nestjs/common';
+import { UsersController } from './users.controller';
+import { UsersService } from './users.service';
+⋮----
+export class UsersModule
+</file>
+
+<file path="apps/api/src/users/users.service.ts">
+import {
+  ConflictException,
+  Injectable,
+} from '@nestjs/common';
+⋮----
+import { Prisma } from '../../generated/prisma/client';
+import { PrismaService } from '../prisma/prisma.service';
+import { CreateUserDto } from './dto/create-user.dto';
+⋮----
+export class UsersService
+⋮----
+constructor(
+    private readonly prisma: PrismaService,
+  )
+⋮----
+async create(dto: CreateUserDto)
+⋮----
+findAll()
+</file>
+
+<file path="apps/api/src/app.controller.spec.ts">
+import { Test, TestingModule } from '@nestjs/testing';
+import { AppController } from './app.controller';
+import { AppService } from './app.service';
+</file>
+
+<file path="apps/api/src/app.controller.ts">
+import { Controller, Get } from '@nestjs/common';
+import { AppService } from './app.service';
+⋮----
+export class AppController
+⋮----
+constructor(private readonly appService: AppService)
+⋮----
+getHello(): string
+</file>
+
+<file path="apps/api/src/app.module.ts">
+import { Module } from '@nestjs/common';
+import { ConfigModule } from '@nestjs/config';
+import { AppController } from './app.controller';
+import { AppService } from './app.service';
+import { PrismaModule } from './prisma/prisma.module';
+import { CategoriesModule } from './categories/categories.module';
+import { IngredientsModule } from './ingredients/ingredients.module';
+import { RecipesModule } from './recipes/recipes.module';
+import { PantryModule } from './pantry/pantry.module';
+import { UsersModule } from './users/users.module';
+import { FavoritesModule } from './favorites/favorites.module';
+import { ReviewsModule } from './reviews/reviews.module';
+import { AuthModule } from './auth/auth.module';
+⋮----
+export class AppModule
+</file>
+
+<file path="apps/api/src/app.service.ts">
+import { Injectable } from '@nestjs/common';
+⋮----
+export class AppService
+⋮----
+getHello(): string
+</file>
+
+<file path="apps/api/src/main.ts">
+import { ValidationPipe } from '@nestjs/common';
+import { ConfigService } from '@nestjs/config';
+import { NestFactory } from '@nestjs/core';
+import {
+  DocumentBuilder,
+  SwaggerModule,
+} from '@nestjs/swagger';
+import helmet from 'helmet';
+import { AppModule } from './app.module';
+⋮----
+async function bootstrap(): Promise<void>
+</file>
+
+<file path="apps/api/test/app.e2e-spec.ts">
+import { Test, TestingModule } from '@nestjs/testing';
+import { INestApplication } from '@nestjs/common';
+import request from 'supertest';
+import { App } from 'supertest/types';
+import { AppModule } from './../src/app.module';
+</file>
+
+<file path="apps/api/.gitignore">
+# compiled output
+/dist
+/node_modules
+/build
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+
+# Tests
+/coverage
+/.nyc_output
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# temp directory
+.temp
+.tmp
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+/generated/prisma
+</file>
+
+<file path="apps/api/.prettierrc">
+{
+  "singleQuote": true,
+  "trailingComma": "all"
+}
+</file>
+
+<file path="apps/api/eslint.config.mjs">
+// @ts-check
+</file>
+
+<file path="apps/api/prisma.config.ts">
+// This file was generated by Prisma, and assumes you have installed the following:
+// npm install --save-dev prisma dotenv
+⋮----
+import { defineConfig } from "prisma/config";
+</file>
+
+<file path="apps/api/README.md">
+<p align="center">
+  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
+</p>
+
+[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
+[circleci-url]: https://circleci.com/gh/nestjs/nest
+
+  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
+    <p align="center">
+<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
+<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
+<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
+<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
+<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
+<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
+<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
+  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
+    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
+  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
+</p>
+  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
+  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
+
+## Description
+
+[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+
+## Project setup
+
+```bash
+$ pnpm install
+```
+
+## Compile and run the project
+
+```bash
+# development
+$ pnpm run start
+
+# watch mode
+$ pnpm run start:dev
+
+# production mode
+$ pnpm run start:prod
+```
+
+## Run tests
+
+```bash
+# unit tests
+$ pnpm run test
+
+# e2e tests
+$ pnpm run test:e2e
+
+# test coverage
+$ pnpm run test:cov
+```
+
+## Deployment
+
+When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
+
+If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+
+```bash
+$ pnpm install -g @nestjs/mau
+$ mau deploy
+```
+
+With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+
+## Resources
+
+Check out a few resources that may come in handy when working with NestJS:
+
+- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
+- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
+- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
+- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
+- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
+- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
+- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
+- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
+
+## Support
+
+Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+
+## Stay in touch
+
+- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
+- Website - [https://nestjs.com](https://nestjs.com/)
+- Twitter - [@nestframework](https://twitter.com/nestframework)
+
+## License
+
+Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+</file>
+
+<file path="apps/web/app/admin/ingredients/page.tsx">
+import { AdminIngredients } from '@/components/admin/admin-ingredients';
+⋮----
+export default function AdminIngredientsPage()
+</file>
+
+<file path="apps/web/app/admin/recipes/[id]/edit/page.tsx">
+import { EditRecipeForm } from '@/components/admin/edit-recipe-form';
+⋮----
+type EditRecipePageProps = {
+  params: Promise<{
+    id: string;
+  }>;
+};
+⋮----
+export default async function EditRecipePage({
+  params,
+}: EditRecipePageProps)
+⋮----
+recipeId=
+</file>
+
+<file path="apps/web/app/admin/recipes/new/page.tsx">
+import { RecipeForm } from '@/components/admin/recipe-form';
+⋮----
+export default function NewRecipePage()
+</file>
+
+<file path="apps/web/app/admin/recipes/page.tsx">
+import { AdminRecipes } from '@/components/admin/admin-recipes';
+⋮----
+export default function AdminRecipesPage()
+</file>
+
+<file path="apps/web/app/admin/layout.tsx">
+import type { ReactNode } from 'react';
+⋮----
+import { AdminShell } from '@/components/admin/admin-shell';
+⋮----
+type AdminLayoutProps = {
+  children: ReactNode;
+};
+⋮----
+export default function AdminLayout({
+  children,
+}: AdminLayoutProps)
+</file>
+
+<file path="apps/web/app/admin/page.tsx">
+export default function AdminPage()
+</file>
+
+<file path="apps/web/app/favorites/page.tsx">
+import { FavoritesList } from '@/components/favorites/favorites-list';
+⋮----
+export default function FavoritesPage()
+</file>
+
+<file path="apps/web/app/login/page.tsx">
+import Link from 'next/link';
+⋮----
+import { LoginForm } from '@/components/auth/login-form';
+⋮----
+export default function LoginPage()
+</file>
+
+<file path="apps/web/app/pantry/page.tsx">
+import { PantryList } from '@/components/pantry/pantry-list';
+⋮----
+export default function PantryPage()
+</file>
+
+<file path="apps/web/app/recipes/[slug]/page.tsx">
+import Link from 'next/link';
+import { FavoriteButton } from '@/components/recipes/favorite-button';
+import { notFound } from 'next/navigation';
+import { ReviewsSection } from '@/components/reviews/reviews-section';
+⋮----
+import { apiFetch } from '@/lib/api';
+import type { Recipe } from '@/types/recipe';
+⋮----
+type RecipeDetailPageProps = {
+  params: Promise<{
+    slug: string;
+  }>;
+};
+</file>
+
+<file path="apps/web/app/register/page.tsx">
+import Link from 'next/link';
+⋮----
+import { RegisterForm } from '@/components/auth/register-form';
+⋮----
+export default function RegisterPage()
+</file>
+
+<file path="apps/web/app/globals.css">
+@import "tailwindcss";
+⋮----
+:root {
+⋮----
+* {
+⋮----
+html {
+⋮----
+body {
+⋮----
+a {
+⋮----
+button,
+⋮----
+::selection {
+</file>
+
+<file path="apps/web/app/layout.tsx">
+import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
+⋮----
+import { Header } from "@/components/layout/header";
+⋮----
+export default function RootLayout({
+  children,
+}: LayoutProps<"/">)
+</file>
+
+<file path="apps/web/app/page.tsx">
+import { RecipeGrid } from '@/components/recipes/recipe-grid';
+import { apiFetch } from '@/lib/api';
+import type { Recipe } from '@/types/recipe';
+</file>
+
+<file path="apps/web/components/admin/admin-ingredients.tsx">
+import {
+  FormEvent,
+  useCallback,
+  useEffect,
+  useState,
+} from 'react';
+⋮----
+import {
+  apiFetch,
+  authApiFetch,
+} from '@/lib/api';
+⋮----
+type Ingredient = {
+  id: number;
+  name: string;
+  slug: string;
+  description: string | null;
+  imageUrl: string | null;
+  createdAt: string;
+  updatedAt: string;
+};
+⋮----
+function generateSlug(value: string)
+⋮----
+function changeName(value: string)
+⋮----
+function resetForm()
+⋮----
+function startEdit(
+    ingredient: Ingredient,
+  )
+⋮----
+async function handleSubmit(
+    event: FormEvent<HTMLFormElement>,
+  )
+⋮----
+async function deleteIngredient(
+    ingredient: Ingredient,
+  )
+</file>
+
+<file path="apps/web/components/admin/admin-recipes.tsx">
+import Link from 'next/link';
+import {
+  useCallback,
+  useEffect,
+  useState,
+} from 'react';
+⋮----
+import { apiFetch } from '@/lib/api';
+import type { Recipe } from '@/types/recipe';
+</file>
+
+<file path="apps/web/components/admin/admin-shell.tsx">
+import Link from 'next/link';
+import { useEffect, useState } from 'react';
+import { usePathname, useRouter } from 'next/navigation';
+⋮----
+import { authApiFetch } from '@/lib/api';
+⋮----
+type MeResponse = {
+  id: number;
+  email: string;
+  role: 'USER' | 'ADMIN';
+};
+⋮----
+type AdminShellProps = {
+  children: React.ReactNode;
+};
+⋮----
+async function checkAdmin()
+</file>
+
+<file path="apps/web/components/admin/edit-recipe-form.tsx">
+import {
+  FormEvent,
+  useEffect,
+  useState,
+} from 'react';
+import {
+  useRouter,
+} from 'next/navigation';
+⋮----
+import {
+  apiFetch,
+  authApiFetch,
+} from '@/lib/api';
+⋮----
+type Category = {
+  id: number;
+  name: string;
+};
+⋮----
+type IngredientOption = {
+  id: number;
+  name: string;
+};
+⋮----
+type RecipeIngredient = {
+  id: number;
+  ingredientId: number;
+  quantity: string | null;
+  unit: string | null;
+  note: string | null;
+};
+⋮----
+type RecipeStep = {
+  id: number;
+  stepNumber: number;
+  instruction: string;
+  imageUrl: string | null;
+};
+⋮----
+type RecipeDetail = {
+  id: number;
+  title: string;
+  slug: string;
+  description: string | null;
+  imageUrl: string | null;
+
+  servings: number;
+  prepMinutes: number | null;
+  cookMinutes: number | null;
+
+  difficulty:
+    | 'EASY'
+    | 'MEDIUM'
+    | 'HARD';
+
+  status:
+    | 'DRAFT'
+    | 'PUBLISHED'
+    | 'ARCHIVED';
+
+  categoryId: number;
+
+  ingredients: RecipeIngredient[];
+  steps: RecipeStep[];
+};
+⋮----
+type IngredientRow = {
+  ingredientId: string;
+  quantity: string;
+  unit: string;
+  note: string;
+};
+⋮----
+type StepRow = {
+  stepNumber: number;
+  instruction: string;
+};
+⋮----
+type EditRecipeFormProps = {
+  recipeId: number;
+};
+⋮----
+async function loadData()
+⋮----
+function addIngredient()
+⋮----
+function updateIngredient(
+    index: number,
+    field: keyof IngredientRow,
+    value: string,
+  )
+⋮----
+function removeIngredient(
+    index: number,
+  )
+⋮----
+function addStep()
+⋮----
+function updateStep(
+    index: number,
+    instruction: string,
+  )
+⋮----
+function removeStep(
+    index: number,
+  )
+⋮----
+async function handleSubmit(
+    event: FormEvent<HTMLFormElement>,
+  )
+</file>
+
+<file path="apps/web/components/admin/recipe-form.tsx">
+import {
+  FormEvent,
+  useEffect,
+  useState,
+} from 'react';
+import { useRouter } from 'next/navigation';
+⋮----
+import {
+  apiFetch,
+  authApiFetch,
+} from '@/lib/api';
+⋮----
+type Category = {
+  id: number;
+  name: string;
+};
+⋮----
+type Ingredient = {
+  id: number;
+  name: string;
+};
+⋮----
+type IngredientRow = {
+  ingredientId: string;
+  quantity: string;
+  unit: string;
+  note: string;
+};
+⋮----
+type StepRow = {
+  stepNumber: number;
+  instruction: string;
+};
+⋮----
+async function loadOptions()
+⋮----
+function generateSlug(value: string)
+⋮----
+function changeTitle(value: string)
+⋮----
+function addIngredientRow()
+⋮----
+function removeIngredientRow(
+    index: number,
+  )
+⋮----
+function updateIngredientRow(
+    index: number,
+    field: keyof IngredientRow,
+    value: string,
+  )
+⋮----
+function addStep()
+⋮----
+function removeStep(index: number)
+⋮----
+function updateStep(
+    index: number,
+    value: string,
+  )
+⋮----
+async function handleSubmit(
+    event: FormEvent<HTMLFormElement>,
+  )
+⋮----
+removeIngredientRow(
+⋮----
+removeStep(index)
+</file>
+
+<file path="apps/web/components/auth/login-form.tsx">
+import { FormEvent, useState } from 'react';
+import { useRouter } from 'next/navigation';
+⋮----
+import { apiFetch } from '@/lib/api';
+import { saveAccessToken } from '@/lib/auth/token';
+⋮----
+type LoginResponse = {
+  accessToken: string;
+
+  user: {
+    id: number;
+    email: string;
+    fullName: string;
+    avatarUrl: string | null;
+    role: 'USER' | 'ADMIN';
+  };
+};
+⋮----
+async function handleSubmit(
+    event: FormEvent<HTMLFormElement>,
+  )
+</file>
+
+<file path="apps/web/components/auth/register-form.tsx">
+import { FormEvent, useState } from 'react';
+import { useRouter } from 'next/navigation';
+⋮----
+import { apiFetch } from '@/lib/api';
+⋮----
+type RegisterResponse = {
+  message: string;
+
+  user: {
+    id: number;
+    email: string;
+    fullName: string;
+    avatarUrl: string | null;
+    role: 'USER' | 'ADMIN';
+    isActive: boolean;
+    createdAt: string;
+  };
+};
+⋮----
+export function RegisterForm()
+⋮----
+async function handleSubmit(
+    event: FormEvent<HTMLFormElement>,
+  )
+</file>
+
+<file path="apps/web/components/favorites/favorites-list.tsx">
+import Link from 'next/link';
+import {
+  useCallback,
+  useEffect,
+  useState,
+} from 'react';
+⋮----
+import { authApiFetch } from '@/lib/api';
+⋮----
+type Favorite = {
+  id: number;
+  recipeId: number;
+  createdAt: string;
+
+  recipe: {
+    id: number;
+    title: string;
+    slug: string;
+    description: string | null;
+    imageUrl: string | null;
+    servings: number;
+    prepMinutes: number | null;
+    cookMinutes: number | null;
+    difficulty: 'EASY' | 'MEDIUM' | 'HARD';
+
+    category: {
+      id: number;
+      name: string;
+      slug: string;
+    };
+  };
+};
+⋮----
+async function removeFavorite(
+    recipeId: number,
+    title: string,
+  )
+</file>
+
+<file path="apps/web/components/layout/header.tsx">
+import Link from 'next/link';
+import { useEffect, useState } from 'react';
+⋮----
+import { authApiFetch } from '@/lib/api';
+import {
+  AUTH_CHANGED_EVENT,
+  getAccessToken,
+  removeAccessToken,
+} from '@/lib/auth/token';
+⋮----
+type MeResponse = {
+  id: number;
+  email: string;
+  role: 'USER' | 'ADMIN';
+};
+⋮----
+async function loadUser()
+⋮----
+function handleAuthChanged()
+⋮----
+function logout()
+</file>
+
+<file path="apps/web/components/pantry/add-pantry-item-form.tsx">
+import {
+  FormEvent,
+  useEffect,
+  useState,
+} from 'react';
+⋮----
+import {
+  apiFetch,
+  authApiFetch,
+} from '@/lib/api';
+⋮----
+type Ingredient = {
+  id: number;
+  name: string;
+};
+⋮----
+type AddPantryItemFormProps = {
+  onAdded: () => void;
+};
+⋮----
+async function loadIngredients()
+⋮----
+async function handleSubmit(
+    event: FormEvent<HTMLFormElement>,
+  )
+</file>
+
+<file path="apps/web/components/pantry/pantry-list.tsx">
+import {
+  useCallback,
+  useEffect,
+  useState,
+} from 'react';
+import Link from 'next/link';
+⋮----
+import { authApiFetch } from '@/lib/api';
+import { AddPantryItemForm } from './add-pantry-item-form';
+⋮----
+type PantryItem = {
+  id: number;
+  ingredientId: number;
+  quantity: string | null;
+  unit: string | null;
+  expiresAt: string | null;
+
+  ingredient: {
+    id: number;
+    name: string;
+    slug: string;
+    description: string | null;
+    imageUrl: string | null;
+  };
+};
+⋮----
+function startEdit(item: PantryItem)
+⋮----
+function cancelEdit()
+⋮----
+async function saveEdit(id: number)
+⋮----
+async function deleteItem(
+    id: number,
+    ingredientName: string,
+  )
+⋮----
+void loadPantry();
+</file>
+
+<file path="apps/web/components/recipes/favorite-button.tsx">
+import {
+  useEffect,
+  useState,
+} from 'react';
+⋮----
+import { authApiFetch } from '@/lib/api';
+⋮----
+type Favorite = {
+  id: number;
+  recipeId: number;
+};
+⋮----
+type FavoriteButtonProps = {
+  recipeId: number;
+};
+⋮----
+async function loadFavoriteState()
+⋮----
+// Chưa đăng nhập:
+// vẫn cho trang công thức hiển thị bình thường.
+⋮----
+async function toggleFavorite()
+⋮----
+/*
+   * Quan trọng:
+   * Server và lần render đầu tiên ở browser
+   * phải tạo ra HTML giống nhau.
+   */
+</file>
+
+<file path="apps/web/components/recipes/recipe-card.tsx">
+import Link from 'next/link';
+⋮----
+import type { Recipe } from '@/types/recipe';
+⋮----
+type RecipeCardProps = {
+  recipe: Recipe;
+};
+⋮----
+export function RecipeCard({
+  recipe,
+}: RecipeCardProps)
+</file>
+
+<file path="apps/web/components/recipes/recipe-grid.tsx">
+import type { Recipe } from '@/types/recipe';
+import { RecipeCard } from './recipe-card';
+⋮----
+type RecipeGridProps = {
+  recipes: Recipe[];
+};
+⋮----
+export function RecipeGrid({
+  recipes,
+}: RecipeGridProps)
+</file>
+
+<file path="apps/web/components/reviews/reviews-section.tsx">
+import {
+  FormEvent,
+  useCallback,
+  useEffect,
+  useState,
+} from 'react';
+⋮----
+import {
+  apiFetch,
+  authApiFetch,
+} from '@/lib/api';
+⋮----
+type Review = {
+  id: number;
+  userId: number;
+  recipeId: number;
+  rating: number;
+  comment: string | null;
+  createdAt: string;
+  updatedAt: string;
+
+  user: {
+    id: number;
+    fullName: string;
+    avatarUrl: string | null;
+  };
+};
+⋮----
+type ReviewSummary = {
+  recipeId: number;
+  averageRating: number;
+  totalReviews: number;
+
+  distribution: {
+    1: number;
+    2: number;
+    3: number;
+    4: number;
+    5: number;
+  };
+};
+⋮----
+type MeResponse = {
+  id: number;
+  email: string;
+  role: 'USER' | 'ADMIN';
+};
+⋮----
+type ReviewsSectionProps = {
+  recipeId: number;
+};
+⋮----
+async function loadCurrentUser()
+⋮----
+async function handleSubmit(
+    event: FormEvent<HTMLFormElement>,
+  )
+⋮----
+function startEdit(review: Review)
+⋮----
+function cancelEdit()
+⋮----
+async function saveEdit(
+    reviewId: number,
+  )
+⋮----
+async function deleteReview(
+    reviewId: number,
+  )
+⋮----
+{'★'.repeat(
+                        review.rating,
+                      )}
+</file>
+
+<file path="apps/web/lib/auth/token.ts">
+export function saveAccessToken(
+  token: string,
+)
+⋮----
+export function getAccessToken()
+⋮----
+export function removeAccessToken()
+</file>
+
+<file path="apps/web/lib/api.ts">
+import { getAccessToken } from '@/lib/auth/token';
+⋮----
+export async function apiFetch<T>(
+  path: string,
+  options: RequestInit = {},
+): Promise<T>
+⋮----
+export async function authApiFetch<T>(
+  path: string,
+  options: RequestInit = {},
+): Promise<T>
+</file>
+
+<file path="apps/web/public/file.svg">
+<svg fill="none" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M14.5 13.5V5.41a1 1 0 0 0-.3-.7L9.8.29A1 1 0 0 0 9.08 0H1.5v13.5A2.5 2.5 0 0 0 4 16h8a2.5 2.5 0 0 0 2.5-2.5m-1.5 0v-7H8v-5H3v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1M9.5 5V2.12L12.38 5zM5.13 5h-.62v1.25h2.12V5zm-.62 3h7.12v1.25H4.5zm.62 3h-.62v1.25h7.12V11z" clip-rule="evenodd" fill="#666" fill-rule="evenodd"/></svg>
+</file>
+
+<file path="apps/web/public/globe.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><g clip-path="url(#a)"><path fill-rule="evenodd" clip-rule="evenodd" d="M10.27 14.1a6.5 6.5 0 0 0 3.67-3.45q-1.24.21-2.7.34-.31 1.83-.97 3.1M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.48-1.52a7 7 0 0 1-.96 0H7.5a4 4 0 0 1-.84-1.32q-.38-.89-.63-2.08a40 40 0 0 0 3.92 0q-.25 1.2-.63 2.08a4 4 0 0 1-.84 1.31zm2.94-4.76q1.66-.15 2.95-.43a7 7 0 0 0 0-2.58q-1.3-.27-2.95-.43a18 18 0 0 1 0 3.44m-1.27-3.54a17 17 0 0 1 0 3.64 39 39 0 0 1-4.3 0 17 17 0 0 1 0-3.64 39 39 0 0 1 4.3 0m1.1-1.17q1.45.13 2.69.34a6.5 6.5 0 0 0-3.67-3.44q.65 1.26.98 3.1M8.48 1.5l.01.02q.41.37.84 1.31.38.89.63 2.08a40 40 0 0 0-3.92 0q.25-1.2.63-2.08a4 4 0 0 1 .85-1.32 7 7 0 0 1 .96 0m-2.75.4a6.5 6.5 0 0 0-3.67 3.44 29 29 0 0 1 2.7-.34q.31-1.83.97-3.1M4.58 6.28q-1.66.16-2.95.43a7 7 0 0 0 0 2.58q1.3.27 2.95.43a18 18 0 0 1 0-3.44m.17 4.71q-1.45-.12-2.69-.34a6.5 6.5 0 0 0 3.67 3.44q-.65-1.27-.98-3.1" fill="#666"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h16v16H0z"/></clipPath></defs></svg>
+</file>
+
+<file path="apps/web/public/next.svg">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 394 80"><path fill="#000" d="M262 0h68.5v12.7h-27.2v66.6h-13.6V12.7H262V0ZM149 0v12.7H94v20.4h44.3v12.6H94v21h55v12.6H80.5V0h68.7zm34.3 0h-17.8l63.8 79.4h17.9l-32-39.7 32-39.6h-17.9l-23 28.6-23-28.6zm18.3 56.7-9-11-27.1 33.7h17.8l18.3-22.7z"/><path fill="#000" d="M81 79.3 17 0H0v79.3h13.6V17l50.2 62.3H81Zm252.6-.4c-1 0-1.8-.4-2.5-1s-1.1-1.6-1.1-2.6.3-1.8 1-2.5 1.6-1 2.6-1 1.8.3 2.5 1a3.4 3.4 0 0 1 .6 4.3 3.7 3.7 0 0 1-3 1.8zm23.2-33.5h6v23.3c0 2.1-.4 4-1.3 5.5a9.1 9.1 0 0 1-3.8 3.5c-1.6.8-3.5 1.3-5.7 1.3-2 0-3.7-.4-5.3-1s-2.8-1.8-3.7-3.2c-.9-1.3-1.4-3-1.4-5h6c.1.8.3 1.6.7 2.2s1 1.2 1.6 1.5c.7.4 1.5.5 2.4.5 1 0 1.8-.2 2.4-.6a4 4 0 0 0 1.6-1.8c.3-.8.5-1.8.5-3V45.5zm30.9 9.1a4.4 4.4 0 0 0-2-3.3 7.5 7.5 0 0 0-4.3-1.1c-1.3 0-2.4.2-3.3.5-.9.4-1.6 1-2 1.6a3.5 3.5 0 0 0-.3 4c.3.5.7.9 1.3 1.2l1.8 1 2 .5 3.2.8c1.3.3 2.5.7 3.7 1.2a13 13 0 0 1 3.2 1.8 8.1 8.1 0 0 1 3 6.5c0 2-.5 3.7-1.5 5.1a10 10 0 0 1-4.4 3.5c-1.8.8-4.1 1.2-6.8 1.2-2.6 0-4.9-.4-6.8-1.2-2-.8-3.4-2-4.5-3.5a10 10 0 0 1-1.7-5.6h6a5 5 0 0 0 3.5 4.6c1 .4 2.2.6 3.4.6 1.3 0 2.5-.2 3.5-.6 1-.4 1.8-1 2.4-1.7a4 4 0 0 0 .8-2.4c0-.9-.2-1.6-.7-2.2a11 11 0 0 0-2.1-1.4l-3.2-1-3.8-1c-2.8-.7-5-1.7-6.6-3.2a7.2 7.2 0 0 1-2.4-5.7 8 8 0 0 1 1.7-5 10 10 0 0 1 4.3-3.5c2-.8 4-1.2 6.4-1.2 2.3 0 4.4.4 6.2 1.2 1.8.8 3.2 2 4.3 3.4 1 1.4 1.5 3 1.5 5h-5.8z"/></svg>
+</file>
+
+<file path="apps/web/public/vercel.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1155 1000"><path d="m577.3 0 577.4 1000H0z" fill="#fff"/></svg>
+</file>
+
+<file path="apps/web/public/window.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" clip-rule="evenodd" d="M1.5 2.5h13v10a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1zM0 1h16v11.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 0 12.5zm3.75 4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M7 4.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m1.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5" fill="#666"/></svg>
+</file>
+
+<file path="apps/web/types/recipe.ts">
+export type Category = {
+  id: number;
+  name: string;
+  slug: string;
+  description: string | null;
+};
+⋮----
+export type Ingredient = {
+  id: number;
+  name: string;
+  slug: string;
+  description: string | null;
+  imageUrl: string | null;
+};
+⋮----
+export type RecipeIngredient = {
+  id: number;
+  ingredientId: number;
+  quantity: string | null;
+  unit: string | null;
+  note: string | null;
+  ingredient: Ingredient;
+};
+⋮----
+export type RecipeStep = {
+  id: number;
+  stepNumber: number;
+  instruction: string;
+  imageUrl: string | null;
+};
+⋮----
+export type Recipe = {
+  id: number;
+  title: string;
+  slug: string;
+  description: string | null;
+  imageUrl: string | null;
+  servings: number;
+  prepMinutes: number | null;
+  cookMinutes: number | null;
+  difficulty: 'EASY' | 'MEDIUM' | 'HARD';
+  status: 'DRAFT' | 'PUBLISHED' | 'ARCHIVED';
+  category: Category;
+  ingredients: RecipeIngredient[];
+  steps: RecipeStep[];
+};
+</file>
+
+<file path="apps/web/.gitignore">
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+</file>
+
+<file path="apps/web/AGENTS.md">
+<!-- BEGIN:nextjs-agent-rules -->
+
+# This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+</file>
+
+<file path="apps/web/CLAUDE.md">
+@AGENTS.md
+</file>
+
+<file path="apps/web/eslint.config.mjs">
+// Override default ignores of eslint-config-next.
+⋮----
+// Default ignores of eslint-config-next:
+</file>
+
+<file path="apps/web/next.config.ts">
+import type { NextConfig } from "next";
+import path from "node:path";
+</file>
+
+<file path="apps/web/postcss.config.mjs">
+
+</file>
+
+<file path="apps/web/README.md">
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+</file>
+
+<file path="scripts/analyze_dataset.py">
+DATA_PATH = Path("data/processed/recipenlg_100_sample.json")
+⋮----
+def analyze_dataset()
+⋮----
+recipes = json.load(file)
+⋮----
+titles = [
+⋮----
+title_counts = Counter(titles)
+duplicates = sum(
+⋮----
+ingredient_counts = [
+</file>
+
+<file path="scripts/apply_ingredient_names.py">
+INPUT = Path("data/processed/recipenlg_normalized.json")
+OUTPUT = Path("data/processed/recipenlg_canonical.json")
+REPORT = Path("data/processed/canonical_report.json")
+⋮----
+def main()
+⋮----
+recipes = json.load(f)
+⋮----
+before = set()
+after = set()
+changes = Counter()
+total = 0
+⋮----
+original_name = ingredient["ingredient_name"]
+result = normalize_ingredient_name(original_name)
+⋮----
+report = {
+</file>
+
+<file path="scripts/export_review.py">
+INPUT = Path("data/processed/recipenlg_normalized.json")
+OUTPUT = Path("data/processed/ingredients_review.csv")
+⋮----
+REVIEW_STATUSES = {
+⋮----
+recipes = json.load(file)
+⋮----
+rows = []
+⋮----
+status = ingredient["normalization_status"]
+⋮----
+writer = csv.DictWriter(
+</file>
+
+<file path="scripts/extract_sample.py">
+input_path = Path("data/raw/recipenlg_sample.csv")
+output_path = Path("data/processed/recipenlg_100_sample.json")
+⋮----
+recipes = []
+⋮----
+reader = csv.DictReader(file)
+⋮----
+ingredients = json.loads(row["ingredients"])
+directions = json.loads(row["directions"])
+ner = json.loads(row["NER"])
+</file>
+
+<file path="scripts/inspect_ingredients.py">
+DATA_PATH = Path("data/processed/recipenlg_100_sample.json")
+⋮----
+recipes = json.load(file)
+⋮----
+count = 0
+</file>
+
+<file path="scripts/normalize_dataset.py">
+INPUT_FILE = Path("data/processed/recipenlg_dataset.json")
+OUTPUT_FILE = Path("data/processed/recipenlg_normalized.json")
+REPORT_FILE = Path("data/processed/normalization_report.json")
+⋮----
+def main()
+⋮----
+recipes = json.load(file)
+⋮----
+normalized_recipes = []
+status_counter = Counter()
+unit_counter = Counter()
+total_ingredients = 0
+⋮----
+normalized_ingredients = []
+⋮----
+ingredient = normalize_ingredient(raw_ingredient)
+⋮----
+report = {
+⋮----
+percentage = (
+</file>
+
+<file path="scripts/normalize_ingredient_names.py">
+# Các cách viết đã xác nhận là tương đương
+ALIASES = {
+⋮----
+# Chỉ tách các từ mô tả cách sơ chế rõ ràng
+PREPARATION_WORDS = {
+⋮----
+def normalize_ingredient_name(name)
+⋮----
+original_name = name.strip()
+text = re.sub(r"\s+", " ", original_name.lower())
+⋮----
+preparation = []
+⋮----
+# Ví dụ: "onion, chopped"
+parts = [p.strip() for p in text.split(",")]
+base = parts[0]
+⋮----
+# Không tự ý loại bỏ mô tả chưa hiểu
+⋮----
+# Ví dụ: "chopped onion"
+words = base.split()
+⋮----
+base = " ".join(words)
+⋮----
+# Chỉ dùng ánh xạ đã khai báo
+canonical_name = ALIASES.get(base, base)
+⋮----
+examples = [
+⋮----
+result = normalize_ingredient_name(example)
+</file>
+
+<file path="scripts/normalize_ingredients.py">
+# Đơn vị có thể quy đổi chính xác
+CONVERSIONS = {
+⋮----
+# Đơn vị nấu ăn giữ nguyên
+⋮----
+COOKING_UNITS = {
+⋮----
+# Cốc
+⋮----
+# Thìa cà phê
+⋮----
+# Thìa canh
+⋮----
+# Đơn vị thể tích trong công thức Mỹ
+⋮----
+# Lượng nhỏ, không xác định chính xác
+⋮----
+# Đơn vị đóng gói
+PACKAGE_UNITS = {
+⋮----
+ALL_UNITS = {
+⋮----
+SIZE_WORDS = {
+⋮----
+NUMBER = r"\d+(?:\.\d+)?(?:/\d+)?"
+QUANTITY = rf"{NUMBER}(?:\s+{NUMBER})?"
+⋮----
+UNIT_PATTERN = "|".join(
+⋮----
+def parse_number(text)
+⋮----
+def convert_quantity(quantity, unit)
+⋮----
+def normalize_ingredient(text)
+⋮----
+original = text.strip()
+remaining = original
+⋮----
+quantity = None
+unit = None
+size = None
+package_detail = None
+quantity_modifier = None
+secondary_measurement = None
+cut_size = None
+needs_review = False
+# Định lượng đóng gói viết không rõ ràng
+⋮----
+needs_review = True
+⋮----
+# Nhiều kích thước đóng gói trong cùng một dòng
+⋮----
+# 1. Nhận diện số lượng đầu dòng
+match = re.match(
+⋮----
+quantity = parse_number(match.group(1))
+remaining = remaining[match.end():].strip()
+⋮----
+# 2. Nhận diện lượng định tính không có số
+# Ví dụ: dash of vanilla, pinch of salt
+⋮----
+qualitative_match = re.match(
+⋮----
+unit = qualitative_match.group(1).lower()
+remaining = qualitative_match.group(2).strip()
+⋮----
+# 3. Nhận diện thông tin bao bì
+package_match = re.match(
+⋮----
+package_detail = package_match.group(1)
+remaining = remaining[package_match.end():].strip()
+⋮----
+# 4. Nhận diện kích thước
+size_match = re.match(
+⋮----
+size = size_match.group(1).lower()
+remaining = remaining[size_match.end():].strip()
+# Trọng lượng đóng gói nằm sau kích thước
+# Ví dụ: 1 large (28 oz.) can Bush's beans
+⋮----
+sized_package_match = re.match(
+⋮----
+package_detail = (
+remaining = remaining[sized_package_match.end():].strip()
+# 5. Nhận diện mô tả định lượng trước đơn vị
+# Ví dụ: 3 level tsp. soda
+modifier_match = re.match(
+⋮----
+quantity_modifier = modifier_match.group(1).lower()
+remaining = remaining[modifier_match.end():].strip()
+⋮----
+# 6. Nhận diện đơn vị
+⋮----
+unit_match = re.match(
+⋮----
+raw_unit = unit_match.group(1).lower()
+unit = ALL_UNITS[raw_unit]
+remaining = remaining[unit_match.end():].strip()
+# Trọng lượng bao bì nằm sau đơn vị
+# Ví dụ: 4 pkg. (8 oz.) cream cheese
+⋮----
+trailing_package = re.match(
+⋮----
+remaining = remaining[trailing_package.end():].strip()
+# Đơn vị đóng gói theo sau trọng lượng
+# Ví dụ: 10 oz. pkg. frozen broccoli
+⋮----
+remaining = re.sub(
+⋮----
+# Định lượng phụ: 1 lb. (3 1/2 c.) powdered sugar
+secondary_match = re.match(
+⋮----
+secondary_measurement = (
+remaining = remaining[secondary_match.end():].strip()
+⋮----
+# Kích thước cắt: sliced (1/4-inch) green onion
+cut_match = re.search(
+⋮----
+cut_size = cut_match.group(1)
+remaining = (
+remaining = re.sub(r"\s+", " ", remaining).strip()
+# 7. Giữ kích thước riêng cho mọi nguyên liệu
+# Ví dụ: 1 large whole chicken
+# quantity=1, size=large, name=whole chicken
+⋮----
+# Nếu modifier không đi cùng đơn vị,
+# trả modifier về tên để tránh mất dữ liệu
+⋮----
+remaining = f"{quantity_modifier} {remaining}".strip()
+⋮----
+# 8. Loại bỏ "of" sau đơn vị định tính
+⋮----
+# 9. Nhận diện nguyên liệu tùy chọn
+optional = bool(
+⋮----
+# 10. Quy đổi chính xác sang g/ml
+⋮----
+# 11. Quy đổi trọng lượng ghi trên bao bì
+⋮----
+package_weight_match = re.fullmatch(
+⋮----
+package_quantity = parse_number(
+package_unit = re.sub(
+⋮----
+# 12. Phân loại trạng thái
+⋮----
+status = "NEEDS_REVIEW"
+⋮----
+status = "STANDARDIZED"
+⋮----
+status = "VALID_COOKING_UNIT"
+⋮----
+status = "VALID_PACKAGE_UNIT"
+⋮----
+status = "VALID_COUNT"
+⋮----
+status = "QUALITATIVE_QUANTITY"
+⋮----
+status = "NO_QUANTITY"
+⋮----
+examples = [
+⋮----
+result = normalize_ingredient(example)
+</file>
+
+<file path="scripts/prepare_dataset.py">
+INPUT_FILE = Path("data/raw/recipenlg_sample.csv")
+OUTPUT_FILE = Path("data/processed/recipenlg_dataset.json")
+REPORT_FILE = Path("data/processed/dataset_report.json")
+⋮----
+TARGET_RECIPES = 1000
+⋮----
+def parse_list(value)
+⋮----
+result = json.loads(value)
+⋮----
+def recipe_key(title, ingredients)
+⋮----
+content = json.dumps(
+⋮----
+def prepare_dataset()
+⋮----
+recipes = []
+seen = set()
+⋮----
+stats = {
+⋮----
+reader = csv.DictReader(file)
+⋮----
+required = {
+⋮----
+title = row["title"].strip()
+ingredients = parse_list(row["ingredients"])
+directions = parse_list(row["directions"])
+ner = parse_list(row["NER"])
+⋮----
+key = recipe_key(title, ingredients)
+</file>
+
+<file path="scripts/test_ingredient_names.py">
+class TestIngredientNames(unittest.TestCase)
+⋮----
+def test_plural_eggs(self)
+⋮----
+def test_chopped_onion(self)
+⋮----
+result = normalize_ingredient_name("chopped onion")
+⋮----
+def test_onion_chopped(self)
+⋮----
+result = normalize_ingredient_name("onion, chopped")
+⋮----
+def test_green_peppers(self)
+⋮----
+result = normalize_ingredient_name("green peppers, diced")
+⋮----
+def test_brown_sugar(self)
+⋮----
+def test_baking_soda(self)
+⋮----
+def test_ripe_bananas(self)
+⋮----
+def test_ground_beef(self)
+⋮----
+def test_original_preserved(self)
+⋮----
+result = normalize_ingredient_name("Eggs")
+</file>
+
+<file path="scripts/test_normalization.py">
+class TestNormalization(unittest.TestCase)
+⋮----
+def test_01_weight(self)
+⋮----
+r = normalize_ingredient("1 kg beef")
+⋮----
+def test_02_volume(self)
+⋮----
+r = normalize_ingredient("250 ml milk")
+⋮----
+def test_03_cooking_unit(self)
+⋮----
+r = normalize_ingredient("1/2 tsp. salt")
+⋮----
+def test_04_package(self)
+⋮----
+r = normalize_ingredient("2 (16 oz.) pkg. frozen corn")
+⋮----
+def test_05_count(self)
+⋮----
+r = normalize_ingredient("4 boned chicken breasts")
+⋮----
+def test_06_size(self)
+⋮----
+r = normalize_ingredient("1 large whole chicken")
+⋮----
+def test_07_modifier(self)
+⋮----
+r = normalize_ingredient("3 level tsp. soda")
+⋮----
+def test_08_dash(self)
+⋮----
+r = normalize_ingredient("dash of vanilla")
+⋮----
+def test_09_no_quantity(self)
+⋮----
+r = normalize_ingredient("pepper to taste")
+⋮----
+def test_10_quart(self)
+⋮----
+r = normalize_ingredient("1 qt. cleaned strawberries")
+⋮----
+def test_11_pint(self)
+⋮----
+r = normalize_ingredient("1 pt. sour cream")
+⋮----
+def test_12_original_preserved(self)
+⋮----
+text = "1 large whole chicken"
+r = normalize_ingredient(text)
+⋮----
+def test_hyphenated_package_weight_needs_review(self)
+⋮----
+result = normalize_ingredient(
+⋮----
+def test_trailing_package_weight_not_in_name(self)
+⋮----
+def test_compound_package_quantity_needs_review(self)
+⋮----
+def test_weight_followed_by_package_unit(self)
+⋮----
+def test_secondary_measurement_preserved(self)
+⋮----
+def test_cut_size_not_treated_as_weight(self)
+⋮----
+def test_large_can_with_weight(self)
+⋮----
+def test_small_package_with_weight(self)
+</file>
+
+<file path="compose.yaml">
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: web-am-thuc-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  redis:
+    image: redis:8-alpine
+    container_name: web-am-thuc-redis
+    restart: unless-stopped
+
+    command:
+      [
+        "redis-server",
+        "--requirepass",
+        "${REDIS_PASSWORD}"
+      ]
+
+    ports:
+      - "127.0.0.1:${REDIS_PORT:-6379}:6379"
+
+    volumes:
+      - redis_data:/data
+
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "redis-cli",
+          "-a",
+          "${REDIS_PASSWORD}",
+          "ping"
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
+  redis_data:
+</file>
+
+<file path="pnpm-workspace.yaml">
+packages:
+  - "apps/*"
+  - "packages/*"
+allowBuilds:
+  '@prisma/engines': true
+  '@scarf/scarf': true
+  bcrypt: true
+  prisma: true
+  unrs-resolver: true
+</file>
+
+<file path="README.md">
+# Web-am-thuc
+</file>
+
+<file path="scripts/audit_normalization.py">
+INPUT = Path("data/processed/recipenlg_normalized.json")
+OUTPUT = Path("data/processed/normalization_audit.json")
+⋮----
+VALID_STATUSES = {
+⋮----
+recipes = json.load(f)
+⋮----
+groups = Counter()
+examples = {}
+unrecognized = []
+needs_review = []
+schema_errors = []
+total_ingredients = 0
+⋮----
+status = item.get("normalization_status")
+name = item.get("ingredient_name")
+original = item.get("original_text", "")
+⋮----
+record = {
+⋮----
+status = "UNKNOWN_STATUS"
+⋮----
+report = {
+⋮----
+percentage = count / total_ingredients * 100
+</file>
+
+<file path=".gitignore">
+# Environment
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# NestJS
+dist/
+coverage/
+
+# Logs
+*.log
+pnpm-debug.log*
+
+# Research experiment logs
+!/reports/**/logs/*.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+# Local environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build outputs
+**/dist/
+**/.next/
+**/coverage/
+
+# AI / editor tooling
+**/.windsurf/
+**/.claude/
+**/.agents/
+
+# Recipe datasets - keep local until licensing is verified
+/data/raw/
+/data/processed/
+
+# Local Python test backups
+*.py.bak
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Windows metadata
+*:Zone.Identifier
+</file>
+
+</files>

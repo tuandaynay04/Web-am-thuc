@@ -1,0 +1,19 @@
+test_01_valid_50_queries (__main__.TestOfficialValidator.test_01_valid_50_queries) ... ok
+test_02_only_25_queries (__main__.TestOfficialValidator.test_02_only_25_queries) ... ok
+test_03_more_than_50_queries (__main__.TestOfficialValidator.test_03_more_than_50_queries) ... ok
+test_04_invalid_query_type (__main__.TestOfficialValidator.test_04_invalid_query_type) ... ok
+test_05_duplicate_query_id (__main__.TestOfficialValidator.test_05_duplicate_query_id) ... ok
+test_06_duplicate_question (__main__.TestOfficialValidator.test_06_duplicate_question) ... ok
+test_07_empty_pantry (__main__.TestOfficialValidator.test_07_empty_pantry) ... ok
+test_08_duplicate_ingredients (__main__.TestOfficialValidator.test_08_duplicate_ingredients) ... ok
+test_09_duplicate_pantry (__main__.TestOfficialValidator.test_09_duplicate_pantry) ... ok
+test_10_unconfirmed_annotation (__main__.TestOfficialValidator.test_10_unconfirmed_annotation) ... ok
+test_11_missing_independent_annotation (__main__.TestOfficialValidator.test_11_missing_independent_annotation) ... ok
+test_12_unknown_recipe_id (__main__.TestOfficialValidator.test_12_unknown_recipe_id) ... ok
+test_13_missing_relevance_labels (__main__.TestOfficialValidator.test_13_missing_relevance_labels) ... ok
+test_14_duplicate_relevance_labels (__main__.TestOfficialValidator.test_14_duplicate_relevance_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.008s
+
+OK

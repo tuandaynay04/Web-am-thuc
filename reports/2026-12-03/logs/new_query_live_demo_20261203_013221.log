@@ -1,0 +1,666 @@
+Input checksum validation: PASS
+===========================================================================
+RECIPE RETRIEVAL - LIVE MODEL DEMO
+===========================================================================
+Corpus: 1000
+Queries selected: 4
+Evaluation: EXPLORATORY DRAFT
+
+===== SAVED EVALUATION SUMMARY =====
+Metric                                C1          C2          C3
+Recall@5                          51.03%      43.45%      43.45%
+Hit@5                             84.21%      73.68%      73.68%
+Coverage                          20.52%      17.63%      17.63%
+Name feasibility                   0.00%       0.00%       0.00%
+Unjudged@5                        88.40%      88.80%      88.80%
+Queries: 50
+Recall-eligible queries: 19
+Evaluation: EXPLORATORY DRAFT
+
+Initializing retrieval models...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1104.34it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  10%|▉         | 27/282 [00:00<00:00, 259.46it/s]Loading weights:  19%|█▉        | 53/282 [00:00<00:01, 192.52it/s]Loading weights:  29%|██▉       | 82/282 [00:00<00:00, 220.96it/s]Loading weights:  38%|███▊      | 106/282 [00:00<00:00, 216.55it/s]Loading weights:  46%|████▌     | 129/282 [00:00<00:00, 158.97it/s]Loading weights:  53%|█████▎    | 150/282 [00:00<00:00, 164.90it/s]Loading weights:  60%|█████▉    | 168/282 [00:00<00:00, 154.08it/s]Loading weights: 100%|██████████| 282/282 [00:01<00:00, 277.29it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Initialization: 43.01 seconds
+
+===========================================================================
+QUERY: N016
+Question: Find recipes using these available ingredients: flour, egg, buttermilk.
+Ingredients: flour, egg, buttermilk
+Draft positive labels: 4
+
+---------------------------------------------------------------------------
+C1 - BM25 + Coverage
+---------------------------------------------------------------------------
+Recall@5: 25.00%
+Hit@5: 100.00%
+Retrieval time: 5.76 ms
+Total time: 5.76 ms
+
+1. Homemade Noodles [ID: 188]
+   Coverage: 66.67%
+   Matched: -
+   Missing: water
+   Draft label: RELEVANT (DRAFT)
+   Name feasible: False
+
+2. Pancakes [ID: 100]
+   Coverage: 42.86%
+   Matched: -
+   Missing: margarine, melted, salt, soda, sugar
+   Draft label: UNJUDGED
+   Name feasible: False
+
+3. Nana'S Cornbread(For 9-Inch Iron Skillet Or 8 X 8-Inch Pan) [ID: 203]
+   Coverage: 37.50%
+   Matched: -
+   Missing: bacon fat, baking soda, corn meal, salt, to 2 tbsp. sugar
+   Draft label: UNJUDGED
+   Name feasible: False
+
+4. Oyster Fritters [ID: 485]
+   Coverage: 42.86%
+   Matched: -
+   Missing: baking powder, baking soda, oysters (reserve juice), salt to taste
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Rhubarb Coffee Cake [ID: 6]
+   Coverage: 33.33%
+   Matched: -
+   Missing: butter, rhubarb, finely cut, salt, soda, sugar, vanilla
+   Draft label: UNJUDGED
+   Name feasible: False
+
+Actual Top 5: ['188', '100', '203', '485', '6']
+Saved Top 5:  ['188', '100', '203', '485', '6']
+Ordered match: PASS
+
+---------------------------------------------------------------------------
+C2 - Hybrid RRF + Coverage
+---------------------------------------------------------------------------
+Recall@5: 75.00%
+Hit@5: 100.00%
+Retrieval time: 71.74 ms
+Total time: 71.74 ms
+
+1. Pancakes [ID: 100]
+   Coverage: 42.86%
+   Matched: buttermilk, egg, flour
+   Missing: margarine, melted, salt, soda, sugar
+   Draft label: UNJUDGED
+   Name feasible: False
+
+2. Buttermilk Cake [ID: 865]
+   Coverage: 20.00%
+   Matched: buttermilk, egg
+   Missing: all-purpose flour, almond flavoring, baking powder, baking soda, crisco, salt, sugar, vanilla
+   Draft label: RELEVANT (DRAFT)
+   Name feasible: False
+
+3. Old Time Buttermilk Pie [ID: 326]
+   Coverage: 28.57%
+   Matched: buttermilk, egg
+   Missing: butter, flour, rounded, inch unbaked pie shell, sugar, vanilla
+   Draft label: RELEVANT (DRAFT)
+   Name feasible: False
+
+4. Pancakes [ID: 884]
+   Coverage: 25.00%
+   Matched: buttermilk, egg
+   Missing: all-purpose flour, baking powder, baking soda, oil, salt, sugar
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Buttermilk Brownie Cake [ID: 904]
+   Coverage: 22.22%
+   Matched: buttermilk, flour
+   Missing: butter, cocoa, salt, slightly beaten eggs, soda, sugar, vanilla
+   Draft label: RELEVANT (DRAFT)
+   Name feasible: False
+
+Actual Top 5: ['100', '865', '326', '884', '904']
+Saved Top 5:  ['100', '865', '326', '884', '904']
+Ordered match: PASS
+
+---------------------------------------------------------------------------
+C3 - Hybrid + Assistant
+---------------------------------------------------------------------------
+Recall@5: 75.00%
+Hit@5: 100.00%
+Retrieval time: 75.26 ms
+Total time: 75.44 ms
+
+1. Pancakes [ID: 100]
+   Coverage: 42.86%
+   Matched: buttermilk, egg, flour
+   Missing: margarine, melted, salt, soda, sugar
+   Draft label: UNJUDGED
+   Name feasible: False
+
+2. Buttermilk Cake [ID: 865]
+   Coverage: 20.00%
+   Matched: buttermilk, egg
+   Missing: all-purpose flour, almond flavoring, baking powder, baking soda, crisco, salt, sugar, vanilla
+   Draft label: RELEVANT (DRAFT)
+   Name feasible: False
+
+3. Old Time Buttermilk Pie [ID: 326]
+   Coverage: 28.57%
+   Matched: buttermilk, egg
+   Missing: butter, flour, rounded, inch unbaked pie shell, sugar, vanilla
+   Draft label: RELEVANT (DRAFT)
+   Name feasible: False
+
+4. Pancakes [ID: 884]
+   Coverage: 25.00%
+   Matched: buttermilk, egg
+   Missing: all-purpose flour, baking powder, baking soda, oil, salt, sugar
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Buttermilk Brownie Cake [ID: 904]
+   Coverage: 22.22%
+   Matched: buttermilk, flour
+   Missing: butter, cocoa, salt, slightly beaten eggs, soda, sugar, vanilla
+   Draft label: RELEVANT (DRAFT)
+   Name feasible: False
+
+Actual Top 5: ['100', '865', '326', '884', '904']
+Saved Top 5:  ['100', '865', '326', '884', '904']
+Ordered match: PASS
+
+===== ASSISTANT RESPONSE =====
+Pancakes [Recipe 100]: coverage=42.9%; missing ingredients: margarine, melted, salt, soda, sugar.
+Old Time Buttermilk Pie [Recipe 326]: coverage=28.6%; missing ingredients: butter, flour, rounded, inch unbaked pie shell, sugar, vanilla.
+Pancakes [Recipe 884]: coverage=25.0%; missing ingredients: all-purpose flour, baking powder, baking soda, oil, salt, sugar.
+Buttermilk Brownie Cake [Recipe 904]: coverage=22.2%; missing ingredients: butter, cocoa, salt, slightly beaten eggs, soda, sugar, vanilla.
+Buttermilk Cake [Recipe 865]: coverage=20.0%; missing ingredients: all-purpose flour, almond flavoring, baking powder, baking soda, crisco, salt, sugar, vanilla.
+
+Status: COMPUTED_FROM_INGREDIENTS
+Saved status match: PASS
+Hybrid vs BM25: +50.00 percentage points
+
+===========================================================================
+QUERY: N029
+Question: Find recipes using these available ingredients: pineapple, coconut, milk, sugar.
+Ingredients: pineapple, coconut, milk, sugar
+Draft positive labels: 1
+
+---------------------------------------------------------------------------
+C1 - BM25 + Coverage
+---------------------------------------------------------------------------
+Recall@5: 100.00%
+Hit@5: 100.00%
+Retrieval time: 4.17 ms
+Total time: 4.17 ms
+
+1. Coconut Pie [ID: 173]
+   Coverage: 42.86%
+   Matched: -
+   Missing: egg, melted butter, self-rising flour, vanilla
+   Draft label: RELEVANT (DRAFT)
+   Name feasible: False
+
+2. Coconut Custard Pie [ID: 394]
+   Coverage: 42.86%
+   Matched: -
+   Missing: bisquick, egg, softened oleo, vanilla
+   Draft label: UNJUDGED
+   Name feasible: False
+
+3. Ambrosia [ID: 563]
+   Coverage: 12.50%
+   Matched: -
+   Missing: flaked coconut, mandarin orange segments, drained, miniature marshmallows, nuts, pineapple chunks, drained, seedless grapes, sour cream or vanilla yogurt
+   Draft label: UNJUDGED
+   Name feasible: False
+
+4. Coconut Cream Pie Or Lemon Meringue Pie [ID: 453]
+   Coverage: 28.57%
+   Matched: -
+   Missing: butter, coconut flavoring, cornstarch, eggs, separated, unbaked pie shell
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Coconut Cream Pie(Low Calorie) [ID: 983]
+   Coverage: 20.00%
+   Matched: -
+   Missing: baked pie crust, boxes sugar-free instant vanilla pudding, cool whip (lite), low-fat milk
+   Draft label: UNJUDGED
+   Name feasible: False
+
+Actual Top 5: ['173', '394', '563', '453', '983']
+Saved Top 5:  ['173', '394', '563', '453', '983']
+Ordered match: PASS
+
+---------------------------------------------------------------------------
+C2 - Hybrid RRF + Coverage
+---------------------------------------------------------------------------
+Recall@5: 0.00%
+Hit@5: 0.00%
+Retrieval time: 66.11 ms
+Total time: 66.11 ms
+
+1. Ambrosia [ID: 563]
+   Coverage: 12.50%
+   Matched: sugar
+   Missing: flaked coconut, mandarin orange segments, drained, miniature marshmallows, nuts, pineapple chunks, drained, seedless grapes, sour cream or vanilla yogurt
+   Draft label: UNJUDGED
+   Name feasible: False
+
+2. Pineapple Souffle [ID: 258]
+   Coverage: 25.00%
+   Matched: milk, sugar
+   Missing: butter, cinnamon, egg, pineapple, drained, roasted pecans, slices bread, cubed
+   Draft label: UNJUDGED
+   Name feasible: False
+
+3. Skillet Pineapple Upside-Down Cake [ID: 557]
+   Coverage: 9.09%
+   Matched: sugar
+   Missing: baking powder, brown sugar, butter, cake flour, sifted, egg, maraschino cherries, salt, scalded milk, slices canned pineapple, vanilla
+   Draft label: UNJUDGED
+   Name feasible: False
+
+4. Carrot-Pineapple Bread [ID: 363]
+   Coverage: 9.09%
+   Matched: sugar
+   Missing: cinnamon, crushed pineapple, egg, flour, grated carrots, nuts, oil, salt, soda, vanilla
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Layered Banana Pineapple Dessert [ID: 516]
+   Coverage: 11.11%
+   Matched: sugar
+   Missing: banana, cold milk, cream cheese, softened, crushed pineapple, drained, graham cracker crumbs, margarine or butter, melted, tub cool whip, thawed, vanilla instant pudding and pie filling
+   Draft label: UNJUDGED
+   Name feasible: False
+
+Actual Top 5: ['563', '258', '557', '363', '516']
+Saved Top 5:  ['563', '258', '557', '363', '516']
+Ordered match: PASS
+
+---------------------------------------------------------------------------
+C3 - Hybrid + Assistant
+---------------------------------------------------------------------------
+Recall@5: 0.00%
+Hit@5: 0.00%
+Retrieval time: 52.23 ms
+Total time: 52.38 ms
+
+1. Ambrosia [ID: 563]
+   Coverage: 12.50%
+   Matched: sugar
+   Missing: flaked coconut, mandarin orange segments, drained, miniature marshmallows, nuts, pineapple chunks, drained, seedless grapes, sour cream or vanilla yogurt
+   Draft label: UNJUDGED
+   Name feasible: False
+
+2. Pineapple Souffle [ID: 258]
+   Coverage: 25.00%
+   Matched: milk, sugar
+   Missing: butter, cinnamon, egg, pineapple, drained, roasted pecans, slices bread, cubed
+   Draft label: UNJUDGED
+   Name feasible: False
+
+3. Skillet Pineapple Upside-Down Cake [ID: 557]
+   Coverage: 9.09%
+   Matched: sugar
+   Missing: baking powder, brown sugar, butter, cake flour, sifted, egg, maraschino cherries, salt, scalded milk, slices canned pineapple, vanilla
+   Draft label: UNJUDGED
+   Name feasible: False
+
+4. Carrot-Pineapple Bread [ID: 363]
+   Coverage: 9.09%
+   Matched: sugar
+   Missing: cinnamon, crushed pineapple, egg, flour, grated carrots, nuts, oil, salt, soda, vanilla
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Layered Banana Pineapple Dessert [ID: 516]
+   Coverage: 11.11%
+   Matched: sugar
+   Missing: banana, cold milk, cream cheese, softened, crushed pineapple, drained, graham cracker crumbs, margarine or butter, melted, tub cool whip, thawed, vanilla instant pudding and pie filling
+   Draft label: UNJUDGED
+   Name feasible: False
+
+Actual Top 5: ['563', '258', '557', '363', '516']
+Saved Top 5:  ['563', '258', '557', '363', '516']
+Ordered match: PASS
+
+===== ASSISTANT RESPONSE =====
+Pineapple Souffle [Recipe 258]: coverage=25.0%; missing ingredients: butter, cinnamon, egg, pineapple, drained, roasted pecans, slices bread, cubed.
+Ambrosia [Recipe 563]: coverage=12.5%; missing ingredients: flaked coconut, mandarin orange segments, drained, miniature marshmallows, nuts, pineapple chunks, drained, seedless grapes, sour cream or vanilla yogurt.
+Layered Banana Pineapple Dessert [Recipe 516]: coverage=11.1%; missing ingredients: banana, cold milk, cream cheese, softened, crushed pineapple, drained, graham cracker crumbs, margarine or butter, melted, tub cool whip, thawed, vanilla instant pudding and pie filling.
+Skillet Pineapple Upside-Down Cake [Recipe 557]: coverage=9.1%; missing ingredients: baking powder, brown sugar, butter, cake flour, sifted, egg, maraschino cherries, salt, scalded milk, slices canned pineapple, vanilla.
+Carrot-Pineapple Bread [Recipe 363]: coverage=9.1%; missing ingredients: cinnamon, crushed pineapple, egg, flour, grated carrots, nuts, oil, salt, soda, vanilla.
+
+Status: COMPUTED_FROM_INGREDIENTS
+Saved status match: PASS
+Hybrid vs BM25: -100.00 percentage points
+
+===========================================================================
+QUERY: N045
+Question: Find recipes using these available ingredients: rice, chicken, peas, carrot, egg, soy sauce, green onion.
+Ingredients: rice, chicken, peas, carrot, egg, soy sauce, green onion
+Draft positive labels: 1
+
+---------------------------------------------------------------------------
+C1 - BM25 + Coverage
+---------------------------------------------------------------------------
+Recall@5: 100.00%
+Hit@5: 100.00%
+Retrieval time: 7.01 ms
+Total time: 7.01 ms
+
+1. Fried Rice [ID: 267]
+   Coverage: 28.57%
+   Matched: -
+   Missing: cooked rice, green pepper, mushrooms, onion, salad oil
+   Draft label: UNJUDGED
+   Name feasible: False
+
+2. Turkey Vegetable Stir-Fry [ID: 476]
+   Coverage: 7.69%
+   Matched: -
+   Missing: brown rice, cooked, carrot, cut into julienne strips, chicken broth, coarsely chopped, cooked turkey breast, cornstarch, green onions, ground ginger, mushrooms, slivered almonds, toasted, snow peas, thawed, stalk celery, diagonally sliced, vegetable oil
+   Draft label: UNJUDGED
+   Name feasible: False
+
+3. Cashew Chicken [ID: 554]
+   Coverage: 8.33%
+   Matched: -
+   Missing: blanched cashews, chicken bouillon cube, chicken breast, cornstarch, frozen snow peas, green pepper, peanut oil, pineapple rings, powdered ginger, sherry, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+4. Chicken With Rice(Arroz Con Pollo) [ID: 549]
+   Coverage: 13.33%
+   Matched: -
+   Missing: achiote coloring or bijol, capers, cloves garlic, green pepper, olives, onion, oregano, pimentos, ready to cook chicken, cut up, salt, tomato, tomato sauce, water or broth
+   Draft label: RELEVANT (DRAFT)
+   Name feasible: False
+
+5. Sweet-N-Sour Chicken [ID: 96]
+   Coverage: 7.14%
+   Matched: -
+   Missing: carrot chunks, catsup, chicken bouillon cubes, cooked chicken, cornstarch, ginger, green pepper (large chunks), onion (large chunks), packed brown sugar, pineapple chunks, shortening, vinegar, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+Actual Top 5: ['267', '476', '554', '549', '96']
+Saved Top 5:  ['267', '476', '554', '549', '96']
+Ordered match: PASS
+
+---------------------------------------------------------------------------
+C2 - Hybrid RRF + Coverage
+---------------------------------------------------------------------------
+Recall@5: 0.00%
+Hit@5: 0.00%
+Retrieval time: 50.92 ms
+Total time: 50.92 ms
+
+1. Fried Rice [ID: 267]
+   Coverage: 28.57%
+   Matched: egg, soy sauce
+   Missing: cooked rice, green pepper, mushrooms, onion, salad oil
+   Draft label: UNJUDGED
+   Name feasible: False
+
+2. Chicken Over Rice [ID: 302]
+   Coverage: 0.00%
+   Matched: -
+   Missing: bell peppers, bunch celery, chicken broth, little soy sauce and cornstarch, onion, potato
+   Draft label: UNJUDGED
+   Name feasible: False
+
+3. Beef And Green Beans [ID: 657]
+   Coverage: 9.09%
+   Matched: soy sauce
+   Missing: beef, cloves garlic, pressed, green beans (french-cut), hot cooked rice, oil, onion, quartered, pepper (black), salt, tomato, quartered, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+4. Cashew Chicken [ID: 554]
+   Coverage: 8.33%
+   Matched: soy sauce
+   Missing: blanched cashews, chicken bouillon cube, chicken breast, cornstarch, frozen snow peas, green pepper, peanut oil, pineapple rings, powdered ginger, sherry, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Turkey Vegetable Stir-Fry [ID: 476]
+   Coverage: 7.69%
+   Matched: soy sauce
+   Missing: brown rice, cooked, carrot, cut into julienne strips, chicken broth, coarsely chopped, cooked turkey breast, cornstarch, green onions, ground ginger, mushrooms, slivered almonds, toasted, snow peas, thawed, stalk celery, diagonally sliced, vegetable oil
+   Draft label: UNJUDGED
+   Name feasible: False
+
+Actual Top 5: ['267', '302', '657', '554', '476']
+Saved Top 5:  ['267', '302', '657', '554', '476']
+Ordered match: PASS
+
+---------------------------------------------------------------------------
+C3 - Hybrid + Assistant
+---------------------------------------------------------------------------
+Recall@5: 0.00%
+Hit@5: 0.00%
+Retrieval time: 51.35 ms
+Total time: 51.53 ms
+
+1. Fried Rice [ID: 267]
+   Coverage: 28.57%
+   Matched: egg, soy sauce
+   Missing: cooked rice, green pepper, mushrooms, onion, salad oil
+   Draft label: UNJUDGED
+   Name feasible: False
+
+2. Chicken Over Rice [ID: 302]
+   Coverage: 0.00%
+   Matched: -
+   Missing: bell peppers, bunch celery, chicken broth, little soy sauce and cornstarch, onion, potato
+   Draft label: UNJUDGED
+   Name feasible: False
+
+3. Beef And Green Beans [ID: 657]
+   Coverage: 9.09%
+   Matched: soy sauce
+   Missing: beef, cloves garlic, pressed, green beans (french-cut), hot cooked rice, oil, onion, quartered, pepper (black), salt, tomato, quartered, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+4. Cashew Chicken [ID: 554]
+   Coverage: 8.33%
+   Matched: soy sauce
+   Missing: blanched cashews, chicken bouillon cube, chicken breast, cornstarch, frozen snow peas, green pepper, peanut oil, pineapple rings, powdered ginger, sherry, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Turkey Vegetable Stir-Fry [ID: 476]
+   Coverage: 7.69%
+   Matched: soy sauce
+   Missing: brown rice, cooked, carrot, cut into julienne strips, chicken broth, coarsely chopped, cooked turkey breast, cornstarch, green onions, ground ginger, mushrooms, slivered almonds, toasted, snow peas, thawed, stalk celery, diagonally sliced, vegetable oil
+   Draft label: UNJUDGED
+   Name feasible: False
+
+Actual Top 5: ['267', '302', '657', '554', '476']
+Saved Top 5:  ['267', '302', '657', '554', '476']
+Ordered match: PASS
+
+===== ASSISTANT RESPONSE =====
+Fried Rice [Recipe 267]: coverage=28.6%; missing ingredients: cooked rice, green pepper, mushrooms, onion, salad oil.
+Beef And Green Beans [Recipe 657]: coverage=9.1%; missing ingredients: beef, cloves garlic, pressed, green beans (french-cut), hot cooked rice, oil, onion, quartered, pepper (black), salt, tomato, quartered, water.
+Cashew Chicken [Recipe 554]: coverage=8.3%; missing ingredients: blanched cashews, chicken bouillon cube, chicken breast, cornstarch, frozen snow peas, green pepper, peanut oil, pineapple rings, powdered ginger, sherry, water.
+Turkey Vegetable Stir-Fry [Recipe 476]: coverage=7.7%; missing ingredients: brown rice, cooked, carrot, cut into julienne strips, chicken broth, coarsely chopped, cooked turkey breast, cornstarch, green onions, ground ginger, mushrooms, slivered almonds, toasted, snow peas, thawed, stalk celery, diagonally sliced, vegetable oil.
+
+Status: COMPUTED_FROM_INGREDIENTS
+Saved status match: PASS
+Hybrid vs BM25: -100.00 percentage points
+
+===========================================================================
+QUERY: N004
+Question: Find recipes using these available ingredients: chickpeas.
+Ingredients: chickpeas
+Draft positive labels: 0
+
+---------------------------------------------------------------------------
+C1 - BM25 + Coverage
+---------------------------------------------------------------------------
+Recall@5: N/A
+Hit@5: N/A
+Retrieval time: 3.57 ms
+Total time: 3.57 ms
+
+1. Colonial Cheese Biscuits [ID: 218]
+   Coverage: 0.00%
+   Matched: -
+   Missing: confectioners sugar, paprika, plus 2 tbsp. flour, salt, sharp cheddar cheese, sticks butter, softened
+   Draft label: UNJUDGED
+   Name feasible: False
+
+2. Minestrone Soup [ID: 448]
+   Coverage: 0.00%
+   Matched: -
+   Missing: beef bouillon cubes, celery, chef boyardee beefogetti, chickpeas, drained, clove garlic, crushed basil, margarine, onion, parmesan cheese, pepper, salt, thinly sliced carrots, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+3. German Potato Salad [ID: 172]
+   Coverage: 0.00%
+   Matched: -
+   Missing: cider vinegar, good size onions, finely chopped, hot bacon drippings, new potatoes (red skin), parsley, salt and pepper to taste, stalks celery, finely chopped, strips bacon, fried and crumbled
+   Draft label: UNJUDGED
+   Name feasible: False
+
+4. Homemade Noodles [ID: 188]
+   Coverage: 0.00%
+   Matched: -
+   Missing: egg, flour, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Bullets [ID: 174]
+   Coverage: 0.00%
+   Matched: -
+   Missing: flour, ground beef, salt and pepper to taste
+   Draft label: UNJUDGED
+   Name feasible: False
+
+Actual Top 5: ['218', '448', '172', '188', '174']
+Saved Top 5:  ['218', '448', '172', '188', '174']
+Ordered match: PASS
+
+---------------------------------------------------------------------------
+C2 - Hybrid RRF + Coverage
+---------------------------------------------------------------------------
+Recall@5: N/A
+Hit@5: N/A
+Retrieval time: 59.62 ms
+Total time: 59.62 ms
+
+1. Devils Chicken(Pollo Alla Diavola) [ID: 993]
+   Coverage: 0.00%
+   Matched: -
+   Missing: chicken, ground pepper to taste, hot pepper sauce (tabasco sauce) or to taste, juice of 2 lemons, olive oil, salt
+   Draft label: UNJUDGED
+   Name feasible: False
+
+2. Sesame Ginger Chicken [ID: 80]
+   Coverage: 0.00%
+   Matched: -
+   Missing: grated ginger, honey, reduced-sodium soy sauce, sesame seed, toasted, skinned chicken breast halves, thin green onion strips, vegetable cooking spray
+   Draft label: UNJUDGED
+   Name feasible: False
+
+3. Colonial Cheese Biscuits [ID: 218]
+   Coverage: 0.00%
+   Matched: -
+   Missing: confectioners sugar, paprika, plus 2 tbsp. flour, salt, sharp cheddar cheese, sticks butter, softened
+   Draft label: UNJUDGED
+   Name feasible: False
+
+4. Cashew Chicken [ID: 554]
+   Coverage: 0.00%
+   Matched: -
+   Missing: blanched cashews, chicken bouillon cube, chicken breast, cornstarch, frozen snow peas, green pepper, peanut oil, pineapple rings, powdered ginger, sherry, soy sauce, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Minestrone Soup [ID: 448]
+   Coverage: 0.00%
+   Matched: -
+   Missing: beef bouillon cubes, celery, chef boyardee beefogetti, chickpeas, drained, clove garlic, crushed basil, margarine, onion, parmesan cheese, pepper, salt, thinly sliced carrots, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+Actual Top 5: ['993', '80', '218', '554', '448']
+Saved Top 5:  ['993', '80', '218', '554', '448']
+Ordered match: PASS
+
+---------------------------------------------------------------------------
+C3 - Hybrid + Assistant
+---------------------------------------------------------------------------
+Recall@5: N/A
+Hit@5: N/A
+Retrieval time: 55.60 ms
+Total time: 55.71 ms
+
+1. Devils Chicken(Pollo Alla Diavola) [ID: 993]
+   Coverage: 0.00%
+   Matched: -
+   Missing: chicken, ground pepper to taste, hot pepper sauce (tabasco sauce) or to taste, juice of 2 lemons, olive oil, salt
+   Draft label: UNJUDGED
+   Name feasible: False
+
+2. Sesame Ginger Chicken [ID: 80]
+   Coverage: 0.00%
+   Matched: -
+   Missing: grated ginger, honey, reduced-sodium soy sauce, sesame seed, toasted, skinned chicken breast halves, thin green onion strips, vegetable cooking spray
+   Draft label: UNJUDGED
+   Name feasible: False
+
+3. Colonial Cheese Biscuits [ID: 218]
+   Coverage: 0.00%
+   Matched: -
+   Missing: confectioners sugar, paprika, plus 2 tbsp. flour, salt, sharp cheddar cheese, sticks butter, softened
+   Draft label: UNJUDGED
+   Name feasible: False
+
+4. Cashew Chicken [ID: 554]
+   Coverage: 0.00%
+   Matched: -
+   Missing: blanched cashews, chicken bouillon cube, chicken breast, cornstarch, frozen snow peas, green pepper, peanut oil, pineapple rings, powdered ginger, sherry, soy sauce, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+5. Minestrone Soup [ID: 448]
+   Coverage: 0.00%
+   Matched: -
+   Missing: beef bouillon cubes, celery, chef boyardee beefogetti, chickpeas, drained, clove garlic, crushed basil, margarine, onion, parmesan cheese, pepper, salt, thinly sliced carrots, water
+   Draft label: UNJUDGED
+   Name feasible: False
+
+Actual Top 5: ['993', '80', '218', '554', '448']
+Saved Top 5:  ['993', '80', '218', '554', '448']
+Ordered match: PASS
+
+===== ASSISTANT RESPONSE =====
+Insufficient information in the retrieved recipes.
+
+Status: NO_SUPPORTED_EVIDENCE
+Saved status match: PASS
+Recall comparison: N/A
+
+===========================================================================
+LIVE DEMO VERIFICATION
+===========================================================================
+Queries executed: 4
+Ordered Top 5 matches: 12/12
+Assistant status matches: 4/4
+Protected files unchanged: True
+Output directory: /home/tuannat19/Projects/Web-am-thuc/reports/2026-12-03/new_query_live_demo/20261203_013314_904217
+VERIFICATION: PASS

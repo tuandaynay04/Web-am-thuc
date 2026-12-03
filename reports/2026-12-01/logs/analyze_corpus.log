@@ -1,0 +1,114 @@
+===== THONG KE CORPUS =====
+Tong so cong thuc: 1000
+So ID duy nhat: 1000
+Tong luot nguyen lieu: 7467
+So ten nguyen lieu: 2512
+
+===== NGUYEN LIEU / CONG THUC =====
+It nhat: 2
+Nhieu nhat: 25
+Trung binh: 7.47
+Trung vi: 7.0
+
+===== PHAN BO SO NGUYEN LIEU =====
+ 2 nguyen lieu:    8 cong thuc
+ 3 nguyen lieu:   31 cong thuc
+ 4 nguyen lieu:   79 cong thuc
+ 5 nguyen lieu:  138 cong thuc
+ 6 nguyen lieu:  144 cong thuc
+ 7 nguyen lieu:  149 cong thuc
+ 8 nguyen lieu:  143 cong thuc
+ 9 nguyen lieu:  101 cong thuc
+10 nguyen lieu:   81 cong thuc
+11 nguyen lieu:   40 cong thuc
+12 nguyen lieu:   42 cong thuc
+13 nguyen lieu:   18 cong thuc
+14 nguyen lieu:   17 cong thuc
+16 nguyen lieu:    3 cong thuc
+17 nguyen lieu:    3 cong thuc
+20 nguyen lieu:    1 cong thuc
+22 nguyen lieu:    1 cong thuc
+25 nguyen lieu:    1 cong thuc
+
+===== TOP 60 NGUYEN LIEU =====
+ 1. sugar                                314 recipes
+ 2. salt                                 305 recipes
+ 3. egg                                  250 recipes
+ 4. onion                                200 recipes
+ 5. flour                                164 recipes
+ 6. vanilla                              138 recipes
+ 7. milk                                 128 recipes
+ 8. water                                107 recipes
+ 9. cinnamon                              83 recipes
+10. pepper                                82 recipes
+11. butter                                76 recipes
+12. baking powder                         76 recipes
+13. nuts                                  63 recipes
+14. sour cream                            57 recipes
+15. brown sugar                           53 recipes
+16. lemon juice                           49 recipes
+17. ground beef                           48 recipes
+18. soda                                  47 recipes
+19. pecans                                47 recipes
+20. baking soda                           47 recipes
+21. oil                                   46 recipes
+22. green pepper                          46 recipes
+23. cream cheese                          45 recipes
+24. vinegar                               40 recipes
+25. celery                                38 recipes
+26. tomato                                36 recipes
+27. mayonnaise                            34 recipes
+28. worcestershire sauce                  33 recipes
+29. salt and pepper to taste              32 recipes
+30. cream of mushroom soup                30 recipes
+31. shortening                            30 recipes
+32. cream of chicken soup                 29 recipes
+33. tomato sauce                          28 recipes
+34. cool whip                             27 recipes
+35. cornstarch                            27 recipes
+36. margarine                             27 recipes
+37. all-purpose flour                     27 recipes
+38. butter or margarine                   25 recipes
+39. coconut                               25 recipes
+40. nutmeg                                25 recipes
+41. powdered sugar                        24 recipes
+42. garlic powder                         22 recipes
+43. chocolate chips                       22 recipes
+44. stick butter                          22 recipes
+45. stick margarine                       21 recipes
+46. cocoa                                 20 recipes
+47. mushrooms                             20 recipes
+48. walnuts                               20 recipes
+49. raisins                               19 recipes
+50. paprika                               19 recipes
+51. crushed pineapple                     18 recipes
+52. boiling water                         18 recipes
+53. soy sauce                             18 recipes
+54. salt and pepper                       18 recipes
+55. vegetable oil                         17 recipes
+56. garlic salt                           17 recipes
+57. mustard                               17 recipes
+58. catsup                                17 recipes
+59. chili powder                          17 recipes
+60. graham cracker crumbs                 16 recipes
+
+===== 3 MAU BAN GHI =====
+ID: 0
+Ten: No-Bake Nut Cookies
+So nguyen lieu: 6
+So buoc nau: 6
+--------------------------------------------------
+ID: 500
+Ten: Baked Cheese Sandwiches
+So nguyen lieu: 5
+So buoc nau: 4
+--------------------------------------------------
+ID: 999
+Ten: Peach Salad
+So nguyen lieu: 7
+So buoc nau: 1
+--------------------------------------------------
+
+===== FILE KET QUA =====
+reports/2026-12-01/evidence/corpus_analysis.json
+reports/2026-12-01/evidence/sample_records.json

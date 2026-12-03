@@ -1,0 +1,98 @@
+============================================================
+MATCHING-ONLY RETRIEVAL
+============================================================
+Corpus size: 1000
+Indexed recipes: 1000
+Input pantry: ['egg', 'milk', 'flour', 'sugar', 'butter']
+Top K: 5
+Returned results: 5
+[
+  {
+    "recipe_id": "597",
+    "title": "Plattar(Swedish Pancakes)",
+    "score": 0.8,
+    "matched_ingredients": [
+      "egg",
+      "flour",
+      "milk",
+      "sugar"
+    ],
+    "missing_ingredients": [
+      "salt"
+    ],
+    "matched_count": 4,
+    "missing_count": 1,
+    "required_count": 5,
+    "name_feasible": false,
+    "rank": 1
+  },
+  {
+    "recipe_id": "440",
+    "title": "Vanilla Ice Cream",
+    "score": 0.75,
+    "matched_ingredients": [
+      "egg",
+      "milk",
+      "sugar"
+    ],
+    "missing_ingredients": [
+      "evaporated milk"
+    ],
+    "matched_count": 3,
+    "missing_count": 1,
+    "required_count": 4,
+    "name_feasible": false,
+    "rank": 2
+  },
+  {
+    "recipe_id": "188",
+    "title": "Homemade Noodles",
+    "score": 0.6666666666666666,
+    "matched_ingredients": [
+      "egg",
+      "flour"
+    ],
+    "missing_ingredients": [
+      "water"
+    ],
+    "matched_count": 2,
+    "missing_count": 1,
+    "required_count": 3,
+    "name_feasible": false,
+    "rank": 3
+  },
+  {
+    "recipe_id": "333",
+    "title": "Burnt Caramel Cake Icing",
+    "score": 0.6666666666666666,
+    "matched_ingredients": [
+      "milk",
+      "sugar"
+    ],
+    "missing_ingredients": [
+      "white karo syrup"
+    ],
+    "matched_count": 2,
+    "missing_count": 1,
+    "required_count": 3,
+    "name_feasible": false,
+    "rank": 4
+  },
+  {
+    "recipe_id": "98",
+    "title": "Crazy Peanut Butter Cookies",
+    "score": 0.6666666666666666,
+    "matched_ingredients": [
+      "egg",
+      "sugar"
+    ],
+    "missing_ingredients": [
+      "creamy peanut butter"
+    ],
+    "matched_count": 2,
+    "missing_count": 1,
+    "required_count": 3,
+    "name_feasible": false,
+    "rank": 5
+  }
+]

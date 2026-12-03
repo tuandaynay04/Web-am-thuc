@@ -1,0 +1,72 @@
+I001 | Reused draft labels: ['393']
+I002 | Reused draft labels: ['175']
+I003 | Reused draft labels: ['58']
+I004 | Reused draft labels: ['24']
+I005 | Reused draft labels: ['344']
+I006 | Reused draft labels: ['402']
+I007 | Reused draft labels: ['191']
+I008 | Reused draft labels: ['779']
+I009 | Reused draft labels: ['100']
+I010 | Exact overlap: 47 | Selected: 11
+I011 | Reused draft labels: ['307']
+I012 | Reused draft labels: ['205']
+I013 | Reused draft labels: ['176']
+I014 | Reused draft labels: ['966']
+I015 | Reused draft labels: ['237']
+I016 | Reused draft labels: ['249']
+I017 | Reused draft labels: ['753']
+I018 | Reused draft labels: ['886']
+I019 | Reused draft labels: ['894']
+I020 | Reused draft labels: ['432']
+I021 | Reused draft labels: ['652']
+I022 | Reused draft labels: ['520']
+I023 | Reused draft labels: ['509']
+I024 | Reused draft labels: ['973']
+I025 | Reused draft labels: ['788']
+I026 | Exact overlap: 4 | Selected: 4
+I027 | Exact overlap: 0 | Selected: 0
+I028 | Exact overlap: 313 | Selected: 14
+I029 | Exact overlap: 24 | Selected: 10
+I030 | Exact overlap: 84 | Selected: 12
+I031 | Exact overlap: 210 | Selected: 14
+I032 | Exact overlap: 451 | Selected: 15
+I033 | Exact overlap: 517 | Selected: 15
+I034 | Exact overlap: 211 | Selected: 16
+I035 | Exact overlap: 232 | Selected: 12
+I036 | Exact overlap: 279 | Selected: 14
+I037 | Exact overlap: 517 | Selected: 15
+I038 | Exact overlap: 358 | Selected: 13
+I039 | Exact overlap: 511 | Selected: 15
+I040 | Exact overlap: 358 | Selected: 15
+I041 | Exact overlap: 454 | Selected: 16
+I042 | Exact overlap: 256 | Selected: 16
+I043 | Exact overlap: 536 | Selected: 16
+I044 | Exact overlap: 211 | Selected: 14
+I045 | Exact overlap: 227 | Selected: 13
+I046 | Exact overlap: 537 | Selected: 14
+I047 | Exact overlap: 218 | Selected: 15
+I048 | Exact overlap: 498 | Selected: 16
+I049 | Exact overlap: 435 | Selected: 16
+I050 | Exact overlap: 372 | Selected: 15
+============================================================
+EXTENDED LABEL CANDIDATE GENERATION
+============================================================
+corpus_sha256: 196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+queries_sha256: 5a437947b534c159c7cee83ad70e389e93a3dabc1a70cc16e30925a765991def
+corpus_size: 1000
+query_count: 50
+recipe_query_comparisons: 26000
+reused_draft_label_queries: 24
+new_candidate_search_queries: 26
+queries_with_candidates: 25
+queries_without_candidates: 1
+total_selected_candidates: 346
+independent_annotations: 0
+confirmed_labels: 0
+official_evaluation: False
+candidate_pool_exhaustive: False
+Output: /home/tuannat19/Projects/Web-am-thuc/evaluation/queries/ai_assisted/extended_label_candidates.json
+Original queries modified: NO
+Corpus modified: NO
+Retrieval algorithm modified: NO
+Candidate generation: COMPLETED

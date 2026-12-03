@@ -1,0 +1,43 @@
+test_cooking_time (__main__.TestSubstitutionNegative.test_cooking_time) ... ok
+test_empty_ingredient (__main__.TestSubstitutionNegative.test_empty_ingredient) ... ok
+test_false_suffix_expansion (__main__.TestSubstitutionNegative.test_false_suffix_expansion) ... FAIL
+test_negated_alternative (__main__.TestSubstitutionNegative.test_negated_alternative) ... FAIL
+test_no_connector (__main__.TestSubstitutionNegative.test_no_connector) ... ok
+test_partial_name (__main__.TestSubstitutionNegative.test_partial_name) ... ok
+test_quantity_alternative (__main__.TestSubstitutionNegative.test_quantity_alternative) ... ok
+test_unrelated_ingredients (__main__.TestSubstitutionNegative.test_unrelated_ingredients) ... ok
+
+======================================================================
+FAIL: test_false_suffix_expansion (__main__.TestSubstitutionNegative.test_false_suffix_expansion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/tuannat19/Projects/Web-am-thuc/evaluation/scripts/test_substitution_negative.py", line 75, in test_false_suffix_expansion
+    self.assertEqual(
+AssertionError: Lists differ: ['honey or brown sugar'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'honey or brown sugar'
+
+- ['honey or brown sugar']
++ []
+
+======================================================================
+FAIL: test_negated_alternative (__main__.TestSubstitutionNegative.test_negated_alternative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/tuannat19/Projects/Web-am-thuc/evaluation/scripts/test_substitution_negative.py", line 85, in test_negated_alternative
+    self.assertEqual(
+AssertionError: Lists differ: ['butter or margarine (do not use margarine)'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'butter or margarine (do not use margarine)'
+
+- ['butter or margarine (do not use margarine)']
++ []
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+FAILED (failures=2)

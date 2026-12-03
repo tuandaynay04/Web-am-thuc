@@ -1,0 +1,26 @@
+===== CANONICAL NAME REPORT =====
+Recipes: 1000
+Ingredients: 7467
+Unique names before: 2652
+Unique names after: 2512
+Changed occurrences: 877
+
+===== TOP 15 CHANGES =====
+ 160 | eggs -> egg
+  58 | chopped onion -> onion
+  50 | onion, chopped -> onion
+  46 | chopped nuts -> nuts
+  30 | chopped pecans -> pecans
+  26 | eggs, beaten -> egg
+  17 | chopped green pepper -> green pepper
+  16 | chopped celery -> celery
+  15 | tomatoes -> tomato
+  13 | green pepper, chopped -> green pepper
+  13 | chopped walnuts -> walnuts
+  12 | onions, chopped -> onion
+  11 | egg, beaten -> egg
+  11 | minced onion -> onion
+   9 | onions -> onion
+
+Output: data/processed/recipenlg_canonical.json
+Report: data/processed/canonical_report.json

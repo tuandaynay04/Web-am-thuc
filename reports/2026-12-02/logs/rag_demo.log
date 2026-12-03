@@ -1,0 +1,521 @@
+============================================================
+RAG PIPELINE DEMO
+============================================================
+Corpus size: 1000
+Generation model: google/flan-t5-base
+Model revision: 7bcac572ce56db69c1ea7c8af255c5d7c9672fc2
+Max input tokens: 512
+Max new tokens: 128
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1975.38it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  40%|████      | 114/282 [00:00<00:00, 1138.41it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 1622.65it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+
+============================================================
+{
+  "question": "What can I cook with eggs, flour and milk?",
+  "answer": "Broccoli Almond",
+  "retrieved_recipes": [
+    {
+      "recipe_id": "921",
+      "title": "Cream Pie And Pudding(Microwave)",
+      "score": 0.6888357588357589,
+      "rrf_score": 0.0288981288981289,
+      "normalized_rrf": 0.8813929313929314,
+      "bm25_rank": 14,
+      "bm25_score": 8.189742285351079,
+      "semantic_rank": 5,
+      "semantic_score": 0.5217447280883789,
+      "coverage": 0.4,
+      "matched_ingredients": [
+        "flour",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "eggs or 3 egg yolks",
+        "salt",
+        "sugar"
+      ],
+      "required_count": 5,
+      "name_feasible": false,
+      "rank": 1
+    },
+    {
+      "recipe_id": "621",
+      "title": "Broccoli Almond",
+      "score": 0.575584963559647,
+      "rrf_score": 0.027809742999616416,
+      "normalized_rrf": 0.8481971614883006,
+      "bm25_rank": 19,
+      "bm25_score": 7.783470805215548,
+      "semantic_rank": 6,
+      "semantic_score": 0.5211505889892578,
+      "coverage": 0.16666666666666666,
+      "matched_ingredients": [
+        "flour",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "bread crumbs",
+        "butter",
+        "eggs, well beaten",
+        "frozen chopped broccoli",
+        "melted butter",
+        "onion",
+        "pasteurized process cheese spread",
+        "pepper",
+        "salt",
+        "toasted slivered almonds"
+      ],
+      "required_count": 12,
+      "name_feasible": false,
+      "rank": 2
+    },
+    {
+      "recipe_id": "767",
+      "title": "Low Cholesterol Ice Cream",
+      "score": 0.49396739130434775,
+      "rrf_score": 0.026992753623188405,
+      "normalized_rrf": 0.8232789855072463,
+      "bm25_rank": 9,
+      "bm25_score": 8.675934076774174,
+      "semantic_rank": 20,
+      "semantic_score": 0.49458742141723633,
+      "coverage": 0.0,
+      "matched_ingredients": [],
+      "missing_ingredients": [
+        "% skim milk",
+        "egg scramblers (2 eggs)",
+        "skim evaporated milk",
+        "sugar",
+        "vanilla"
+      ],
+      "required_count": 5,
+      "name_feasible": false,
+      "rank": 3
+    },
+    {
+      "recipe_id": "339",
+      "title": "Rolls",
+      "score": 0.4823572728060296,
+      "rrf_score": 0.020113199919142913,
+      "normalized_rrf": 0.6134525975338588,
+      "bm25_rank": 42,
+      "bm25_score": 7.1185010756311184,
+      "semantic_rank": 37,
+      "semantic_score": 0.4765453338623047,
+      "coverage": 0.2857142857142857,
+      "matched_ingredients": [
+        "egg",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "salt",
+        "sifted flour",
+        "stick butter",
+        "sugar",
+        "yeast cake, dissolved in 1/4 c. warm water"
+      ],
+      "required_count": 7,
+      "name_feasible": false,
+      "rank": 4
+    },
+    {
+      "recipe_id": "730",
+      "title": "Fruit Cobbler",
+      "score": 0.44153846153846155,
+      "rrf_score": 0.015384615384615385,
+      "normalized_rrf": 0.46923076923076923,
+      "bm25_rank": 5,
+      "bm25_score": 10.57608950758579,
+      "semantic_rank": null,
+      "semantic_score": null,
+      "coverage": 0.4,
+      "matched_ingredients": [
+        "flour",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "fruit of your choice (i use peaches, strawberries, blackberries, cherries, etc.)",
+        "stick margarine",
+        "sugar"
+      ],
+      "required_count": 5,
+      "name_feasible": false,
+      "rank": 5
+    }
+  ],
+  "context_sources": [
+    {
+      "recipe_id": "921",
+      "title": "Cream Pie And Pudding(Microwave)",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=634804",
+      "retrieval_rank": 1
+    },
+    {
+      "recipe_id": "621",
+      "title": "Broccoli Almond",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=273190",
+      "retrieval_rank": 2
+    }
+  ],
+  "context": "Recipe ID: 921\nTitle: Cream Pie And Pudding(Microwave)\nIngredients: 3/4 c. sugar; 3/8 c. flour; 1/4 tsp. salt; 2 eggs or 3 egg yolks; 2 c. milk\nDirections: Microwave Directions: Combine sugar, flour and salt in deep 2-quart glass mixing bowl. Add eggs and milk. Beat with whisk until smooth. Microwave at Full power for 8 minutes, stirring 3 times. Proceed as recipe directs.\n\nRecipe ID: 621\nTitle: Broccoli Almond\nIngredients: 2 (10 oz.) pkg. frozen chopped broccoli; 1/4 c. chopped onion; 1/4 c. butter; 2 Tbsp. flour; 1/2 c. milk; 1 (8 oz.) jar pasteurized process cheese spread; 1/2 tsp. salt; 1/8 tsp. pepper; 2 eggs, well beaten; 1/2 c. bread crumbs; 2 Tbsp. melted butter; 1/4 c. toasted slivered almonds\nDirections: Cook broccoli in boiling, salted water. Drain thoroughly. Cook onion in 1/4 cup butter until soft. Blend in flour, then milk. Cook, stirring constantly until thickened. Stir in cheese spread, salt and pepper until thoroughly blended. Remove from heat. Add cheese mixture to eggs, a little at a time, stirring constantly. Stir in broccoli. Place in a greased 1 1/2-quart casserole. Toss crumbs with melted butter and sprinkle on top. Top with almonds. Bake in a slow oven (325°) until set, 40 to 45 minutes. Makes 6 servings.\n",
+  "answer_status": "GENERATED_UNVERIFIED",
+  "input_tokens": 426,
+  "retrieval_seconds": 0.20710852399997748,
+  "generation_seconds": 1.001480483000023
+}
+
+============================================================
+{
+  "question": "Can I use margarine instead of butter?",
+  "answer": "Yes",
+  "retrieved_recipes": [
+    {
+      "recipe_id": "730",
+      "title": "Fruit Cobbler",
+      "score": 0.9682539682539681,
+      "rrf_score": 0.031746031746031744,
+      "normalized_rrf": 0.9682539682539681,
+      "bm25_rank": 3,
+      "bm25_score": 9.96615130421731,
+      "semantic_rank": 3,
+      "semantic_score": 0.5251286625862122,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 5,
+      "name_feasible": null,
+      "rank": 1
+    },
+    {
+      "recipe_id": "388",
+      "title": "Herb Butter",
+      "score": 0.7824074074074073,
+      "rrf_score": 0.02565270188221008,
+      "normalized_rrf": 0.7824074074074073,
+      "bm25_rank": 48,
+      "bm25_score": 4.56627955641201,
+      "semantic_rank": 1,
+      "semantic_score": 0.5387872457504272,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 2,
+      "name_feasible": null,
+      "rank": 2
+    },
+    {
+      "recipe_id": "985",
+      "title": "Chicken Divan",
+      "score": 0.7611408199643493,
+      "rrf_score": 0.024955436720142603,
+      "normalized_rrf": 0.7611408199643493,
+      "bm25_rank": 42,
+      "bm25_score": 4.743762303169053,
+      "semantic_rank": 6,
+      "semantic_score": 0.47567760944366455,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 9,
+      "name_feasible": null,
+      "rank": 3
+    },
+    {
+      "recipe_id": "518",
+      "title": "Herb Butter",
+      "score": 0.7566102198455139,
+      "rrf_score": 0.024806892453951276,
+      "normalized_rrf": 0.7566102198455139,
+      "bm25_rank": 39,
+      "bm25_score": 4.983375665277453,
+      "semantic_rank": 8,
+      "semantic_score": 0.459492564201355,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 5,
+      "name_feasible": null,
+      "rank": 4
+    },
+    {
+      "recipe_id": "769",
+      "title": "Spanakopeta(Spinach Squares)",
+      "score": 0.7465034965034965,
+      "rrf_score": 0.024475524475524476,
+      "normalized_rrf": 0.7465034965034965,
+      "bm25_rank": 5,
+      "bm25_score": 9.75363057844596,
+      "semantic_rank": 50,
+      "semantic_score": 0.34829282760620117,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 11,
+      "name_feasible": null,
+      "rank": 5
+    }
+  ],
+  "context_sources": [
+    {
+      "recipe_id": "730",
+      "title": "Fruit Cobbler",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=927499",
+      "retrieval_rank": 1
+    },
+    {
+      "recipe_id": "388",
+      "title": "Herb Butter",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=503383",
+      "retrieval_rank": 2
+    },
+    {
+      "recipe_id": "985",
+      "title": "Chicken Divan",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=650259",
+      "retrieval_rank": 3
+    }
+  ],
+  "context": "Recipe ID: 730\nTitle: Fruit Cobbler\nIngredients: 3/4 stick margarine; fruit of your choice (I use peaches, strawberries, blackberries, cherries, etc.); 1 c. sugar; 1 c. milk; 1 c. flour\nDirections: Melt margarine. Put in 2-inch deep dish. Add fruit of your choice. Mix together sugar, milk and flour. Mix well and pour over fruit. Do not stir. Cook until brown or fruit is done at 350° (approximately 30 minutes).\n\nRecipe ID: 388\nTitle: Herb Butter\nIngredients: 2 Tbsp. dried herbs: equal parts of parsley, tarragon, chives and/or basil; 1/2 c. margarine\nDirections: Blend all together and chill overnight.\n\nRecipe ID: 985\nTitle: Chicken Divan\nIngredients: 2 whole chicken breasts; 20 oz. pkg. chopped frozen broccoli; 2 cans cream of celery soup; 1 tsp. curry powder; 2 tsp. lemon juice; 6 to 8 slices American cheese; 8 oz. sharp Cheddar cheese; 1 c. plain bread crumbs; 1/2 stick margarine\nDirections: Butter sides and bottom of 13 x 9-inch dish. Boil and debone chicken. Chop in bite size pieces. Steam broccoli until crisp and lay broccoli in bottom of dish. Spread chicken on top. Place American cheese evenly on top of chicken. Open 2 cans soup and place 1/2 teaspoon curry powder and 1 teaspoon lemon juice in each can. Stir. Pour the soup on top of the cheese and spread evenly. Slice Cheddar cheese and place evenly over soup. Melt 1/2 stick margarine. Add 1 cup bread crumbs and stir until moist. Sprinkle crumb mixture on top of casserole. Bake at 350° for 35 to 40 minutes.\n",
+  "answer_status": "GENERATED_UNVERIFIED",
+  "input_tokens": 465,
+  "retrieval_seconds": 0.16763457100000778,
+  "generation_seconds": 0.8389496369999279
+}
+
+============================================================
+{
+  "question": "Find a low calorie dessert.",
+  "answer": "Insufficient information in the retrieved recipes.",
+  "retrieved_recipes": [
+    {
+      "recipe_id": "983",
+      "title": "Coconut Cream Pie(Low Calorie)",
+      "score": 1.0,
+      "rrf_score": 0.03278688524590164,
+      "normalized_rrf": 1.0,
+      "bm25_rank": 1,
+      "bm25_score": 9.663130864154887,
+      "semantic_rank": 1,
+      "semantic_score": 0.53217613697052,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 5,
+      "name_feasible": null,
+      "rank": 1
+    },
+    {
+      "recipe_id": "459",
+      "title": "Low-Calorie Pumpkin Pie",
+      "score": 0.9533577533577533,
+      "rrf_score": 0.03125763125763126,
+      "normalized_rrf": 0.9533577533577533,
+      "bm25_rank": 5,
+      "bm25_score": 7.13402290751144,
+      "semantic_rank": 3,
+      "semantic_score": 0.49328696727752686,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 9,
+      "name_feasible": null,
+      "rank": 2
+    },
+    {
+      "recipe_id": "14",
+      "title": "Pink Stuff(Frozen Dessert)",
+      "score": 0.866337630942788,
+      "rrf_score": 0.028404512489927477,
+      "normalized_rrf": 0.866337630942788,
+      "bm25_rank": 8,
+      "bm25_score": 5.328997509033324,
+      "semantic_rank": 13,
+      "semantic_score": 0.4503306746482849,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 5,
+      "name_feasible": null,
+      "rank": 3
+    },
+    {
+      "recipe_id": "762",
+      "title": "Barbara Mandrell'S Four Layer Dessert",
+      "score": 0.8234572230014024,
+      "rrf_score": 0.02699859747545582,
+      "normalized_rrf": 0.8234572230014024,
+      "bm25_rank": 32,
+      "bm25_score": 3.1057524545508457,
+      "semantic_rank": 2,
+      "semantic_score": 0.5012688636779785,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 9,
+      "name_feasible": null,
+      "rank": 4
+    },
+    {
+      "recipe_id": "220",
+      "title": "Any Flavor Pan Dessert",
+      "score": 0.7041847041847041,
+      "rrf_score": 0.023088023088023088,
+      "normalized_rrf": 0.7041847041847041,
+      "bm25_rank": 17,
+      "bm25_score": 4.007761187033992,
+      "semantic_rank": 39,
+      "semantic_score": 0.4243425130844116,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 8,
+      "name_feasible": null,
+      "rank": 5
+    }
+  ],
+  "context_sources": [
+    {
+      "recipe_id": "983",
+      "title": "Coconut Cream Pie(Low Calorie)",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=511588",
+      "retrieval_rank": 1
+    },
+    {
+      "recipe_id": "459",
+      "title": "Low-Calorie Pumpkin Pie",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=326649",
+      "retrieval_rank": 2
+    },
+    {
+      "recipe_id": "14",
+      "title": "Pink Stuff(Frozen Dessert)",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=982483",
+      "retrieval_rank": 3
+    }
+  ],
+  "context": "Recipe ID: 983\nTitle: Coconut Cream Pie(Low Calorie)\nIngredients: 1 baked pie crust; 2 boxes sugar-free instant vanilla pudding; 1 c. coconut; 3 c. low-fat milk; 4 oz. Cool Whip (lite)\nDirections: Mix pudding mix with 3 cups milk. Add coconut.\tPour in baked or graham pie crust. Cover with Cool Whip. Sprinkle with toasted coconut. Keep in refrigerator.\n\nRecipe ID: 459\nTitle: Low-Calorie Pumpkin Pie\nIngredients: 1 (16 oz.) can solid pack pumpkin; 1 (13 oz.) can evaporated skim milk; 1 egg; 2 egg whites; 1/2 c. biscuit mix (Bisquick type); 2 Tbsp. sugar; 6 packets sugar substitute; 2 tsp. pumpkin pie spice; 2 tsp. vanilla\nDirections: Heat oven to 350°. Lightly grease or spray a 9-inch pie pan with vegetable spray. Place all ingredients in blender, food processor or mixing bowl. Blend 1 minute or beat 2 minutes with mixer. Pour into pie pan. Bake for 50 minutes or until center is puffed up. Makes 8 servings (112 calories).\n\nRecipe ID: 14\nTitle: Pink Stuff(Frozen Dessert)\nIngredients: 1 can pie filling (cherry or strawberry); 1 can crushed pineapple, drained; 1 can sweetened condensed milk; 1 (8 oz.) container thawed whipped topping; 2 Tbsp. lemon juice\nDirections: Mix all ingredients together. Pour into a 9 x 13-inch pan. Freeze until firm. Allow to set out approximately 15 minutes before serving.\n",
+  "answer_status": "GENERATED_UNVERIFIED",
+  "input_tokens": 435,
+  "retrieval_seconds": 0.049537394000026325,
+  "generation_seconds": 0.9706238779999694
+}
+
+============================================================
+{
+  "question": "How do I make pancakes?",
+  "answer": "Insufficient information in the retrieved recipes.",
+  "retrieved_recipes": [
+    {
+      "recipe_id": "884",
+      "title": "Pancakes",
+      "score": 0.9838709677419354,
+      "rrf_score": 0.03225806451612903,
+      "normalized_rrf": 0.9838709677419354,
+      "bm25_rank": 2,
+      "bm25_score": 8.853023850735005,
+      "semantic_rank": 2,
+      "semantic_score": 0.8045008778572083,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 8,
+      "name_feasible": null,
+      "rank": 1
+    },
+    {
+      "recipe_id": "218",
+      "title": "Colonial Cheese Biscuits",
+      "score": 0.9692307692307693,
+      "rrf_score": 0.03177805800756621,
+      "normalized_rrf": 0.9692307692307693,
+      "bm25_rank": 1,
+      "bm25_score": 9.772045894242941,
+      "semantic_rank": 5,
+      "semantic_score": 0.6849879026412964,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 6,
+      "name_feasible": null,
+      "rank": 2
+    },
+    {
+      "recipe_id": "100",
+      "title": "Pancakes",
+      "score": 0.9485294117647058,
+      "rrf_score": 0.031099324975891997,
+      "normalized_rrf": 0.9485294117647058,
+      "bm25_rank": 8,
+      "bm25_score": 5.806046067206214,
+      "semantic_rank": 1,
+      "semantic_score": 0.8091285824775696,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 7,
+      "name_feasible": null,
+      "rank": 3
+    },
+    {
+      "recipe_id": "175",
+      "title": "Mom'S Pancakes",
+      "score": 0.9198412698412697,
+      "rrf_score": 0.030158730158730156,
+      "normalized_rrf": 0.9198412698412697,
+      "bm25_rank": 10,
+      "bm25_score": 5.191805964983144,
+      "semantic_rank": 3,
+      "semantic_score": 0.7129548788070679,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 7,
+      "name_feasible": null,
+      "rank": 4
+    },
+    {
+      "recipe_id": "268",
+      "title": "Paw Paw'S Pancakes",
+      "score": 0.9041501976284585,
+      "rrf_score": 0.02964426877470356,
+      "normalized_rrf": 0.9041501976284585,
+      "bm25_rank": 9,
+      "bm25_score": 5.353628068249884,
+      "semantic_rank": 6,
+      "semantic_score": 0.6425336003303528,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 6,
+      "name_feasible": null,
+      "rank": 5
+    }
+  ],
+  "context_sources": [
+    {
+      "recipe_id": "884",
+      "title": "Pancakes",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=920329",
+      "retrieval_rank": 1
+    },
+    {
+      "recipe_id": "218",
+      "title": "Colonial Cheese Biscuits",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=637467",
+      "retrieval_rank": 2
+    }
+  ],
+  "context": "Recipe ID: 884\nTitle: Pancakes\nIngredients: 1 egg; 1 c. all-purpose flour; 2 Tbsp. oil; 1 c. buttermilk; 1 Tbsp. sugar; 1 tsp. baking powder; 1/2 tsp. baking soda; 1/2 tsp. salt\nDirections: Beat egg until fluffy. Beat in remaining ingredients until smooth. For thinner pancakes, add 1/4 cup milk. Cook on griddle or skillet until golden brown. Makes about 9 pancakes.\n\nRecipe ID: 218\nTitle: Colonial Cheese Biscuits\nIngredients: 1 1/2 lb. sharp Cheddar cheese; 2 sticks butter, softened; 2 c. plus 2 Tbsp. flour; 1 1/2 tsp. salt; 1 1/2 tsp. paprika; confectioners sugar\nDirections: These pancakes are as big as a dinner plate and formerly even bigger (12-inches in diameter!). Nowadays you may find such big pancakes on the menu of a restaurant, but at home, we make them the dinner plate size. They are either eaten as a savory (with smoked sausage or bacon) or as a sweet (plain with molasses or golden syrup or with apples). Pancakes are best when made with yeast and they should be served piping hot. Use two skillets when available. Keep the pancakes hot on steam, or covered in the oven. Cold pancakes are awful! The following recipe is a luxury one, for special occasions, as many eggs are used in preparing (instead of yeast).\n",
+  "answer_status": "GENERATED_UNVERIFIED",
+  "input_tokens": 407,
+  "retrieval_seconds": 0.06574869200005651,
+  "generation_seconds": 1.08857466500001
+}
+
+RAG DEMO COMPLETED

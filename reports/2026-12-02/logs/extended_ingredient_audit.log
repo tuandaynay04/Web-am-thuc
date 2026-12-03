@@ -1,0 +1,147 @@
+============================================================
+EXTENDED QUERY INGREDIENT AUDIT
+============================================================
+corpus_recipes: 1000
+corpus_vocabulary_size: 2512
+total_queries: 50
+unique_query_ingredients: 83
+exact_match_count: 67
+unmatched_count: 16
+exact_vocabulary_match_rate: 0.807229
+queries_with_all_names_matched: 32
+official_evaluation: False
+
+===== UNMATCHED INGREDIENTS =====
+
+Ingredient: beans
+Query frequency: 1
+  Candidate: pecans | Recipes: 47
+  Candidate: red beans | Recipes: 1
+  Candidate: dry beans | Recipes: 1
+  Candidate: peas | Recipes: 1
+  Candidate: peanuts | Recipes: 2
+
+Ingredient: cocoa powder
+Query frequency: 1
+  Candidate: onion powder | Recipes: 6
+  Candidate: curry powder | Recipes: 3
+  Candidate: chili powder | Recipes: 17
+  Candidate: of baking powder | Recipes: 1
+  Candidate: garlic powder | Recipes: 22
+
+Ingredient: fish
+Query frequency: 1
+  Candidate: tuna fish | Recipes: 1
+
+Ingredient: leftover biscuits
+Query frequency: 1
+  Candidate: flaky biscuits | Recipes: 1
+  Candidate: biscuits | Recipes: 1
+
+Ingredient: lemon
+Query frequency: 1
+  Candidate: lemons | Recipes: 2
+  Candidate: salmon | Recipes: 1
+  Candidate: almond | Recipes: 1
+  Candidate: oleo | Recipes: 6
+  Candidate: lemon peel | Recipes: 1
+
+Ingredient: mineral water
+Query frequency: 1
+  Candidate: ice water | Recipes: 1
+  Candidate: sparkling mineral water | Recipes: 1
+  Candidate: ice cold water | Recipes: 1
+  Candidate: gal. of water | Recipes: 1
+  Candidate: boiling water | Recipes: 18
+
+Ingredient: orange peel
+Query frequency: 1
+  Candidate: orange jello | Recipes: 1
+  Candidate: grated orange peel | Recipes: 1
+  Candidate: orange gelatin | Recipes: 1
+  Candidate: orange slice | Recipes: 1
+  Candidate: orange juice | Recipes: 7
+
+Ingredient: pasta
+Query frequency: 2
+  Candidate: peas | Recipes: 1
+  Candidate: yeast | Recipes: 4
+
+Ingredient: pork
+Query frequency: 1
+  Candidate: work | Recipes: 1
+  Candidate: salt pork | Recipes: 1
+
+Ingredient: pork tenderloin
+Query frequency: 1
+  Candidate: pork tenderloin roast | Recipes: 1
+  Candidate: pork tenderloin, cubed | Recipes: 1
+  Candidate: pork and beans | Recipes: 7
+
+Ingredient: potatoes
+Query frequency: 5
+  Candidate: potato | Recipes: 11
+  Candidate: red potatoes | Recipes: 1
+  Candidate: to 4 potatoes | Recipes: 1
+  Candidate: pared potatoes | Recipes: 1
+  Candidate: baked potatoes | Recipes: 1
+
+Ingredient: rye bread
+Query frequency: 1
+  Candidate: round rye bread | Recipes: 1
+  Candidate: bread | Recipes: 1
+  Candidate: dry beans | Recipes: 1
+  Candidate: dry bread crumbs | Recipes: 1
+
+Ingredient: semisweet chocolate
+Query frequency: 1
+  Candidate: semi-sweet chocolate | Recipes: 3
+  Candidate: sq. semi-sweet chocolate | Recipes: 1
+  Candidate: semi-sweet chocolate chips | Recipes: 6
+  Candidate: semi-sweet chocolate morsels | Recipes: 2
+  Candidate: baker's semi-sweet chocolate | Recipes: 1
+
+Ingredient: tomatoes
+Query frequency: 4
+  Candidate: tomato | Recipes: 36
+  Candidate: peck tomatoes | Recipes: 1
+  Candidate: gal. tomatoes | Recipes: 1
+  Candidate: firm tomatoes | Recipes: 1
+  Candidate: tomato soup | Recipes: 11
+
+Ingredient: tuna
+Query frequency: 1
+  Candidate: tuna fish | Recipes: 1
+
+Ingredient: white potatoes
+Query frequency: 1
+  Candidate: to 10 white potatoes | Recipes: 1
+  Candidate: red potatoes | Recipes: 1
+  Candidate: mashed potatoes | Recipes: 3
+  Candidate: to 4 potatoes | Recipes: 1
+  Candidate: whole tomatoes | Recipes: 2
+
+===== QUERIES NEEDING REVIEW =====
+I007 ['orange peel']
+I010 ['rye bread']
+I012 ['pork tenderloin']
+I017 ['leftover biscuits']
+I021 ['white potatoes']
+I022 ['semisweet chocolate']
+I024 ['mineral water']
+I027 ['potatoes']
+I032 ['potatoes']
+I034 ['pasta', 'tomatoes']
+I035 ['tuna']
+I037 ['cocoa powder']
+I038 ['fish', 'potatoes', 'lemon']
+I042 ['potatoes', 'tomatoes']
+I044 ['pasta', 'tomatoes']
+I045 ['pork']
+I046 ['potatoes']
+I047 ['beans', 'tomatoes']
+
+Report: /home/tuannat19/Projects/Web-am-thuc/reports/2026-12-02/extended_ingredient_audit.json
+Automatic alias replacement: DISABLED
+Original queries modified: NO
+Audit: COMPLETED

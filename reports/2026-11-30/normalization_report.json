@@ -1,0 +1,34 @@
+{
+  "total_recipes": 1000,
+  "total_ingredients": 7467,
+  "status_counts": {
+    "VALID_COOKING_UNIT": 4235,
+    "VALID_PACKAGE_UNIT": 640,
+    "VALID_COUNT": 1268,
+    "STANDARDIZED": 816,
+    "NO_QUANTITY": 434,
+    "NEEDS_REVIEW": 5,
+    "QUALITATIVE_QUANTITY": 69
+  },
+  "units_found": {
+    "cup": 2469,
+    "teaspoon": 1116,
+    "tablespoon": 593,
+    "can": 522,
+    "lb": 273,
+    "package": 272,
+    "oz": 171,
+    "box": 60,
+    "jar": 54,
+    "dash": 49,
+    "pint": 30,
+    "quart": 27,
+    "pinch": 21,
+    "container": 20,
+    "bottle": 20,
+    "carton": 10,
+    "liters": 2,
+    "lbs": 1,
+    "liter": 1
+  }
+}

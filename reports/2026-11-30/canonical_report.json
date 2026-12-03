@@ -1,0 +1,159 @@
+{
+  "total_recipes": 1000,
+  "total_ingredients": 7467,
+  "unique_names_before": 2652,
+  "unique_names_after": 2512,
+  "changed_occurrences": 877,
+  "top_changes": [
+    {
+      "from": "eggs",
+      "to": "egg",
+      "count": 160
+    },
+    {
+      "from": "chopped onion",
+      "to": "onion",
+      "count": 58
+    },
+    {
+      "from": "onion, chopped",
+      "to": "onion",
+      "count": 50
+    },
+    {
+      "from": "chopped nuts",
+      "to": "nuts",
+      "count": 46
+    },
+    {
+      "from": "chopped pecans",
+      "to": "pecans",
+      "count": 30
+    },
+    {
+      "from": "eggs, beaten",
+      "to": "egg",
+      "count": 26
+    },
+    {
+      "from": "chopped green pepper",
+      "to": "green pepper",
+      "count": 17
+    },
+    {
+      "from": "chopped celery",
+      "to": "celery",
+      "count": 16
+    },
+    {
+      "from": "tomatoes",
+      "to": "tomato",
+      "count": 15
+    },
+    {
+      "from": "green pepper, chopped",
+      "to": "green pepper",
+      "count": 13
+    },
+    {
+      "from": "chopped walnuts",
+      "to": "walnuts",
+      "count": 13
+    },
+    {
+      "from": "onions, chopped",
+      "to": "onion",
+      "count": 12
+    },
+    {
+      "from": "egg, beaten",
+      "to": "egg",
+      "count": 11
+    },
+    {
+      "from": "minced onion",
+      "to": "onion",
+      "count": 11
+    },
+    {
+      "from": "onions",
+      "to": "onion",
+      "count": 9
+    },
+    {
+      "from": "diced onion",
+      "to": "onion",
+      "count": 8
+    },
+    {
+      "from": "chopped onions",
+      "to": "onion",
+      "count": 7
+    },
+    {
+      "from": "sliced mushrooms",
+      "to": "mushrooms",
+      "count": 7
+    },
+    {
+      "from": "beaten eggs",
+      "to": "egg",
+      "count": 7
+    },
+    {
+      "from": "minced garlic",
+      "to": "garlic",
+      "count": 6
+    },
+    {
+      "from": "pecans, chopped",
+      "to": "pecans",
+      "count": 6
+    },
+    {
+      "from": "celery, chopped",
+      "to": "celery",
+      "count": 6
+    },
+    {
+      "from": "cloves garlic, minced",
+      "to": "cloves garlic",
+      "count": 6
+    },
+    {
+      "from": "diced celery",
+      "to": "celery",
+      "count": 6
+    },
+    {
+      "from": "chopped parsley",
+      "to": "parsley",
+      "count": 6
+    },
+    {
+      "from": "onion, sliced",
+      "to": "onion",
+      "count": 6
+    },
+    {
+      "from": "mushrooms, sliced",
+      "to": "mushrooms",
+      "count": 5
+    },
+    {
+      "from": "garlic clove, minced",
+      "to": "garlic clove",
+      "count": 5
+    },
+    {
+      "from": "clove garlic, minced",
+      "to": "clove garlic",
+      "count": 5
+    },
+    {
+      "from": "tomatoes, chopped",
+      "to": "tomato",
+      "count": 5
+    }
+  ]
+}

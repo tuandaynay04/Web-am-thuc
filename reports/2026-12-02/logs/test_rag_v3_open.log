@@ -1,0 +1,78 @@
+============================================================
+RAG V3 OPEN SUBSTITUTION TEST
+============================================================
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2188.71it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 135/282 [00:00<00:00, 1332.48it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 1856.97it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Corpus size: 1000
+Initialization seconds: 36.177
+
+============================================================
+Case: OPEN01
+Question: What can replace butter?
+Input ingredient: butter
+Answer: Spanakopeta(Spinach Squares) [Recipe 769]:
+melted butter or margarine
+Status: EXTRACTED_FROM_SOURCE
+Evidence count: 1
+Generated answer: margarine
+Retrieval seconds: 0.2411
+Generation seconds: 0.3068
+
+============================================================
+Case: OPEN02
+Question: What can replace Swiss cheese?
+Input ingredient: Swiss cheese
+Answer: Insufficient information in the retrieved recipes.
+Status: NO_SUPPORTED_EVIDENCE
+Evidence count: 0
+Generated answer: None
+Retrieval seconds: 0.0565
+Generation seconds: 0.0
+
+============================================================
+Case: OPEN03
+Question: What can replace fresh dill?
+Input ingredient: fresh dill
+Answer: Insufficient information in the retrieved recipes.
+Status: NO_SUPPORTED_EVIDENCE
+Evidence count: 0
+Generated answer: None
+Retrieval seconds: 0.06
+Generation seconds: 0.0
+
+============================================================
+Case: OPEN04
+Question: What can replace all-purpose flour?
+Input ingredient: all-purpose flour
+Answer: Insufficient information in the retrieved recipes.
+Status: NO_SUPPORTED_EVIDENCE
+Evidence count: 0
+Generated answer: None
+Retrieval seconds: 0.0515
+Generation seconds: 0.0
+
+============================================================
+Case: OPEN05
+Question: What can replace an unknown ingredient xyz?
+Input ingredient: unknown ingredient xyz
+Answer: Insufficient information in the retrieved recipes.
+Status: NO_SUPPORTED_EVIDENCE
+Evidence count: 0
+Generated answer: None
+Retrieval seconds: 0.0537
+Generation seconds: 0.0
+Unknown ingredient rejection: PASS
+
+============================================================
+SUMMARY
+============================================================
+Total cases: 5
+Supported cases: 1
+Unsupported cases: 4
+RAG V3 OPEN TEST COMPLETED

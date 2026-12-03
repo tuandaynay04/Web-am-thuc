@@ -1,0 +1,3 @@
+﻿configuration,queries,hits,hit_at_5,mean_coverage,name_feasibility_rate,ingredient_results,mean_retrieval_seconds
+C1,50,45,0.9,0.2285988233988234,0,125,0.0035554412800183855
+C2,50,42,0.84,0.18651273171273172,0,125,0.05152129917997627

@@ -1,0 +1,349 @@
+{
+  "total_recipes": 1000,
+  "unique_recipe_ids": 1000,
+  "total_ingredient_occurrences": 7467,
+  "unique_ingredient_names": 2512,
+  "ingredients_per_recipe": {
+    "min": 2,
+    "max": 25,
+    "mean": 7.47,
+    "median": 7.0
+  },
+  "directions_per_recipe": {
+    "min": 1,
+    "max": 35,
+    "mean": 5.07,
+    "median": 5.0
+  },
+  "ingredient_count_distribution": {
+    "2": 8,
+    "3": 31,
+    "4": 79,
+    "5": 138,
+    "6": 144,
+    "7": 149,
+    "8": 143,
+    "9": 101,
+    "10": 81,
+    "11": 40,
+    "12": 42,
+    "13": 18,
+    "14": 17,
+    "16": 3,
+    "17": 3,
+    "20": 1,
+    "22": 1,
+    "25": 1
+  },
+  "normalization_statuses": {
+    "VALID_COOKING_UNIT": 4235,
+    "VALID_PACKAGE_UNIT": 640,
+    "VALID_COUNT": 1268,
+    "STANDARDIZED": 816,
+    "NO_QUANTITY": 434,
+    "NEEDS_REVIEW": 5,
+    "QUALITATIVE_QUANTITY": 69
+  },
+  "top_60_ingredients": [
+    {
+      "name": "sugar",
+      "recipe_count": 314,
+      "occurrences": 332
+    },
+    {
+      "name": "salt",
+      "recipe_count": 305,
+      "occurrences": 309
+    },
+    {
+      "name": "egg",
+      "recipe_count": 250,
+      "occurrences": 253
+    },
+    {
+      "name": "onion",
+      "recipe_count": 200,
+      "occurrences": 202
+    },
+    {
+      "name": "flour",
+      "recipe_count": 164,
+      "occurrences": 167
+    },
+    {
+      "name": "vanilla",
+      "recipe_count": 138,
+      "occurrences": 139
+    },
+    {
+      "name": "milk",
+      "recipe_count": 128,
+      "occurrences": 131
+    },
+    {
+      "name": "water",
+      "recipe_count": 107,
+      "occurrences": 112
+    },
+    {
+      "name": "cinnamon",
+      "recipe_count": 83,
+      "occurrences": 83
+    },
+    {
+      "name": "pepper",
+      "recipe_count": 82,
+      "occurrences": 82
+    },
+    {
+      "name": "butter",
+      "recipe_count": 76,
+      "occurrences": 78
+    },
+    {
+      "name": "baking powder",
+      "recipe_count": 76,
+      "occurrences": 76
+    },
+    {
+      "name": "nuts",
+      "recipe_count": 63,
+      "occurrences": 64
+    },
+    {
+      "name": "sour cream",
+      "recipe_count": 57,
+      "occurrences": 57
+    },
+    {
+      "name": "brown sugar",
+      "recipe_count": 53,
+      "occurrences": 54
+    },
+    {
+      "name": "lemon juice",
+      "recipe_count": 49,
+      "occurrences": 49
+    },
+    {
+      "name": "ground beef",
+      "recipe_count": 48,
+      "occurrences": 48
+    },
+    {
+      "name": "soda",
+      "recipe_count": 47,
+      "occurrences": 47
+    },
+    {
+      "name": "pecans",
+      "recipe_count": 47,
+      "occurrences": 47
+    },
+    {
+      "name": "baking soda",
+      "recipe_count": 47,
+      "occurrences": 47
+    },
+    {
+      "name": "oil",
+      "recipe_count": 46,
+      "occurrences": 46
+    },
+    {
+      "name": "green pepper",
+      "recipe_count": 46,
+      "occurrences": 46
+    },
+    {
+      "name": "cream cheese",
+      "recipe_count": 45,
+      "occurrences": 45
+    },
+    {
+      "name": "vinegar",
+      "recipe_count": 40,
+      "occurrences": 40
+    },
+    {
+      "name": "celery",
+      "recipe_count": 38,
+      "occurrences": 38
+    },
+    {
+      "name": "tomato",
+      "recipe_count": 36,
+      "occurrences": 36
+    },
+    {
+      "name": "mayonnaise",
+      "recipe_count": 34,
+      "occurrences": 34
+    },
+    {
+      "name": "worcestershire sauce",
+      "recipe_count": 33,
+      "occurrences": 33
+    },
+    {
+      "name": "salt and pepper to taste",
+      "recipe_count": 32,
+      "occurrences": 32
+    },
+    {
+      "name": "cream of mushroom soup",
+      "recipe_count": 30,
+      "occurrences": 30
+    },
+    {
+      "name": "shortening",
+      "recipe_count": 30,
+      "occurrences": 30
+    },
+    {
+      "name": "cream of chicken soup",
+      "recipe_count": 29,
+      "occurrences": 29
+    },
+    {
+      "name": "tomato sauce",
+      "recipe_count": 28,
+      "occurrences": 28
+    },
+    {
+      "name": "cool whip",
+      "recipe_count": 27,
+      "occurrences": 27
+    },
+    {
+      "name": "cornstarch",
+      "recipe_count": 27,
+      "occurrences": 27
+    },
+    {
+      "name": "margarine",
+      "recipe_count": 27,
+      "occurrences": 27
+    },
+    {
+      "name": "all-purpose flour",
+      "recipe_count": 27,
+      "occurrences": 28
+    },
+    {
+      "name": "butter or margarine",
+      "recipe_count": 25,
+      "occurrences": 25
+    },
+    {
+      "name": "coconut",
+      "recipe_count": 25,
+      "occurrences": 25
+    },
+    {
+      "name": "nutmeg",
+      "recipe_count": 25,
+      "occurrences": 25
+    },
+    {
+      "name": "powdered sugar",
+      "recipe_count": 24,
+      "occurrences": 24
+    },
+    {
+      "name": "garlic powder",
+      "recipe_count": 22,
+      "occurrences": 22
+    },
+    {
+      "name": "chocolate chips",
+      "recipe_count": 22,
+      "occurrences": 22
+    },
+    {
+      "name": "stick butter",
+      "recipe_count": 22,
+      "occurrences": 22
+    },
+    {
+      "name": "stick margarine",
+      "recipe_count": 21,
+      "occurrences": 21
+    },
+    {
+      "name": "cocoa",
+      "recipe_count": 20,
+      "occurrences": 20
+    },
+    {
+      "name": "mushrooms",
+      "recipe_count": 20,
+      "occurrences": 20
+    },
+    {
+      "name": "walnuts",
+      "recipe_count": 20,
+      "occurrences": 20
+    },
+    {
+      "name": "raisins",
+      "recipe_count": 19,
+      "occurrences": 19
+    },
+    {
+      "name": "paprika",
+      "recipe_count": 19,
+      "occurrences": 19
+    },
+    {
+      "name": "crushed pineapple",
+      "recipe_count": 18,
+      "occurrences": 18
+    },
+    {
+      "name": "boiling water",
+      "recipe_count": 18,
+      "occurrences": 18
+    },
+    {
+      "name": "soy sauce",
+      "recipe_count": 18,
+      "occurrences": 18
+    },
+    {
+      "name": "salt and pepper",
+      "recipe_count": 18,
+      "occurrences": 18
+    },
+    {
+      "name": "vegetable oil",
+      "recipe_count": 17,
+      "occurrences": 18
+    },
+    {
+      "name": "garlic salt",
+      "recipe_count": 17,
+      "occurrences": 17
+    },
+    {
+      "name": "mustard",
+      "recipe_count": 17,
+      "occurrences": 17
+    },
+    {
+      "name": "catsup",
+      "recipe_count": 17,
+      "occurrences": 17
+    },
+    {
+      "name": "chili powder",
+      "recipe_count": 17,
+      "occurrences": 18
+    },
+    {
+      "name": "graham cracker crumbs",
+      "recipe_count": 16,
+      "occurrences": 16
+    }
+  ]
+}

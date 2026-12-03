@@ -1,0 +1,186 @@
+﻿query_id,query_type,question,target_recipe_id,hit_at_5,answer,answer_status,generated_answer,same_top5_as_c2,manual_review
+Q001,ingredient_search,What can I cook with cabbage onion and salt?,393,1,"Fried Cabbage [Recipe 417]: coverage=28.6%; missing ingredients: bell pepper, head cabbage, pepper, ripe tomato, sugar.
+Sweet And Sour Red Cabbage [Recipe 354]: coverage=28.6%; missing ingredients: caraway seed to taste, cider vinegar, head red cabbage, cut into small pieces, pepper, sugar.
+Cabbage Rolls [Recipe 393]: coverage=25.0%; missing ingredients: cooked rice, egg, hamburger, head cabbage, pepper, tomato.
+Red Cabbage [Recipe 308]: coverage=25.0%; missing ingredients: bacon drippings or olive oil, cooking apples, currant jelly, red cabbage, shredded, sugar, wine vinegar.
+Baked Cabbage [Recipe 626]: coverage=22.2%; missing ingredients: ground chuck, head cabbage, mozzarella cheese, pepper, rice, tomato soup, water.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q002,ingredient_search,Find a breakfast recipe using flour baking powder and sugar.,175,1,"Fruit Cake [Recipe 190]: coverage=37.5%; missing ingredients: candied cherries, halved, chocolate chips, egg, nuts, salt.
+Banana Bread [Recipe 595]: coverage=30.0%; missing ingredients: egg, margarine, mashed bananas, milk, pecans, salt, vanilla.
+Mom'S Pancakes [Recipe 175]: coverage=28.6%; missing ingredients: butter or margarine, melted, egg, milk, salt, sifted all-purpose flour.
+Old Fashioned Tea Cakes [Recipe 986]: coverage=25.0%; missing ingredients: butter, egg, flour (sifted 3 times), milk, nutmeg, vanilla.
+Banana Nut Muffins [Recipe 545]: coverage=8.3%; missing ingredients: brown sugar, cinnamon, egg, ground nutmeg, melted butter, milk, ripe bananas, mashed, salt, toasted wheat germ, walnuts, whole-wheat flour.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q003,ingredient_search,What dip can I make with cheddar cheese mayonnaise and taco sauce?,58,1,"Artichoke Dip [Recipe 35]: coverage=33.3%; missing ingredients: or jars artichoke hearts, parmesan cheese.
+Artichoke Dip [Recipe 132]: coverage=33.3%; missing ingredients: artichokes, drained and cut into small pieces, grated parmesan or romano cheese.
+Taco Dip [Recipe 154]: coverage=28.6%; missing ingredients: guacamole dip, mozzarella cheese, refried beans, sour cream, taco seasoning.
+Taco Dip [Recipe 58]: coverage=11.1%; missing ingredients: cream cheese, softened, green pepper, mayonnaise or salad dressing, mild taco sauce, mozzarella cheese, to 4 thinly sliced green onions, tomato, tortilla chips.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q004,ingredient_search,Find a meatloaf recipe using tomato juice oats and pepper.,24,1,"Prize-Winning Meat Loaf [Recipe 24]: coverage=28.6%; missing ingredients: egg, ground beef, oats (uncooked), onion, salt.
+Meat Loaf [Recipe 810]: coverage=13.6%; missing ingredients: basil leaves, brown sugar, carrot, grated, catsup, egg, finely chopped mushrooms (can add), garlic powder, green pepper, ground beef, ground pork, ketchup, mustard, onion, oregano, paprika, parsley flakes, salt, stalk celery, worcestershire.
+Vegetable Soup [Recipe 144]: coverage=8.3%; missing ingredients: bay leaf, can french green beans, carrots, celery, green sweet peppers, ground turkey or beef, italian seasoning, onion, potato, small macaroni, cooked, sweet peas.
+Easy Spaghetti [Recipe 553]: coverage=7.1%; missing ingredients: (no. 2 can) tomato juice, brown sugar, clove garlic, ground beef, olive oil, onion, oregano, parsley, salt, spaghetti, spatini, tomato paste (2/3 c.), worcestershire sauce.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q005,ingredient_search,What can I prepare with chicken breasts onion and chicken bouillon?,344,1,"Chicken With Tarragon [Recipe 344]: coverage=25.0%; missing ingredients: chicken breasts, skin removed, onion, chopped fine, tarragon.
+Chicken Casserole [Recipe 428]: coverage=14.3%; missing ingredients: celery, chicken breasts, boiled (save 1 c. broth for mixture), green pepper, mushroom soup, spinach noodles, cooked in broth, velveeta cheese.
+Cabbage Soup [Recipe 635]: coverage=8.3%; missing ingredients: butter or margarine, cabbage, shredded, caraway seed, condensed chicken bouillon or 4 chicken bouillon cubes, flour, fresh lemon juice, pepper, salt, sugar, tomato, water.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q006,ingredient_search,Find a dessert using peanut butter cream cheese and powdered sugar.,402,1,"Party Mints [Recipe 674]: coverage=66.7%; missing ingredients: oil of peppermint.
+Reeses Cups(Candy) [Recipe 4]: coverage=40.0%; missing ingredients: chocolate chips, graham cracker crumbs, melted butter.
+Cherry Supreme [Recipe 359]: coverage=28.6%; missing ingredients: cherry pie filling, graham cracker crumbs, stick butter, tub cool whip, white sugar.
+Peanut Butter Cream Pie [Recipe 402]: coverage=16.7%; missing ingredients: cool whip lite, fat-free cream cheese, low-fat baked pie shell, reduced-fat peanut butter, skim milk.
+Peanut Butter Cup Cookies [Recipe 185]: coverage=10.0%; missing ingredients: bag miniature reese's peanut butter cups, baking soda, brown sugar, butter or margarine, egg, salt, sifted flour, vanilla, white sugar.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q007,ingredient_search,Find a baked snack using butter confectioners sugar and orange peel.,191,0,"Butternut Cookies [Recipe 463]: coverage=28.6%; missing ingredients: finely chopped walnuts, flour, salt, sugar, vanilla.
+Fast Real Good Fudge [Recipe 87]: coverage=16.7%; missing ingredients: cocoa, margarine (not whipped), nuts, vanilla, velveeta.
+Chocolate Covered Cherries [Recipe 564]: coverage=14.3%; missing ingredients: almond flavoring, chocolate chips, confectioners sugar, sifted, maraschino cherries, marshmallow cream, salt.
+Coconut Chews [Recipe 697]: coverage=8.3%; missing ingredients: baking powder, brown sugar, packed, egg, flaked coconut, flour, gold medal flour, orange-lemon icing (recipe follows), salt, shortening (half butter or margarine), vanilla, walnuts.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q008,ingredient_search,What dessert can I make with eggs oil and yellow cake mix?,779,0,"Lemon Pudding Pound Cake [Recipe 184]: coverage=60.0%; missing ingredients: instant lemon pudding, water.
+Cream Cheese Squares [Recipe 918]: coverage=40.0%; missing ingredients: 10x sugar, cream cheese, softened, stick margarine.
+Crescent Cake [Recipe 350]: coverage=33.3%; missing ingredients: confectioners sugar, cream cheese, nuts, stick margarine.
+Cherry Topped Cheesecake [Recipe 449]: coverage=33.3%; missing ingredients: cherry pie filling, cream cheese, lemon juice, milk, sugar, vanilla.
+7-Up Cake [Recipe 136]: coverage=16.7%; missing ingredients: 7-up, flour, lemon flavor, sticks real butter (preferably land o lakes), sugar.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q009,ingredient_search,Find a breakfast dish using buttermilk baking soda and flour.,100,1,"Pancakes [Recipe 100]: coverage=28.6%; missing ingredients: egg, margarine, melted, salt, soda, sugar.
+Pancakes [Recipe 884]: coverage=25.0%; missing ingredients: all-purpose flour, baking powder, egg, oil, salt, sugar.
+Buttermilk Cake [Recipe 865]: coverage=20.0%; missing ingredients: all-purpose flour, almond flavoring, baking powder, crisco, egg, salt, sugar, vanilla.
+Pumpkin Bread [Recipe 777]: coverage=16.7%; missing ingredients: cinnamon, cloves, egg, nutmeg, oil, pumpkin, salt, sugar, vanilla, water.
+Nannaw'S Jam Cake [Recipe 601]: coverage=16.7%; missing ingredients: allspice, baking powder, blackberry jam, cinnamon, cloves, egg, nutmeg, soda, sticks oleo, sugar.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q010,ingredient_search,Find a bread dip using parsley mayonnaise and rye bread.,641,1,"Spinach Dip [Recipe 536]: coverage=16.7%; missing ingredients: boxes frozen, chopped spinach (thaw and press all excess liquid from spinach), green onions, knorr vegetable soup mix (not instant) or lipton country vegetable soup mix, loaves round unsliced sourdough bread, sour cream.
+Vegetable Dip [Recipe 951]: coverage=11.1%; missing ingredients: bac*os, garlic powder or salt, green onions, green pepper, pimentos, salt and pepper to taste, sour cream, tabasco.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q011,ingredient_search,What sweet snack uses margarine sugar and butter?,307,0,"Herb Butter [Recipe 388]: coverage=50.0%; missing ingredients: dried herbs: equal parts of parsley, tarragon, chives and/or basil.
+Chocolate Fudge [Recipe 189]: coverage=22.2%; missing ingredients: bar milk chocolate, marshmallows, nuts, semi-sweet chocolate, sq. baking chocolate, tall can evaporated milk, vanilla.
+Warm Apple Crisp [Recipe 688]: coverage=12.5%; missing ingredients: and peeled apples (slice thin), butter or margarine, butter or margarine, melted, cinnamon, flour, salt, whipped topping.
+Chicago Crunchy Chocolate Chip Cookies [Recipe 207]: coverage=7.7%; missing ingredients: baking soda, chocolate pieces (semi-sweet), cornflakes, egg, flour, granulated sugar, milk, packed brown sugar, quick oats, salt, vanilla, vegetable oil.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q012,ingredient_search,Find a chili recipe using pork tenderloin green chilies and garlic.,205,1,"Dad'S Chili [Recipe 205]: coverage=12.5%; missing ingredients: cornstarch, garlic salt to taste, oil, pork tenderloin, cubed, stewed tomatoes, to 10 roasted and peeled pueblo green chilies, water.
+Salsa [Recipe 961]: coverage=10.0%; missing ingredients: bunch green onions, celery, finely diced, cilantro or parsley, cumin, garlic (fresh or powdered) to taste, salt and pepper, tomato, tomato sauce, yellow onions.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q013,ingredient_search,What cookies can I make with egg whites brown sugar and vanilla?,176,0,"Coconut Kisses [Recipe 566]: coverage=33.3%; missing ingredients: cornflakes, flaked coconut, pecans, sugar.
+Monster Cookies [Recipe 772]: coverage=20.0%; missing ingredients: chocolate chips, egg, m&m candies, oatmeal, peanut butter, soda, syrup, white sugar.
+Cook While You Sleep Cookies [Recipe 522]: coverage=16.7%; missing ingredients: chocolate chips, cream of tartar, nuts, salt, sugar.
+Chicago Crunchy Chocolate Chip Cookies [Recipe 207]: coverage=7.7%; missing ingredients: baking soda, butter, chocolate pieces (semi-sweet), cornflakes, egg, flour, granulated sugar, milk, packed brown sugar, quick oats, salt, vegetable oil.
+Power Cookies [Recipe 613]: coverage=7.1%; missing ingredients: all-purpose flour, baking soda, butter, softened, chocolate chips, coconut, dark brown sugar, egg, granulated sugar, nuts, raisins, salt, uncooked oats, vegetable shortening.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q014,ingredient_search,Find a cupcake recipe using sugar cocoa and flour.,966,1,"Buttermilk Brownie Cake [Recipe 904]: coverage=33.3%; missing ingredients: butter, buttermilk, salt, slightly beaten eggs, soda, vanilla.
+Favorite Chocolate Cake [Recipe 991]: coverage=30.0%; missing ingredients: baking powder, buttermilk, egg, red food coloring, salt, shortening, soda.
+No Bake Chocolate Cookies [Recipe 482]: coverage=28.6%; missing ingredients: milk, peanut butter, quick oats, stick oleo, vanilla.
+Black Bottom Cupcakes [Recipe 966]: coverage=25.0%; missing ingredients: baking soda, chocolate chips, cooking oil, cream cheese, egg, salt, vanilla, vinegar, water.
+Moist Devil'S Food Cake [Recipe 69]: coverage=20.0%; missing ingredients: baking soda, eggs, separated, milk, salt, shortening, sifted flour, vanilla, water.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q015,ingredient_search,Find a cake using powdered sugar vanilla and cream cheese.,237,1,"Gooey Butter Cake [Recipe 237]: coverage=50.0%; missing ingredients: egg, stick butter, yellow or chocolate cake mix.
+Earthquake Cake [Recipe 397]: coverage=33.3%; missing ingredients: coconut, german chocolate cake mix, pecans, stick butter.
+Oreo Dirt Cake [Recipe 891]: coverage=28.6%; missing ingredients: cool whip, instant chocolate pudding, margarine, milk, oreo cookies.
+Vanilla Creme Dessert [Recipe 125]: coverage=25.0%; missing ingredients: cool whip, crushed pecans, flour, instant vanilla pudding, milk, stick margarine, melted.
+Jane'S Cheese Cake [Recipe 644]: coverage=20.0%; missing ingredients: and 1 small pkg. cream cheese, egg, sour cream, sugar.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q016,ingredient_search,How can I make pastry using shortening sugar and ice water?,249,1,"Never Fail Pie Crust(Double Pie Crust) [Recipe 249]: coverage=28.6%; missing ingredients: egg, ice cold water, salt, sifted flour, vinegar.
+Scottish Shortbread [Recipe 430]: coverage=25.0%; missing ingredients: (1 stick) unsalted butter, all-purpose flour, salt.
+St. Joseph'S Zeppole [Recipe 126]: coverage=20.0%; missing ingredients: all-purpose flour, butter, egg, water.
+Moist Devil'S Food Cake [Recipe 69]: coverage=20.0%; missing ingredients: baking soda, cocoa, eggs, separated, milk, salt, sifted flour, vanilla, water.
+Swedish Heirloom Cookies [Recipe 911]: coverage=11.1%; missing ingredients: all-purpose flour, butter, softened, ground almonds, powdered sugar, salt, sifted powdered sugar, vanilla extract, water.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q017,ingredient_search,Find a pudding using sugar eggs and leftover biscuits.,753,1,"Cold Bread Pudding [Recipe 753]: coverage=40.0%; missing ingredients: butter (cut into pieces), cold biscuits (crumbled), sweet milk (for soaking).
+Beer Biscuits [Recipe 233]: coverage=33.3%; missing ingredients: biscuit mix, warm beer.
+Cream Pie And Pudding(Microwave) [Recipe 921]: coverage=20.0%; missing ingredients: eggs or 3 egg yolks, flour, milk, salt.
+Vanilla Pudding [Recipe 795]: coverage=14.3%; missing ingredients: butter or margarine, eggs, slightly beaten, milk, scalded, round tbsp. flour, salt, vanilla.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q018,ingredient_search,What salad uses onion cucumber and Italian dressing?,886,1,"Linguine Salad [Recipe 886]: coverage=33.3%; missing ingredients: italian dressing (16 oz.), linguine, cooked, salad supreme, tomato.
+Vegetable Spread [Recipe 807]: coverage=33.3%; missing ingredients: carrots, cream cheese, mayonnaise, salt/red pepper.
+Spaghetti Salad [Recipe 765]: coverage=25.0%; missing ingredients: cooked spaghetti, green pepper, low calorie italian dressing, salad seasonings, stalks diced celery, tomato.
+Spaghetti Salad [Recipe 224]: coverage=12.5%; missing ingredients: cucumbers, green pepper, salad supreme, spaghetti, stalks celery, tomato, wish-bone italian salad dressing.
+Salad Dressing [Recipe 208]: coverage=12.5%; missing ingredients: clove garlic, flax seed, honey, lemon juice or wine vinegar, parsley, rosemary, water.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q019,ingredient_search,Find a bean dish using onion mustard and pork and beans.,894,1,"Sweet Baked Beans [Recipe 894]: coverage=42.9%; missing ingredients: brown sugar, dill pickle, ketchup, sugar.
+Skillet Barbecue Beans [Recipe 822]: coverage=40.0%; missing ingredients: envelope barbecue flavored seasoning and coating mix (for pork), green pepper, ground pork sausage.
+Salad Luncheon Beans [Recipe 738]: coverage=30.0%; missing ingredients: brown sugar, bush's beans, butter beans, catsup, red kidney beans, to 1 lb. ground beef, worcestershire sauce.
+Calico Beans [Recipe 947]: coverage=21.4%; missing ingredients: bacon, black-eyed peas, brown sugar, catsup, celery, hamburger, lima beans, drained, liquid smoke, red beans, vinegar, worcestershire sauce.
+Baked Bean Casserole [Recipe 265]: coverage=16.7%; missing ingredients: bacon drippings, black pepper, brown sugar, catsup, dry mustard, garlic salt, regular can red kidney beans, salt, small green lima beans, vinegar.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q020,ingredient_search,Find a cheese snack using flour cheddar cheese and oleo.,432,1,"Hot Cheese Balls [Recipe 432]: coverage=20.0%; missing ingredients: cheddar cheese, shredded, paprika, salt, stick oleo.
+Thomas Jefferson'S Macaroni And Cheese Pudding [Recipe 620]: coverage=14.3%; missing ingredients: (about 2 c.) grated sharp cheddar cheese, butter, elbow macaroni, prepared according to pkg. directions, milk, pepper to taste, salt.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q021,ingredient_search,Find a potato dish using white potatoes milk salt and pepper.,652,0,"Cheeseburger Potato Soup [Recipe 5]: coverage=33.3%; missing ingredients: bacon, cooked, crumbled and divided, baking potatoes, butter or margarine, green onion, chopped and divided, of extra lean ground beef, shredded cheddar cheese, divided.
+Sweet Potato Casserole [Recipe 835]: coverage=28.6%; missing ingredients: cooked sweet potatoes, mashed, egg, stick margarine, melted, sugar, vanilla.
+Potato And Cheese Pie [Recipe 33]: coverage=28.6%; missing ingredients: cheddar cheese, coarsely shredded, egg, green onions, half and half, potatoes, shredded coarse.
+Potatoes Romanoff [Recipe 842]: coverage=18.2%; missing ingredients: cheddar cheese soup, cream of chicken soup, crushed cornflakes, evaporated milk (not diluted), frozen hash browns, margarine, oleo, onion, sour cream.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q022,ingredient_search,What dessert uses bourbon confectioners sugar and semisweet chocolate?,520,1,"Bourbon Pound Cake [Recipe 656]: coverage=12.5%; missing ingredients: almond extract, butter, cake flour, egg, pecans, sugar, vanilla extract.
+Chocolate Eclair Dessert [Recipe 462]: coverage=11.1%; missing ingredients: choco-bake, graham crackers, light corn syrup, margarine, softened, milk, vanilla, vanilla instant pudding mix, whipped topping.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q023,ingredient_search,Find a chicken dish using lemon juice chicken broth and soy sauce.,509,1,"Lemon Chicken And Zucchini [Recipe 509]: coverage=33.3%; missing ingredients: chicken breasts and thighs, cooking oil, cornstarch, grated ginger root, sugar, zucchini.
+Chicken Over Rice [Recipe 302]: coverage=16.7%; missing ingredients: bell peppers, bunch celery, little soy sauce and cornstarch, onion, potato.
+Easy Marinade [Recipe 293]: coverage=14.3%; missing ingredients: basil, oil, onion, oregano, pepper, red wine vinegar.
+Chicken Breasts In Lemon Sauce [Recipe 711]: coverage=12.5%; missing ingredients: all-purpose flour, boneless, skinless chicken breast halves (about 1 1/2 lb.), butter, dry white wine or apple juice, garlic, large capers, drained (if desired), pepper.
+Voodoo Chicken [Recipe 984]: coverage=11.1%; missing ingredients: black pepper, chicken pieces, cloves garlic, peeled and left whole, dijon mustard, ketchup, milk, onion, white vinegar.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q024,ingredient_search,Find a drink using mineral water lemon juice and apple juice.,973,1,"Apple Waldorf Salad [Recipe 513]: coverage=12.5%; missing ingredients: celery, cinnamon, granny smith apple, nonfat yogurt, nutmeg, pecans, red delicious apple.
+Cranberry Souffle [Recipe 670]: coverage=10.0%; missing ingredients: egg whites, envelopes unflavored gelatin, grated lemon rind, or 2 small cans mandarin oranges, salt, sugar, walnuts, water, whole cranberry sauce.
+Festive Fruit Salad [Recipe 197]: coverage=8.3%; missing ingredients: apples, peeled if desired, banana, cornstarch, grapes, mandarin oranges, miniature marshmallows, nuts (pecans), orange juice, pineapple chunks, drained (reserve juice), strawberries, sugar.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q025,ingredient_search,Find a casserole using tomato soup vegetable oil and ground beef.,788,0,"Casserole Italiano [Recipe 55]: coverage=25.0%; missing ingredients: cheese, cooked wide noodles, onion, oregano, salt, water.
+Taco Casserole [Recipe 386]: coverage=11.1%; missing ingredients: cottage cheese, crushed tortilla chips, envelope taco seasoning mix, garlic powder, onion, shredded cheddar or monterey jack cheese, sour cream, tomato sauce.
+Beef And Shell Bake [Recipe 785]: coverage=10.0%; missing ingredients: american cheese, grated, celery, creamette shells, onion, oregano, pepper, salt, tomato paste, whole tomatoes.
+Ground Beef Casserole [Recipe 856]: coverage=8.3%; missing ingredients: bell pepper, celery, clove garlic, creamed corn, egg noodles, mushrooms (stems and pieces), olives, onion, stick sharp cheese, tomato paste, tomato sauce.",COMPUTED_FROM_INGREDIENTS,,True,PENDING
+Q026,substitution,What can replace instant nonfat dry milk in Quick-Energy Pickups?,548,1,Insufficient information in the retrieved recipes.,NO_SUPPORTED_EVIDENCE,,True,PENDING
+Q027,substitution,Can margarine replace butter in Meg's Power Peanut Butter Balls?,495,1,"Meg'S Power Peanut Butter Balls [Recipe 495]:
+2 sticks butter or margarine",EXTRACTED_FROM_SOURCE,Butter is a solid.,True,PENDING
+Q028,substitution,Can bread flour replace all-purpose flour in One-Rise Monkey Bread?,690,1,Insufficient information in the retrieved recipes.,NO_SUPPORTED_EVIDENCE,,True,PENDING
+Q029,substitution,Which beans can be used instead of navy beans in Working Mother's Mess?,343,1,Insufficient information in the retrieved recipes.,NO_SUPPORTED_EVIDENCE,,True,PENDING
+Q030,substitution,Can white cake mix replace chocolate cake mix in Triple Fudge Cake?,821,1,Insufficient information in the retrieved recipes.,NO_SUPPORTED_EVIDENCE,,True,PENDING
+Q031,substitution,Can ham replace Canadian bacon in Bacon and Egg Breakfast Bake?,254,1,"Bacon And Egg Breakfast Bake [Recipe 254]:
+4 oz. fully cooked Canadian bacon or ham, cut into small cubes",EXTRACTED_FROM_SOURCE,Yes,True,PENDING
+Q032,substitution,What can replace green onions in Broccoli-Raisin Salad?,410,1,Insufficient information in the retrieved recipes.,NO_SUPPORTED_EVIDENCE,,True,PENDING
+Q033,substitution,How much dried dill can replace fresh dill in Hot Tomatoes and Cucumbers?,319,1,Insufficient information in the retrieved recipes.,NO_SUPPORTED_EVIDENCE,,True,PENDING
+Q034,substitution,Can cheddar cheese replace Swiss cheese in Cheesy Cornbread?,489,1,Insufficient information in the retrieved recipes.,NO_SUPPORTED_EVIDENCE,,True,PENDING
+Q035,substitution,Can cake yeast replace dry yeast in Cinnamon Pull-Aparts?,825,1,Insufficient information in the retrieved recipes.,NO_SUPPORTED_EVIDENCE,,True,PENDING
+Q036,nutrition,How many calories are in one serving of Brown Rice Pizza Light?,300,1,"Brown Rice Pizza(Light) [Recipe 300]:
+Yields 4 servings (255 calories each).",EXTRACTED_FROM_SOURCE,4,True,PENDING
+Q037,nutrition,How many calories and how much fat are in one Fat-Free Banana Crunch Muffin?,750,1,"Fat-Free Banana Crunch Muffins [Recipe 750]:
+Each muffin contains 55 calories, 0 g fat, 0 mg cholesterol and 65 mg sodium.",EXTRACTED_FROM_SOURCE,55,True,PENDING
+Q038,nutrition,What calorie and fat values are reported for Low-Fat Texas Trash?,828,1,"Low-Fat Texas Trash [Recipe 828]:
+Serves 8; 90 calories, 1.3 gm fat (13%).",EXTRACTED_FROM_SOURCE,1.3 gm fat,True,PENDING
+Q039,nutrition,How many calories per serving does Bacon and Egg Breakfast Bake contain?,254,1,"Bacon And Egg Breakfast Bake [Recipe 254]:
+Yields 10 servings, 249 calories per serving.",EXTRACTED_FROM_SOURCE,249,True,PENDING
+Q040,nutrition,How many calories per serving are reported for microwave Carrot Coins?,816,1,"Carrot Coins(Microwave) [Recipe 816]:
+4 servings; 73 calories per serving.",EXTRACTED_FROM_SOURCE,73,True,PENDING
+Q041,cooking_instruction,What are the two baking stages for Gooey Coffee Cake?,61,1,"Gooey Coffee Cake [Recipe 61]:
+Mix together cake mix, 2 eggs and melted oleo.
+Put in greased 9 x 13-inch pan.
+Put chopped nuts on top of mixture.
+Mix together 2 eggs, cream cheese and powdered sugar.
+Add on top of first mixture.
+Bake 15 minutes at 325°, then bake 20 minutes at 350°.",EXTRACTED_FROM_SOURCE,"15 minutes at 325°, then bake 20 minutes at 350°",True,PENDING
+Q042,cooking_instruction,How long should Baked Beans cook in a slow cooker on low?,95,1,"Baked Beans [Recipe 95]:
+Cook onions and bell pepper in oil until onions are transparent.
+Add beef and cook until brown.
+Mix all ingredients together.
+Bake in 350° oven for 45 minutes, or after mixing together, pour in crock-pot and cook 6 to 10 hours on low.",EXTRACTED_FROM_SOURCE,6 to 10 hours,True,PENDING
+Q043,cooking_instruction,How long should garlic and onion be stir-fried for Beef and Green Beans?,657,1,"Beef And Green Beans [Recipe 657]:
+Heat oil in wok or frying pan.
+Stir-fry garlic and onion 1 minute.
+Add beef; stir-fry 5 minutes.
+Remove meat.
+Add beans and water.
+Cover and simmer 5 minutes.
+Return beef and add remaining ingredients.
+Serve with hot rice and soy sauce.",EXTRACTED_FROM_SOURCE,1 minute,True,PENDING
+Q044,cooking_instruction,How long should Chicken Casserole be baked?,653,0,"Chicken Casserole [Recipe 990]:
+Mix all ingredients together in buttered casserole dish. Sprinkle grated cheese over top of casserole.
+Bake at 350° until bubbly, at least 1 hour.
+Makes 4 to 6 servings.",EXTRACTED_FROM_SOURCE,1 hour,True,PENDING
+Q045,cooking_instruction,How long should Pinto Beans cook until they swell and change color?,521,1,"Pinto Beans [Recipe 521]:
+Look over beans and remove all split beans and gravel (if any).
+Rinse well.
+Put into 2 to 3-quart saucepan.
+Add ginger; bring to boil and cover with lid.
+Cook until beans have swollen and turned color, about 1 hour.
+Add grease and salt and continue to cook, keeping water about 1-inch above beans at all times.
+When beans begin to get tender, add sugar and cook until very tender.",EXTRACTED_FROM_SOURCE,1 hour,True,PENDING
+Q046,cooking_instruction,How long should Souper Tuna Crunch be baked?,111,1,"Souper Tuna Crunch [Recipe 111]:
+Reserve 1/2 cup Chinese noodles.
+In 1 1/2-quart casserole, combine remaining noodles, soup, water, tuna, cashews, celery, onion and peas.
+Bake at 350° for 30 minutes or until hot.
+Stir; sprinkle reserved noodles around edge.
+Bake 5 minutes more. Serve with soy sauce.
+Makes about 4 1/2 cups.",EXTRACTED_FROM_SOURCE,30 minutes,True,PENDING
+Q047,cooking_instruction,How long should Monkey Bread be baked before turning it out?,92,1,"Monkey Bread [Recipe 92]:
+Use greased 9 x 13-inch pan or Bundt pan.
+Melt butter; add brown sugar, pudding, milk and cinnamon.
+Break up 1 loaf into round balls; place in pan.
+Pour mixture over and break second loaf over this.
+Rise 2 1/2 to 3 hours.
+Bake 30 minutes at 350°; turn out immediately to cool.",EXTRACTED_FROM_SOURCE,2 1/2 to 3 hours,True,PENDING
+Q048,cooking_instruction,How can I tell when Gooey Butter Cake has finished baking?,237,1,"Gooey Butter Cake [Recipe 237]:
+Preheat oven at 350°.
+Mix cake mix with 1 egg and butter, melted.
+Press into a 9 x 12 cake pan that has been greased and floured.
+Then mix 2 eggs, cream cheese, 1 box powdered sugar and vanilla together.
+Use a blender until all mixed, then pour over cake in pan and bake about 35 to 40 minutes at 350° or until you can stick a toothpick in and it comes out clean.
+Cool, then cut into squares and eat.",EXTRACTED_FROM_SOURCE,toothpick,True,PENDING
+Q049,cooking_instruction,How long should Creamy Corn cook in a slow cooker on low?,2,1,"Creamy Corn [Recipe 2]:
+In a slow cooker, combine all ingredients. Cover and cook on low for 4 hours or until heated through and cheese is melted. Stir well before serving. Yields 6 servings.",EXTRACTED_FROM_SOURCE,4 hours,True,PENDING
+Q050,cooking_instruction,How long should Broccoli Salad be refrigerated before serving?,17,0,"Fresh Broccoli Salad [Recipe 424]:
+Wash and cut broccoli into bite size pieces.
+Combine salad dressing, vinegar and sugar; mix well.
+Pour dressing mixture over other ingredients and toss.
+Refrigerate 2 hours before serving.",EXTRACTED_FROM_SOURCE,2 hours,True,PENDING

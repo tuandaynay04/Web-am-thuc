@@ -1,0 +1,1198 @@
+[
+  {
+    "recipe_id": "5",
+    "title": "Cheeseburger Potato Soup",
+    "potato_evidence": [
+      {
+        "canonical_name": "baking potatoes",
+        "original_text": "6 baking potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "6 baking potatoes",
+      "1 lb. of extra lean ground beef",
+      "2/3 c. butter or margarine",
+      "6 c. milk",
+      "3/4 tsp. salt",
+      "1/2 tsp. pepper",
+      "1 1/2 c (6 oz.) shredded Cheddar cheese, divided",
+      "12 sliced bacon, cooked, crumbled and divided",
+      "4 green onion, chopped and divided",
+      "1 (8 oz.) carton sour cream (optional)"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "33",
+    "title": "Potato And Cheese Pie",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes, shredded coarse",
+        "original_text": "3 c. potatoes, shredded coarse",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "3 eggs",
+      "1 tsp. salt",
+      "1/4 tsp. pepper",
+      "2 c. half and half",
+      "3 c. potatoes, shredded coarse",
+      "1 c. Cheddar cheese, coarsely shredded",
+      "1/3 c. green onions"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "40",
+    "title": "Chicken Stew",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "4 medium potatoes, diced",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "3 lb. chicken, boiled",
+      "4 medium potatoes, diced",
+      "2 medium onions, chopped",
+      "1 (16 oz.) can creamed corn",
+      "1 (16 oz.) can English peas",
+      "1 (16 oz.) can field peas",
+      "1 (16 oz.) can butter beans",
+      "1 (16 oz.) can tomatoes",
+      "1 (46 oz.) can tomato juice",
+      "1 small box macaroni",
+      "1 Tbsp. black pepper",
+      "1 Tbsp. salt",
+      "1 Tbsp. sugar"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "71",
+    "title": "Potato Casserole",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "6 c. diced potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "6 c. diced potatoes",
+      "1/2 c. chopped onion",
+      "3/4 c. melted butter",
+      "1 can cream of chicken soup",
+      "1 (8 oz.) sour cream",
+      "1 c. grated Cheddar cheese",
+      "2 c. crushed cornflakes"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "103",
+    "title": "German Potato Salad",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes, cooked",
+        "original_text": "4 lb. potatoes, cooked",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "4 lb. potatoes, cooked",
+      "6 slices bacon, diced",
+      "1/2 c. sugar",
+      "3 Tbsp. flour",
+      "2 tsp. salt",
+      "1/4 tsp. pepper",
+      "1 c. cider vinegar",
+      "1 c. water",
+      "4 green onions, sliced"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "104",
+    "title": "Jan'S Winter Soup",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "1 c. diced potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "2 Tbsp. butter",
+      "2 medium onions, chopped",
+      "1 lb. ground beef or turkey",
+      "1 clove garlic, minced",
+      "3 c. beef or chicken broth",
+      "1 (28 oz.) can tomatoes, chopped",
+      "1 c. diced potatoes",
+      "3 carrots, chopped",
+      "1 c. celery, chopped",
+      "1 c. frozen green beans",
+      "1 c. dry red wine",
+      "1/2 tsp. basil",
+      "1/4 tsp. thyme",
+      "salt and pepper to taste"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "144",
+    "title": "Vegetable Soup",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "1 potato, diced",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 medium onion, diced",
+      "1 potato, diced",
+      "1 1/2 green sweet peppers, diced",
+      "1/2 c. diced celery",
+      "1 c. diced carrots",
+      "1 c. small macaroni, cooked",
+      "1 1/2 lb. ground turkey or beef",
+      "14 oz. can French green beans",
+      "1 large bay leaf",
+      "1 tsp. Italian seasoning",
+      "1 c. sweet peas",
+      "1 can tomato juice"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "155",
+    "title": "Bonnie'S Bread",
+    "potato_evidence": [
+      {
+        "canonical_name": "water or potato water",
+        "original_text": "4 c. water or potato water",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "4 c. water or potato water",
+      "1 cake yeast or 3 pkg. dry yeast",
+      "2 Tbsp. salt",
+      "2 eggs, well beaten",
+      "1 c. sugar or more"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "162",
+    "title": "Sweet Potato Pie",
+    "potato_evidence": [
+      {
+        "canonical_name": "sweet potatoes, boiled and drained",
+        "original_text": "4 sweet potatoes, boiled and drained",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "4 sweet potatoes, boiled and drained",
+      "2 sticks butter",
+      "2 c. sugar",
+      "4 to 6 eggs",
+      "nutmeg (season to taste)",
+      "2 c. Milnot"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "172",
+    "title": "German Potato Salad",
+    "potato_evidence": [
+      {
+        "canonical_name": "new potatoes (red skin)",
+        "original_text": "4 lb. new potatoes (red skin)",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "4 lb. new potatoes (red skin)",
+      "2 good size onions, finely chopped",
+      "3 stalks celery, finely chopped",
+      "1/2 c. cider vinegar",
+      "1/2 c. hot bacon drippings",
+      "8 strips bacon, fried and crumbled",
+      "salt and pepper to taste",
+      "parsley"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "243",
+    "title": "Brunswick Stew",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "3 potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 (2 lb.) chicken",
+      "3 c. water",
+      "1 1/2 tsp. salt",
+      "3 potatoes",
+      "1 onion",
+      "1 (10 oz.) box frozen limas",
+      "1 c. frozen or 1 can corn",
+      "1 can tomatoes",
+      "salt and pepper to taste",
+      "1/4 c. butter"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "288",
+    "title": "Clam Chowder",
+    "potato_evidence": [
+      {
+        "canonical_name": "diced, cooked potatoes",
+        "original_text": "2 c. diced, cooked potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "6 to 8 lean slices diced bacon",
+      "2 c. diced, cooked potatoes",
+      "1 c. diced onion",
+      "2 cans minced clams, drained (reserve 1 c. clam juice)",
+      "2 c. half and half",
+      "1 c. water",
+      "2 Tbsp. butter",
+      "salt and pepper to taste"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "298",
+    "title": "Shepherd'S Pie",
+    "potato_evidence": [
+      {
+        "canonical_name": "mashed potatoes",
+        "original_text": "1 c. mashed potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 lb. hamburg",
+      "1/4 c. chopped onion",
+      "1/4 tsp. salt",
+      "1/8 tsp. pepper",
+      "1 c. mashed potatoes"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "302",
+    "title": "Chicken Over Rice",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "2 chopped potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 chopped onion",
+      "2 chopped bell peppers",
+      "1/2 bunch celery",
+      "1 can chicken broth",
+      "2 chopped potatoes",
+      "little soy sauce and cornstarch"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "304",
+    "title": "Vegetable Beef Soup",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes, cut up and cooked until tender",
+        "original_text": "1 c. potatoes, cut up and cooked until tender",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 lb. ground beef, cooked and drained",
+      "1 large can tomatoes (whole)",
+      "1 can tomato soup",
+      "1 small onion, chopped",
+      "2 c. water",
+      "1 pkg. frozen mixed vegetables",
+      "1 c. potatoes, cut up and cooked until tender",
+      "1 c. diced celery",
+      "1/4 tsp. salt",
+      "1/4 tsp. pepper"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "327",
+    "title": "Two Sweet Potato Pies",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "4 large potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "4 large potatoes",
+      "3 eggs",
+      "1 c. sugar",
+      "1 tsp. vanilla",
+      "3/4 c. milk",
+      "grated coconut (optional)",
+      "1 (9-inch) pastry shell"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "331",
+    "title": "Hunter'S Delight",
+    "potato_evidence": [
+      {
+        "canonical_name": "pared potatoes",
+        "original_text": "1 qt. sliced pared potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 Tbsp. butter",
+      "1 Tbsp. onion",
+      "1 1/2 lb. ground beef",
+      "2 tsp. salt",
+      "1/4 tsp. pepper",
+      "1 (20 oz.) can cream-style corn",
+      "1/2 c. milk",
+      "1 qt. sliced pared potatoes"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "362",
+    "title": "Potato Casserole",
+    "potato_evidence": [
+      {
+        "canonical_name": "irish potatoes (boil, peel and slice in 1/4 slices)",
+        "original_text": "4 lb. Irish potatoes (boil, peel and slice in 1/4 slices)",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "4 lb. Irish potatoes (boil, peel and slice in 1/4 slices)",
+      "16 oz. (large) sour cream",
+      "16 oz. (large) Cheez Whiz",
+      "2 Tbsp. minced onions",
+      "1 Tbsp. dried parsley",
+      "1 lb. precooked sausage (sliced in diced cuts)"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "365",
+    "title": "\"Delicious\" Scalloped Potatoes(Without Cheese)",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "6 large potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "6 large potatoes",
+      "2 cans evaporated milk",
+      "3/4 stick margarine",
+      "salt and pepper"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "372",
+    "title": "Salmon Croquettes",
+    "potato_evidence": [
+      {
+        "canonical_name": "mashed potatoes",
+        "original_text": "1 1/2 c. mashed potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 (14 3/4 oz.) can pink salmon, drained",
+      "1 1/2 c. mashed potatoes",
+      "1 small onion, grated",
+      "1 large egg",
+      "1/2 tsp. pepper",
+      "1/4 c. packaged bread crumbs",
+      "3 Tbsp. vegetable oil"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "377",
+    "title": "Double Baked Potatoes",
+    "potato_evidence": [
+      {
+        "canonical_name": "size baking potatoes",
+        "original_text": "6 medium size baking potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "6 medium size baking potatoes",
+      "1 medium to large onion, diced",
+      "1 (16 oz.) pkg. bacon, cooked and crumbled",
+      "1 1/2 c. cooked, smoked ham, cut in small cubes",
+      "1 1/2 c. cheese (I use part Mozzarella and part Cheddar)",
+      "2 Tbsp. butter or margarine",
+      "1/4 c. milk"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "379",
+    "title": "Hobo Stew",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes, drained",
+        "original_text": "2 (16 oz.) cans sliced potatoes, drained",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "2 lb. ground beef",
+      "1/4 c. catsup",
+      "1/4 c. mustard",
+      "1/4 c. barbecue sauce",
+      "2 (16 oz.) cans sliced potatoes, drained",
+      "2 (16 oz.) cans pork and beans",
+      "1 (16 oz.) can whole kernel corn, drained",
+      "2 Tbsp. minced onion flakes"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "382",
+    "title": "Gold Rush Brunch",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes o'brien or homemade",
+        "original_text": "1 pkg. potatoes O'Brien or homemade",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 pkg. potatoes O'Brien or homemade",
+      "1/4 c. butter",
+      "1/4 c. flour",
+      "2 c. milk",
+      "1 c. sour cream",
+      "salt and pepper to taste",
+      "parsley",
+      "8 slices Canadian bacon",
+      "8 eggs"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "391",
+    "title": "Delicious Baked Potato Dish",
+    "potato_evidence": [
+      {
+        "canonical_name": "baking potatoes",
+        "original_text": "4 large baking potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "4 large baking potatoes",
+      "2 Tbsp. butter or margarine",
+      "1/2 c. shredded Cheddar cheese",
+      "1 c. whipping cream",
+      "1 tsp. chopped chives"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "411",
+    "title": "Low-Fat \"French Fries\"",
+    "potato_evidence": [
+      {
+        "canonical_name": "to 2 lb. baking potatoes",
+        "original_text": "1 1/2 to 2 lb. baking potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 1/2 to 2 lb. baking potatoes",
+      "1/8 to 1/4 tsp. cayenne",
+      "1 to 1 1/2 Tbsp. olive oil",
+      "nonstick cooking spray",
+      "1/3 to 1/2 tsp. garlic powder",
+      "1/4 to 1/2 tsp. salt"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "493",
+    "title": "Sour Cream Meat Loaf",
+    "potato_evidence": [
+      {
+        "canonical_name": "grated raw potato",
+        "original_text": "1 1/2 c. grated raw potato",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "2 lb. ground lean beef",
+      "1 1/2 c. grated raw carrot",
+      "1/4 c. grated unpeeled apple",
+      "1 1/2 c. grated raw potato",
+      "1 onion, quartered and studded with 4 cloves",
+      "6 slices fried bacon, crumbled",
+      "2 beaten eggs",
+      "2 1/4 tsp. salt",
+      "1/2 tsp. pepper",
+      "1/8 tsp. nutmeg",
+      "1/8 tsp. dry mustard",
+      "2 c. sour cream"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "515",
+    "title": "Navy Bean Soup",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes, peeled and diced",
+        "original_text": "2 medium potatoes, peeled and diced",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "2 (16 oz.) cans navy beans, undrained",
+      "1/2 c. diced salt pork (optional)",
+      "2 (14 1/2 oz.) cans stewed tomatoes, undrained",
+      "2 medium potatoes, peeled and diced",
+      "2 small onions, diced",
+      "2 carrots, diced",
+      "1 Tbsp. salt",
+      "1/2 tsp. pepper",
+      "celery salt to taste"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "517",
+    "title": "Scalloped Potatoes",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes, sliced thin",
+        "original_text": "2 large potatoes, sliced thin",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 large onion, sliced thin",
+      "1 Tbsp. butter",
+      "2 large potatoes, sliced thin",
+      "2 Tbsp. lemon juice",
+      "1 tsp. thyme",
+      "1/2 tsp. salt",
+      "nonstick vegetable cooking spray",
+      "1 Tbsp. whole wheat flour",
+      "1 c. skim milk",
+      "2 Tbsp. bread crumbs"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "535",
+    "title": "Two Potato Bake",
+    "potato_evidence": [
+      {
+        "canonical_name": "peeled, thinly sliced sweet potatoes (about 1 1/4 lb. divided)",
+        "original_text": "4 c. peeled, thinly sliced sweet potatoes (about 1 1/4 lb. divided)",
+        "optional": false
+      },
+      {
+        "canonical_name": "peeled, thinly sliced round red potatoes (about 1 1/4 lb. divided)",
+        "original_text": "4 c. peeled, thinly sliced round red potatoes (about 1 1/4 lb. divided)",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "4 c. peeled, thinly sliced sweet potatoes (about 1 1/4 lb. divided)",
+      "4 c. peeled, thinly sliced round red potatoes (about 1 1/4 lb. divided)",
+      "2 Tbsp. minced fresh onion",
+      "3 Tbsp. oleo, melted and divided",
+      "1/2 tsp. salt, divided",
+      "3/4 c. skim milk",
+      "2 Tbsp. minced fresh parsley",
+      "2 Tbsp. grated fresh Parmesan cheese"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "537",
+    "title": "Scalloped Potatoes",
+    "potato_evidence": [
+      {
+        "canonical_name": "frozen hash brown potatoes",
+        "original_text": "6 c. frozen hash brown potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "6 c. frozen hash brown potatoes",
+      "2 cans cream of chicken soup",
+      "1 c. sour cream",
+      "2 Tbsp. chopped chives",
+      "2 c. shredded Cheddar cheese"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "538",
+    "title": "Pork Chop Dinner",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes (thick)",
+        "original_text": "sliced potatoes (thick)",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "5 or 6 pork chops",
+      "sliced potatoes (thick)",
+      "sliced fresh mushrooms, drained (canned mushrooms are okay)"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "542",
+    "title": "Hobo Dinner",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "1 small potato, sliced",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1/4 lb. hamburger",
+      "1 small potato, sliced",
+      "1/2 carrot, sliced",
+      "1 slice onion",
+      "salt and pepper",
+      "1 patty of butter"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "572",
+    "title": "Wayne'S Cajun Bean Soup",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "3 potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "3 potatoes",
+      "1 medium onion",
+      "1 c. celery",
+      "3 cans Northern beans",
+      "1 qt. tomatoes",
+      "1 or 2 cans tomato soup",
+      "1 1/2 tsp. chili powder",
+      "1 lb. smoked sausage, sliced thin"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "583",
+    "title": "French Potato Soup",
+    "potato_evidence": [
+      {
+        "canonical_name": "to 8 large red potatoes",
+        "original_text": "6 to 8 large red potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "6 to 8 large red potatoes",
+      "1 small onion, finely chopped",
+      "1 stick Parkay margarine",
+      "1 can evaporated milk",
+      "salt and pepper to taste"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "589",
+    "title": "Sweet Potato Or Pumpkin Cake",
+    "potato_evidence": [
+      {
+        "canonical_name": "baked sweet potatoes or can pumpkin",
+        "original_text": "2 baked sweet potatoes or can pumpkin",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "5 eggs",
+      "1 3/4 c. brown sugar",
+      "3/4 c. butter",
+      "1 tsp. vanilla",
+      "2 baked sweet potatoes or can pumpkin",
+      "3 c. unbleached flour",
+      "1 1/2 tsp. baking powder",
+      "1 tsp. soda",
+      "1 tsp. cinnamon",
+      "1/2 tsp. nutmeg",
+      "1 1/2 tsp. ginger",
+      "1 c. raisins",
+      "1 can crushed pineapple with juice",
+      "1 c. pecans"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "594",
+    "title": "Quick Potato Salad",
+    "potato_evidence": [
+      {
+        "canonical_name": "quartered red potatoes",
+        "original_text": "2 lb. quartered red potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "2 lb. quartered red potatoes",
+      "1/2 c. diagonally sliced green onions",
+      "1 small green pepper, coarsely chopped",
+      "1/2 c. salad dressing",
+      "1 Tbsp. coarse ground mustard"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "614",
+    "title": "German Potato Salad",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes, cooked with skins on",
+        "original_text": "6 c. potatoes, cooked with skins on",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "6 c. potatoes, cooked with skins on",
+      "1/2 lb. bacon",
+      "1/2 c. onion",
+      "2 Tbsp. flour",
+      "2 Tbsp. sugar",
+      "1 1/2 tsp. salt",
+      "1 tsp. celery seed",
+      "1/2 c. vinegar",
+      "2 eggs, hard-boiled",
+      "1 c. water",
+      "1/4 c. bacon fat",
+      "1/8 tsp. pepper"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "646",
+    "title": "Spicy Home Fried Potatoes",
+    "potato_evidence": [
+      {
+        "canonical_name": "red potatoes",
+        "original_text": "4 medium red potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "4 medium red potatoes",
+      "1 medium onion, chopped",
+      "1/2 stick butter",
+      "red cayenne pepper",
+      "white pepper",
+      "black pepper",
+      "garlic powder",
+      "basil",
+      "Spanish paprika",
+      "salt"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "652",
+    "title": "Ragu Cheese Potatoes",
+    "potato_evidence": [
+      {
+        "canonical_name": "to 10 white potatoes",
+        "original_text": "7 to 10 white potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "7 to 10 white potatoes",
+      "1 jar Ragu cheese sauce",
+      "1 1/2 c. milk",
+      "salt and pepper to taste",
+      "1 (8 oz.) shredded Cheddar cheese"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "671",
+    "title": "Bourbon Sweet Potatoes",
+    "potato_evidence": [
+      {
+        "canonical_name": "sweet potatoes, drained and mashed",
+        "original_text": "2 (29 oz.) cans sweet potatoes, drained and mashed",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "2 (29 oz.) cans sweet potatoes, drained and mashed",
+      "3/4 c. firmly packed brown sugar",
+      "1/2 c. butter, melted",
+      "1/4 to 1/3 c. bourbon",
+      "1/2 tsp. vanilla extract",
+      "2 c. miniature marshmallows"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "709",
+    "title": "Sunday Dinner",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes, peeled and cut up",
+        "original_text": "5 potatoes, peeled and cut up",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 pick of the chick pack",
+      "5 potatoes, peeled and cut up",
+      "3 carrots, peeled and cut up",
+      "1 jar Chicken Tonight (French)"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "716",
+    "title": "Party Potatoes",
+    "potato_evidence": [
+      {
+        "canonical_name": "mashed potatoes",
+        "original_text": "4 c. mashed potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "4 c. mashed potatoes",
+      "1 pkg. Hidden Valley Ranch dressing mix"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "719",
+    "title": "\"Glop\"",
+    "potato_evidence": [
+      {
+        "canonical_name": "corn or potato starch",
+        "original_text": "2 Tbsp. corn or potato starch",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "2 lb. lean hamburg",
+      "1 can beef bouillon",
+      "1 small onion, chopped",
+      "1 c. chopped celery",
+      "1 c. frozen or fresh corn",
+      "2 Tbsp. corn or potato starch",
+      "2 Tbsp. ketchup",
+      "1 Tbsp. Worcestershire sauce",
+      "2 c. dry macaroni, cooked",
+      "8 oz. rigatoni or other favorite pasta",
+      "1/4 c. olive oil",
+      "1 lb. medium shrimp, peeled and deveined",
+      "1 green pepper, cut into short, thin strips",
+      "1 yellow or red pepper, cut into short, thin strips",
+      "1 c. sliced mushrooms",
+      "3 cloves garlic, minced",
+      "1 Tbsp. dry basil, crumbled",
+      "2 medium tomatoes, coarsely chopped",
+      "1 c. picante sauce",
+      "grated Parmesan cheese"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "726",
+    "title": "German Potatoes",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes, cut in cubes",
+        "original_text": "6 medium potatoes, cut in cubes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 small onion, chopped",
+      "2 Tbsp. butter",
+      "6 medium potatoes, cut in cubes",
+      "4 Tbsp. parsley, chopped",
+      "salt and pepper"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "727",
+    "title": "Fullabull'S Shepherd'S Pie",
+    "potato_evidence": [
+      {
+        "canonical_name": "servings instant potatoes",
+        "original_text": "8 servings instant potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 1/2 lb. ground beef",
+      "1 onion, chopped",
+      "2 cans mixed vegetables",
+      "3 envelopes brown gravy mix",
+      "8 servings instant potatoes"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "732",
+    "title": "Magloubeh",
+    "potato_evidence": [
+      {
+        "canonical_name": "a few potatoes, sliced thin",
+        "original_text": "a few potatoes, sliced thin (optional)",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      "2 lb. chicken or lamb",
+      "1 lb. rice",
+      "2 large eggplant",
+      "1 head cauliflower",
+      "a few potatoes, sliced thin (optional)",
+      "salt and pepper to taste",
+      "1/2 tsp. bahar (Middle Eastern spice)"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "741",
+    "title": "Picnic Potato Salad",
+    "potato_evidence": [
+      {
+        "canonical_name": "cooked potatoes",
+        "original_text": "1 1/2 cooked potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 1/2 cooked potatoes",
+      "3 hard-boiled eggs",
+      "3/4 tsp. salt",
+      "1/2 tsp. celery seed",
+      "1/2 c. diced celery",
+      "2 Tbsp. prepared mustard",
+      "1/4 c. bacon bits or shredded cheese",
+      "1/2 c. sweet pickles/relish",
+      "1/4 c. grated carrots",
+      "3/4 c. salad dressing",
+      "1/2 c. diced cucumbers",
+      "1/2 c. chopped onion",
+      "dash of pepper",
+      "1 medium tomato, wedged"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "768",
+    "title": "Glop",
+    "potato_evidence": [
+      {
+        "canonical_name": "to 5 potatoes, sliced thin",
+        "original_text": "3 to 5 potatoes, sliced thin",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 small onion",
+      "3 to 5 potatoes, sliced thin",
+      "1 can green beans",
+      "1 lb. hamburger, cooked and drained",
+      "1 can celery soup",
+      "1 can cheese soup",
+      "1 can biscuits"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "805",
+    "title": "Corned Beef Hash Casserole",
+    "potato_evidence": [
+      {
+        "canonical_name": "to 4 potatoes",
+        "original_text": "3 to 4 potatoes, sliced",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "3 to 4 potatoes, sliced",
+      "1 onion, sliced",
+      "1/4 c. canned milk",
+      "butter or oleo",
+      "1 can corned beef hash",
+      "1 can creamed corn",
+      "1 1/2 c. bread crumbs"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "835",
+    "title": "Sweet Potato Casserole",
+    "potato_evidence": [
+      {
+        "canonical_name": "cooked sweet potatoes, mashed",
+        "original_text": "3 c. cooked sweet potatoes, mashed",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "3 c. cooked sweet potatoes, mashed",
+      "1 c. sugar",
+      "1/2 tsp. salt",
+      "2 eggs, beaten",
+      "1/2 stick margarine, melted",
+      "1/2 c. milk",
+      "1/2 tsp. vanilla"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "841",
+    "title": "Hamburger Potato Hot Dish",
+    "potato_evidence": [
+      {
+        "canonical_name": "potatoes, peeled and sliced",
+        "original_text": "6 potatoes, peeled and sliced",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "6 potatoes, peeled and sliced",
+      "1 onion, sliced",
+      "1 1/2 lb. raw hamburger",
+      "1 large can beef vegetable soup",
+      "1/2 can water"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "962",
+    "title": "Meatball Stew",
+    "potato_evidence": [
+      {
+        "canonical_name": "whole white potatoes, drained*",
+        "original_text": "1 can whole white potatoes, drained*",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "2 c. cornflakes cereal",
+      "1 egg",
+      "1 (10 1/2 oz.) can beef broth",
+      "1/2 tsp. salt",
+      "1/8 tsp. pepper",
+      "1 lb. ground beef",
+      "2 Tbsp. vegetable oil",
+      "1 (10 3/4 oz.) can tomato soup",
+      "1/2 c. water",
+      "1/4 tsp. thyme",
+      "2 c. frozen sliced carrots *",
+      "1 medium onion, sliced and separated into rings",
+      "1 can whole white potatoes, drained*",
+      "dried parsley flakes"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "982",
+    "title": "Chippewa Soup",
+    "potato_evidence": [
+      {
+        "canonical_name": "potato",
+        "original_text": "2 potatoes, diced",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "1 qt. carrots, diced",
+      "2 qt. onions, chopped",
+      "1 qt. celery, diced",
+      "1 lb. green split peas",
+      "2 qt. tomato puree",
+      "6 cloves garlic",
+      "1 gal. of water",
+      "10 oz. smoked ham",
+      "2 potatoes, diced",
+      "1 oz. marjoram",
+      "1 oz. basil",
+      "1 oz. oregano",
+      "1 oz. thyme",
+      "4 bay leaves",
+      "4 oz. curry powder (we use Javin Brand)",
+      "Salt and pepper"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "recipe_id": "998",
+    "title": "Irish Stew(Microwave)",
+    "potato_evidence": [
+      {
+        "canonical_name": "baked potatoes",
+        "original_text": "2 baked potatoes",
+        "optional": false
+      }
+    ],
+    "ingredients": [
+      "2 lb. lamb, cut in 1-inch cubes",
+      "2 c. water",
+      "1 envelope onion soup mix",
+      "1 bay leaf",
+      "2 medium carrots, sliced thin",
+      "2 baked potatoes",
+      "1/4 c. flour"
+    ],
+    "review_status": "PENDING"
+  }
+]

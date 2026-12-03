@@ -1,0 +1,823 @@
+[
+  {
+    "query_id": "N016",
+    "query": {
+      "query_id": "N016",
+      "query_type": "ingredient_search",
+      "query_text": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+      "ingredients": [
+        "flour",
+        "egg",
+        "buttermilk"
+      ],
+      "query_origin": "NEW_AI_ASSISTED",
+      "annotation_method": "AI_ASSISTED",
+      "independent_annotation": false,
+      "previously_evaluated": false,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "supervisor_approval": "PENDING",
+      "relevant_recipe_ids": [],
+      "proposed_relevant_recipe_ids": [
+        "188",
+        "326",
+        "865",
+        "904"
+      ],
+      "proposed_non_relevant_recipe_ids": [],
+      "uncertain_recipe_ids": [
+        "100",
+        "145",
+        "175",
+        "203",
+        "320",
+        "407",
+        "45",
+        "485",
+        "545",
+        "597",
+        "6",
+        "601",
+        "791",
+        "792",
+        "855",
+        "884",
+        "991"
+      ]
+    },
+    "results": {
+      "C1": {
+        "query_id": "N016",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+        "ingredients": [
+          "flour",
+          "egg",
+          "buttermilk"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "188",
+          "326",
+          "865",
+          "904"
+        ],
+        "retrieved_recipe_ids": [
+          "188",
+          "100",
+          "203",
+          "485",
+          "6"
+        ],
+        "matched_positive_ids": [
+          "188"
+        ],
+        "positive_count": 4,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 0.25,
+        "draft_hit_at_5": 1,
+        "returned_positive_count": 1,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 4,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 4,
+        "coverage_values": [
+          0.6666666666666666,
+          0.42857142857142855,
+          0.375,
+          0.42857142857142855,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.006894081999917034,
+        "total_seconds": 0.006894081999917034,
+        "top_5": [
+          {
+            "recipe_id": "188",
+            "title": "Homemade Noodles",
+            "score": 0.7612612612612613,
+            "bm25_rank": 14,
+            "bm25_score": 7.087408475280014,
+            "coverage": 0.6666666666666666,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "water"
+            ],
+            "rank": 1
+          },
+          {
+            "recipe_id": "100",
+            "title": "Pancakes",
+            "score": 0.7523809523809524,
+            "bm25_rank": 3,
+            "bm25_score": 9.614528485045097,
+            "coverage": 0.42857142857142855,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "margarine, melted",
+              "salt",
+              "soda",
+              "sugar"
+            ],
+            "rank": 2
+          },
+          {
+            "recipe_id": "203",
+            "title": "Nana'S Cornbread(For 9-Inch Iron Skillet Or 8 X 8-Inch Pan)",
+            "score": 0.7403225806451613,
+            "bm25_rank": 2,
+            "bm25_score": 11.546917674187663,
+            "coverage": 0.375,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "bacon fat",
+              "baking soda",
+              "corn meal",
+              "salt",
+              "to 2 tbsp. sugar"
+            ],
+            "rank": 3
+          },
+          {
+            "recipe_id": "485",
+            "title": "Oyster Fritters",
+            "score": 0.7259740259740259,
+            "bm25_rank": 6,
+            "bm25_score": 9.160189667037333,
+            "coverage": 0.42857142857142855,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "baking powder",
+              "baking soda",
+              "oysters (reserve juice)",
+              "salt to taste"
+            ],
+            "rank": 4
+          },
+          {
+            "recipe_id": "6",
+            "title": "Rhubarb Coffee Cake",
+            "score": 0.7052083333333333,
+            "bm25_rank": 4,
+            "bm25_score": 9.509074404130441,
+            "coverage": 0.3333333333333333,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "butter",
+              "rhubarb, finely cut",
+              "salt",
+              "soda",
+              "sugar",
+              "vanilla"
+            ],
+            "rank": 5
+          }
+        ]
+      },
+      "C2": {
+        "query_id": "N016",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+        "ingredients": [
+          "flour",
+          "egg",
+          "buttermilk"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "188",
+          "326",
+          "865",
+          "904"
+        ],
+        "retrieved_recipe_ids": [
+          "100",
+          "865",
+          "326",
+          "884",
+          "904"
+        ],
+        "matched_positive_ids": [
+          "326",
+          "865",
+          "904"
+        ],
+        "positive_count": 4,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 0.75,
+        "draft_hit_at_5": 1,
+        "returned_positive_count": 3,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 2,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 2,
+        "coverage_values": [
+          0.42857142857142855,
+          0.2,
+          0.2857142857142857,
+          0.25,
+          0.2222222222222222
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.07214127399993231,
+        "total_seconds": 0.07214127399993231,
+        "top_5": [
+          {
+            "recipe_id": "100",
+            "title": "Pancakes",
+            "score": 0.7570660522273425,
+            "rrf_score": 0.03200204813108039,
+            "normalized_rrf": 0.9760624679979518,
+            "bm25_rank": 3,
+            "bm25_score": 9.614528485045097,
+            "semantic_rank": 2,
+            "semantic_score": 0.612096905708313,
+            "coverage": 0.42857142857142855,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg",
+              "flour"
+            ],
+            "missing_ingredients": [
+              "margarine, melted",
+              "salt",
+              "soda",
+              "sugar"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 1
+          },
+          {
+            "recipe_id": "865",
+            "title": "Buttermilk Cake",
+            "score": 0.6615384615384616,
+            "rrf_score": 0.03177805800756621,
+            "normalized_rrf": 0.9692307692307693,
+            "bm25_rank": 5,
+            "bm25_score": 9.301486476677036,
+            "semantic_rank": 1,
+            "semantic_score": 0.6812052726745605,
+            "coverage": 0.2,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "all-purpose flour",
+              "almond flavoring",
+              "baking powder",
+              "baking soda",
+              "crisco",
+              "salt",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 10,
+            "name_feasible": false,
+            "rank": 2
+          },
+          {
+            "recipe_id": "326",
+            "title": "Old Time Buttermilk Pie",
+            "score": 0.5800516215912916,
+            "rrf_score": 0.025451688923802042,
+            "normalized_rrf": 0.7762765121759623,
+            "bm25_rank": 7,
+            "bm25_score": 9.00843086996369,
+            "semantic_rank": 35,
+            "semantic_score": 0.5093694925308228,
+            "coverage": 0.2857142857142857,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "butter",
+              "flour, rounded",
+              "inch unbaked pie shell",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 3
+          },
+          {
+            "recipe_id": "884",
+            "title": "Pancakes",
+            "score": 0.5500883652430043,
+            "rrf_score": 0.02459499263622975,
+            "normalized_rrf": 0.7501472754050073,
+            "bm25_rank": 10,
+            "bm25_score": 7.833158381053192,
+            "semantic_rank": 37,
+            "semantic_score": 0.506952702999115,
+            "coverage": 0.25,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "all-purpose flour",
+              "baking powder",
+              "baking soda",
+              "oil",
+              "salt",
+              "sugar"
+            ],
+            "required_count": 8,
+            "name_feasible": false,
+            "rank": 4
+          },
+          {
+            "recipe_id": "904",
+            "title": "Buttermilk Brownie Cake",
+            "score": 0.5260555555555555,
+            "rrf_score": 0.02388888888888889,
+            "normalized_rrf": 0.7286111111111111,
+            "bm25_rank": 12,
+            "bm25_score": 7.359480301133351,
+            "semantic_rank": 40,
+            "semantic_score": 0.5042721033096313,
+            "coverage": 0.2222222222222222,
+            "matched_ingredients": [
+              "buttermilk",
+              "flour"
+            ],
+            "missing_ingredients": [
+              "butter",
+              "cocoa",
+              "salt",
+              "slightly beaten eggs",
+              "soda",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 9,
+            "name_feasible": false,
+            "rank": 5
+          }
+        ]
+      },
+      "C3": {
+        "query_id": "N016",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+        "ingredients": [
+          "flour",
+          "egg",
+          "buttermilk"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "188",
+          "326",
+          "865",
+          "904"
+        ],
+        "retrieved_recipe_ids": [
+          "100",
+          "865",
+          "326",
+          "884",
+          "904"
+        ],
+        "matched_positive_ids": [
+          "326",
+          "865",
+          "904"
+        ],
+        "positive_count": 4,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 0.75,
+        "draft_hit_at_5": 1,
+        "returned_positive_count": 3,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 2,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 2,
+        "coverage_values": [
+          0.42857142857142855,
+          0.2,
+          0.2857142857142857,
+          0.25,
+          0.2222222222222222
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.07129856500000642,
+        "total_seconds": 0.07167561400001432,
+        "top_5": [
+          {
+            "recipe_id": "100",
+            "title": "Pancakes",
+            "score": 0.7570660522273425,
+            "rrf_score": 0.03200204813108039,
+            "normalized_rrf": 0.9760624679979518,
+            "bm25_rank": 3,
+            "bm25_score": 9.614528485045097,
+            "semantic_rank": 2,
+            "semantic_score": 0.612096905708313,
+            "coverage": 0.42857142857142855,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg",
+              "flour"
+            ],
+            "missing_ingredients": [
+              "margarine, melted",
+              "salt",
+              "soda",
+              "sugar"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 1
+          },
+          {
+            "recipe_id": "865",
+            "title": "Buttermilk Cake",
+            "score": 0.6615384615384616,
+            "rrf_score": 0.03177805800756621,
+            "normalized_rrf": 0.9692307692307693,
+            "bm25_rank": 5,
+            "bm25_score": 9.301486476677036,
+            "semantic_rank": 1,
+            "semantic_score": 0.6812052726745605,
+            "coverage": 0.2,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "all-purpose flour",
+              "almond flavoring",
+              "baking powder",
+              "baking soda",
+              "crisco",
+              "salt",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 10,
+            "name_feasible": false,
+            "rank": 2
+          },
+          {
+            "recipe_id": "326",
+            "title": "Old Time Buttermilk Pie",
+            "score": 0.5800516215912916,
+            "rrf_score": 0.025451688923802042,
+            "normalized_rrf": 0.7762765121759623,
+            "bm25_rank": 7,
+            "bm25_score": 9.00843086996369,
+            "semantic_rank": 35,
+            "semantic_score": 0.5093694925308228,
+            "coverage": 0.2857142857142857,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "butter",
+              "flour, rounded",
+              "inch unbaked pie shell",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 3
+          },
+          {
+            "recipe_id": "884",
+            "title": "Pancakes",
+            "score": 0.5500883652430043,
+            "rrf_score": 0.02459499263622975,
+            "normalized_rrf": 0.7501472754050073,
+            "bm25_rank": 10,
+            "bm25_score": 7.833158381053192,
+            "semantic_rank": 37,
+            "semantic_score": 0.506952702999115,
+            "coverage": 0.25,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "all-purpose flour",
+              "baking powder",
+              "baking soda",
+              "oil",
+              "salt",
+              "sugar"
+            ],
+            "required_count": 8,
+            "name_feasible": false,
+            "rank": 4
+          },
+          {
+            "recipe_id": "904",
+            "title": "Buttermilk Brownie Cake",
+            "score": 0.5260555555555555,
+            "rrf_score": 0.02388888888888889,
+            "normalized_rrf": 0.7286111111111111,
+            "bm25_rank": 12,
+            "bm25_score": 7.359480301133351,
+            "semantic_rank": 40,
+            "semantic_score": 0.5042721033096313,
+            "coverage": 0.2222222222222222,
+            "matched_ingredients": [
+              "buttermilk",
+              "flour"
+            ],
+            "missing_ingredients": [
+              "butter",
+              "cocoa",
+              "salt",
+              "slightly beaten eggs",
+              "soda",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 9,
+            "name_feasible": false,
+            "rank": 5
+          }
+        ]
+      }
+    },
+    "assistant": {
+      "question": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+      "query_type": "ingredient_search",
+      "answer": "Pancakes [Recipe 100]: coverage=42.9%; missing ingredients: margarine, melted, salt, soda, sugar.\nOld Time Buttermilk Pie [Recipe 326]: coverage=28.6%; missing ingredients: butter, flour, rounded, inch unbaked pie shell, sugar, vanilla.\nPancakes [Recipe 884]: coverage=25.0%; missing ingredients: all-purpose flour, baking powder, baking soda, oil, salt, sugar.\nButtermilk Brownie Cake [Recipe 904]: coverage=22.2%; missing ingredients: butter, cocoa, salt, slightly beaten eggs, soda, sugar, vanilla.\nButtermilk Cake [Recipe 865]: coverage=20.0%; missing ingredients: all-purpose flour, almond flavoring, baking powder, baking soda, crisco, salt, sugar, vanilla.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "generated_answer": null,
+      "generation_verified": false,
+      "retrieval_method": "HYBRID_RRF",
+      "retrieved_recipes": [
+        {
+          "recipe_id": "100",
+          "title": "Pancakes",
+          "score": 0.7570660522273425,
+          "rrf_score": 0.03200204813108039,
+          "normalized_rrf": 0.9760624679979518,
+          "bm25_rank": 3,
+          "bm25_score": 9.614528485045097,
+          "semantic_rank": 2,
+          "semantic_score": 0.612096905708313,
+          "coverage": 0.42857142857142855,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "margarine, melted",
+            "salt",
+            "soda",
+            "sugar"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "865",
+          "title": "Buttermilk Cake",
+          "score": 0.6615384615384616,
+          "rrf_score": 0.03177805800756621,
+          "normalized_rrf": 0.9692307692307693,
+          "bm25_rank": 5,
+          "bm25_score": 9.301486476677036,
+          "semantic_rank": 1,
+          "semantic_score": 0.6812052726745605,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "almond flavoring",
+            "baking powder",
+            "baking soda",
+            "crisco",
+            "salt",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "326",
+          "title": "Old Time Buttermilk Pie",
+          "score": 0.5800516215912916,
+          "rrf_score": 0.025451688923802042,
+          "normalized_rrf": 0.7762765121759623,
+          "bm25_rank": 7,
+          "bm25_score": 9.00843086996369,
+          "semantic_rank": 35,
+          "semantic_score": 0.5093694925308228,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "flour, rounded",
+            "inch unbaked pie shell",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "884",
+          "title": "Pancakes",
+          "score": 0.5500883652430043,
+          "rrf_score": 0.02459499263622975,
+          "normalized_rrf": 0.7501472754050073,
+          "bm25_rank": 10,
+          "bm25_score": 7.833158381053192,
+          "semantic_rank": 37,
+          "semantic_score": 0.506952702999115,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "baking powder",
+            "baking soda",
+            "oil",
+            "salt",
+            "sugar"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "904",
+          "title": "Buttermilk Brownie Cake",
+          "score": 0.5260555555555555,
+          "rrf_score": 0.02388888888888889,
+          "normalized_rrf": 0.7286111111111111,
+          "bm25_rank": 12,
+          "bm25_score": 7.359480301133351,
+          "semantic_rank": 40,
+          "semantic_score": 0.5042721033096313,
+          "coverage": 0.2222222222222222,
+          "matched_ingredients": [
+            "buttermilk",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "cocoa",
+            "salt",
+            "slightly beaten eggs",
+            "soda",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "evidence": [
+        {
+          "recipe_id": "100",
+          "title": "Pancakes",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=57556",
+          "retrieval_rank": 1,
+          "coverage": 0.42857142857142855,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "margarine, melted",
+            "salt",
+            "soda",
+            "sugar"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "326",
+          "title": "Old Time Buttermilk Pie",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=11665",
+          "retrieval_rank": 3,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "flour, rounded",
+            "inch unbaked pie shell",
+            "sugar",
+            "vanilla"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "884",
+          "title": "Pancakes",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=920329",
+          "retrieval_rank": 4,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "baking powder",
+            "baking soda",
+            "oil",
+            "salt",
+            "sugar"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "904",
+          "title": "Buttermilk Brownie Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=913506",
+          "retrieval_rank": 5,
+          "coverage": 0.2222222222222222,
+          "matched_ingredients": [
+            "buttermilk",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "cocoa",
+            "salt",
+            "slightly beaten eggs",
+            "soda",
+            "sugar",
+            "vanilla"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "865",
+          "title": "Buttermilk Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=483460",
+          "retrieval_rank": 2,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "almond flavoring",
+            "baking powder",
+            "baking soda",
+            "crisco",
+            "salt",
+            "sugar",
+            "vanilla"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "retrieval_seconds": 0.07129856500000642,
+      "generation_seconds": 0.0
+    },
+    "ordered_matches": {
+      "C1": true,
+      "C2": true,
+      "C3": true
+    },
+    "status_match": true
+  }
+]

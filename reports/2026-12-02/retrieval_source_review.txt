@@ -1,0 +1,2312 @@
+
+==================================================
+FILE: evaluate_pilot.py
+==================================================
+import json
+import time
+import hashlib
+import csv
+
+from pathlib import Path
+from statistics import mean
+from collections import defaultdict
+
+from baseline_retrieval import BaselineRetriever
+
+from matching_retrieval import (
+    normalize_pantry,
+    get_required_ingredients,
+    calculate_coverage,
+)
+
+from hybrid_retrieval import (
+    HybridRetriever,
+    RRF_K,
+    CANDIDATE_K,
+    RETRIEVAL_WEIGHT,
+    COVERAGE_WEIGHT,
+)
+
+ROOT = Path(__file__).resolve().parents[2]
+
+CORPUS = ROOT / "data/processed/recipenlg_canonical.json"
+
+QUERIES = (
+    ROOT
+    / "evaluation/queries/pilot/pilot_queries_50.json"
+)
+
+OUTPUT = ROOT / "reports/2026-12-02/pilot"
+
+TOP_K = 5
+
+# Explicit pantry inputs for ingredient queries.
+# Derived from query text, not target recipe labels.
+
+PANTRIES = [
+    ["cabbage", "onion", "salt"],
+    ["flour", "baking powder", "sugar"],
+    ["cheddar cheese", "mayonnaise", "taco sauce"],
+    ["tomato juice", "oats", "pepper"],
+    ["chicken breasts", "onion", "chicken bouillon"],
+    ["peanut butter", "cream cheese", "powdered sugar"],
+    ["butter", "confectioners sugar", "orange peel"],
+    ["egg", "oil", "yellow cake mix"],
+    ["buttermilk", "baking soda", "flour"],
+    ["parsley", "mayonnaise", "rye bread"],
+    ["margarine", "sugar", "butter"],
+    ["pork tenderloin", "green chilies", "garlic"],
+    ["egg whites", "brown sugar", "vanilla"],
+    ["sugar", "cocoa", "flour"],
+    ["powdered sugar", "vanilla", "cream cheese"],
+    ["shortening", "sugar", "ice water"],
+    ["sugar", "egg", "leftover biscuits"],
+    ["onion", "cucumber", "italian dressing"],
+    ["onion", "mustard", "pork and beans"],
+    ["flour", "cheddar cheese", "oleo"],
+    ["white potatoes", "milk", "salt", "pepper"],
+    ["bourbon", "confectioners sugar",
+     "semisweet chocolate"],
+    ["lemon juice", "chicken broth", "soy sauce"],
+    ["mineral water", "lemon juice", "apple juice"],
+    ["tomato soup", "vegetable oil", "ground beef"],
+]
+
+PANTRY_MAP = {
+    f"Q{i:03d}": pantry
+    for i, pantry in enumerate(PANTRIES, 1)
+}
+
+
+def sha256(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def ingredient_metrics(recipe, ingredients):
+
+    if ingredients is None:
+        return {
+            "coverage": None,
+            "name_feasible": None,
+            "missing_ingredients": None,
+        }
+
+    pantry = normalize_pantry(ingredients)
+    required = get_required_ingredients(recipe)
+
+    return {
+        "coverage": calculate_coverage(pantry, required),
+        "name_feasible": bool(required) and not (
+            required - pantry
+        ),
+        "missing_ingredients": sorted(required - pantry),
+    }
+
+
+def search_c1(baseline, recipes, question, ingredients):
+
+    candidates = baseline.search_bm25(
+        question,
+        top_k=CANDIDATE_K,
+    )
+
+    results = []
+
+    for rank, item in enumerate(candidates, 1):
+
+        recipe_id = str(item["recipe_id"])
+
+        metrics = ingredient_metrics(
+            recipes[recipe_id],
+            ingredients,
+        )
+
+        # Single-list normalized reciprocal rank.
+        retrieval_score = (
+            (RRF_K + 1) / (RRF_K + rank)
+        )
+
+        score = retrieval_score
+
+        if ingredients is not None:
+            score = (
+                RETRIEVAL_WEIGHT * retrieval_score
+                + COVERAGE_WEIGHT * metrics["coverage"]
+            )
+
+        results.append({
+            "recipe_id": recipe_id,
+            "title": item["title"],
+            "score": score,
+            "bm25_rank": rank,
+            "bm25_score": item["score"],
+            **metrics,
+        })
+
+    results.sort(
+        key=lambda x: (
+            -x["score"],
+            x["bm25_rank"],
+            x["recipe_id"],
+        )
+    )
+
+    results = results[:TOP_K]
+
+    for rank, item in enumerate(results, 1):
+        item["rank"] = rank
+
+    return results
+
+
+def evaluate_query(query, results, elapsed):
+
+    target = str(query["target_recipe_id"])
+
+    ids = [
+        str(item["recipe_id"])
+        for item in results
+    ]
+
+    if len(ids) != len(set(ids)):
+        raise ValueError("Duplicate recipe IDs")
+
+    if len(ids) > TOP_K:
+        raise ValueError("Too many retrieved recipes")
+
+    coverage = [
+        item["coverage"]
+        for item in results
+        if item.get("coverage") is not None
+    ]
+
+    feasible = [
+        item["name_feasible"]
+        for item in results
+        if item.get("name_feasible") is not None
+    ]
+
+    return {
+        "query_id": query["query_id"],
+        "query_type": query["query_type"],
+        "query_text": query["query_text"],
+        "target_recipe_id": target,
+        "hit_at_5": int(target in ids),
+        "target_rank": (
+            ids.index(target) + 1
+            if target in ids else None
+        ),
+        "mean_coverage": (
+            mean(coverage) if coverage else None
+        ),
+        "name_feasibility_rate": (
+            mean(feasible) if feasible else None
+        ),
+        "coverage_values": coverage,
+        "feasibility_values": feasible,
+        "retrieval_seconds": elapsed,
+        "top_5": results,
+    }
+
+
+def summarize(records):
+
+    coverage = [
+        value
+        for row in records
+        for value in row["coverage_values"]
+    ]
+
+    feasible = [
+        value
+        for row in records
+        for value in row["feasibility_values"]
+    ]
+
+    return {
+        "queries": len(records),
+        "hits": sum(r["hit_at_5"] for r in records),
+        "hit_at_5": mean(
+            r["hit_at_5"] for r in records
+        ),
+        "mean_coverage": (
+            mean(coverage) if coverage else None
+        ),
+        "name_feasibility_rate": (
+            mean(feasible) if feasible else None
+        ),
+        "ingredient_results": len(coverage),
+        "mean_retrieval_seconds": mean(
+            r["retrieval_seconds"] for r in records
+        ),
+    }
+
+
+def summarize_groups(records):
+
+    groups = defaultdict(list)
+
+    for row in records:
+        groups[row["query_type"]].append(row)
+
+    return {
+        key: summarize(value)
+        for key, value in groups.items()
+    }
+
+
+def main():
+
+    recipes = json.loads(
+        CORPUS.read_text(encoding="utf-8")
+    )
+
+    queries = json.loads(
+        QUERIES.read_text(encoding="utf-8")
+    )
+
+    if len(queries) != 50:
+        raise ValueError("Expected 50 pilot queries")
+
+    if len({q["query_id"] for q in queries}) != 50:
+        raise ValueError("Duplicate query IDs")
+
+    recipe_map = {
+        str(r["source_row_id"]): r
+        for r in recipes
+    }
+
+    for query in queries:
+        if str(query["target_recipe_id"]) not in recipe_map:
+            raise ValueError("Invalid target recipe")
+
+    ingredient_ids = {
+        q["query_id"]
+        for q in queries
+        if q["query_type"] == "ingredient_search"
+    }
+
+    if ingredient_ids != set(PANTRY_MAP):
+        raise ValueError("Pantry mapping mismatch")
+
+    print("=" * 60)
+    print("PILOT RETRIEVAL EVALUATION")
+    print("=" * 60)
+
+    print("Corpus:", len(recipes))
+    print("Queries:", len(queries))
+    print("Corpus SHA256:", sha256(CORPUS))
+    print("Queries SHA256:", sha256(QUERIES))
+    print("Status: PILOT ONLY")
+
+    start = time.perf_counter()
+
+    baseline = BaselineRetriever(recipes)
+    hybrid = HybridRetriever(recipes)
+
+    initialization = time.perf_counter() - start
+
+    print("Initialization seconds:", initialization)
+
+    records = {
+        "C1": [],
+        "C2": [],
+    }
+
+    for index, query in enumerate(queries, 1):
+
+        question = query["query_text"]
+
+        ingredients = PANTRY_MAP.get(
+            query["query_id"]
+        )
+
+        start = time.perf_counter()
+
+        c1 = search_c1(
+            baseline,
+            recipe_map,
+            question,
+            ingredients,
+        )
+
+        c1_time = time.perf_counter() - start
+
+        start = time.perf_counter()
+
+        c2 = hybrid.search(
+            query=question,
+            ingredients=ingredients,
+            top_k=TOP_K,
+            candidate_k=CANDIDATE_K,
+        )
+
+        c2_time = time.perf_counter() - start
+
+        row1 = evaluate_query(query, c1, c1_time)
+        row2 = evaluate_query(query, c2, c2_time)
+
+        records["C1"].append(row1)
+        records["C2"].append(row2)
+
+        print(
+            f"[{index:02d}/50]",
+            query["query_id"],
+            "C1:", row1["hit_at_5"],
+            "C2:", row2["hit_at_5"],
+            flush=True,
+        )
+
+    wins = []
+    losses = []
+    ties = []
+
+    for a, b in zip(records["C1"], records["C2"]):
+
+        case = {
+            "query_id": a["query_id"],
+            "query_text": a["query_text"],
+            "target_recipe_id": a["target_recipe_id"],
+            "C1": a,
+            "C2": b,
+        }
+
+        if b["hit_at_5"] > a["hit_at_5"]:
+            wins.append(case)
+
+        elif b["hit_at_5"] < a["hit_at_5"]:
+            losses.append(case)
+
+        else:
+            ties.append(case)
+
+    report = {
+        "evaluation_status": "PILOT_ONLY",
+        "metric": "Hit@5",
+        "confirmed_relevance_labels": 0,
+        "independent_annotations": 0,
+        "corpus_size": len(recipes),
+        "query_count": len(queries),
+        "corpus_sha256": sha256(CORPUS),
+        "queries_sha256": sha256(QUERIES),
+        "pantry_map": PANTRY_MAP,
+        "initialization_seconds": initialization,
+        "configuration": {
+            "top_k": TOP_K,
+            "candidate_k": CANDIDATE_K,
+            "rrf_k": RRF_K,
+            "retrieval_weight": RETRIEVAL_WEIGHT,
+            "coverage_weight": COVERAGE_WEIGHT,
+        },
+        "summary": {
+            key: summarize(value)
+            for key, value in records.items()
+        },
+        "by_query_type": {
+            key: summarize_groups(value)
+            for key, value in records.items()
+        },
+        "per_query_results": records,
+        "comparison": {
+            "C2_wins": wins,
+            "C2_losses": losses,
+            "ties": ties,
+        },
+        "C3_status": (
+            "Generation evaluation pending. "
+            "Same retrieval architecture as C2."
+        ),
+    }
+
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+
+    result_path = OUTPUT / "pilot_results.json"
+
+    result_path.write_text(
+        json.dumps(report, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+    csv_path = OUTPUT / "pilot_summary.csv"
+
+    with csv_path.open(
+        "w", encoding="utf-8-sig", newline=""
+    ) as f:
+
+        fields = [
+            "configuration",
+            "queries",
+            "hits",
+            "hit_at_5",
+            "mean_coverage",
+            "name_feasibility_rate",
+            "ingredient_results",
+            "mean_retrieval_seconds",
+        ]
+
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+
+        for key, value in report["summary"].items():
+            writer.writerow({
+                "configuration": key,
+                **value,
+            })
+
+    print("\n" + "=" * 60)
+    print("PILOT RESULTS")
+    print("=" * 60)
+
+    for key, value in report["summary"].items():
+
+        print(key)
+        print(json.dumps(value, indent=2))
+
+    print("C2 wins:", len(wins))
+    print("C2 losses:", len(losses))
+    print("Ties:", len(ties))
+
+    print("JSON:", result_path)
+    print("CSV:", csv_path)
+
+    print("PILOT EVALUATION COMPLETED")
+
+
+if __name__ == "__main__":
+    main()
+
+==================================================
+FILE: baseline_retrieval.py
+==================================================
+import argparse
+import json
+import re
+from pathlib import Path
+
+from rank_bm25 import BM25Okapi
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+
+ROOT = Path(__file__).resolve().parents[2]
+
+CORPUS_PATH = (
+    ROOT / "data/processed/recipenlg_canonical.json"
+)
+
+TOP_K = 5
+
+
+def tokenize(text):
+    return re.findall(
+        r"[a-z0-9]+",
+        text.lower()
+    )
+
+
+def build_document(recipe):
+    ingredients = [
+        item["canonical_name"]
+        for item in recipe["normalized_ingredients"]
+    ]
+
+    return " ".join([
+        recipe["title"],
+        " ".join(ingredients),
+        " ".join(recipe["directions"])
+    ])
+
+
+class BaselineRetriever:
+
+    def __init__(self, recipes):
+        self.recipes = recipes
+
+        self.documents = [
+            build_document(recipe)
+            for recipe in recipes
+        ]
+
+        # TF-IDF
+        self.vectorizer = TfidfVectorizer(
+            tokenizer=tokenize,
+            token_pattern=None,
+            lowercase=False
+        )
+
+        self.tfidf_matrix = (
+            self.vectorizer.fit_transform(
+                self.documents
+            )
+        )
+
+        # BM25
+        tokenized_documents = [
+            tokenize(document)
+            for document in self.documents
+        ]
+
+        self.bm25 = BM25Okapi(
+            tokenized_documents,
+            k1=1.5,
+            b=0.75
+        )
+
+    def rank(self, scores, top_k):
+        indices = sorted(
+            range(len(scores)),
+            key=lambda i: (
+                -float(scores[i]),
+                str(self.recipes[i]["source_row_id"])
+            )
+        )[:top_k]
+
+        results = []
+
+        for rank, index in enumerate(indices, 1):
+            recipe = self.recipes[index]
+
+            results.append({
+                "rank": rank,
+                "recipe_id": recipe["source_row_id"],
+                "title": recipe["title"],
+                "score": float(scores[index])
+            })
+
+        return results
+
+    def search_tfidf(self, query, top_k=TOP_K):
+        query_vector = self.vectorizer.transform(
+            [query]
+        )
+
+        scores = cosine_similarity(
+            query_vector,
+            self.tfidf_matrix
+        ).ravel()
+
+        return self.rank(scores, top_k)
+
+    def search_bm25(self, query, top_k=TOP_K):
+        tokens = tokenize(query)
+
+        scores = self.bm25.get_scores(tokens)
+
+        return self.rank(scores, top_k)
+
+
+def print_results(method, results):
+    print(f"\n===== {method} =====")
+
+    for result in results:
+        print(
+            f'{result["rank"]}. '
+            f'ID={result["recipe_id"]} | '
+            f'{result["title"]} | '
+            f'Score={result["score"]:.6f}'
+        )
+
+
+def main():
+    parser = argparse.ArgumentParser()
+
+    parser.add_argument(
+        "--query",
+        required=True,
+        help="Search query"
+    )
+
+    args = parser.parse_args()
+
+    if not tokenize(args.query):
+        parser.error("Query must contain searchable tokens")
+
+    recipes = json.loads(
+        CORPUS_PATH.read_text(encoding="utf-8")
+    )
+
+    retriever = BaselineRetriever(recipes)
+
+    print("===== BASELINE RETRIEVAL =====")
+    print("Corpus size:", len(recipes))
+    print("Query:", args.query)
+    print("Top K:", TOP_K)
+
+    print_results(
+        "TF-IDF",
+        retriever.search_tfidf(args.query)
+    )
+
+    print_results(
+        "BM25",
+        retriever.search_bm25(args.query)
+    )
+
+
+if __name__ == "__main__":
+    main()
+==================================================
+FILE: matching_retrieval.py
+==================================================
+import json
+import re
+import unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+
+CORPUS_PATH = (
+    ROOT / "data/processed/recipenlg_canonical.json"
+)
+
+
+def normalize_name(value: str) -> str:
+    value = unicodedata.normalize("NFKC", value)
+    value = value.casefold().strip()
+    value = re.sub(r"\s+", " ", value)
+    return value
+
+
+def normalize_pantry(ingredients):
+    return {
+        normalize_name(name)
+        for name in ingredients
+        if isinstance(name, str) and name.strip()
+    }
+
+
+def get_required_ingredients(recipe):
+    required = set()
+
+    for item in recipe.get(
+        "normalized_ingredients", []
+    ):
+        if item.get("optional", False):
+            continue
+
+        name = item.get("canonical_name")
+
+        if isinstance(name, str) and name.strip():
+            required.add(normalize_name(name))
+
+    return required
+
+
+def calculate_coverage(pantry, required):
+    if not required:
+        return 0.0
+
+    return len(pantry & required) / len(required)
+
+
+class MatchingRetriever:
+
+    def __init__(self, recipes):
+
+        self.index = []
+
+        for recipe in recipes:
+
+            required = get_required_ingredients(recipe)
+
+            if not required:
+                continue
+
+            self.index.append({
+                "recipe_id": str(recipe["source_row_id"]),
+                "title": recipe["title"],
+                "required": required,
+            })
+
+    def search(self, ingredients, top_k=5):
+
+        if top_k < 1:
+            raise ValueError("top_k must be positive")
+
+        pantry = normalize_pantry(ingredients)
+
+        if not pantry:
+            return []
+
+        results = []
+
+        for recipe in self.index:
+
+            required = recipe["required"]
+
+            matched = pantry & required
+            missing = required - pantry
+
+            if not matched:
+                continue
+
+            coverage = calculate_coverage(
+                pantry,
+                required,
+            )
+
+            results.append({
+                "recipe_id": recipe["recipe_id"],
+                "title": recipe["title"],
+                "score": coverage,
+                "matched_ingredients": sorted(matched),
+                "missing_ingredients": sorted(missing),
+                "matched_count": len(matched),
+                "missing_count": len(missing),
+                "required_count": len(required),
+                "name_feasible": len(missing) == 0,
+            })
+
+        results.sort(
+            key=lambda item: (
+                -item["score"],
+                item["missing_count"],
+                -item["matched_count"],
+                item["recipe_id"],
+            )
+        )
+
+        results = results[:top_k]
+
+        for rank, item in enumerate(results, 1):
+            item["rank"] = rank
+
+        return results
+
+
+def main():
+
+    with CORPUS_PATH.open(encoding="utf-8") as f:
+        recipes = json.load(f)
+
+    retriever = MatchingRetriever(recipes)
+
+    pantry = [
+        "egg",
+        "milk",
+        "flour",
+        "sugar",
+        "butter",
+    ]
+
+    results = retriever.search(
+        pantry,
+        top_k=5,
+    )
+
+    print("=" * 60)
+    print("MATCHING-ONLY RETRIEVAL")
+    print("=" * 60)
+
+    print("Corpus size:", len(recipes))
+    print("Indexed recipes:", len(retriever.index))
+    print("Input pantry:", pantry)
+    print("Top K: 5")
+    print("Returned results:", len(results))
+
+    print(json.dumps(
+        results,
+        ensure_ascii=False,
+        indent=2,
+    ))
+
+
+if __name__ == "__main__":
+    main()
+
+==================================================
+FILE: hybrid_retrieval.py
+==================================================
+import json
+import time
+
+from baseline_retrieval import (
+    BaselineRetriever,
+    tokenize,
+)
+
+from matching_retrieval import (
+    normalize_pantry,
+    get_required_ingredients,
+    calculate_coverage,
+)
+
+from semantic_retrieval import (
+    SemanticRetriever,
+    CORPUS_PATH,
+)
+
+RRF_K = 60
+CANDIDATE_K = 50
+
+RETRIEVAL_WEIGHT = 0.6
+COVERAGE_WEIGHT = 0.4
+
+
+def reciprocal_rank_fusion(
+    rankings,
+    k=RRF_K,
+):
+    if k <= 0:
+        raise ValueError("k must be positive")
+
+    scores = {}
+
+    for ranking in rankings:
+
+        seen = set()
+
+        for rank, item in enumerate(ranking, 1):
+
+            recipe_id = str(item["recipe_id"])
+
+            if recipe_id in seen:
+                continue
+
+            seen.add(recipe_id)
+
+            scores[recipe_id] = (
+                scores.get(recipe_id, 0.0)
+                + 1.0 / (k + rank)
+            )
+
+    return scores
+
+
+class HybridRetriever:
+
+    def __init__(self, recipes):
+
+        self.recipes = {
+            str(recipe["source_row_id"]): recipe
+            for recipe in recipes
+        }
+
+        self.required = {
+            recipe_id: get_required_ingredients(recipe)
+            for recipe_id, recipe
+            in self.recipes.items()
+        }
+
+        self.baseline = BaselineRetriever(recipes)
+        self.semantic = SemanticRetriever(recipes)
+
+    def search(
+        self,
+        query,
+        ingredients=None,
+        top_k=5,
+        candidate_k=CANDIDATE_K,
+    ):
+
+        if top_k < 1:
+            raise ValueError("Invalid top_k")
+
+        if candidate_k < top_k:
+            raise ValueError(
+                "candidate_k must be >= top_k"
+            )
+
+        if not tokenize(query):
+            return []
+
+        pantry = normalize_pantry(
+            ingredients or []
+        )
+
+        # 1. Lexical retrieval
+        bm25_results = self.baseline.search_bm25(
+            query,
+            top_k=candidate_k,
+        )
+
+        # Exclude documents with no lexical overlap.
+        query_tokens = set(tokenize(query))
+
+        document_tokens = {
+            str(recipe["source_row_id"]): set(
+                tokenize(document)
+            )
+            for recipe, document in zip(
+                self.baseline.recipes,
+                self.baseline.documents,
+            )
+        }
+
+        bm25_results = [
+            item for item in bm25_results
+            if query_tokens.intersection(
+                document_tokens[
+                    str(item["recipe_id"])
+                ]
+            )
+        ]
+
+        # 2. Semantic retrieval
+        semantic_results = self.semantic.search(
+            query,
+            top_k=candidate_k,
+        )
+
+        # 3. Rank fusion
+        fused = reciprocal_rank_fusion([
+            bm25_results,
+            semantic_results,
+        ])
+
+        bm25_map = {
+            str(item["recipe_id"]): item
+            for item in bm25_results
+        }
+
+        semantic_map = {
+            str(item["recipe_id"]): item
+            for item in semantic_results
+        }
+
+        theoretical_max = 2.0 / (RRF_K + 1)
+
+        results = []
+
+        # 4. Ingredient coverage reranking
+        for recipe_id, rrf_score in fused.items():
+
+            recipe = self.recipes[recipe_id]
+
+            required = self.required[recipe_id]
+
+            normalized_rrf = (
+                rrf_score / theoretical_max
+            )
+
+            coverage = None
+            matched = None
+            missing = None
+            feasible = None
+
+            if pantry:
+
+                matched = sorted(
+                    pantry & required
+                )
+
+                missing = sorted(
+                    required - pantry
+                )
+
+                coverage = calculate_coverage(
+                    pantry,
+                    required,
+                )
+
+                feasible = (
+                    bool(required)
+                    and len(missing) == 0
+                )
+
+                final_score = (
+                    RETRIEVAL_WEIGHT
+                    * normalized_rrf
+                    + COVERAGE_WEIGHT
+                    * coverage
+                )
+
+            else:
+
+                final_score = normalized_rrf
+
+            bm25_item = bm25_map.get(
+                recipe_id, {}
+            )
+
+            semantic_item = semantic_map.get(
+                recipe_id, {}
+            )
+
+            results.append({
+                "recipe_id": recipe_id,
+                "title": recipe["title"],
+                "score": final_score,
+                "rrf_score": rrf_score,
+                "normalized_rrf": normalized_rrf,
+                "bm25_rank": bm25_item.get("rank"),
+                "bm25_score": bm25_item.get("score"),
+                "semantic_rank": semantic_item.get("rank"),
+                "semantic_score": semantic_item.get("score"),
+                "coverage": coverage,
+                "matched_ingredients": matched,
+                "missing_ingredients": missing,
+                "required_count": len(required),
+                "name_feasible": feasible,
+            })
+
+        # 5. Final ranking
+        results.sort(
+            key=lambda item: (
+                -item["score"],
+                item["recipe_id"],
+            )
+        )
+
+        results = results[:top_k]
+
+        for rank, item in enumerate(results, 1):
+            item["rank"] = rank
+
+        return results
+
+
+def main():
+
+    with CORPUS_PATH.open(
+        encoding="utf-8"
+    ) as f:
+        recipes = json.load(f)
+
+    print("=" * 60)
+    print("HYBRID RETRIEVAL")
+    print("=" * 60)
+
+    print("Corpus size:", len(recipes))
+    print("RRF k:", RRF_K)
+    print("Candidate K:", CANDIDATE_K)
+    print("Retrieval weight:", RETRIEVAL_WEIGHT)
+    print("Coverage weight:", COVERAGE_WEIGHT)
+
+    start = time.perf_counter()
+
+    retriever = HybridRetriever(recipes)
+
+    print(
+        "Initialization seconds:",
+        round(time.perf_counter() - start, 3),
+    )
+
+    demos = [
+        {
+            "type": "ingredient_search",
+            "query": (
+                "What can I cook with eggs, "
+                "flour and milk?"
+            ),
+            "ingredients": [
+                "egg", "flour", "milk"
+            ],
+        },
+        {
+            "type": "substitution",
+            "query": (
+                "Can I use margarine "
+                "instead of butter?"
+            ),
+            "ingredients": None,
+        },
+        {
+            "type": "nutrition",
+            "query": "Find a low calorie dessert.",
+            "ingredients": None,
+        },
+        {
+            "type": "cooking_instruction",
+            "query": "How do I make pancakes?",
+            "ingredients": None,
+        },
+    ]
+
+    for demo in demos:
+
+        start = time.perf_counter()
+
+        results = retriever.search(
+            query=demo["query"],
+            ingredients=demo["ingredients"],
+            top_k=5,
+        )
+
+        elapsed = time.perf_counter() - start
+
+        print("\n" + "=" * 60)
+        print("Query type:", demo["type"])
+        print("Query:", demo["query"])
+        print("Pantry:", demo["ingredients"])
+        print("Returned recipes:", len(results))
+
+        print(json.dumps(
+            results,
+            ensure_ascii=False,
+            indent=2,
+        ))
+
+        if demo["ingredients"] and results:
+
+            mean_coverage = sum(
+                item["coverage"]
+                for item in results
+            ) / len(results)
+
+            feasible_rate = sum(
+                item["name_feasible"]
+                for item in results
+            ) / len(results)
+
+            print(
+                "Mean coverage:",
+                round(mean_coverage, 6),
+            )
+
+            print(
+                "Name feasibility rate:",
+                round(feasible_rate, 6),
+            )
+
+        print(
+            "Query seconds:",
+            round(elapsed, 4),
+        )
+
+    print("\nHYBRID DEMO COMPLETED")
+
+
+if __name__ == "__main__":
+    main()
+
+==================================================
+FILE: semantic_retrieval.py
+==================================================
+import json
+import time
+from pathlib import Path
+
+import torch
+import chromadb
+
+from sentence_transformers import SentenceTransformer
+
+
+ROOT = Path(__file__).resolve().parents[2]
+
+CORPUS_PATH = (
+    ROOT / "data/processed/recipenlg_canonical.json"
+)
+
+MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
+
+MODEL_REVISION = (
+    "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+)
+
+CHUNK_SIZE = 200
+CHUNK_OVERLAP = 30
+BATCH_SIZE = 32
+
+
+class SemanticRetriever:
+
+    def __init__(self, recipes):
+
+        torch.manual_seed(42)
+        torch.set_num_threads(4)
+
+        self.model = SentenceTransformer(
+            MODEL_NAME,
+            revision=MODEL_REVISION,
+            device="cpu",
+            trust_remote_code=False,
+            local_files_only=True,
+        )
+
+        self.tokenizer = self.model.tokenizer
+
+        self.recipes = {
+            str(recipe["source_row_id"]): recipe
+            for recipe in recipes
+        }
+
+        self.client = chromadb.EphemeralClient()
+
+        self.collection = self.client.create_collection(
+            name="recipe_semantic_v1",
+            embedding_function=None,
+            configuration={
+                "hnsw": {
+                    "space": "cosine"
+                }
+            },
+        )
+
+        self.build_index()
+
+    def build_text(self, recipe):
+
+        title = recipe["title"]
+
+        ingredients = "; ".join(
+            recipe.get("ingredients", [])
+        )
+
+        directions = " ".join(
+            recipe.get("directions", [])
+        )
+
+        return (
+            f"Recipe: {title}\n"
+            f"Ingredients: {ingredients}\n"
+            f"Directions: {directions}"
+        )
+
+    def split_text(self, text):
+
+        tokens = self.tokenizer.encode(
+            text,
+            add_special_tokens=False,
+            truncation=False,
+            verbose=False,
+        )
+
+        if not tokens:
+            return []
+
+        chunks = []
+
+        step = CHUNK_SIZE - CHUNK_OVERLAP
+
+        for start in range(0, len(tokens), step):
+
+            end = start + CHUNK_SIZE
+
+            chunk_tokens = tokens[start:end]
+
+            chunk = self.tokenizer.decode(
+                chunk_tokens,
+                skip_special_tokens=True,
+            )
+
+            encoded_chunk = self.tokenizer.encode(
+                chunk,
+                add_special_tokens=True,
+                truncation=False,
+                verbose=False,
+            )
+
+            if len(encoded_chunk) > self.model.max_seq_length:
+                raise ValueError(
+                    f"Chunk exceeds model limit: "
+                    f"{len(encoded_chunk)} tokens"
+                )
+
+            chunks.append(chunk)
+
+            if end >= len(tokens):
+                break
+
+        return chunks
+
+    def build_index(self):
+
+        documents = []
+        ids = []
+        metadatas = []
+
+        for recipe_id, recipe in self.recipes.items():
+
+            text = self.build_text(recipe)
+
+            chunks = self.split_text(text)
+
+            for index, chunk in enumerate(chunks):
+
+                documents.append(chunk)
+
+                ids.append(
+                    f"{recipe_id}_{index}"
+                )
+
+                metadatas.append({
+                    "recipe_id": recipe_id,
+                    "chunk_index": index,
+                })
+
+        print("Recipes:", len(self.recipes))
+        print("Total chunks:", len(documents))
+        print("Building semantic index...")
+
+        for start in range(
+            0, len(documents), BATCH_SIZE
+        ):
+
+            end = start + BATCH_SIZE
+
+            batch = documents[start:end]
+
+            embeddings = self.model.encode(
+                batch,
+                batch_size=BATCH_SIZE,
+                normalize_embeddings=True,
+                convert_to_numpy=True,
+                show_progress_bar=False,
+            )
+
+            self.collection.add(
+                ids=ids[start:end],
+                documents=batch,
+                embeddings=embeddings.tolist(),
+                metadatas=metadatas[start:end],
+            )
+
+        print(
+            "Indexed chunks:",
+            self.collection.count(),
+        )
+
+    def search(self, query, top_k=5):
+
+        if top_k < 1:
+            raise ValueError("Invalid top_k")
+
+        if not query.strip():
+            return []
+
+        count = self.collection.count()
+
+        if count == 0:
+            return []
+
+        query_vector = self.model.encode(
+            [query],
+            normalize_embeddings=True,
+            convert_to_numpy=True,
+            show_progress_bar=False,
+        )
+
+        candidate_k = min(
+            max(top_k * 10, 50),
+            count,
+        )
+
+        while True:
+
+            raw = self.collection.query(
+                query_embeddings=query_vector.tolist(),
+                n_results=candidate_k,
+                include=[
+                    "metadatas",
+                    "distances",
+                ],
+            )
+
+            best = {}
+
+            for metadata, distance in zip(
+                raw["metadatas"][0],
+                raw["distances"][0],
+            ):
+
+                recipe_id = metadata["recipe_id"]
+
+                score = 1.0 - float(distance)
+
+                if (
+                    recipe_id not in best
+                    or score > best[recipe_id]["score"]
+                ):
+
+                    best[recipe_id] = {
+                        "recipe_id": recipe_id,
+                        "title": self.recipes[
+                            recipe_id
+                        ]["title"],
+                        "score": score,
+                        "chunk_index": metadata[
+                            "chunk_index"
+                        ],
+                    }
+
+            if len(best) >= top_k or candidate_k == count:
+                break
+
+            candidate_k = min(
+                candidate_k * 2,
+                count,
+            )
+
+        results = sorted(
+            best.values(),
+            key=lambda item: (
+                -item["score"],
+                item["recipe_id"],
+            ),
+        )[:top_k]
+
+        for rank, item in enumerate(results, 1):
+            item["rank"] = rank
+
+        return results
+
+
+def main():
+
+    start = time.perf_counter()
+
+    with CORPUS_PATH.open(encoding="utf-8") as f:
+        recipes = json.load(f)
+
+    print("=" * 60)
+    print("SEMANTIC RETRIEVAL")
+    print("=" * 60)
+
+    print("Model:", MODEL_NAME)
+    print("Revision:", MODEL_REVISION)
+    print("Device: CPU")
+    print("Chunk size:", CHUNK_SIZE)
+    print("Chunk overlap:", CHUNK_OVERLAP)
+    print("Batch size:", BATCH_SIZE)
+
+    retriever = SemanticRetriever(recipes)
+
+    build_seconds = time.perf_counter() - start
+
+    print(
+        "Index build seconds:",
+        round(build_seconds, 3),
+    )
+
+    queries = [
+        "What can I cook with eggs, flour and milk?",
+        "Can I use margarine instead of butter?",
+        "Find a low calorie dessert.",
+        "How do I make pancakes?",
+    ]
+
+    for query in queries:
+
+        query_start = time.perf_counter()
+
+        results = retriever.search(
+            query,
+            top_k=5,
+        )
+
+        elapsed = time.perf_counter() - query_start
+
+        print("\n" + "=" * 60)
+        print("Query:", query)
+        print("Returned recipes:", len(results))
+
+        print(json.dumps(
+            results,
+            ensure_ascii=False,
+            indent=2,
+        ))
+
+        print(
+            "Query seconds:",
+            round(elapsed, 4),
+        )
+
+    print("\nSEMANTIC DEMO COMPLETED")
+
+
+if __name__ == "__main__":
+    main()
+
+==================================================
+FILE: rag_pipeline_v4.py
+==================================================
+import json
+import time
+
+import torch
+
+from rag_pipeline import RAGPipeline, FALLBACK
+from semantic_retrieval import CORPUS_PATH
+
+from evidence_extractor import (
+    extract_ingredient_evidence,
+    extract_nutrition_evidence,
+    extract_cooking_evidence,
+)
+
+
+from substitution_parser import extract_substitution_evidence_v3
+
+
+from evidence_retrieval import EvidenceRetriever
+
+
+class RAGPipelineV4(RAGPipeline):
+
+    def __init__(self, recipes, retriever=None):
+
+        super().__init__(
+            recipes,
+            retriever=retriever,
+        )
+
+        self.evidence_retriever = EvidenceRetriever(
+            recipes
+        )
+
+
+    def ask(
+        self,
+        question,
+        query_type,
+        ingredients=None,
+        substitution_pair=None,
+        top_k=5,
+    ):
+
+        if not question.strip():
+            raise ValueError("Question cannot be empty")
+
+        start = time.perf_counter()
+
+        if query_type == "substitution":
+
+            if (
+                not isinstance(
+                    substitution_pair, (list, tuple)
+                )
+                or len(substitution_pair) not in (1, 2)
+                or not all(
+                    isinstance(name, str) and name.strip()
+                    for name in substitution_pair
+                )
+            ):
+                raise ValueError(
+                    "Provide one or two ingredient names"
+                )
+
+            results = self.evidence_retriever.search(
+                question,
+                *substitution_pair,
+                top_k=top_k,
+            )
+
+            retrieval_method = "EVIDENCE_AWARE_BM25"
+
+        else:
+
+            results = self.retriever.search(
+                query=question,
+                ingredients=ingredients,
+                top_k=top_k,
+            )
+
+            retrieval_method = "HYBRID_RRF"
+
+        retrieval_seconds = time.perf_counter() - start
+
+        evidence = []
+
+        for item in results:
+
+            recipe_id = str(item["recipe_id"])
+            recipe = self.recipes[recipe_id]
+
+            source = {
+                "recipe_id": recipe_id,
+                "title": recipe["title"],
+                "source_url": recipe.get("link"),
+                "retrieval_rank": item["rank"],
+            }
+
+            if query_type == "ingredient_search":
+
+                data = extract_ingredient_evidence(
+                    recipe, ingredients or []
+                )
+
+                if data["matched_ingredients"]:
+                    evidence.append({
+                        **source,
+                        **data,
+                    })
+
+            elif query_type == "nutrition":
+
+                data = extract_nutrition_evidence(recipe)
+
+                if data:
+                    evidence.append({
+                        **source,
+                        "statements": data,
+                    })
+
+            elif query_type == "substitution":
+
+                if (
+                    not substitution_pair
+                    or len(substitution_pair) not in (1, 2)
+                    or not all(
+                        isinstance(name, str) and name.strip()
+                        for name in substitution_pair
+                    )
+                ):
+                    raise ValueError(
+                        "Provide one or two ingredient names"
+                    )
+
+                data = extract_substitution_evidence_v3(
+                    recipe,
+                    *substitution_pair,
+                )
+
+                if data:
+                    evidence.append({
+                        **source,
+                        "statements": data,
+                    })
+
+            elif query_type == "cooking_instruction":
+
+                data = extract_cooking_evidence(recipe)
+
+                if data:
+                    evidence.append({
+                        **source,
+                        "statements": data,
+                    })
+
+            else:
+                raise ValueError("Unsupported query type")
+
+        answer = FALLBACK
+        generated_answer = None
+        generation_seconds = 0.0
+        status = "NO_SUPPORTED_EVIDENCE"
+
+        if evidence:
+
+            if query_type == "ingredient_search":
+
+                evidence.sort(
+                    key=lambda x: (
+                        -x["coverage"],
+                        len(x["missing_ingredients"]),
+                        x["retrieval_rank"],
+                    )
+                )
+
+                lines = []
+
+                for item in evidence:
+
+                    missing = ", ".join(
+                        item["missing_ingredients"]
+                    ) or "None"
+
+                    lines.append(
+                        f"{item['title']} "
+                        f"[Recipe {item['recipe_id']}]: "
+                        f"coverage={item['coverage']:.1%}; "
+                        f"missing ingredients: {missing}."
+                    )
+
+                answer = "\n".join(lines)
+                status = "COMPUTED_FROM_INGREDIENTS"
+
+            else:
+
+                selected = evidence[0]
+
+                context = "\n".join(
+                    selected["statements"]
+                )
+
+                answer = (
+                    f"{selected['title']} "
+                    f"[Recipe {selected['recipe_id']}]:\n"
+                    f"{context}"
+                )
+
+                status = "EXTRACTED_FROM_SOURCE"
+
+                prompt = (
+                    f"Context: {context}\n"
+                    f"Question: {question}\n"
+                    "Answer using only the context:"
+                )
+
+                if self.token_count(prompt) <= 512:
+
+                    inputs = self.tokenizer(
+                        prompt,
+                        return_tensors="pt",
+                        truncation=False,
+                    )
+
+                    generation_start = time.perf_counter()
+
+                    with torch.inference_mode():
+
+                        output = self.model.generate(
+                            **inputs,
+                            max_new_tokens=128,
+                            do_sample=False,
+                            num_beams=1,
+                        )
+
+                    generated_answer = self.tokenizer.decode(
+                        output[0],
+                        skip_special_tokens=True,
+                    )
+
+                    generation_seconds = (
+                        time.perf_counter()
+                        - generation_start
+                    )
+
+        return {
+            "question": question,
+            "query_type": query_type,
+            "answer": answer,
+            "answer_status": status,
+            "generated_answer": generated_answer,
+            "generation_verified": False,
+            "retrieval_method": retrieval_method,
+            "retrieved_recipes": results,
+            "evidence": evidence,
+            "retrieval_seconds": retrieval_seconds,
+            "generation_seconds": generation_seconds,
+        }
+
+
+def main():
+
+    with CORPUS_PATH.open(encoding="utf-8") as f:
+        recipes = json.load(f)
+
+    print("=" * 60)
+    print("RAG V4 DEMO")
+    print("=" * 60)
+
+    pipeline = RAGPipelineV4(recipes)
+
+    demos = [
+        {
+            "question": (
+                "What can I cook with eggs, flour and milk?"
+            ),
+            "query_type": "ingredient_search",
+            "ingredients": ["egg", "flour", "milk"],
+        },
+        {
+            "question": (
+                "Can I use margarine instead of butter?"
+            ),
+            "query_type": "substitution",
+            "substitution_pair": ["margarine", "butter"],
+        },
+        {
+            "question": "Find a low calorie dessert.",
+            "query_type": "nutrition",
+        },
+        {
+            "question": "How do I make pancakes?",
+            "query_type": "cooking_instruction",
+        },
+    ]
+
+    for demo in demos:
+
+        result = pipeline.ask(**demo)
+
+        print(json.dumps(
+            result,
+            ensure_ascii=False,
+            indent=2,
+        ))
+
+    print("RAG V4 DEMO COMPLETED")
+
+
+if __name__ == "__main__":
+    main()
+
+==================================================
+FILE: evaluate_rag_v4.py
+==================================================
+import csv
+import json
+import time
+import inspect
+from pathlib import Path
+from collections import Counter
+from statistics import mean
+
+from evaluate_pilot import (
+    CORPUS,
+    QUERIES,
+    OUTPUT,
+    PANTRY_MAP,
+    TOP_K,
+    sha256,
+)
+
+from hybrid_retrieval import HybridRetriever
+from rag_pipeline_v4 import RAGPipelineV4
+
+
+
+SUBSTITUTION_MAP = {
+    "Q026": ("instant nonfat dry milk", "dry milk"),
+    "Q027": ("butter", "margarine"),
+    "Q028": ("all-purpose flour", "bread flour"),
+    "Q029": ("navy beans", "beans"),
+    "Q030": ("chocolate cake mix", "white cake mix"),
+    "Q031": ("Canadian bacon", "ham"),
+    "Q032": ("green onions", "onion"),
+    "Q033": ("fresh dill", "dried dill"),
+    "Q034": ("Swiss cheese", "cheddar cheese"),
+    "Q035": ("dry yeast", "cake yeast"),
+}
+
+
+def main():
+
+    recipes = json.loads(
+        CORPUS.read_text(encoding="utf-8")
+    )
+
+    queries = json.loads(
+        QUERIES.read_text(encoding="utf-8")
+    )
+
+    previous = json.loads(
+        (OUTPUT / "pilot_results.json").read_text(
+            encoding="utf-8"
+        )
+    )
+
+    if len(queries) != 50:
+        raise ValueError("Expected 50 queries")
+
+    if sha256(CORPUS) != previous["corpus_sha256"]:
+        raise ValueError("Corpus checksum mismatch")
+
+    if sha256(QUERIES) != previous["queries_sha256"]:
+        raise ValueError("Query checksum mismatch")
+
+    c2_records = {
+        row["query_id"]: row
+        for row in previous["per_query_results"]["C2"]
+    }
+
+    print("=" * 60)
+    print("RAG V4 PILOT EVALUATION")
+    print("=" * 60)
+
+    print("Corpus:", len(recipes))
+    print("Queries:", len(queries))
+    print("Corpus SHA256:", sha256(CORPUS))
+    print("Queries SHA256:", sha256(QUERIES))
+    print("Status: PILOT ONLY")
+
+    start = time.perf_counter()
+
+    retriever = HybridRetriever(recipes)
+
+    rag = RAGPipelineV4(
+        recipes,
+        retriever=retriever,
+    )
+
+    initialization = time.perf_counter() - start
+
+    print("Initialization seconds:", initialization)
+
+    parameters = inspect.signature(rag.ask).parameters
+
+    print("RAG signature:", inspect.signature(rag.ask))
+
+    records = []
+
+    for index, query in enumerate(queries, 1):
+
+        query_id = query["query_id"]
+        question = query["query_text"]
+        query_type = query["query_type"]
+        target = str(query["target_recipe_id"])
+
+        ingredients = PANTRY_MAP.get(query_id)
+
+        kwargs = {
+            "question": question,
+            "query_type": query_type,
+            "ingredients": ingredients,
+            "substitution_pair": SUBSTITUTION_MAP.get(query_id),
+            "top_k": TOP_K,
+        }
+
+        kwargs = {
+            key: value
+            for key, value in kwargs.items()
+            if key in parameters
+        }
+
+        start = time.perf_counter()
+
+        result = rag.ask(**kwargs)
+
+        total_seconds = time.perf_counter() - start
+
+        retrieved = result["retrieved_recipes"]
+
+        ids = [
+            str(item["recipe_id"])
+            for item in retrieved
+        ]
+
+        if len(ids) > TOP_K:
+            raise ValueError("Too many retrieved recipes")
+
+        if len(ids) != len(set(ids)):
+            raise ValueError("Duplicate retrieved recipes")
+
+        c2_ids = [
+            str(item["recipe_id"])
+            for item in c2_records[query_id]["top_5"]
+        ]
+
+        record = {
+            "query_id": query_id,
+            "query_type": query_type,
+            "question": question,
+            "target_recipe_id": target,
+            "hit_at_5": int(target in ids),
+            "target_rank": (
+                ids.index(target) + 1
+                if target in ids else None
+            ),
+            "same_top5_as_c2": ids == c2_ids,
+            "c2_recipe_ids": c2_ids,
+            "v4_recipe_ids": ids,
+            "answer": result["answer"],
+            "answer_status": result["answer_status"],
+            "retrieval_method": result["retrieval_method"],
+            "generated_answer": result["generated_answer"],
+            "generation_verified": result["generation_verified"],
+            "retrieval_seconds": result["retrieval_seconds"],
+            "generation_seconds": result["generation_seconds"],
+            "total_seconds": total_seconds,
+            "evidence": result["evidence"],
+            "retrieved_recipes": retrieved,
+            "manual_review": "PENDING",
+        }
+
+        records.append(record)
+
+        print(
+            f"[{index:02d}/50]",
+            query_id,
+            "Hit:", record["hit_at_5"],
+            "Same Top5:", record["same_top5_as_c2"],
+            "Status:", record["answer_status"],
+            "Seconds:", round(total_seconds, 4),
+            flush=True,
+        )
+
+    generated = [
+        row for row in records
+        if row["generated_answer"] is not None
+    ]
+
+    summary = {
+        "queries": len(records),
+        "hits": sum(r["hit_at_5"] for r in records),
+        "hit_at_5": mean(r["hit_at_5"] for r in records),
+        "same_top5_count": sum(
+            r["same_top5_as_c2"] for r in records
+        ),
+        "different_top5_count": sum(
+            not r["same_top5_as_c2"] for r in records
+        ),
+        "answer_status_distribution": dict(
+            Counter(r["answer_status"] for r in records)
+        ),
+        "generated_answers": len(generated),
+        "verified_generated_answers": sum(
+            bool(r["generation_verified"]) for r in generated
+        ),
+        "mean_retrieval_seconds": mean(
+            r["retrieval_seconds"] for r in records
+        ),
+        "mean_generation_seconds": (
+            mean(r["generation_seconds"] for r in generated)
+            if generated else None
+        ),
+        "mean_total_seconds": mean(
+            r["total_seconds"] for r in records
+        ),
+        "answer_quality": "PENDING MANUAL REVIEW",
+    }
+
+    report = {
+        "evaluation_status": "PILOT_ONLY",
+        "configuration": "RAG_V4",
+        "metric": "Hit@5",
+        "corpus_sha256": sha256(CORPUS),
+        "queries_sha256": sha256(QUERIES),
+        "initialization_seconds": initialization,
+        "summary": summary,
+        "per_query_results": records,
+    }
+
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+
+    result_path = OUTPUT / "rag_v4_results.json"
+
+    result_path.write_text(
+        json.dumps(report, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+    csv_path = OUTPUT / "rag_v4_answer_review.csv"
+
+    fields = [
+        "query_id",
+        "query_type",
+        "question",
+        "target_recipe_id",
+        "hit_at_5",
+        "answer",
+        "answer_status",
+        "generated_answer",
+        "same_top5_as_c2",
+        "manual_review",
+    ]
+
+    with csv_path.open(
+        "w", encoding="utf-8-sig", newline=""
+    ) as f:
+
+        writer = csv.DictWriter(
+            f,
+            fieldnames=fields,
+            extrasaction="ignore",
+        )
+
+        writer.writeheader()
+        writer.writerows(records)
+
+    print("\n" + "=" * 60)
+    print("RAG V4 PILOT RESULTS")
+    print("=" * 60)
+
+    print(json.dumps(summary, indent=2))
+
+    print("JSON:", result_path)
+    print("CSV:", csv_path)
+
+    print("RAG V4 PILOT EVALUATION COMPLETED")
+
+
+if __name__ == "__main__":
+    main()
+
+==================================================
+FILE: official_metrics.py
+==================================================
+from statistics import mean
+
+from evaluate_baseline import recall_at_k
+
+
+TOP_K = 5
+
+
+def evaluate_query(query, results, elapsed):
+
+    retrieved_ids = [
+        str(item["recipe_id"])
+        for item in results
+    ]
+
+    relevant_ids = set(
+        map(str, query["relevant_recipe_ids"])
+    )
+
+    if len(retrieved_ids) > TOP_K:
+        raise ValueError("Too many retrieved recipes")
+
+    if len(retrieved_ids) != len(set(retrieved_ids)):
+        raise ValueError("Duplicate retrieved recipes")
+
+    matched_ids = set(retrieved_ids) & relevant_ids
+
+    recall = recall_at_k(
+        retrieved_ids,
+        relevant_ids,
+        k=TOP_K,
+    )
+
+    coverage = []
+    feasibility = []
+
+    if query["query_type"] == "ingredient_search":
+
+        coverage = [
+            float(item["coverage"])
+            for item in results
+            if item.get("coverage") is not None
+        ]
+
+        feasibility = [
+            int(item["name_feasible"])
+            for item in results
+            if item.get("name_feasible") is not None
+        ]
+
+    return {
+        "query_id": query["query_id"],
+        "query_type": query["query_type"],
+        "query_text": query["query_text"],
+        "relevant_recipe_ids": sorted(relevant_ids),
+        "retrieved_recipe_ids": retrieved_ids,
+        "matched_relevant_ids": sorted(matched_ids),
+        "relevant_count": len(relevant_ids),
+        "retrieved_count": len(retrieved_ids),
+        "recall_at_5": recall,
+        "hit_at_5": (
+            int(bool(matched_ids))
+            if relevant_ids else None
+        ),
+        "coverage_values": coverage,
+        "feasibility_values": feasibility,
+        "retrieval_seconds": elapsed,
+        "top_5": results,
+    }
+
+
+def summarize(records):
+
+    supported = [
+        row for row in records
+        if row["recall_at_5"] is not None
+    ]
+
+    coverage = [
+        value
+        for row in records
+        for value in row["coverage_values"]
+    ]
+
+    feasibility = [
+        value
+        for row in records
+        for value in row["feasibility_values"]
+    ]
+
+    ingredient_queries = [
+        row for row in records
+        if row["query_type"] == "ingredient_search"
+    ]
+
+    successful_queries = sum(
+        any(row["feasibility_values"])
+        for row in ingredient_queries
+    )
+
+    return {
+        "total_queries": len(records),
+
+        "supported_queries": len(supported),
+
+        "unsupported_queries": (
+            len(records) - len(supported)
+        ),
+
+        "mean_recall_at_5": (
+            mean(row["recall_at_5"] for row in supported)
+            if supported else None
+        ),
+
+        "mean_hit_at_5": (
+            mean(row["hit_at_5"] for row in supported)
+            if supported else None
+        ),
+
+        "mean_coverage": (
+            mean(coverage) if coverage else None
+        ),
+
+        "name_feasibility_rate": (
+            mean(feasibility) if feasibility else None
+        ),
+
+        "ingredient_queries": len(ingredient_queries),
+
+        "queries_with_feasible_recipe": successful_queries,
+
+        "query_success_rate": (
+            successful_queries / len(ingredient_queries)
+            if ingredient_queries else None
+        ),
+
+        "mean_retrieval_seconds": (
+            mean(row["retrieval_seconds"] for row in records)
+            if records else None
+        ),
+    }
+
+
+def compare_configurations(before, after):
+
+    before_map = {
+        row["query_id"]: row for row in before
+    }
+
+    after_map = {
+        row["query_id"]: row for row in after
+    }
+
+    if set(before_map) != set(after_map):
+        raise ValueError("Query ID mismatch")
+
+    comparison = {
+        "wins": [],
+        "losses": [],
+        "ties": [],
+        "unsupported": [],
+    }
+
+    for query_id, old in before_map.items():
+
+        new = after_map[query_id]
+
+        if (
+            old["relevant_recipe_ids"]
+            != new["relevant_recipe_ids"]
+        ):
+            raise ValueError("Relevance label mismatch")
+
+        a = old["recall_at_5"]
+        b = new["recall_at_5"]
+
+        case = {
+            "query_id": query_id,
+            "before": a,
+            "after": b,
+            "before_top5": old["retrieved_recipe_ids"],
+            "after_top5": new["retrieved_recipe_ids"],
+            "delta": (
+                b - a
+                if a is not None and b is not None
+                else None
+            ),
+        }
+
+        if a is None or b is None:
+            comparison["unsupported"].append(case)
+
+        elif b > a:
+            comparison["wins"].append(case)
+
+        elif b < a:
+            comparison["losses"].append(case)
+
+        else:
+            comparison["ties"].append(case)
+
+    return comparison

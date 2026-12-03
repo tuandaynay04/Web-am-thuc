@@ -1,0 +1,11 @@
+{
+  "queries_executed": 4,
+  "configurations": 3,
+  "ordered_matches": 12,
+  "ordered_comparisons": 12,
+  "status_matches": 4,
+  "protected_files_unchanged": true,
+  "initialization_seconds": 44.65603881300001,
+  "official_evaluation": false,
+  "verification": "PASS"
+}

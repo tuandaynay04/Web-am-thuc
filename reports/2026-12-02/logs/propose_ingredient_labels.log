@@ -1,0 +1,39 @@
+============================================================
+INGREDIENT LABEL CANDIDATE GENERATION
+============================================================
+Q001 | Candidates: 0 | Full match: 0 | Pantry: cabbage, onion, salt
+Q002 | Candidates: 0 | Full match: 0 | Pantry: baking powder, flour, sugar
+Q003 | Candidates: 0 | Full match: 0 | Pantry: cheddar cheese, mayonnaise, taco sauce
+Q004 | Candidates: 0 | Full match: 0 | Pantry: oats, pepper, tomato juice
+Q005 | Candidates: 0 | Full match: 0 | Pantry: chicken bouillon, chicken breasts, onion
+Q006 | Candidates: 1 | Full match: 0 | Pantry: cream cheese, peanut butter, powdered sugar
+Q007 | Candidates: 2 | Full match: 0 | Pantry: butter, confectioners sugar, orange peel
+Q008 | Candidates: 3 | Full match: 0 | Pantry: egg, oil, yellow cake mix
+Q009 | Candidates: 1 | Full match: 0 | Pantry: baking soda, buttermilk, flour
+Q010 | Candidates: 0 | Full match: 0 | Pantry: mayonnaise, parsley, rye bread
+Q011 | Candidates: 2 | Full match: 0 | Pantry: butter, margarine, sugar
+Q012 | Candidates: 0 | Full match: 0 | Pantry: garlic, green chilies, pork tenderloin
+Q013 | Candidates: 0 | Full match: 0 | Pantry: brown sugar, egg whites, vanilla
+Q014 | Candidates: 0 | Full match: 0 | Pantry: cocoa, flour, sugar
+Q015 | Candidates: 2 | Full match: 0 | Pantry: cream cheese, powdered sugar, vanilla
+Q016 | Candidates: 0 | Full match: 0 | Pantry: ice water, shortening, sugar
+Q017 | Candidates: 2 | Full match: 0 | Pantry: egg, leftover biscuits, sugar
+Q018 | Candidates: 0 | Full match: 0 | Pantry: cucumber, italian dressing, onion
+Q019 | Candidates: 0 | Full match: 0 | Pantry: mustard, onion, pork and beans
+Q020 | Candidates: 0 | Full match: 0 | Pantry: cheddar cheese, flour, oleo
+Q021 | Candidates: 0 | Full match: 0 | Pantry: milk, pepper, salt, white potatoes
+Q022 | Candidates: 0 | Full match: 0 | Pantry: bourbon, confectioners sugar, semisweet chocolate
+Q023 | Candidates: 0 | Full match: 0 | Pantry: chicken broth, lemon juice, soy sauce
+Q024 | Candidates: 0 | Full match: 0 | Pantry: apple juice, lemon juice, mineral water
+Q025 | Candidates: 0 | Full match: 0 | Pantry: ground beef, tomato soup, vegetable oil
+============================================================
+Corpus: 1000
+Ingredient queries: 25
+Recipe-query comparisons: 25000
+Total candidates: 13
+Mean candidates: 0.52
+Queries without candidates: 18
+Queries with full match: 0
+Confirmed labels: 0
+Output: data/processed/ingredient_label_candidates.json
+CANDIDATE GENERATION COMPLETED

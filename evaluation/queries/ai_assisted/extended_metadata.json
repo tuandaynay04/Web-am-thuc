@@ -1,0 +1,30 @@
+{
+  "dataset_name": "Extended AI-assisted ingredient queries",
+  "version": "0.1",
+  "created_date": "2026-12-02",
+  "query_count": 50,
+  "query_type": "ingredient_search",
+  "language": "en",
+  "reused_pilot_queries": 25,
+  "new_ai_assisted_queries": 25,
+  "source_file": "evaluation/queries/annotations/annotations_assisted_v2.json",
+  "source_sha256": "e2192102a0d70572126b35d7bf421f281a647b36d0a2e04b4781de0c2ea51e07",
+  "distribution": {
+    "3-4": 25,
+    "1-2": 5,
+    "5-6": 10,
+    "7+": 10
+  },
+  "origins": {
+    "REUSED_PILOT": 25,
+    "NEW_AI_ASSISTED": 25
+  },
+  "independent_annotations": 0,
+  "confirmed_relevance_labels": 0,
+  "corpus_validation": "PENDING",
+  "official_evaluation": false,
+  "independent_test_set": false,
+  "supervisor_approval": "PENDING",
+  "freeze_status": "DRAFT",
+  "sha256": "5a437947b534c159c7cee83ad70e389e93a3dabc1a70cc16e30925a765991def"
+}

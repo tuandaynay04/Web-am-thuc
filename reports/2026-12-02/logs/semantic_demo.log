@@ -1,0 +1,186 @@
+============================================================
+SEMANTIC RETRIEVAL
+============================================================
+Model: sentence-transformers/all-MiniLM-L6-v2
+Revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+Device: CPU
+Chunk size: 200
+Chunk overlap: 30
+Batch size: 32
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2076.06it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (303 > 256). Running this sequence through the model will result in indexing errors
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Index build seconds: 34.516
+
+============================================================
+Query: What can I cook with eggs, flour and milk?
+Returned recipes: 5
+[
+  {
+    "recipe_id": "717",
+    "title": "Gran'S Toll House Cookies",
+    "score": 0.5725224018096924,
+    "chunk_index": 1,
+    "rank": 1
+  },
+  {
+    "recipe_id": "81",
+    "title": "Egg Casserole",
+    "score": 0.5717243552207947,
+    "chunk_index": 0,
+    "rank": 2
+  },
+  {
+    "recipe_id": "865",
+    "title": "Buttermilk Cake",
+    "score": 0.5340905785560608,
+    "chunk_index": 0,
+    "rank": 3
+  },
+  {
+    "recipe_id": "262",
+    "title": "Egg Drop Soup",
+    "score": 0.5265632271766663,
+    "chunk_index": 0,
+    "rank": 4
+  },
+  {
+    "recipe_id": "921",
+    "title": "Cream Pie And Pudding(Microwave)",
+    "score": 0.5217447280883789,
+    "chunk_index": 0,
+    "rank": 5
+  }
+]
+Query seconds: 0.0183
+
+============================================================
+Query: Can I use margarine instead of butter?
+Returned recipes: 5
+[
+  {
+    "recipe_id": "388",
+    "title": "Herb Butter",
+    "score": 0.5387872457504272,
+    "chunk_index": 0,
+    "rank": 1
+  },
+  {
+    "recipe_id": "757",
+    "title": "Butterscotch Squares(Servings:  4)",
+    "score": 0.5345236659049988,
+    "chunk_index": 0,
+    "rank": 2
+  },
+  {
+    "recipe_id": "730",
+    "title": "Fruit Cobbler",
+    "score": 0.5251286625862122,
+    "chunk_index": 0,
+    "rank": 3
+  },
+  {
+    "recipe_id": "778",
+    "title": "Squash Casserole",
+    "score": 0.4818791151046753,
+    "chunk_index": 1,
+    "rank": 4
+  },
+  {
+    "recipe_id": "281",
+    "title": "Rocky Road Fudge",
+    "score": 0.48130351305007935,
+    "chunk_index": 0,
+    "rank": 5
+  }
+]
+Query seconds: 0.0155
+
+============================================================
+Query: Find a low calorie dessert.
+Returned recipes: 5
+[
+  {
+    "recipe_id": "983",
+    "title": "Coconut Cream Pie(Low Calorie)",
+    "score": 0.53217613697052,
+    "chunk_index": 0,
+    "rank": 1
+  },
+  {
+    "recipe_id": "762",
+    "title": "Barbara Mandrell'S Four Layer Dessert",
+    "score": 0.5012688636779785,
+    "chunk_index": 0,
+    "rank": 2
+  },
+  {
+    "recipe_id": "459",
+    "title": "Low-Calorie Pumpkin Pie",
+    "score": 0.49328696727752686,
+    "chunk_index": 0,
+    "rank": 3
+  },
+  {
+    "recipe_id": "909",
+    "title": "Super Sundae Pie",
+    "score": 0.4822484254837036,
+    "chunk_index": 0,
+    "rank": 4
+  },
+  {
+    "recipe_id": "190",
+    "title": "Fruit Cake",
+    "score": 0.47402334213256836,
+    "chunk_index": 0,
+    "rank": 5
+  }
+]
+Query seconds: 0.0151
+
+============================================================
+Query: How do I make pancakes?
+Returned recipes: 5
+[
+  {
+    "recipe_id": "100",
+    "title": "Pancakes",
+    "score": 0.8091285824775696,
+    "chunk_index": 0,
+    "rank": 1
+  },
+  {
+    "recipe_id": "884",
+    "title": "Pancakes",
+    "score": 0.8045008778572083,
+    "chunk_index": 0,
+    "rank": 2
+  },
+  {
+    "recipe_id": "175",
+    "title": "Mom'S Pancakes",
+    "score": 0.7129548788070679,
+    "chunk_index": 0,
+    "rank": 3
+  },
+  {
+    "recipe_id": "550",
+    "title": "Puff Pancakes",
+    "score": 0.6885311007499695,
+    "chunk_index": 0,
+    "rank": 4
+  },
+  {
+    "recipe_id": "218",
+    "title": "Colonial Cheese Biscuits",
+    "score": 0.6849879026412964,
+    "chunk_index": 0,
+    "rank": 5
+  }
+]
+Query seconds: 0.0167
+
+SEMANTIC DEMO COMPLETED

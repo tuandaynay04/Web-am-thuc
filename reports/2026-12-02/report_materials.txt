@@ -1,0 +1,928 @@
+===== README =====
+# Web-am-thuc
+===== EVALUATION PROTOCOL =====
+# GIAO THỨC ĐÁNH GIÁ HỆ THỐNG TRUY HỒI CÔNG THỨC
+
+## 1. Mục tiêu
+
+Đánh giá khả năng truy hồi công thức nấu ăn phù hợp với nhu cầu của người dùng và so sánh hiệu quả giữa các phương pháp truy hồi thông tin.
+
+## 2. Dữ liệu thực nghiệm
+
+- Dataset: RecipeNLG.
+- Phiên bản corpus dự kiến: v1.0.
+- Số công thức: 1.000.
+- Tổng lượt nguyên liệu: 7.467.
+- Số tên nguyên liệu khác nhau: 2.512.
+- Ngôn ngữ corpus hiện tại: tiếng Anh.
+- Trường định danh: source_row_id.
+- Trường tên nguyên liệu chuẩn hóa: canonical_name.
+- Tệp corpus: data/processed/recipenlg_canonical.json.
+- Tệp kiểm tra toàn vẹn: evaluation/corpus/checksums.sha256.
+
+Corpus chỉ được khóa chính thức sau khi hoàn thành các điều kiện sử dụng dữ liệu.
+
+## 3. Bộ truy vấn đánh giá
+
+Dự kiến xây dựng 50 truy vấn thuộc bốn nhóm:
+
+| Nhóm | Số lượng dự kiến |
+|---|---:|
+| Tra cứu công thức theo nguyên liệu | 25 |
+| Thay thế nguyên liệu | 10 |
+| Giá trị dinh dưỡng | 5 |
+| Hướng dẫn nấu ăn | 10 |
+| Tổng cộng | 50 |
+
+Tỷ lệ trên là phương án đề xuất trước thực nghiệm.
+
+Hai người lập truy vấn độc lập, không trao đổi nội dung câu hỏi trước khi hoàn thành. Sau đó hợp nhất, loại bỏ câu trùng lặp và thống nhất bộ 50 truy vấn cuối cùng.
+
+## 4. Tiêu chí xác định công thức liên quan
+
+Một công thức được đánh giá là liên quan nếu nội dung công thức đáp ứng yêu cầu được nêu trong truy vấn.
+
+- Tra cứu theo nguyên liệu: công thức phù hợp với nguyên liệu và các điều kiện được yêu cầu. Ghi nhận riêng những nguyên liệu còn thiếu.
+- Thay thế nguyên liệu: nội dung nguồn phải có căn cứ hỗ trợ phương án thay thế.
+- Dinh dưỡng: chỉ xác nhận đáp án khi có dữ liệu dinh dưỡng hoặc nguồn thông tin phù hợp.
+- Hướng dẫn nấu: công thức có nội dung hướng dẫn đáp ứng yêu cầu của truy vấn.
+
+Không suy diễn hoặc tự tạo thông tin không có căn cứ từ dữ liệu.
+
+## 5. Quy trình gán nhãn
+
+1. Hai người lập danh sách truy vấn độc lập.
+2. Hợp nhất và lựa chọn 50 truy vấn.
+3. Hai người đánh giá mức độ liên quan của công thức độc lập.
+4. Lưu kết quả gán nhãn riêng của từng người.
+5. Đối chiếu và giải quyết các trường hợp bất đồng.
+6. Lưu danh sách ID công thức liên quan cho từng truy vấn.
+7. Kiểm tra và khóa bộ truy vấn cùng nhãn chuẩn trước thực nghiệm.
+
+Không sử dụng kết quả xếp hạng của hệ thống đang đánh giá làm căn cứ duy nhất để tạo nhãn chuẩn.
+
+Các truy vấn không có công thức liên quan hoặc thiếu dữ liệu hỗ trợ phải được ghi nhận riêng. Quy tắc xử lý phải được thống nhất trước khi khóa bộ đánh giá.
+
+## 6. Phương pháp so sánh
+
+- Baseline TF-IDF.
+- Baseline BM25.
+- Matching-only.
+- Matching kết hợp embedding.
+- Matching kết hợp embedding và RAG.
+
+Các phương pháp sử dụng cùng corpus và cùng bộ truy vấn đánh giá đã khóa.
+
+## 7. Chỉ số đánh giá
+
+Recall@5 của một truy vấn bằng số công thức liên quan xuất hiện trong 5 kết quả đầu tiên chia cho tổng số công thức liên quan đã được xác định trong nhãn chuẩn.
+
+Recall@5 trung bình được tính trên các truy vấn có ít nhất một công thức liên quan.
+
+Báo cáo riêng số truy vấn không có đáp án được hỗ trợ bởi corpus, không âm thầm loại bỏ chúng.
+
+Đối với RAG, Recall@5 được đo trên danh sách công thức truy hồi. Chất lượng câu trả lời sinh ra cần được đánh giá riêng.
+
+## 8. Nguyên tắc thực nghiệm
+
+- Không thay đổi bộ truy vấn sau khi quan sát kết quả thực nghiệm.
+- Không điều chỉnh tham số dựa trên bộ kiểm thử đã khóa.
+- Sử dụng tập phát triển riêng nếu cần điều chỉnh thuật toán.
+- Lưu kết quả top-5 và Recall@5 của từng truy vấn.
+- Lưu phiên bản mã nguồn, tham số, môi trường và lệnh chạy.
+- Báo cáo trung thực cả trường hợp embedding không vượt baseline.
+
+## 9. Hạn chế hiện tại
+
+Corpus chưa được Việt hóa toàn bộ.
+
+Một số tên nguyên liệu vẫn chứa mô tả định lượng hoặc cách sơ chế.
+
+Dữ liệu chưa có trường dinh dưỡng chuyên biệt.
+
+Còn 5 lượt nguyên liệu được đánh dấu NEEDS_REVIEW.
+
+Quyền phân phối của bản sao Hugging Face và việc chấp nhận điều khoản sử dụng cần được xác nhận.
+
+## 10. Trạng thái thực hiện ngày 02/12/2026
+
+- Đã xây dựng corpus 1.000 công thức RecipeNLG.
+- Đã triển khai TF-IDF, BM25 và Matching Retrieval.
+- Đã triển khai Semantic Retrieval và Hybrid Retrieval.
+- Đã triển khai RAG V1 đến V4.
+- Đã xây dựng chương trình tính Recall@5.
+- Đã thực nghiệm sơ bộ trên 50 truy vấn dự thảo.
+- Đã phân tích các trường hợp truy hồi thành công và thất bại.
+- Đã kiểm thử khả năng gợi ý món đủ nguyên liệu trên 90 lượt truy vấn.
+- Đã lưu mã nguồn, commit và log thực nghiệm.
+
+Corpus đã có checksum phục vụ kiểm tra toàn vẹn,
+nhưng chưa được khóa chính thức về điều kiện sử dụng.
+
+Bộ 50 truy vấn hiện tại được xây dựng với sự hỗ trợ
+của AI, phục vụ phát triển và thực nghiệm sơ bộ.
+Bộ này không thay thế bộ truy vấn do hai người
+lập độc lập.
+
+Chưa có nhãn liên quan độc lập được xác nhận.
+Do đó, chưa công bố Recall@5 chính thức.
+
+## 11. Phân biệt Hit@5 và Recall@5
+
+Hit@5 xác định công thức mục tiêu có xuất hiện
+trong năm kết quả đầu tiên hay không.
+
+Recall@5 đo tỷ lệ công thức liên quan được truy hồi
+trong năm kết quả đầu tiên so với toàn bộ công thức
+liên quan đã được xác định trong nhãn chuẩn.
+
+Không sử dụng Hit@5 của bộ thử nghiệm sơ bộ
+để thay thế Recall@5 chính thức.
+
+## 12. Đánh giá khả năng gợi ý món ăn
+
+Ingredient Coverage được tính bằng số tên nguyên liệu
+bắt buộc mà người dùng đang có chia cho tổng số tên
+nguyên liệu bắt buộc của công thức.
+
+Một công thức được xem là đủ tên nguyên liệu khi
+không còn tên nguyên liệu bắt buộc nào bị thiếu.
+
+Name Feasibility Rate được tính bằng số lượt gợi ý
+đủ tên nguyên liệu chia cho tổng số lượt gợi ý.
+
+Query Success Rate được tính bằng số truy vấn tìm
+được ít nhất một công thức đủ tên nguyên liệu
+chia cho tổng số truy vấn.
+
+Các chỉ số này chưa đánh giá đầy đủ định lượng,
+chất lượng nguyên liệu hoặc điều kiện chế biến.
+
+## 13. Kiểm thử có kiểm soát trên corpus
+
+Chọn 30 công thức từ nhóm công thức có ít nhất
+4 tên nguyên liệu bắt buộc, sử dụng random seed 42.
+
+Mỗi công thức được kiểm thử trong ba trường hợp:
+
+- FULL_100: cung cấp toàn bộ tên nguyên liệu.
+- PARTIAL_75: cung cấp khoảng 75% tên nguyên liệu.
+- PARTIAL_50: cung cấp khoảng 50% tên nguyên liệu.
+
+Tổng cộng 90 lượt truy vấn, Top-K bằng 5.
+
+Số nguyên liệu đầu vào được làm tròn xuống.
+Báo cáo tỷ lệ nguyên liệu đầu vào thực tế.
+
+Tiêu chí đạt: cả 30 truy vấn FULL_100 phải tìm
+được ít nhất một công thức có Coverage bằng 1.
+
+Kết quả ngày 02/12/2026: 30/30 truy vấn đạt.
+
+Do đầu vào được tạo từ chính corpus, đây là
+kiểm thử có kiểm soát, không phải đánh giá độc lập.
+
+## 14. Đánh giá chất lượng câu trả lời RAG
+
+Đánh giá riêng các tiêu chí:
+
+- Correctness: tính đúng đắn.
+- Groundedness: mức độ bám sát nguồn.
+- Completeness: tính đầy đủ.
+- Relevance: mức độ phù hợp câu hỏi.
+- Abstention: khả năng từ chối khi thiếu bằng chứng.
+
+Phân biệt câu trả lời trích xuất từ nguồn và
+câu trả lời do mô hình ngôn ngữ sinh ra.
+
+Không mặc định câu trả lời sinh ra là chính xác
+chỉ vì hệ thống đã truy hồi được ngữ cảnh phù hợp.
+
+## 15. Nguyên tắc so sánh cấu hình
+
+Các cấu hình chính thức phải sử dụng cùng corpus,
+bộ truy vấn, nhãn chuẩn và cách tính chỉ số.
+
+Nếu cấu hình bổ sung RAG không thay đổi danh sách
+công thức truy hồi thì Recall@5 có thể bằng
+cấu hình truy hồi trước đó.
+
+RAG V4 sử dụng truy hồi dựa trên bằng chứng
+cho nhóm câu hỏi thay thế nguyên liệu.
+Kết quả của V4 được báo cáo riêng như một
+biến thể thực nghiệm bổ sung.
+
+Không lựa chọn cấu hình dựa trên việc tối ưu
+kết quả của bộ kiểm thử chính thức.
+
+===== PROJECT STRUCTURE =====
+.gitignore
+README.md
+apps/api/.gitignore
+apps/api/.prettierrc
+apps/api/README.md
+apps/api/eslint.config.mjs
+apps/api/nest-cli.json
+apps/api/package.json
+apps/api/prisma.config.ts
+apps/api/prisma/migrations/20260815170854_init_core_schema/migration.sql
+apps/api/prisma/migrations/20260815194633_add_reviews/migration.sql
+apps/api/prisma/migrations/migration_lock.toml
+apps/api/prisma/schema.prisma
+apps/api/skills-lock.json
+apps/api/src/app.controller.spec.ts
+apps/api/src/app.controller.ts
+apps/api/src/app.module.ts
+apps/api/src/app.service.ts
+apps/api/src/auth/auth.controller.ts
+apps/api/src/auth/auth.module.ts
+apps/api/src/auth/auth.service.ts
+apps/api/src/auth/decorators/current-user.decorator.ts
+apps/api/src/auth/decorators/roles.decorator.ts
+apps/api/src/auth/dto/login.dto.ts
+apps/api/src/auth/dto/register.dto.ts
+apps/api/src/auth/guards/jwt-auth.guard.ts
+apps/api/src/auth/guards/roles.guard.ts
+apps/api/src/auth/strategies/jwt.strategy.ts
+apps/api/src/auth/types/jwt-payload.type.ts
+apps/api/src/categories/categories.controller.ts
+apps/api/src/categories/categories.module.ts
+apps/api/src/categories/categories.service.ts
+apps/api/src/categories/dto/create-category.dto.ts
+apps/api/src/categories/dto/update-category.dto.ts
+apps/api/src/favorites/dto/create-favorite.dto.ts
+apps/api/src/favorites/favorites.controller.ts
+apps/api/src/favorites/favorites.module.ts
+apps/api/src/favorites/favorites.service.ts
+apps/api/src/ingredients/dto/create-ingredient.dto.ts
+apps/api/src/ingredients/dto/update-ingredient.dto.ts
+apps/api/src/ingredients/ingredients.controller.ts
+apps/api/src/ingredients/ingredients.module.ts
+apps/api/src/ingredients/ingredients.service.ts
+apps/api/src/main.ts
+apps/api/src/pantry/dto/create-pantry-item.dto.ts
+apps/api/src/pantry/dto/update-pantry-item.dto.ts
+apps/api/src/pantry/pantry.controller.ts
+apps/api/src/pantry/pantry.module.ts
+apps/api/src/pantry/pantry.service.ts
+apps/api/src/prisma/prisma.module.ts
+apps/api/src/prisma/prisma.service.ts
+apps/api/src/recipes/dto/create-recipe.dto.ts
+apps/api/src/recipes/dto/recipe-ingredient.dto.ts
+apps/api/src/recipes/dto/recipe-step.dto.ts
+apps/api/src/recipes/dto/update-recipe.dto.ts
+apps/api/src/recipes/recipes.controller.ts
+apps/api/src/recipes/recipes.module.ts
+apps/api/src/recipes/recipes.service.ts
+apps/api/src/reviews/dto/create-review.dto.ts
+apps/api/src/reviews/dto/update-review.dto.ts
+apps/api/src/reviews/reviews.controller.ts
+apps/api/src/reviews/reviews.module.ts
+apps/api/src/reviews/reviews.service.ts
+apps/api/src/users/dto/create-user.dto.ts
+apps/api/src/users/users.controller.ts
+apps/api/src/users/users.module.ts
+apps/api/src/users/users.service.ts
+apps/api/test/app.e2e-spec.ts
+apps/api/test/jest-e2e.json
+apps/api/tsconfig.build.json
+apps/api/tsconfig.json
+apps/web/.gitignore
+apps/web/AGENTS.md
+apps/web/CLAUDE.md
+apps/web/README.md
+apps/web/app/admin/ingredients/page.tsx
+apps/web/app/admin/layout.tsx
+apps/web/app/admin/page.tsx
+apps/web/app/admin/recipes/[id]/edit/page.tsx
+apps/web/app/admin/recipes/new/page.tsx
+apps/web/app/admin/recipes/page.tsx
+apps/web/app/favicon.ico
+apps/web/app/favorites/page.tsx
+apps/web/app/globals.css
+apps/web/app/layout.tsx
+apps/web/app/login/page.tsx
+apps/web/app/page.tsx
+apps/web/app/pantry/page.tsx
+apps/web/app/recipes/[slug]/page.tsx
+apps/web/app/register/page.tsx
+apps/web/components/admin/admin-ingredients.tsx
+apps/web/components/admin/admin-recipes.tsx
+apps/web/components/admin/admin-shell.tsx
+apps/web/components/admin/edit-recipe-form.tsx
+apps/web/components/admin/recipe-form.tsx
+apps/web/components/auth/login-form.tsx
+apps/web/components/auth/register-form.tsx
+apps/web/components/favorites/favorites-list.tsx
+apps/web/components/layout/header.tsx
+apps/web/components/pantry/add-pantry-item-form.tsx
+apps/web/components/pantry/pantry-list.tsx
+apps/web/components/recipes/favorite-button.tsx
+apps/web/components/recipes/recipe-card.tsx
+apps/web/components/recipes/recipe-grid.tsx
+apps/web/components/reviews/reviews-section.tsx
+apps/web/eslint.config.mjs
+apps/web/lib/api.ts
+apps/web/lib/auth/token.ts
+apps/web/next.config.ts
+apps/web/package.json
+apps/web/postcss.config.mjs
+apps/web/public/file.svg
+apps/web/public/globe.svg
+apps/web/public/next.svg
+apps/web/public/vercel.svg
+apps/web/public/window.svg
+apps/web/tsconfig.json
+apps/web/types/recipe.ts
+compose.yaml
+evaluation/EVALUATION_PROTOCOL.md
+evaluation/corpus/LICENSE_NOTES.md
+evaluation/corpus/checksums.sha256
+evaluation/corpus/metadata.json
+evaluation/requirements-lock.txt
+evaluation/requirements.txt
+evaluation/scripts/analyze_corpus.py
+evaluation/scripts/baseline_retrieval.py
+evaluation/scripts/evaluate_baseline.py
+evaluation/scripts/evaluate_feasibility.py
+evaluation/scripts/evaluate_official.py
+evaluation/scripts/evaluate_pilot.py
+evaluation/scripts/evaluate_rag.py
+evaluation/scripts/evaluate_rag_v4.py
+evaluation/scripts/evidence_extractor.py
+evaluation/scripts/evidence_retrieval.py
+evaluation/scripts/export_query_candidates.py
+evaluation/scripts/export_recipe_catalog.py
+evaluation/scripts/hybrid_retrieval.py
+evaluation/scripts/inspect_query_candidates.py
+evaluation/scripts/matching_retrieval.py
+evaluation/scripts/official_metrics.py
+evaluation/scripts/prepare_annotations.py
+evaluation/scripts/prepare_pilot.py
+evaluation/scripts/rag_pipeline.py
+evaluation/scripts/rag_pipeline_v2.py
+evaluation/scripts/rag_pipeline_v3.py
+evaluation/scripts/rag_pipeline_v4.py
+evaluation/scripts/semantic_retrieval.py
+evaluation/scripts/substitution_parser.py
+evaluation/scripts/test_baseline.py
+evaluation/scripts/test_embedding_environment.py
+evaluation/scripts/test_evidence.py
+evaluation/scripts/test_evidence_retrieval.py
+evaluation/scripts/test_hybrid.py
+evaluation/scripts/test_matching.py
+evaluation/scripts/test_matching_retrieval.py
+evaluation/scripts/test_metrics.py
+evaluation/scripts/test_rag_v4.py
+evaluation/scripts/test_substitution_negative.py
+evaluation/scripts/test_substitution_parser.py
+evaluation/scripts/test_substitution_quantity.py
+evaluation/scripts/validate_official.py
+package.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+reports/2026-11-30/dataset_report.json
+reports/2026-11-30/logs/prepare_dataset.log
+reports/2026-12-01/logs/test_baseline.log
+reports/2026-12-01/logs/test_metrics.log
+reports/2026-12-02/logs/evaluate_feasibility.log
+reports/2026-12-02/logs/evaluate_official_readiness.log
+reports/2026-12-02/logs/evaluate_pilot.log
+reports/2026-12-02/logs/evaluate_rag.log
+reports/2026-12-02/logs/evaluate_rag_attempt1.log
+reports/2026-12-02/logs/evaluate_rag_v4.log
+reports/2026-12-02/logs/export_query_candidates.log
+reports/2026-12-02/logs/prepare_annotations.log
+reports/2026-12-02/logs/prepare_pilot.log
+reports/2026-12-02/logs/test_embedding_environment.log
+reports/2026-12-02/logs/test_evidence.log
+reports/2026-12-02/logs/test_evidence_retrieval.log
+reports/2026-12-02/logs/test_generation_model.log
+reports/2026-12-02/logs/test_hybrid.log
+reports/2026-12-02/logs/test_matching.log
+reports/2026-12-02/logs/test_matching_retrieval.log
+reports/2026-12-02/logs/test_rag_v4.log
+reports/2026-12-02/logs/test_substitution_after_fix.log
+reports/2026-12-02/logs/test_substitution_quantity.log
+reports/2026-12-02/logs/validate_official.log
+reports/2026-12-02/logs/validate_official_schema.log
+scripts/analyze_dataset.py
+scripts/apply_ingredient_names.py
+scripts/audit_normalization.py
+scripts/export_review.py
+scripts/extract_sample.py
+scripts/inspect_ingredients.py
+scripts/normalize_dataset.py
+scripts/normalize_ingredient_names.py
+scripts/normalize_ingredients.py
+scripts/prepare_dataset.py
+
+===== DEVELOPMENT HISTORY =====
+30d043b feat: Xây dựng chương trình đánh giá Recall@5 cho ba cấu hình truy hồi
+d912f50 feat: Kiểm tra điều kiện thực nghiệm và cấu trúc bộ truy vấn đánh giá
+c3359fd docs: Hoàn thiện giao thức đánh giá truy hồi và khả năng gợi ý món ăn
+b95d15a feat: Kiểm thử Matching Retrieval và đánh giá khả năng gợi ý món đủ nguyên liệu
+f524b61 feat: Đánh giá thực nghiệm RAG V4 và truy hồi dựa trên bằng chứng
+e6aec15 feat: Cải tiến RAG V4 bằng truy hồi dựa trên bằng chứng
+bf1f59e feat: Hoàn thành thực nghiệm sơ bộ cấu hình RAG trên 50 truy vấn
+6a60468 feat: Thực nghiệm sơ bộ 50 truy vấn và so sánh các cấu hình truy hồi
+1104d11 feat: Cải tiến RAG bằng trích xuất và kiểm soát bằng chứng
+ddd5160 feat: Tích hợp RAG V1 với Hybrid Retrieval và FLAN-T5
+e47c948 feat: Triển khai truy hồi ngữ nghĩa và kết hợp BM25 bằng RRF
+ea7e06a feat: Chuẩn bị bộ truy vấn và triển khai thuật toán đối sánh nguyên liệu
+044754a docs: Cập nhật hồ sơ nguồn dữ liệu và điều khoản sử dụng RecipeNLG
+ca2fabb feat: Xây dựng và kiểm thử chương trình đánh giá Recall@5
+76ceef8 feat: Triển khai và kiểm thử baseline TF-IDF và BM25
+6624814 feat: Phân tích corpus và xây dựng giao thức đánh giá truy hồi
+ec0363b feat: Khôi phục dữ liệu RecipeNLG và cập nhật kiểm tra chuẩn hóa
+b12b131 feat: Them chuan hoa data
+0007754 Merge branch 'main' of github.com:tuandaynay04/Web-am-thuc
+ba2cfb3 Initial commit
+5bf80b4 chore: establish current web am thuc baseline
+
+===== DATASET REPORT =====
+{
+  "target": 1000,
+  "total_rows_read": 1000,
+  "invalid_rows": 0,
+  "duplicate_rows": 0,
+  "accepted_rows": 1000,
+  "target_reached": true
+}
+===== NORMALIZATION REPORT =====
+{
+  "total_recipes": 1000,
+  "total_ingredients": 7467,
+  "status_counts": {
+    "VALID_COOKING_UNIT": 4235,
+    "VALID_PACKAGE_UNIT": 640,
+    "VALID_COUNT": 1268,
+    "STANDARDIZED": 816,
+    "NO_QUANTITY": 434,
+    "NEEDS_REVIEW": 5,
+    "QUALITATIVE_QUANTITY": 69
+  },
+  "units_found": {
+    "cup": 2469,
+    "teaspoon": 1116,
+    "tablespoon": 593,
+    "can": 522,
+    "lb": 273,
+    "package": 272,
+    "oz": 171,
+    "box": 60,
+    "jar": 54,
+    "dash": 49,
+    "pint": 30,
+    "quart": 27,
+    "pinch": 21,
+    "container": 20,
+    "bottle": 20,
+    "carton": 10,
+    "liters": 2,
+    "lbs": 1,
+    "liter": 1
+  }
+}
+===== CANONICAL REPORT =====
+{
+  "total_recipes": 1000,
+  "total_ingredients": 7467,
+  "unique_names_before": 2652,
+  "unique_names_after": 2512,
+  "changed_occurrences": 877,
+  "top_changes": [
+    {
+      "from": "eggs",
+      "to": "egg",
+      "count": 160
+    },
+    {
+      "from": "chopped onion",
+      "to": "onion",
+      "count": 58
+    },
+    {
+      "from": "onion, chopped",
+      "to": "onion",
+      "count": 50
+    },
+    {
+      "from": "chopped nuts",
+      "to": "nuts",
+      "count": 46
+    },
+    {
+      "from": "chopped pecans",
+      "to": "pecans",
+      "count": 30
+    },
+    {
+      "from": "eggs, beaten",
+      "to": "egg",
+      "count": 26
+    },
+    {
+      "from": "chopped green pepper",
+      "to": "green pepper",
+      "count": 17
+    },
+    {
+      "from": "chopped celery",
+      "to": "celery",
+      "count": 16
+    },
+    {
+      "from": "tomatoes",
+      "to": "tomato",
+      "count": 15
+    },
+    {
+      "from": "green pepper, chopped",
+      "to": "green pepper",
+      "count": 13
+    },
+    {
+      "from": "chopped walnuts",
+      "to": "walnuts",
+      "count": 13
+    },
+    {
+      "from": "onions, chopped",
+      "to": "onion",
+      "count": 12
+    },
+    {
+      "from": "egg, beaten",
+      "to": "egg",
+      "count": 11
+    },
+    {
+      "from": "minced onion",
+      "to": "onion",
+      "count": 11
+    },
+    {
+      "from": "onions",
+      "to": "onion",
+      "count": 9
+    },
+    {
+      "from": "diced onion",
+      "to": "onion",
+      "count": 8
+    },
+    {
+      "from": "chopped onions",
+      "to": "onion",
+      "count": 7
+    },
+    {
+      "from": "sliced mushrooms",
+      "to": "mushrooms",
+      "count": 7
+    },
+    {
+      "from": "beaten eggs",
+      "to": "egg",
+      "count": 7
+    },
+    {
+      "from": "minced garlic",
+      "to": "garlic",
+      "count": 6
+    },
+    {
+      "from": "pecans, chopped",
+      "to": "pecans",
+      "count": 6
+    },
+    {
+      "from": "celery, chopped",
+      "to": "celery",
+      "count": 6
+    },
+    {
+      "from": "cloves garlic, minced",
+      "to": "cloves garlic",
+      "count": 6
+    },
+    {
+      "from": "diced celery",
+      "to": "celery",
+      "count": 6
+    },
+    {
+      "from": "chopped parsley",
+      "to": "parsley",
+      "count": 6
+    },
+    {
+      "from": "onion, sliced",
+      "to": "onion",
+      "count": 6
+    },
+    {
+      "from": "mushrooms, sliced",
+      "to": "mushrooms",
+      "count": 5
+    },
+    {
+      "from": "garlic clove, minced",
+      "to": "garlic clove",
+      "count": 5
+    },
+    {
+      "from": "clove garlic, minced",
+      "to": "clove garlic",
+      "count": 5
+    },
+    {
+      "from": "tomatoes, chopped",
+      "to": "tomato",
+      "count": 5
+    }
+  ]
+}
+===== CORPUS METADATA =====
+{
+  "corpus_version": "v1.0",
+  "created_at": "2026-11-30",
+  "dataset": "RecipeNLG",
+  "source": {
+    "platform": "Hugging Face",
+    "repository": "Mahimas/recipenlg",
+    "url": "https://huggingface.co/datasets/Mahimas/recipenlg",
+    "revision": "38412addeaba309879c96f3129c47cb2f3d53791",
+    "filename": "RecipeNLG.csv",
+    "original_file_bytes": 2294981083,
+    "license_status": "TERMS_DOCUMENTED_PERMISSION_PENDING",
+    "license_evidence_date": "2026-12-02",
+    "license_evidence_url": "https://huggingface.co/datasets/mbien/recipe_nlg/blob/3ca7a639a546e8c584c3eda485a75859a49c1612/README.md",
+    "usage_purpose": "Non-commercial graduation thesis research",
+    "license_type": "Non-commercial research and educational use",
+    "license_url": "https://recipenlg.cs.put.poznan.pl/dataset",
+    "mirror_redistribution_verified": false,
+    "researcher_acceptance_confirmed": false
+  },
+  "sampling": {
+    "method": "first_1000_valid_unique_recipes",
+    "random_sampling": false,
+    "byte_range": "0-1048575",
+    "downloaded_bytes": 1048576
+  },
+  "statistics": {
+    "total_recipes": 1000,
+    "total_ingredients": 7467,
+    "invalid_recipes": 0,
+    "duplicate_recipes": 0,
+    "unique_recipe_ids": 1000,
+    "missing_recipe_ids": 0,
+    "unique_ingredient_names_before": 2652,
+    "unique_ingredient_names_after": 2512,
+    "changed_ingredient_names": 877,
+    "empty_ingredient_names": 0,
+    "unknown_normalization_statuses": 0,
+    "needs_review": 5
+  },
+  "evaluation": {
+    "corpus_path": "data/processed/recipenlg_canonical.json",
+    "recipe_id_field": "source_row_id",
+    "ingredient_field": "canonical_name",
+    "language": "en",
+    "sha256": "196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8",
+    "freeze_status": "PENDING_LICENSE_VERIFICATION"
+  }
+}
+
+===== TEST EVIDENCE =====
+
+----- reports/2026-12-02/logs/test_embedding_environment.log -----
+Max sequence length: 256
+Vector dimension: PASS
+Finite values: PASS
+L2 normalization: PASS
+Related similarity: 0.8499409556388855
+Unrelated similarity: 0.03739933669567108
+Semantic comparison: PASS
+ChromaDB document count: 3
+Query: How can I make pancakes?
+{"rank": 1, "document_id": "doc_2", "document": "A recipe for making pancakes.", "cosine_distance": 0.11548757553100586, "cosine_similarity": 0.8845124244689941}
+{"rank": 2, "document_id": "doc_1", "document": "Pancakes made with eggs, flour and milk.", "cosine_distance": 0.21700948476791382, "cosine_similarity": 0.7829905152320862}
+{"rank": 3, "document_id": "doc_3", "document": "A computer network uses routers and switches.", "cosine_distance": 0.9394417405128479, "cosine_similarity": 0.0605582594871521}
+ChromaDB retrieval: PASS
+Elapsed seconds: 21.622
+OVERALL RESULT: PASS
+
+----- reports/2026-12-02/logs/test_evidence.log -----
+test_cooccurrence_not_substitution (__main__.TestEvidence.test_cooccurrence_not_substitution) ... ok
+test_cooking_steps (__main__.TestEvidence.test_cooking_steps) ... ok
+test_full_coverage (__main__.TestEvidence.test_full_coverage) ... ok
+test_missing_ingredient (__main__.TestEvidence.test_missing_ingredient) ... ok
+test_no_nutrition (__main__.TestEvidence.test_no_nutrition) ... ok
+test_nutrition (__main__.TestEvidence.test_nutrition) ... ok
+test_substitution (__main__.TestEvidence.test_substitution) ... ok
+test_unsupported_substitution (__main__.TestEvidence.test_unsupported_substitution) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+
+----- reports/2026-12-02/logs/test_evidence_retrieval.log -----
+Rank: 1 | Recipe ID: 319 | Evidence count: 1
+ok
+test_invalid_top_k (__main__.TestEvidenceRetrieval.test_invalid_top_k) ... ok
+test_swiss_cheese (__main__.TestEvidenceRetrieval.test_swiss_cheese) ...
+Ingredient: Swiss cheese
+Results: 1
+Elapsed seconds: 0.0519
+Rank: 1 | Recipe ID: 489 | Evidence count: 1
+ok
+test_unknown_ingredient (__main__.TestEvidenceRetrieval.test_unknown_ingredient) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.379s
+
+OK
+
+----- reports/2026-12-02/logs/test_generation_model.log -----
+Model: google/flan-t5-base
+Revision: 7bcac572ce56db69c1ea7c8af255c5d7c9672fc2
+Device: CPU
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  50%|█████     | 142/282 [00:00<00:00, 1413.28it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 2332.51it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Parameters: 247577856
+Context: To make pancakes, mix eggs, flour and milk. Cook each pancake for two minutes.
+Question: How long should each pancake be cooked?
+Generated answer: two minutes
+Grounded answer test: PASS
+Elapsed seconds: 163.093
+
+----- reports/2026-12-02/logs/test_hybrid.log -----
+test_duplicate_recipe (__main__.TestHybrid.test_duplicate_recipe) ... ok
+test_empty_rankings (__main__.TestHybrid.test_empty_rankings) ... ok
+test_id_normalization (__main__.TestHybrid.test_id_normalization) ... ok
+test_invalid_k (__main__.TestHybrid.test_invalid_k) ... ok
+test_normalized_maximum (__main__.TestHybrid.test_normalized_maximum) ... ok
+test_shared_recipe (__main__.TestHybrid.test_shared_recipe) ... ok
+test_single_ranking (__main__.TestHybrid.test_single_ranking) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+
+----- reports/2026-12-02/logs/test_matching.log -----
+test_empty_pantry (__main__.TestMatching.test_empty_pantry) ... ok
+test_empty_required (__main__.TestMatching.test_empty_required) ... ok
+test_feasible (__main__.TestMatching.test_feasible) ... ok
+test_full_coverage (__main__.TestMatching.test_full_coverage) ... ok
+test_missing_ingredients (__main__.TestMatching.test_missing_ingredients) ... ok
+test_no_overlap (__main__.TestMatching.test_no_overlap) ... ok
+test_normalization (__main__.TestMatching.test_normalization) ... ok
+test_partial_coverage (__main__.TestMatching.test_partial_coverage) ... ok
+test_ranking (__main__.TestMatching.test_ranking) ... ok
+test_top_k (__main__.TestMatching.test_top_k) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
+
+----- reports/2026-12-02/logs/test_matching_retrieval.log -----
+test_full_coverage (__main__.TestMatchingRetrieval.test_full_coverage) ... ok
+test_invalid_pantry_items (__main__.TestMatchingRetrieval.test_invalid_pantry_items) ... ok
+test_invalid_top_k (__main__.TestMatchingRetrieval.test_invalid_top_k) ... ok
+test_optional_ingredients (__main__.TestMatchingRetrieval.test_optional_ingredients) ... ok
+test_partial_coverage (__main__.TestMatchingRetrieval.test_partial_coverage) ... ok
+test_ranking (__main__.TestMatchingRetrieval.test_ranking) ... ok
+test_top_k_limit (__main__.TestMatchingRetrieval.test_top_k_limit) ... ok
+test_unicode_normalization (__main__.TestMatchingRetrieval.test_unicode_normalization) ... ok
+test_whitespace_normalization (__main__.TestMatchingRetrieval.test_whitespace_normalization) ... ok
+test_zero_coverage (__main__.TestMatchingRetrieval.test_zero_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK
+
+----- reports/2026-12-02/logs/test_rag_v3_open.log -----
+Answer: Insufficient information in the retrieved recipes.
+Status: NO_SUPPORTED_EVIDENCE
+Evidence count: 0
+Generated answer: None
+Retrieval seconds: 0.0537
+Generation seconds: 0.0
+Unknown ingredient rejection: PASS
+
+============================================================
+SUMMARY
+============================================================
+Total cases: 5
+Supported cases: 1
+Unsupported cases: 4
+RAG V3 OPEN TEST COMPLETED
+
+----- reports/2026-12-02/logs/test_rag_v4.log -----
+test_ingredient_search (__main__.TestRAGV4.test_ingredient_search) ... ok
+test_invalid_substitution_pair (__main__.TestRAGV4.test_invalid_substitution_pair) ... ok
+test_nutrition (__main__.TestRAGV4.test_nutrition) ... ok
+test_swiss_cheese (__main__.TestRAGV4.test_swiss_cheese) ...
+Question: What can replace Swiss cheese?
+Status: EXTRACTED_FROM_SOURCE
+Method: EVIDENCE_AWARE_BM25
+Recipe IDs: ['489']
+ok
+test_unknown_ingredient (__main__.TestRAGV4.test_unknown_ingredient) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 38.847s
+
+OK
+
+----- reports/2026-12-02/logs/test_substitution_after_fix.log -----
+test_cooccurrence (test_substitution_parser.TestSubstitutionParser.test_cooccurrence) ... ok
+test_different_quantities (test_substitution_parser.TestSubstitutionParser.test_different_quantities) ... ok
+test_no_evidence (test_substitution_parser.TestSubstitutionParser.test_no_evidence) ... ok
+test_open_question (test_substitution_parser.TestSubstitutionParser.test_open_question) ... ok
+test_preserve_original_evidence (test_substitution_parser.TestSubstitutionParser.test_preserve_original_evidence) ... ok
+test_reverse_order (test_substitution_parser.TestSubstitutionParser.test_reverse_order) ... ok
+test_same_ingredient (test_substitution_parser.TestSubstitutionParser.test_same_ingredient) ... ok
+test_shared_suffix_cheese (test_substitution_parser.TestSubstitutionParser.test_shared_suffix_cheese) ... ok
+test_shared_suffix_flour (test_substitution_parser.TestSubstitutionParser.test_shared_suffix_flour) ... ok
+test_simple_alternative (test_substitution_parser.TestSubstitutionParser.test_simple_alternative) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.003s
+
+OK
+
+----- reports/2026-12-02/logs/test_substitution_negative.log -----
+  File "/home/tuannat19/Projects/Web-am-thuc/evaluation/scripts/test_substitution_negative.py", line 85, in test_negated_alternative
+    self.assertEqual(
+AssertionError: Lists differ: ['butter or margarine (do not use margarine)'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'butter or margarine (do not use margarine)'
+
+- ['butter or margarine (do not use margarine)']
++ []
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+FAILED (failures=2)
+
+----- reports/2026-12-02/logs/test_substitution_negative_before_fix.log -----
+  File "/home/tuannat19/Projects/Web-am-thuc/evaluation/scripts/test_substitution_negative.py", line 85, in test_negated_alternative
+    self.assertEqual(
+AssertionError: Lists differ: ['butter or margarine (do not use margarine)'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'butter or margarine (do not use margarine)'
+
+- ['butter or margarine (do not use margarine)']
++ []
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+FAILED (failures=2)
+
+----- reports/2026-12-02/logs/test_substitution_parser.log -----
+test_cooccurrence (__main__.TestSubstitutionParser.test_cooccurrence) ... ok
+test_different_quantities (__main__.TestSubstitutionParser.test_different_quantities) ... ok
+test_no_evidence (__main__.TestSubstitutionParser.test_no_evidence) ... ok
+test_open_question (__main__.TestSubstitutionParser.test_open_question) ... ok
+test_preserve_original_evidence (__main__.TestSubstitutionParser.test_preserve_original_evidence) ... ok
+test_reverse_order (__main__.TestSubstitutionParser.test_reverse_order) ... ok
+test_same_ingredient (__main__.TestSubstitutionParser.test_same_ingredient) ... ok
+test_shared_suffix_cheese (__main__.TestSubstitutionParser.test_shared_suffix_cheese) ... ok
+test_shared_suffix_flour (__main__.TestSubstitutionParser.test_shared_suffix_flour) ... ok
+test_simple_alternative (__main__.TestSubstitutionParser.test_simple_alternative) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK
+
+----- reports/2026-12-02/logs/test_substitution_quantity.log -----
+test_same_ingredient (test_substitution_parser.TestSubstitutionParser.test_same_ingredient) ... ok
+test_shared_suffix_cheese (test_substitution_parser.TestSubstitutionParser.test_shared_suffix_cheese) ... ok
+test_shared_suffix_flour (test_substitution_parser.TestSubstitutionParser.test_shared_suffix_flour) ... ok
+test_simple_alternative (test_substitution_parser.TestSubstitutionParser.test_simple_alternative) ... ok
+test_fraction_quantity (test_substitution_quantity.TestSubstitutionQuantity.test_fraction_quantity) ... ok
+test_integer_quantity (test_substitution_quantity.TestSubstitutionQuantity.test_integer_quantity) ... ok
+test_integer_range (test_substitution_quantity.TestSubstitutionQuantity.test_integer_range) ... ok
+test_mixed_quantity (test_substitution_quantity.TestSubstitutionQuantity.test_mixed_quantity) ... ok
+test_mixed_range (test_substitution_quantity.TestSubstitutionQuantity.test_mixed_range) ... ok
+test_shared_suffix_with_range (test_substitution_quantity.TestSubstitutionQuantity.test_shared_suffix_with_range) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.003s
+
+OK

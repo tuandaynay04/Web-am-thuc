@@ -1,0 +1,1114 @@
+===== REPORT UPDATE MATERIALS =====
+2026-12-03T00:20:19+07:00
+
+===== SOURCE VERSION =====
+===== DATE =====
+2026-12-02T17:18:33+00:00
+===== BRANCH =====
+main
+===== COMMIT HASH =====
+ff0bb4caa55ba4ddb53698bf884532b8fadb6120
+===== COMMIT DETAILS =====
+commit ff0bb4caa55ba4ddb53698bf884532b8fadb6120
+Author:     tuandaynay04 <congha1909@gmail.com>
+AuthorDate: Wed Dec 2 17:18:24 2026 +0000
+Commit:     tuandaynay04 <congha1909@gmail.com>
+CommitDate: Wed Dec 2 17:18:24 2026 +0000
+
+    feat(evaluation): Hoan thien danh gia tham do 50 truy van va demo Top-K
+===== COMMITTED FILES =====
+ff0bb4c feat(evaluation): Hoan thien danh gia tham do 50 truy van va demo Top-K
+ evaluation/EVALUATION_PROTOCOL.md                  | 263 +++++--
+ .../scripts/audit_extended_query_ingredients.py    | 224 ++++++
+ evaluation/scripts/demo_extended_topk_live.py      | 217 ++++++
+ evaluation/scripts/evaluate_extended_draft.py      | 787 +++++++++++++++++++++
+ evaluation/scripts/export_extended_label_review.py | 214 ++++++
+ evaluation/scripts/export_extended_topk_demo.py    | 241 +++++++
+ evaluation/scripts/export_uncertain_labels.py      | 112 +++
+ evaluation/scripts/freeze_extended_draft_qrels.py  | 313 ++++++++
+ evaluation/scripts/merge_extended_ai_labels.py     | 269 +++++++
+ .../scripts/prepare_extended_ingredient_queries.py | 351 +++++++++
+ evaluation/scripts/prepare_ingredient_answers.py   | 406 +++++++++++
+ evaluation/scripts/prepare_label_evidence.py       | 100 +++
+ evaluation/scripts/prepare_reference_answers.py    | 182 +++++
+ .../scripts/propose_extended_ingredient_labels.py  | 384 ++++++++++
+ evaluation/scripts/propose_ingredient_labels.py    | 159 +++++
+ evaluation/scripts/test_rag_v3_open.py             | 115 +++
+ evaluation/scripts/test_validate_official.py       | 175 +++++
+ evaluation/scripts/validate_extended_ai_labels.py  | 234 ++++++
+ evaluation/scripts/validate_official.py            |  46 +-
+ 19 files changed, 4712 insertions(+), 80 deletions(-)
+===== WORKING TREE STATUS =====
+?? evaluation/queries/
+?? reports/2026-11-30/canonical_report.json
+?? reports/2026-11-30/logs/apply_ingredient_names.log
+?? reports/2026-11-30/logs/audit_normalization.log
+?? reports/2026-11-30/logs/normalize_dataset.log
+?? reports/2026-11-30/normalization_audit.json
+?? reports/2026-11-30/normalization_report.json
+?? reports/2026-12-01/evidence/
+?? reports/2026-12-01/logs/analyze_corpus.log
+?? reports/2026-12-01/logs/environment.log
+?? reports/2026-12-02/I027_potato_source_evidence.json
+?? reports/2026-12-02/backups/
+?? reports/2026-12-02/extended_ai_label_validation.json
+?? reports/2026-12-02/extended_draft/
+?? reports/2026-12-02/extended_ingredient_audit.json
+?? reports/2026-12-02/extended_label_merge_report.json
+?? reports/2026-12-02/feasibility/
+?? reports/2026-12-02/logs/extended_ai_label_merge.log
+?? reports/2026-12-02/logs/extended_ai_label_validation.log
+?? reports/2026-12-02/logs/extended_draft_evaluation.log
+?? reports/2026-12-02/logs/extended_draft_qrels_freeze.log
+?? reports/2026-12-02/logs/extended_ingredient_audit.log
+?? reports/2026-12-02/logs/extended_label_candidates.log
+?? reports/2026-12-02/logs/extended_label_review.log
+?? reports/2026-12-02/logs/extended_uncertain_review.log
+?? reports/2026-12-02/logs/hybrid_demo.log
+?? reports/2026-12-02/logs/inspect_query_candidates.log
+?? reports/2026-12-02/logs/matching_demo.log
+?? reports/2026-12-02/logs/pilot_20261202_155241.log
+?? reports/2026-12-02/logs/prepare_label_evidence.log
+?? reports/2026-12-02/logs/prepare_reference_answers.log
+?? reports/2026-12-02/logs/propose_ingredient_labels.log
+?? reports/2026-12-02/logs/rag_demo.log
+?? reports/2026-12-02/logs/rag_v2_demo.log
+?? reports/2026-12-02/logs/rag_v3_demo.log
+?? reports/2026-12-02/logs/rag_v4_20261202_155459.log
+?? reports/2026-12-02/logs/semantic_demo.log
+?? reports/2026-12-02/logs/test_rag_v3_open.log
+?? reports/2026-12-02/logs/test_substitution_negative.log
+?? reports/2026-12-02/logs/test_substitution_negative_before_fix.log
+?? reports/2026-12-02/logs/test_substitution_parser.log
+?? reports/2026-12-02/logs/test_validate_official.log
+?? reports/2026-12-02/pending_14_queries_review.csv
+?? reports/2026-12-02/pilot/
+?? reports/2026-12-02/pilot_backup_20261202_155238/
+?? reports/2026-12-02/report_materials.txt
+?? reports/2026-12-02/retrieval_source_review.txt
+?? reports/2026-12-03/
+
+===== CORPUS METADATA =====
+{
+  "corpus_version": "v1.0",
+  "created_at": "2026-11-30",
+  "dataset": "RecipeNLG",
+  "source": {
+    "platform": "Hugging Face",
+    "repository": "Mahimas/recipenlg",
+    "url": "https://huggingface.co/datasets/Mahimas/recipenlg",
+    "revision": "38412addeaba309879c96f3129c47cb2f3d53791",
+    "filename": "RecipeNLG.csv",
+    "original_file_bytes": 2294981083,
+    "license_status": "TERMS_DOCUMENTED_PERMISSION_PENDING",
+    "license_evidence_date": "2026-12-02",
+    "license_evidence_url": "https://huggingface.co/datasets/mbien/recipe_nlg/blob/3ca7a639a546e8c584c3eda485a75859a49c1612/README.md",
+    "usage_purpose": "Non-commercial graduation thesis research",
+    "license_type": "Non-commercial research and educational use",
+    "license_url": "https://recipenlg.cs.put.poznan.pl/dataset",
+    "mirror_redistribution_verified": false,
+    "researcher_acceptance_confirmed": false
+  },
+  "sampling": {
+    "method": "first_1000_valid_unique_recipes",
+    "random_sampling": false,
+    "byte_range": "0-1048575",
+    "downloaded_bytes": 1048576
+  },
+  "statistics": {
+    "total_recipes": 1000,
+    "total_ingredients": 7467,
+    "invalid_recipes": 0,
+    "duplicate_recipes": 0,
+    "unique_recipe_ids": 1000,
+    "missing_recipe_ids": 0,
+    "unique_ingredient_names_before": 2652,
+    "unique_ingredient_names_after": 2512,
+    "changed_ingredient_names": 877,
+    "empty_ingredient_names": 0,
+    "unknown_normalization_statuses": 0,
+    "needs_review": 5
+  },
+  "evaluation": {
+    "corpus_path": "data/processed/recipenlg_canonical.json",
+    "recipe_id_field": "source_row_id",
+    "ingredient_field": "canonical_name",
+    "language": "en",
+    "sha256": "196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8",
+    "freeze_status": "PENDING_LICENSE_VERIFICATION"
+  }
+}
+
+===== LICENSE NOTES =====
+# Thông tin nguồn và điều khoản sử dụng dữ liệu RecipeNLG
+
+## 1. Thông tin chung
+
+- Tên bộ dữ liệu: RecipeNLG.
+- Đơn vị phát triển: Poznań University of Technology (PUT), Ba Lan.
+- Năm công bố: 2020.
+- Ngày đối chiếu điều khoản: 01/12/2026.
+- Mục đích sử dụng: Nghiên cứu đồ án tốt nghiệp, phi thương mại.
+
+## 2. Nguồn dữ liệu
+
+Website chính thức:
+
+https://recipenlg.cs.put.poznan.pl/dataset
+
+Nguồn tải thực tế:
+
+https://huggingface.co/datasets/Mahimas/recipenlg
+
+Revision:
+
+38412addeaba309879c96f3129c47cb2f3d53791
+
+Tệp nguồn: RecipeNLG.csv.
+
+## 3. Điều khoản sử dụng
+
+Theo điều khoản công bố trên website chính thức:
+
+- Dữ liệu chỉ được sử dụng cho nghiên cứu phi thương mại và giáo dục.
+- Đơn vị phát triển không cung cấp bảo đảm đối với dữ liệu.
+- Người nghiên cứu chịu trách nhiệm về việc sử dụng dữ liệu.
+- Người tham gia nghiên cứu phải đồng ý với điều khoản trước khi được chia sẻ dữ liệu.
+
+## 4. Phạm vi sử dụng trong đồ án
+
+Đồ án sử dụng 1.000 công thức để nghiên cứu, triển khai và đánh giá các phương pháp truy hồi thông tin.
+
+Dữ liệu gốc và dữ liệu đã xử lý được lưu cục bộ. Repository GitHub lưu mã nguồn, metadata, checksum và các kết quả thống kê phù hợp.
+
+Không sử dụng dataset cho mục đích thương mại.
+
+## 5. Giới hạn xác minh
+
+Đã đối chiếu điều khoản sử dụng của nguồn RecipeNLG chính thức.
+
+Bản sao trên Hugging Face do Mahimas đăng tải không có thông tin giấy phép trong metadata. Chưa xác minh được quyền phân phối lại của người đăng tải.
+
+Việc chấp nhận điều khoản của người nghiên cứu và người tham gia gán nhãn cần được xác nhận trước khi khóa corpus chính thức.
+
+## 6. Tài liệu tham khảo
+
+Bień, M. và cộng sự (2020). RecipeNLG: A Cooking Recipes Dataset for Semi-Structured Text Generation. Proceedings of the 13th International Conference on Natural Language Generation, pp. 22–28.
+
+https://aclanthology.org/2020.inlg-1.4/
+## 7. Xác nhận mục đích và phạm vi sử dụng
+
+Ngày cập nhật: 02/12/2026.
+
+Dữ liệu RecipeNLG được sử dụng chỉ cho mục đích
+nghiên cứu và thực hiện đồ án tốt nghiệp, không nhằm mục
+đích thương mại.
+
+Điều khoản sử dụng được đối chiếu tại mục Licensing
+Information của kho dữ liệu mbien/recipe_nlg trên Hugging Face.
+
+Nguồn đối chiếu:
+https://huggingface.co/datasets/mbien/recipe_nlg
+
+Minh chứng: ảnh chụp nội dung 5 điều khoản sử dụng
+ngày 02/12/2026.
+
+Dữ liệu được lưu trữ cục bộ, không công khai toàn bộ
+dữ liệu gốc hoặc dữ liệu đã xử lý trên GitHub.
+
+Mục đích sử dụng phù hợp với phạm vi nghiên cứu và
+giáo dục phi thương mại.
+
+Giới hạn xác minh: chưa có xác nhận cấp quyền trực tiếp
+từ PUT và chưa xác minh quyền phân phối lại của bản sao
+Mahimas/recipenlg.
+
+===== CORPUS CHECKSUMS =====
+a61dc7a5d3b1b964e3a25800b284d8edf3467ec280cec6fcf759f6e6ee4b9219  data/raw/recipenlg_sample.csv
+726689ab9dd24aa1be671f6cf635c88989d444eb48df5f03af1e74f82e7bef5a  data/processed/recipenlg_dataset.json
+fbe8a0672290bab1dce5d3eb2dd2e3d3a8133543b8910221f9be5243e8b71614  data/processed/recipenlg_normalized.json
+196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8  data/processed/recipenlg_canonical.json
+
+===== DRAFT QRELS METADATA =====
+{
+  "version": "0.1",
+  "freeze_date": "2026-12-02",
+  "freeze_status": "FROZEN_EXPLORATORY_DRAFT",
+  "corpus_size": 1000,
+  "query_count": 50,
+  "query_type": "ingredient_search",
+  "candidate_pairs": 424,
+  "label_distribution": {
+    "RELEVANT": 116,
+    "NOT_RELEVANT": 16,
+    "UNCERTAIN": 292
+  },
+  "query_origin_distribution": {
+    "REUSED_PILOT": 25,
+    "NEW_AI_ASSISTED": 25
+  },
+  "eligible_origin_distribution": {
+    "REUSED_PILOT": 25,
+    "NEW_AI_ASSISTED": 11
+  },
+  "queries_eligible_for_draft_recall": 36,
+  "queries_without_positive_labels": 14,
+  "excluded_from_draft_recall": [
+    "I031",
+    "I032",
+    "I034",
+    "I036",
+    "I038",
+    "I039",
+    "I040",
+    "I041",
+    "I042",
+    "I044",
+    "I045",
+    "I047",
+    "I049",
+    "I050"
+  ],
+  "annotation_method": "AI-assisted draft, two review rounds",
+  "independent_annotations": 0,
+  "confirmed_labels": 0,
+  "candidate_pool_exhaustive": false,
+  "independent_test_set": false,
+  "official_evaluation": false,
+  "license_verification": "PENDING",
+  "supervisor_approval": "PENDING",
+  "corpus_sha256": "196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8",
+  "queries_sha256": "5a437947b534c159c7cee83ad70e389e93a3dabc1a70cc16e30925a765991def",
+  "source_labels_sha256": "1c1eeda4d53f4f78bf3af0d1579140c810ed240e9787262cebd8d641b12a31fa",
+  "metric_policy": {
+    "retrieval_query_count": 50,
+    "draft_recall_query_count": 36,
+    "draft_hit_query_count": 36,
+    "uncertain_as_negative": false,
+    "missing_positive_as_zero": false,
+    "report_origin_groups_separately": true,
+    "allow_test_set_tuning": false
+  }
+}
+
+===== EVALUATION SUMMARY =====
+﻿configuration,query_group,total_queries,draft_recall_queries,excluded_from_draft_recall,mean_draft_recall_at_5,mean_draft_hit_at_5,mean_coverage,name_feasibility_rate,queries_with_feasible_recipe,query_success_rate,returned_results,zero_result_queries,returned_positive_count,returned_negative_count,returned_uncertain_count,returned_outside_pool_count,unjudged_results,unjudged_at_5_rate,mean_retrieval_seconds,mean_total_seconds
+C1,ALL,50,36,14,0.7230489417989417,0.8333333333333334,0.24377818847818847,0,0,0.0,250,0,38,2,36,174,210,0.84,0.004480296639922016,0.004480296639922016
+C1,REUSED_PILOT,25,25,0,0.88,0.88,0.2285988233988234,0,0,0.0,125,0,22,2,0,101,101,0.808,0.004191345719955279,0.004191345719955279
+C1,NEW_AI_ASSISTED,25,11,14,0.36634199134199136,0.7272727272727273,0.25895755355755357,0,0,0.0,125,0,16,0,36,73,109,0.872,0.004769247559888754,0.004769247559888754
+C2,ALL,50,36,14,0.6086640211640212,0.7222222222222222,0.21266257076257075,0,0,0.0,250,0,34,0,23,193,216,0.864,0.05126394060000166,0.05126394060000166
+C2,REUSED_PILOT,25,25,0,0.76,0.76,0.18651273171273172,0,0,0.0,125,0,19,0,0,106,106,0.848,0.05171413591990131,0.05171413591990131
+C2,NEW_AI_ASSISTED,25,11,14,0.26471861471861474,0.6363636363636364,0.2388124098124098,0,0,0.0,125,0,15,0,23,87,110,0.88,0.05081374528010201,0.05081374528010201
+C3,ALL,50,36,14,0.6086640211640212,0.7222222222222222,0.21266257076257075,0,0,0.0,250,0,34,0,23,193,216,0.864,0.04809171756005526,0.04825296986000467
+C3,REUSED_PILOT,25,25,0,0.76,0.76,0.18651273171273172,0,0,0.0,125,0,19,0,0,106,106,0.848,0.04845416180003667,0.048602132559972235
+C3,NEW_AI_ASSISTED,25,11,14,0.26471861471861474,0.6363636363636364,0.2388124098124098,0,0,0.0,125,0,15,0,23,87,110,0.88,0.047729273320073845,0.0479038071600371
+
+===== WINNING CASES =====
+﻿query_id,query_origin,query_text,ingredients,positive_count,c1_recall_at_5,c2_recall_at_5,c3_recall_at_5,delta_c2_minus_c1,comparison_status,original_comparison_status,c1_top5,c2_top5,c3_top5,c2_c3_same_top5,evaluation_status
+I002,REUSED_PILOT,Find a breakfast recipe using flour baking powder and sugar.,"[""flour"", ""baking powder"", ""sugar""]",1,0.0,1.0,1.0,1.0,WIN,wins,"[""486"", ""42"", ""239"", ""485"", ""584""]","[""175"", ""986"", ""545"", ""595"", ""190""]","[""175"", ""986"", ""545"", ""595"", ""190""]",True,EXPLORATORY_DRAFT
+I027,NEW_AI_ASSISTED,What recipes can I make with potatoes?,"[""potatoes""]",42,0.07142857142857142,0.09523809523809523,0.09523809523809523,0.023809523809523808,WIN,wins,"[""646"", ""365"", ""962"", ""575"", ""377""]","[""646"", ""365"", ""377"", ""103"", ""537""]","[""646"", ""365"", ""377"", ""103"", ""537""]",True,EXPLORATORY_DRAFT
+I028,NEW_AI_ASSISTED,"What recipes can I make with egg, flour?","[""egg"", ""flour""]",8,0.125,0.25,0.25,0.125,WIN,wins,"[""188"", ""316"", ""299"", ""694"", ""575""]","[""991"", ""188"", ""339"", ""126"", ""792""]","[""991"", ""188"", ""339"", ""126"", ""792""]",True,EXPLORATORY_DRAFT
+
+===== LOSING CASES =====
+﻿query_id,query_origin,query_text,ingredients,positive_count,c1_recall_at_5,c2_recall_at_5,c3_recall_at_5,delta_c2_minus_c1,comparison_status,original_comparison_status,c1_top5,c2_top5,c3_top5,c2_c3_same_top5,evaluation_status
+I007,REUSED_PILOT,Find a baked snack using butter confectioners sugar and orange peel.,"[""butter"", ""confectioners sugar"", ""orange peel""]",1,1.0,0.0,0.0,-1.0,LOSS,losses,"[""728"", ""191"", ""463"", ""697"", ""495""]","[""463"", ""564"", ""697"", ""279"", ""87""]","[""463"", ""564"", ""697"", ""279"", ""87""]",True,EXPLORATORY_DRAFT
+I008,REUSED_PILOT,What dessert can I make with eggs oil and yellow cake mix?,"[""egg"", ""oil"", ""yellow cake mix""]",1,1.0,0.0,0.0,-1.0,LOSS,losses,"[""779"", ""184"", ""449"", ""350"", ""381""]","[""184"", ""918"", ""350"", ""136"", ""449""]","[""184"", ""918"", ""350"", ""136"", ""449""]",True,EXPLORATORY_DRAFT
+I021,REUSED_PILOT,Find a potato dish using white potatoes milk salt and pepper.,"[""white potatoes"", ""milk"", ""salt"", ""pepper""]",1,1.0,0.0,0.0,-1.0,LOSS,losses,"[""835"", ""33"", ""652"", ""5"", ""365""]","[""835"", ""33"", ""5"", ""842"", ""365""]","[""835"", ""33"", ""5"", ""842"", ""365""]",True,EXPLORATORY_DRAFT
+I025,REUSED_PILOT,Find a casserole using tomato soup vegetable oil and ground beef.,"[""tomato soup"", ""vegetable oil"", ""ground beef""]",1,1.0,0.0,0.0,-1.0,LOSS,losses,"[""788"", ""962"", ""55"", ""49"", ""736""]","[""55"", ""386"", ""856"", ""785"", ""144""]","[""55"", ""386"", ""856"", ""785"", ""144""]",True,EXPLORATORY_DRAFT
+I030,NEW_AI_ASSISTED,"What recipes can I make with apples, cinnamon?","[""apples"", ""cinnamon""]",6,0.6666666666666666,0.5,0.5,-0.16666666666666663,LOSS,losses,"[""74"", ""691"", ""415"", ""688"", ""134""]","[""74"", ""691"", ""688"", ""415"", ""299""]","[""74"", ""691"", ""688"", ""415"", ""299""]",True,EXPLORATORY_DRAFT
+I035,NEW_AI_ASSISTED,"What recipes can I make with tuna, celery, mayonnaise, onion, bread?","[""tuna"", ""celery"", ""mayonnaise"", ""onion"", ""bread""]",1,1.0,0.0,0.0,-1.0,LOSS,losses,"[""627"", ""967"", ""34"", ""503"", ""111""]","[""967"", ""34"", ""280"", ""965"", ""111""]","[""967"", ""34"", ""280"", ""965"", ""111""]",True,EXPLORATORY_DRAFT
+I043,NEW_AI_ASSISTED,"What recipes can I make with flour, sugar, egg, butter, milk, baking powder, vanilla?","[""flour"", ""sugar"", ""egg"", ""butter"", ""milk"", ""baking powder"", ""vanilla""]",10,0.3,0.2,0.2,-0.09999999999999998,LOSS,losses,"[""986"", ""316"", ""651"", ""971"", ""874""]","[""107"", ""606"", ""320"", ""41"", ""175""]","[""107"", ""606"", ""320"", ""41"", ""175""]",True,EXPLORATORY_DRAFT
+
+===== LIVE DEMO LOG =====
+===== LIVE TOP-K DEMO =====
+Corpus: 1000
+Corpus SHA256: 196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+Evaluation: EXPLORATORY_DRAFT
+Official evaluation: NO
+
+===== INITIALIZING MODELS =====
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1444.42it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  56%|█████▌    | 158/282 [00:00<00:00, 1575.94it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 2005.69it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Initialization seconds: 34.4444
+
+======================================================================
+Query: I002
+Question: Find a breakfast recipe using flour baking powder and sugar.
+Pantry: ['flour', 'baking powder', 'sugar']
+
+--- C1 ---
+Actual Top 5: ['486', '42', '239', '485', '584']
+Saved Top 5: ['486', '42', '239', '485', '584']
+Ordered match: True
+1 486 Quick Coffee Cake(Double Recipe)
+2 42 Angel Biscuits
+3 239 Honey Cake
+4 485 Oyster Fritters
+5 584 Walla-Walla Onion Pie
+
+--- C2 ---
+Actual Top 5: ['175', '986', '545', '595', '190']
+Saved Top 5: ['175', '986', '545', '595', '190']
+Ordered match: True
+1 175 Mom'S Pancakes
+2 986 Old Fashioned Tea Cakes
+3 545 Banana Nut Muffins
+4 595 Banana Bread
+5 190 Fruit Cake
+
+--- C3 ---
+Output keys: ['question', 'query_type', 'answer', 'answer_status', 'generated_answer', 'generation_verified', 'retrieval_method', 'retrieved_recipes', 'evidence', 'retrieval_seconds', 'generation_seconds']
+Answer: Fruit Cake [Recipe 190]: coverage=37.5%; missing ingredients: candied cherries, halved, chocolate chips, egg, nuts, salt.
+Banana Bread [Recipe 595]: coverage=30.0%; missing ingredients: egg, margarine, mashed bananas, milk, pecans, salt, vanilla.
+Mom'S Pancakes [Recipe 175]: coverage=28.6%; missing ingredients: butter or margarine, melted, egg, milk, salt, sifted all-purpose flour.
+Old Fashioned Tea Cakes [Recipe 986]: coverage=25.0%; missing ingredients: butter, egg, flour (sifted 3 times), milk, nutmeg, vanilla.
+Banana Nut Muffins [Recipe 545]: coverage=8.3%; missing ingredients: brown sugar, cinnamon, egg, ground nutmeg, melted butter, milk, ripe bananas, mashed, salt, toasted wheat germ, walnuts, whole-wheat flour.
+Answer status: COMPUTED_FROM_INGREDIENTS
+
+======================================================================
+Query: I025
+Question: Find a casserole using tomato soup vegetable oil and ground beef.
+Pantry: ['tomato soup', 'vegetable oil', 'ground beef']
+
+--- C1 ---
+Actual Top 5: ['788', '962', '55', '49', '736']
+Saved Top 5: ['788', '962', '55', '49', '736']
+Ordered match: True
+1 788 Kidney Bean Casserole
+2 962 Meatball Stew
+3 55 Casserole Italiano
+4 49 Vegetable-Burger Soup
+5 736 Vegetable Burger Soup
+
+--- C2 ---
+Actual Top 5: ['55', '386', '856', '785', '144']
+Saved Top 5: ['55', '386', '856', '785', '144']
+Ordered match: True
+1 55 Casserole Italiano
+2 386 Taco Casserole
+3 856 Ground Beef Casserole
+4 785 Beef And Shell Bake
+5 144 Vegetable Soup
+
+--- C3 ---
+Output keys: ['question', 'query_type', 'answer', 'answer_status', 'generated_answer', 'generation_verified', 'retrieval_method', 'retrieved_recipes', 'evidence', 'retrieval_seconds', 'generation_seconds']
+Answer: Casserole Italiano [Recipe 55]: coverage=25.0%; missing ingredients: cheese, cooked wide noodles, onion, oregano, salt, water.
+Taco Casserole [Recipe 386]: coverage=11.1%; missing ingredients: cottage cheese, crushed tortilla chips, envelope taco seasoning mix, garlic powder, onion, shredded cheddar or monterey jack cheese, sour cream, tomato sauce.
+Beef And Shell Bake [Recipe 785]: coverage=10.0%; missing ingredients: american cheese, grated, celery, creamette shells, onion, oregano, pepper, salt, tomato paste, whole tomatoes.
+Ground Beef Casserole [Recipe 856]: coverage=8.3%; missing ingredients: bell pepper, celery, clove garlic, creamed corn, egg noodles, mushrooms (stems and pieces), olives, onion, stick sharp cheese, tomato paste, tomato sauce.
+Answer status: COMPUTED_FROM_INGREDIENTS
+
+======================================================================
+Query: I026
+Question: What recipes can I make with chicken?
+Pantry: ['chicken']
+
+--- C1 ---
+Actual Top 5: ['575', '646', '3', '76', '261']
+Saved Top 5: ['575', '646', '3', '76', '261']
+Ordered match: True
+1 575 Punch Bowl Cake
+2 646 Spicy Home Fried Potatoes
+3 3 Chicken Funny
+4 76 Consomme Chicken
+5 261 Diane'S Quick Quiche
+
+--- C2 ---
+Actual Top 5: ['76', '709', '711', '3', '31']
+Saved Top 5: ['76', '709', '711', '3', '31']
+Ordered match: True
+1 76 Consomme Chicken
+2 709 Sunday Dinner
+3 711 Chicken Breasts In Lemon Sauce
+4 3 Chicken Funny
+5 31 Summer Chicken
+
+--- C3 ---
+Output keys: ['question', 'query_type', 'answer', 'answer_status', 'generated_answer', 'generation_verified', 'retrieval_method', 'retrieved_recipes', 'evidence', 'retrieval_seconds', 'generation_seconds']
+Answer: Insufficient information in the retrieved recipes.
+Answer status: NO_SUPPORTED_EVIDENCE
+
+===== LIVE DEMO SUMMARY =====
+Queries executed: 3
+Configurations executed: 3
+List-output comparisons: 6
+Exact ordered matches: 6
+Corpus modified: NO
+Original results modified: NO
+Raw outputs saved: YES
+Official evaluation: NO
+EXECUTION: COMPLETED
+
+===== LIVE DEMO VERIFICATION =====
+{
+  "queries": 3,
+  "configurations": 3,
+  "top5_comparisons": 9,
+  "exact_ordered_matches": 9,
+  "answer_status_matches": 3,
+  "official_evaluation": false,
+  "scope": "THREE_QUERY_LIVE_DEMO",
+  "validation": "PASS",
+  "checks": [
+    {
+      "query_id": "I002",
+      "configuration": "C1",
+      "actual_top5": [
+        "486",
+        "42",
+        "239",
+        "485",
+        "584"
+      ],
+      "expected_top5": [
+        "486",
+        "42",
+        "239",
+        "485",
+        "584"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I002",
+      "configuration": "C2",
+      "actual_top5": [
+        "175",
+        "986",
+        "545",
+        "595",
+        "190"
+      ],
+      "expected_top5": [
+        "175",
+        "986",
+        "545",
+        "595",
+        "190"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I002",
+      "configuration": "C3",
+      "actual_top5": [
+        "175",
+        "986",
+        "545",
+        "595",
+        "190"
+      ],
+      "expected_top5": [
+        "175",
+        "986",
+        "545",
+        "595",
+        "190"
+      ],
+      "ordered_match": true,
+      "answer_status_match": true
+    },
+    {
+      "query_id": "I025",
+      "configuration": "C1",
+      "actual_top5": [
+        "788",
+        "962",
+        "55",
+        "49",
+        "736"
+      ],
+      "expected_top5": [
+        "788",
+        "962",
+        "55",
+        "49",
+        "736"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I025",
+      "configuration": "C2",
+      "actual_top5": [
+        "55",
+        "386",
+        "856",
+        "785",
+        "144"
+      ],
+      "expected_top5": [
+        "55",
+        "386",
+        "856",
+        "785",
+        "144"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I025",
+      "configuration": "C3",
+      "actual_top5": [
+        "55",
+        "386",
+        "856",
+        "785",
+        "144"
+      ],
+      "expected_top5": [
+        "55",
+        "386",
+        "856",
+        "785",
+        "144"
+      ],
+      "ordered_match": true,
+      "answer_status_match": true
+    },
+    {
+      "query_id": "I026",
+      "configuration": "C1",
+      "actual_top5": [
+        "575",
+        "646",
+        "3",
+        "76",
+        "261"
+      ],
+      "expected_top5": [
+        "575",
+        "646",
+        "3",
+        "76",
+        "261"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I026",
+      "configuration": "C2",
+      "actual_top5": [
+        "76",
+        "709",
+        "711",
+        "3",
+        "31"
+      ],
+      "expected_top5": [
+        "76",
+        "709",
+        "711",
+        "3",
+        "31"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I026",
+      "configuration": "C3",
+      "actual_top5": [
+        "76",
+        "709",
+        "711",
+        "3",
+        "31"
+      ],
+      "expected_top5": [
+        "76",
+        "709",
+        "711",
+        "3",
+        "31"
+      ],
+      "ordered_match": true,
+      "answer_status_match": true
+    }
+  ]
+}
+===== ENVIRONMENT =====
+===== DATE =====
+2026-12-02T17:10:45+00:00
+===== OPERATING SYSTEM =====
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+6.18.58.1-microsoft-standard-WSL2
+===== CPU =====
+Architecture:                            x86_64
+CPU(s):                                  6
+Model name:                              Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz
+===== MEMORY =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       1.4Gi       2.7Gi       4.2Mi       3.9Gi       6.4Gi
+Swap:          4.0Gi          0B       4.0Gi
+===== PYTHON =====
+Python 3.12.3
+===== LIBRARIES =====
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiohttp-retry==2.9.1
+aiosignal==1.4.0
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+attrs==26.1.0
+bcrypt==5.1.0
+build==1.6.1
+certifi==2026.11.20
+charset-normalizer==3.5.3
+chromadb==1.5.9
+click==8.5.1
+cloudpickle==3.1.3
+durationpy==0.12
+filelock==4.2.4
+flatbuffers==25.12.19
+frozenlist==1.8.0
+fsspec==2026.9.0
+googleapis-common-protos==1.76.0
+grpcio==1.86.0
+h11==0.16.0
+hf-xet==1.8.0
+httpcore==1.0.9
+httpcore2==2.17.0
+httptools==0.9.0
+httpx==0.29.0
+httpx2==2.17.0
+huggingface_hub==2.5.0
+idna==3.20
+importlib_resources==7.1.0
+Jinja2==3.1.6
+joblib==1.6.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+kernels==0.19.1
+kubernetes==37.0.3
+markdown-it-py==4.3.0
+MarkupSafe==3.0.3
+mdurl==0.1.2
+mmh3==5.3.1
+mpmath==1.3.0
+multidict==7.2.1
+narwhals==2.30.0
+networkx==3.7
+numpy==2.5.5
+oauthlib==4.0.1
+onnxruntime==1.32.0
+opentelemetry-api==1.45.3
+opentelemetry-exporter-otlp-common==0.66b3
+opentelemetry-exporter-otlp-proto-common==1.45.3
+opentelemetry-exporter-otlp-proto-grpc==1.45.3
+opentelemetry-proto==1.45.3
+opentelemetry-sdk==1.45.3
+opentelemetry-semantic-conventions==0.66b3
+orjson==3.13.0
+overrides==7.7.0
+packaging==26.4
+propcache==0.5.4
+protobuf==7.36.2
+pybase64==1.5.2
+pydantic==2.14.4
+pydantic-settings==2.16.3
+pydantic_core==2.50.5
+Pygments==2.21.0
+PyPika==0.51.1
+pyproject_hooks==1.3.3
+python-dateutil==4.0.0
+python-dotenv==1.2.4
+PyYAML==6.0.4
+rank-bm25==0.2.2
+referencing==0.37.0
+regex==2026.11.30
+requests==2.34.2
+requests-oauthlib==2.0.0
+rich==15.0.0
+rpds-py==2026.9.1
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.18.1
+sentence-transformers==6.3.0
+sentencepiece==0.2.3
+setuptools==78.1.0
+shellingham==1.5.4
+sympy==1.14.0
+tenacity==9.2.1
+threadpoolctl==3.8.0
+tokenizers==0.23.3
+tomlkit==0.15.3
+torch==2.15.0+cpu
+tqdm==4.70.1
+transformers==5.25.0
+truststore==0.10.5
+typer==0.29.3
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+uvicorn==0.55.0
+uvloop==0.23.0
+watchfiles==1.3.0
+websocket-client==1.9.2
+websockets==17.4
+yarl==1.25.1
+===== GIT HEAD =====
+30d043b10de552cf0c90343ea2e6dc250b287420
+===== GIT STATUS =====
+ M evaluation/EVALUATION_PROTOCOL.md
+ M evaluation/scripts/validate_official.py
+?? evaluation/queries/
+?? evaluation/scripts/audit_extended_query_ingredients.py
+?? evaluation/scripts/evaluate_extended_draft.py
+?? evaluation/scripts/export_extended_label_review.py
+?? evaluation/scripts/export_uncertain_labels.py
+?? evaluation/scripts/freeze_extended_draft_qrels.py
+?? evaluation/scripts/merge_extended_ai_labels.py
+?? evaluation/scripts/prepare_extended_ingredient_queries.py
+?? evaluation/scripts/prepare_ingredient_answers.py
+?? evaluation/scripts/prepare_label_evidence.py
+?? evaluation/scripts/prepare_reference_answers.py
+?? evaluation/scripts/propose_extended_ingredient_labels.py
+?? evaluation/scripts/propose_ingredient_labels.py
+?? evaluation/scripts/test_rag_v3_open.py
+?? evaluation/scripts/test_validate_official.py
+?? evaluation/scripts/validate_extended_ai_labels.py
+?? reports/2026-11-30/canonical_report.json
+?? reports/2026-11-30/logs/apply_ingredient_names.log
+?? reports/2026-11-30/logs/audit_normalization.log
+?? reports/2026-11-30/logs/normalize_dataset.log
+?? reports/2026-11-30/normalization_audit.json
+?? reports/2026-11-30/normalization_report.json
+?? reports/2026-12-01/evidence/
+?? reports/2026-12-01/logs/analyze_corpus.log
+?? reports/2026-12-01/logs/environment.log
+?? reports/2026-12-02/I027_potato_source_evidence.json
+?? reports/2026-12-02/backups/
+?? reports/2026-12-02/extended_ai_label_validation.json
+?? reports/2026-12-02/extended_draft/
+?? reports/2026-12-02/extended_ingredient_audit.json
+?? reports/2026-12-02/extended_label_merge_report.json
+?? reports/2026-12-02/feasibility/
+?? reports/2026-12-02/logs/extended_ai_label_merge.log
+?? reports/2026-12-02/logs/extended_ai_label_validation.log
+?? reports/2026-12-02/logs/extended_draft_evaluation.log
+?? reports/2026-12-02/logs/extended_draft_qrels_freeze.log
+?? reports/2026-12-02/logs/extended_ingredient_audit.log
+?? reports/2026-12-02/logs/extended_label_candidates.log
+?? reports/2026-12-02/logs/extended_label_review.log
+?? reports/2026-12-02/logs/extended_uncertain_review.log
+?? reports/2026-12-02/logs/hybrid_demo.log
+?? reports/2026-12-02/logs/inspect_query_candidates.log
+?? reports/2026-12-02/logs/matching_demo.log
+?? reports/2026-12-02/logs/pilot_20261202_155241.log
+?? reports/2026-12-02/logs/prepare_label_evidence.log
+?? reports/2026-12-02/logs/prepare_reference_answers.log
+?? reports/2026-12-02/logs/propose_ingredient_labels.log
+?? reports/2026-12-02/logs/rag_demo.log
+?? reports/2026-12-02/logs/rag_v2_demo.log
+?? reports/2026-12-02/logs/rag_v3_demo.log
+?? reports/2026-12-02/logs/rag_v4_20261202_155459.log
+?? reports/2026-12-02/logs/semantic_demo.log
+?? reports/2026-12-02/logs/test_rag_v3_open.log
+?? reports/2026-12-02/logs/test_substitution_negative.log
+?? reports/2026-12-02/logs/test_substitution_negative_before_fix.log
+?? reports/2026-12-02/logs/test_substitution_parser.log
+?? reports/2026-12-02/logs/test_validate_official.log
+?? reports/2026-12-02/pending_14_queries_review.csv
+?? reports/2026-12-02/pilot/
+?? reports/2026-12-02/pilot_backup_20261202_155238/
+?? reports/2026-12-02/report_materials.txt
+?? reports/2026-12-02/retrieval_source_review.txt
+?? reports/2026-12-03/
+
+===== INPUT VERIFICATION =====
+Corpus: PASS
+Expected: 196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+Actual:   196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+
+Queries: PASS
+Expected: 5a437947b534c159c7cee83ad70e389e93a3dabc1a70cc16e30925a765991def
+Actual:   5a437947b534c159c7cee83ad70e389e93a3dabc1a70cc16e30925a765991def
+
+Merged labels: PASS
+Expected: 1c1eeda4d53f4f78bf3af0d1579140c810ed240e9787262cebd8d641b12a31fa
+Actual:   1c1eeda4d53f4f78bf3af0d1579140c810ed240e9787262cebd8d641b12a31fa
+
+OVERALL: PASS
+
+===== REPRODUCIBILITY GUIDE =====
+# HUONG DAN TAI LAP THUC NGHIEM
+
+## 1. Thong tin chung
+
+- Du an: Web-am-thuc
+- Sinh vien: Nguyen Anh Tuan
+- Han cap nhat: 05/12/2026
+- Ngay thu thap minh chung: 03/12/2026 (UTC+7)
+- Trang thai: EXPLORATORY_DRAFT
+- Danh gia chinh thuc: CHUA DAT
+
+## 2. Moi truong
+
+- Ubuntu 24.04.5 LTS tren WSL2
+- Kernel: 6.18.58.1-microsoft-standard-WSL2
+- CPU: Intel Core i7-8850H @ 2.60GHz
+- Logical CPUs available: 6
+- RAM: 7.8 GiB
+- Python: 3.12.3
+- PyTorch: 2.15.0+cpu
+- Transformers: 5.25.0
+- Tokenizers: 0.23.3
+- Semantic model: sentence-transformers/all-MiniLM-L6-v2
+- Generation model: google/flan-t5-base
+- Semantic seed: 42
+
+Chi tiet thu vien: environment.txt
+
+## 3. Du lieu va so mau
+
+- Corpus: 1000 cong thuc RecipeNLG
+- Semantic index: 1067 chunks
+- So truy van nguyen lieu: 50
+- Truy van tai su dung tu pilot: 25
+- Truy van moi AI-assisted: 25
+- Truy van du dieu kien tinh Recall: 36
+- Truy van chua co nhan duong: 14
+- Tong cap truy van-cong thuc duoc xem xet: 424
+- Nhan RELEVANT du thao: 116
+- Nhan NOT_RELEVANT du thao: 16
+- Nhan UNCERTAIN: 292
+- Nhan doc lap boi con nguoi: 0
+
+Bo nhan duoc dong bang de danh gia tham do.
+Khong phai bo nhan chinh thuc.
+
+## 4. Cau hinh thuc nghiem
+
+C1: BM25 + ingredient coverage reranking.
+
+C2: BM25 + semantic retrieval + RRF
+    + ingredient coverage reranking.
+
+C3: C2 + RAG V4 evidence extraction
+    va tra loi dua tren nguyen lieu.
+
+C2 va C3 dung chung phuong phap truy hoi
+doi voi ingredient_search.
+
+## 5. Dieu kien tien quyet
+
+- Co ma nguon dung phien ban commit.
+- Co corpus va bo nhan dung checksum.
+- Co Python virtual environment va thu vien tuong ung.
+- Co cac model checkpoints can thiet trong cache.
+- Co quyen su dung du lieu phu hop.
+
+Tai lieu nay khong cap quyen phan phoi lai dataset.
+
+## 6. Kiem tra tinh toan ven
+
+Chay tu thu muc goc cua repository:
+
+source .venv/bin/activate
+
+sha256sum -c \
+reports/2026-12-03/reproducibility/source_checksums.sha256
+
+sha256sum -c \
+reports/2026-12-03/reproducibility/result_checksums.sha256
+
+sha256sum -c \
+reports/2026-12-03/reproducibility/demo_checksums.sha256
+
+(
+    cd evaluation/queries/ai_assisted/draft_qrels
+    sha256sum -c checksums.sha256
+)
+
+Tieu chi: Tat ca file phai bao OK.
+
+## 7. Tai lap danh gia tham do
+
+Can sao luu ket qua va log cu truoc khi chay,
+vi script co the ghi de file ket qua.
+
+set -o pipefail
+
+python -u evaluation/scripts/evaluate_extended_draft.py \
+    2>&1 | tee /tmp/extended_draft_rerun.log
+
+Ket qua tham chieu:
+
+C1 Recall@5: 72.3049%
+C2 Recall@5: 60.8664%
+C3 Recall@5: 60.8664%
+
+Recall duoc tinh tren 36 truy van co nhan duong.
+
+Khong tinh 14 truy van chua co nhan duong
+thanh Recall bang 0.
+
+Thoi gian truy hoi co the thay doi giua cac lan chay.
+
+## 8. Xuat minh chung Top-K
+
+python evaluation/scripts/export_extended_topk_demo.py
+
+Ket qua mong doi:
+
+- Queries: 50
+- Configurations: 3
+- Top-K rows: 750
+- C2 wins: 3
+- C2 losses: 7
+- Ties: 26
+- Excluded: 14
+- C2/C3 same ordered Top 5: 50
+
+## 9. Demo truy hoi truc tiep
+
+python -u evaluation/scripts/demo_extended_topk_live.py
+
+Ba truy van:
+
+- I002: Hybrid win
+- I025: Hybrid loss
+- I026: No supported evidence
+
+Minh chung da ghi nhan:
+
+- Top 5 ordered matches: 9/9
+- RAG answer status matches: 3/3
+- Exit code: 0
+
+Ket qua 9/9 chi ap dung cho ba truy van demo,
+khong dai dien cho toan bo 50 truy van.
+
+## 10. Cac ca thua
+
+I007, I008, I021, I025, I030, I035, I043.
+
+Chi tiet:
+reports/2026-12-03/topk_demo/losing_cases.csv
+
+## 11. Ket qua tho
+
+reports/2026-12-02/extended_draft/
+reports/2026-12-02/logs/extended_draft_evaluation.log
+reports/2026-12-03/topk_demo/
+reports/2026-12-03/reproducibility/
+
+## 12. Tieu chi dat va chua dat
+
+DAT TRONG PHAM VI THAM DO:
+
+- Corpus co 1000 cong thuc.
+- Co 50 truy van nguyen lieu tham do.
+- Co bang ket qua ba cau hinh.
+- Co day du 7 ca thua.
+- Demo truc tiep thanh cong.
+- Top 5 demo khop 9/9.
+- Ma nguon Python khop commit 54/54.
+- Co log, checksum va ket qua tho.
+
+CHUA DAT YEU CAU CHINH THUC:
+
+- Chua xac minh hoan tat giay phep nguon du lieu.
+- Chua co bo 50 truy van do hai nguoi lap doc lap.
+- Chua co bo nhan chinh thuc duoc khoa.
+- Chua co Recall@5 chinh thuc.
+
+## 13. Gioi han
+
+- Bo nhan AI-assisted, chua duoc xac nhan doc lap.
+- 292/424 cap co nhan UNCERTAIN.
+- Candidate pool khong day du.
+- Unjudged@5 cao: 84.0% den 86.4%.
+- Name feasibility rate: 0% o ca ba cau hinh.
+- Chua xac minh du luong nguyen lieu.
+- 25 truy van duoc tai su dung tu pilot.
+- C2 va C3 khong phai hai phuong phap truy hoi doc lap.
+- Demo ba truy van khong chung minh tai lap toan bo 50.
+- Khong suy dien ket qua tham do thanh ket qua chinh thuc.
+- Chua hoan tat tich hop truy hoi va tro ly vao website.
+
+
+## 14. Phien ban ma nguon
+
+Commit: ff0bb4caa55ba4ddb53698bf884532b8fadb6120
+Branch: main
+
+Chi tiet: source_version.txt
+
+===== SOURCE VERIFICATION =====
+evaluation/scripts/analyze_corpus.py: OK
+evaluation/scripts/audit_extended_query_ingredients.py: OK
+evaluation/scripts/baseline_retrieval.py: OK
+evaluation/scripts/demo_extended_topk_live.py: OK
+evaluation/scripts/evaluate_baseline.py: OK
+evaluation/scripts/evaluate_extended_draft.py: OK
+evaluation/scripts/evaluate_feasibility.py: OK
+evaluation/scripts/evaluate_official.py: OK
+evaluation/scripts/evaluate_pilot.py: OK
+evaluation/scripts/evaluate_rag.py: OK
+evaluation/scripts/evaluate_rag_v4.py: OK
+evaluation/scripts/evidence_extractor.py: OK
+evaluation/scripts/evidence_retrieval.py: OK
+evaluation/scripts/export_extended_label_review.py: OK
+evaluation/scripts/export_extended_topk_demo.py: OK
+evaluation/scripts/export_query_candidates.py: OK
+evaluation/scripts/export_recipe_catalog.py: OK
+evaluation/scripts/export_uncertain_labels.py: OK
+evaluation/scripts/freeze_extended_draft_qrels.py: OK
+evaluation/scripts/hybrid_retrieval.py: OK
+evaluation/scripts/inspect_query_candidates.py: OK
+evaluation/scripts/matching_retrieval.py: OK
+evaluation/scripts/merge_extended_ai_labels.py: OK
+evaluation/scripts/official_metrics.py: OK
+evaluation/scripts/prepare_annotations.py: OK
+evaluation/scripts/prepare_extended_ingredient_queries.py: OK
+evaluation/scripts/prepare_ingredient_answers.py: OK
+evaluation/scripts/prepare_label_evidence.py: OK
+evaluation/scripts/prepare_pilot.py: OK
+evaluation/scripts/prepare_reference_answers.py: OK
+evaluation/scripts/propose_extended_ingredient_labels.py: OK
+evaluation/scripts/propose_ingredient_labels.py: OK
+evaluation/scripts/rag_pipeline.py: OK
+evaluation/scripts/rag_pipeline_v2.py: OK
+evaluation/scripts/rag_pipeline_v3.py: OK
+evaluation/scripts/rag_pipeline_v4.py: OK
+evaluation/scripts/semantic_retrieval.py: OK
+evaluation/scripts/substitution_parser.py: OK
+evaluation/scripts/test_baseline.py: OK
+evaluation/scripts/test_embedding_environment.py: OK
+evaluation/scripts/test_evidence.py: OK
+evaluation/scripts/test_evidence_retrieval.py: OK
+evaluation/scripts/test_hybrid.py: OK
+evaluation/scripts/test_matching.py: OK
+evaluation/scripts/test_matching_retrieval.py: OK
+evaluation/scripts/test_metrics.py: OK
+evaluation/scripts/test_rag_v3_open.py: OK
+evaluation/scripts/test_rag_v4.py: OK
+evaluation/scripts/test_substitution_negative.py: OK
+evaluation/scripts/test_substitution_parser.py: OK
+evaluation/scripts/test_substitution_quantity.py: OK
+evaluation/scripts/test_validate_official.py: OK
+evaluation/scripts/validate_extended_ai_labels.py: OK
+evaluation/scripts/validate_official.py: OK
+
+===== END OF MATERIALS =====

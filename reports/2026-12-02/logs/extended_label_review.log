@@ -1,0 +1,18 @@
+============================================================
+EXTENDED LABEL REVIEW
+============================================================
+Total queries: 50
+Review rows: 424
+Unique query-recipe pairs: 424
+Queries with evidence: 50
+Queries without evidence: []
+REUSED_DRAFT_LABEL: 24
+EXACT_MATCH_CANDIDATE: 346
+SEMANTIC_SOURCE_EVIDENCE: 54
+Confirmed labels: 0
+Independent annotations: 0
+Output: /home/tuannat19/Projects/Web-am-thuc/evaluation/queries/ai_assisted/extended_label_review.csv
+Corpus modified: NO
+Original queries modified: NO
+Official evaluation: NOT AUTHORIZED
+Review export: COMPLETED

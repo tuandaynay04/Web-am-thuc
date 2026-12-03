@@ -1,0 +1,21 @@
+============================================================
+EXTENDED DRAFT QRELS FREEZE
+============================================================
+Corpus size: 1000
+Total queries: 50
+Candidate pairs: 424
+Proposed positive labels: 116
+Proposed negative labels: 16
+Uncertain labels: 292
+Eligible draft Recall queries: 36
+Excluded from draft Recall: 14
+Query origins: {'REUSED_PILOT': 25, 'NEW_AI_ASSISTED': 25}
+Eligible query origins: {'REUSED_PILOT': 25, 'NEW_AI_ASSISTED': 11}
+Independent annotations: 0
+Confirmed labels: 0
+Corpus modified: NO
+Queries modified: NO
+Retrieval modified: NO
+Official evaluation: NOT AUTHORIZED
+Output: /home/tuannat19/Projects/Web-am-thuc/evaluation/queries/ai_assisted/draft_qrels
+Freeze status: FROZEN_EXPLORATORY_DRAFT

@@ -1,0 +1,918 @@
+[
+  {
+    "query_id": "Q001",
+    "query_type": "ingredient_search",
+    "query_text": "What can I cook with cabbage onion and salt?",
+    "candidate_recipe_ids": [
+      "393"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "cabbage",
+      "onion",
+      "salt"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q002",
+    "query_type": "ingredient_search",
+    "query_text": "Find a breakfast recipe using flour baking powder and sugar.",
+    "candidate_recipe_ids": [
+      "175"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "flour",
+      "baking powder",
+      "sugar"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q003",
+    "query_type": "ingredient_search",
+    "query_text": "What dip can I make with cheddar cheese mayonnaise and taco sauce?",
+    "candidate_recipe_ids": [
+      "58"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "cheddar cheese",
+      "mayonnaise",
+      "taco sauce"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q004",
+    "query_type": "ingredient_search",
+    "query_text": "Find a meatloaf recipe using tomato juice oats and pepper.",
+    "candidate_recipe_ids": [
+      "24"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "tomato juice",
+      "oats",
+      "pepper"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q005",
+    "query_type": "ingredient_search",
+    "query_text": "What can I prepare with chicken breasts onion and chicken bouillon?",
+    "candidate_recipe_ids": [
+      "344"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "chicken breasts",
+      "onion",
+      "chicken bouillon"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q006",
+    "query_type": "ingredient_search",
+    "query_text": "Find a dessert using peanut butter cream cheese and powdered sugar.",
+    "candidate_recipe_ids": [
+      "402"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "peanut butter",
+      "cream cheese",
+      "powdered sugar"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q007",
+    "query_type": "ingredient_search",
+    "query_text": "Find a baked snack using butter confectioners sugar and orange peel.",
+    "candidate_recipe_ids": [
+      "191"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "butter",
+      "confectioners sugar",
+      "orange peel"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q008",
+    "query_type": "ingredient_search",
+    "query_text": "What dessert can I make with eggs oil and yellow cake mix?",
+    "candidate_recipe_ids": [
+      "779"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "egg",
+      "oil",
+      "yellow cake mix"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q009",
+    "query_type": "ingredient_search",
+    "query_text": "Find a breakfast dish using buttermilk baking soda and flour.",
+    "candidate_recipe_ids": [
+      "100"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "buttermilk",
+      "baking soda",
+      "flour"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q010",
+    "query_type": "ingredient_search",
+    "query_text": "Find a bread dip using parsley mayonnaise and rye bread.",
+    "candidate_recipe_ids": [
+      "641"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "parsley",
+      "mayonnaise",
+      "rye bread"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q011",
+    "query_type": "ingredient_search",
+    "query_text": "What sweet snack uses margarine sugar and butter?",
+    "candidate_recipe_ids": [
+      "307"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "margarine",
+      "sugar",
+      "butter"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q012",
+    "query_type": "ingredient_search",
+    "query_text": "Find a chili recipe using pork tenderloin green chilies and garlic.",
+    "candidate_recipe_ids": [
+      "205"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "pork tenderloin",
+      "green chilies",
+      "garlic"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q013",
+    "query_type": "ingredient_search",
+    "query_text": "What cookies can I make with egg whites brown sugar and vanilla?",
+    "candidate_recipe_ids": [
+      "176"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "egg whites",
+      "brown sugar",
+      "vanilla"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q014",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cupcake recipe using sugar cocoa and flour.",
+    "candidate_recipe_ids": [
+      "966"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "sugar",
+      "cocoa",
+      "flour"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q015",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cake using powdered sugar vanilla and cream cheese.",
+    "candidate_recipe_ids": [
+      "237"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "powdered sugar",
+      "vanilla",
+      "cream cheese"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q016",
+    "query_type": "ingredient_search",
+    "query_text": "How can I make pastry using shortening sugar and ice water?",
+    "candidate_recipe_ids": [
+      "249"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "shortening",
+      "sugar",
+      "ice water"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q017",
+    "query_type": "ingredient_search",
+    "query_text": "Find a pudding using sugar eggs and leftover biscuits.",
+    "candidate_recipe_ids": [
+      "753"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "sugar",
+      "egg",
+      "leftover biscuits"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q018",
+    "query_type": "ingredient_search",
+    "query_text": "What salad uses onion cucumber and Italian dressing?",
+    "candidate_recipe_ids": [
+      "886"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "onion",
+      "cucumber",
+      "italian dressing"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q019",
+    "query_type": "ingredient_search",
+    "query_text": "Find a bean dish using onion mustard and pork and beans.",
+    "candidate_recipe_ids": [
+      "894"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "onion",
+      "mustard",
+      "pork and beans"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q020",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cheese snack using flour cheddar cheese and oleo.",
+    "candidate_recipe_ids": [
+      "432"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "flour",
+      "cheddar cheese",
+      "oleo"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q021",
+    "query_type": "ingredient_search",
+    "query_text": "Find a potato dish using white potatoes milk salt and pepper.",
+    "candidate_recipe_ids": [
+      "652"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "white potatoes",
+      "milk",
+      "salt",
+      "pepper"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q022",
+    "query_type": "ingredient_search",
+    "query_text": "What dessert uses bourbon confectioners sugar and semisweet chocolate?",
+    "candidate_recipe_ids": [
+      "520"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "bourbon",
+      "confectioners sugar",
+      "semisweet chocolate"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q023",
+    "query_type": "ingredient_search",
+    "query_text": "Find a chicken dish using lemon juice chicken broth and soy sauce.",
+    "candidate_recipe_ids": [
+      "509"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "lemon juice",
+      "chicken broth",
+      "soy sauce"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q024",
+    "query_type": "ingredient_search",
+    "query_text": "Find a drink using mineral water lemon juice and apple juice.",
+    "candidate_recipe_ids": [
+      "973"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "mineral water",
+      "lemon juice",
+      "apple juice"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q025",
+    "query_type": "ingredient_search",
+    "query_text": "Find a casserole using tomato soup vegetable oil and ground beef.",
+    "candidate_recipe_ids": [
+      "788"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "ingredients": [
+      "tomato soup",
+      "vegetable oil",
+      "ground beef"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q026",
+    "query_type": "substitution",
+    "query_text": "What can replace instant nonfat dry milk in Quick-Energy Pickups?",
+    "candidate_recipe_ids": [
+      "548"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "substitution_pair": [
+      "instant nonfat dry milk",
+      "dry milk"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q027",
+    "query_type": "substitution",
+    "query_text": "Can margarine replace butter in Meg's Power Peanut Butter Balls?",
+    "candidate_recipe_ids": [
+      "495"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "substitution_pair": [
+      "butter",
+      "margarine"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q028",
+    "query_type": "substitution",
+    "query_text": "Can bread flour replace all-purpose flour in One-Rise Monkey Bread?",
+    "candidate_recipe_ids": [
+      "690"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "substitution_pair": [
+      "all-purpose flour",
+      "bread flour"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q029",
+    "query_type": "substitution",
+    "query_text": "Which beans can be used instead of navy beans in Working Mother's Mess?",
+    "candidate_recipe_ids": [
+      "343"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "substitution_pair": [
+      "navy beans",
+      "beans"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q030",
+    "query_type": "substitution",
+    "query_text": "Can white cake mix replace chocolate cake mix in Triple Fudge Cake?",
+    "candidate_recipe_ids": [
+      "821"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "substitution_pair": [
+      "chocolate cake mix",
+      "white cake mix"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q031",
+    "query_type": "substitution",
+    "query_text": "Can ham replace Canadian bacon in Bacon and Egg Breakfast Bake?",
+    "candidate_recipe_ids": [
+      "254"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "substitution_pair": [
+      "Canadian bacon",
+      "ham"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q032",
+    "query_type": "substitution",
+    "query_text": "What can replace green onions in Broccoli-Raisin Salad?",
+    "candidate_recipe_ids": [
+      "410"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "substitution_pair": [
+      "green onions",
+      "onion"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q033",
+    "query_type": "substitution",
+    "query_text": "How much dried dill can replace fresh dill in Hot Tomatoes and Cucumbers?",
+    "candidate_recipe_ids": [
+      "319"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "substitution_pair": [
+      "fresh dill",
+      "dried dill"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q034",
+    "query_type": "substitution",
+    "query_text": "Can cheddar cheese replace Swiss cheese in Cheesy Cornbread?",
+    "candidate_recipe_ids": [
+      "489"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "substitution_pair": [
+      "Swiss cheese",
+      "cheddar cheese"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q035",
+    "query_type": "substitution",
+    "query_text": "Can cake yeast replace dry yeast in Cinnamon Pull-Aparts?",
+    "candidate_recipe_ids": [
+      "825"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "substitution_pair": [
+      "dry yeast",
+      "cake yeast"
+    ],
+    "unsupported": null
+  },
+  {
+    "query_id": "Q036",
+    "query_type": "nutrition",
+    "query_text": "How many calories are in one serving of Brown Rice Pizza Light?",
+    "candidate_recipe_ids": [
+      "300"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q037",
+    "query_type": "nutrition",
+    "query_text": "How many calories and how much fat are in one Fat-Free Banana Crunch Muffin?",
+    "candidate_recipe_ids": [
+      "750"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q038",
+    "query_type": "nutrition",
+    "query_text": "What calorie and fat values are reported for Low-Fat Texas Trash?",
+    "candidate_recipe_ids": [
+      "828"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q039",
+    "query_type": "nutrition",
+    "query_text": "How many calories per serving does Bacon and Egg Breakfast Bake contain?",
+    "candidate_recipe_ids": [
+      "254"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q040",
+    "query_type": "nutrition",
+    "query_text": "How many calories per serving are reported for microwave Carrot Coins?",
+    "candidate_recipe_ids": [
+      "816"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q041",
+    "query_type": "cooking_instruction",
+    "query_text": "What are the two baking stages for Gooey Coffee Cake?",
+    "candidate_recipe_ids": [
+      "61"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q042",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Baked Beans cook in a slow cooker on low?",
+    "candidate_recipe_ids": [
+      "95"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q043",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should garlic and onion be stir-fried for Beef and Green Beans?",
+    "candidate_recipe_ids": [
+      "657"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q044",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Chicken Casserole be baked?",
+    "candidate_recipe_ids": [
+      "653"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q045",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Pinto Beans cook until they swell and change color?",
+    "candidate_recipe_ids": [
+      "521"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q046",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Souper Tuna Crunch be baked?",
+    "candidate_recipe_ids": [
+      "111"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q047",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Monkey Bread be baked before turning it out?",
+    "candidate_recipe_ids": [
+      "92"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q048",
+    "query_type": "cooking_instruction",
+    "query_text": "How can I tell when Gooey Butter Cake has finished baking?",
+    "candidate_recipe_ids": [
+      "237"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q049",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Creamy Corn cook in a slow cooker on low?",
+    "candidate_recipe_ids": [
+      "2"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  },
+  {
+    "query_id": "Q050",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Broccoli Salad be refrigerated before serving?",
+    "candidate_recipe_ids": [
+      "17"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "AI-assisted draft",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "",
+    "unsupported": null
+  }
+]

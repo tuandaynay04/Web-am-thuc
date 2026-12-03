@@ -1,0 +1,614 @@
+============================================================
+RAG V3 DEMO
+============================================================
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2408.41it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  45%|████▌     | 127/282 [00:00<00:00, 1259.51it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 1871.64it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+{
+  "question": "What can I cook with eggs, flour and milk?",
+  "query_type": "ingredient_search",
+  "answer": "Cream Pie And Pudding(Microwave) [Recipe 921]: coverage=40.0%; missing ingredients: eggs or 3 egg yolks, salt, sugar.\nFruit Cobbler [Recipe 730]: coverage=40.0%; missing ingredients: fruit of your choice (i use peaches, strawberries, blackberries, cherries, etc.), stick margarine, sugar.\nRolls [Recipe 339]: coverage=28.6%; missing ingredients: salt, sifted flour, stick butter, sugar, yeast cake, dissolved in 1/4 c. warm water.\nBroccoli Almond [Recipe 621]: coverage=16.7%; missing ingredients: bread crumbs, butter, eggs, well beaten, frozen chopped broccoli, melted butter, onion, pasteurized process cheese spread, pepper, salt, toasted slivered almonds.",
+  "answer_status": "COMPUTED_FROM_INGREDIENTS",
+  "generated_answer": null,
+  "generation_verified": false,
+  "retrieved_recipes": [
+    {
+      "recipe_id": "921",
+      "title": "Cream Pie And Pudding(Microwave)",
+      "score": 0.6888357588357589,
+      "rrf_score": 0.0288981288981289,
+      "normalized_rrf": 0.8813929313929314,
+      "bm25_rank": 14,
+      "bm25_score": 8.189742285351079,
+      "semantic_rank": 5,
+      "semantic_score": 0.5217447280883789,
+      "coverage": 0.4,
+      "matched_ingredients": [
+        "flour",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "eggs or 3 egg yolks",
+        "salt",
+        "sugar"
+      ],
+      "required_count": 5,
+      "name_feasible": false,
+      "rank": 1
+    },
+    {
+      "recipe_id": "621",
+      "title": "Broccoli Almond",
+      "score": 0.575584963559647,
+      "rrf_score": 0.027809742999616416,
+      "normalized_rrf": 0.8481971614883006,
+      "bm25_rank": 19,
+      "bm25_score": 7.783470805215548,
+      "semantic_rank": 6,
+      "semantic_score": 0.5211505889892578,
+      "coverage": 0.16666666666666666,
+      "matched_ingredients": [
+        "flour",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "bread crumbs",
+        "butter",
+        "eggs, well beaten",
+        "frozen chopped broccoli",
+        "melted butter",
+        "onion",
+        "pasteurized process cheese spread",
+        "pepper",
+        "salt",
+        "toasted slivered almonds"
+      ],
+      "required_count": 12,
+      "name_feasible": false,
+      "rank": 2
+    },
+    {
+      "recipe_id": "767",
+      "title": "Low Cholesterol Ice Cream",
+      "score": 0.49396739130434775,
+      "rrf_score": 0.026992753623188405,
+      "normalized_rrf": 0.8232789855072463,
+      "bm25_rank": 9,
+      "bm25_score": 8.675934076774174,
+      "semantic_rank": 20,
+      "semantic_score": 0.49458742141723633,
+      "coverage": 0.0,
+      "matched_ingredients": [],
+      "missing_ingredients": [
+        "% skim milk",
+        "egg scramblers (2 eggs)",
+        "skim evaporated milk",
+        "sugar",
+        "vanilla"
+      ],
+      "required_count": 5,
+      "name_feasible": false,
+      "rank": 3
+    },
+    {
+      "recipe_id": "339",
+      "title": "Rolls",
+      "score": 0.4823572728060296,
+      "rrf_score": 0.020113199919142913,
+      "normalized_rrf": 0.6134525975338588,
+      "bm25_rank": 42,
+      "bm25_score": 7.1185010756311184,
+      "semantic_rank": 37,
+      "semantic_score": 0.4765453338623047,
+      "coverage": 0.2857142857142857,
+      "matched_ingredients": [
+        "egg",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "salt",
+        "sifted flour",
+        "stick butter",
+        "sugar",
+        "yeast cake, dissolved in 1/4 c. warm water"
+      ],
+      "required_count": 7,
+      "name_feasible": false,
+      "rank": 4
+    },
+    {
+      "recipe_id": "730",
+      "title": "Fruit Cobbler",
+      "score": 0.44153846153846155,
+      "rrf_score": 0.015384615384615385,
+      "normalized_rrf": 0.46923076923076923,
+      "bm25_rank": 5,
+      "bm25_score": 10.57608950758579,
+      "semantic_rank": null,
+      "semantic_score": null,
+      "coverage": 0.4,
+      "matched_ingredients": [
+        "flour",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "fruit of your choice (i use peaches, strawberries, blackberries, cherries, etc.)",
+        "stick margarine",
+        "sugar"
+      ],
+      "required_count": 5,
+      "name_feasible": false,
+      "rank": 5
+    }
+  ],
+  "evidence": [
+    {
+      "recipe_id": "921",
+      "title": "Cream Pie And Pudding(Microwave)",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=634804",
+      "retrieval_rank": 1,
+      "coverage": 0.4,
+      "matched_ingredients": [
+        "flour",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "eggs or 3 egg yolks",
+        "salt",
+        "sugar"
+      ],
+      "name_feasible": false
+    },
+    {
+      "recipe_id": "730",
+      "title": "Fruit Cobbler",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=927499",
+      "retrieval_rank": 5,
+      "coverage": 0.4,
+      "matched_ingredients": [
+        "flour",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "fruit of your choice (i use peaches, strawberries, blackberries, cherries, etc.)",
+        "stick margarine",
+        "sugar"
+      ],
+      "name_feasible": false
+    },
+    {
+      "recipe_id": "339",
+      "title": "Rolls",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=824206",
+      "retrieval_rank": 4,
+      "coverage": 0.2857142857142857,
+      "matched_ingredients": [
+        "egg",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "salt",
+        "sifted flour",
+        "stick butter",
+        "sugar",
+        "yeast cake, dissolved in 1/4 c. warm water"
+      ],
+      "name_feasible": false
+    },
+    {
+      "recipe_id": "621",
+      "title": "Broccoli Almond",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=273190",
+      "retrieval_rank": 2,
+      "coverage": 0.16666666666666666,
+      "matched_ingredients": [
+        "flour",
+        "milk"
+      ],
+      "missing_ingredients": [
+        "bread crumbs",
+        "butter",
+        "eggs, well beaten",
+        "frozen chopped broccoli",
+        "melted butter",
+        "onion",
+        "pasteurized process cheese spread",
+        "pepper",
+        "salt",
+        "toasted slivered almonds"
+      ],
+      "name_feasible": false
+    }
+  ],
+  "retrieval_seconds": 0.24906998599999497,
+  "generation_seconds": 0.0
+}
+{
+  "question": "Can I use margarine instead of butter?",
+  "query_type": "substitution",
+  "answer": "Spanakopeta(Spinach Squares) [Recipe 769]:\nmelted butter or margarine",
+  "answer_status": "EXTRACTED_FROM_SOURCE",
+  "generated_answer": "Margarine is a non-fat substitute for butter.",
+  "generation_verified": false,
+  "retrieved_recipes": [
+    {
+      "recipe_id": "730",
+      "title": "Fruit Cobbler",
+      "score": 0.9682539682539681,
+      "rrf_score": 0.031746031746031744,
+      "normalized_rrf": 0.9682539682539681,
+      "bm25_rank": 3,
+      "bm25_score": 9.96615130421731,
+      "semantic_rank": 3,
+      "semantic_score": 0.5251286625862122,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 5,
+      "name_feasible": null,
+      "rank": 1
+    },
+    {
+      "recipe_id": "388",
+      "title": "Herb Butter",
+      "score": 0.7824074074074073,
+      "rrf_score": 0.02565270188221008,
+      "normalized_rrf": 0.7824074074074073,
+      "bm25_rank": 48,
+      "bm25_score": 4.56627955641201,
+      "semantic_rank": 1,
+      "semantic_score": 0.5387872457504272,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 2,
+      "name_feasible": null,
+      "rank": 2
+    },
+    {
+      "recipe_id": "985",
+      "title": "Chicken Divan",
+      "score": 0.7611408199643493,
+      "rrf_score": 0.024955436720142603,
+      "normalized_rrf": 0.7611408199643493,
+      "bm25_rank": 42,
+      "bm25_score": 4.743762303169053,
+      "semantic_rank": 6,
+      "semantic_score": 0.47567760944366455,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 9,
+      "name_feasible": null,
+      "rank": 3
+    },
+    {
+      "recipe_id": "518",
+      "title": "Herb Butter",
+      "score": 0.7566102198455139,
+      "rrf_score": 0.024806892453951276,
+      "normalized_rrf": 0.7566102198455139,
+      "bm25_rank": 39,
+      "bm25_score": 4.983375665277453,
+      "semantic_rank": 8,
+      "semantic_score": 0.459492564201355,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 5,
+      "name_feasible": null,
+      "rank": 4
+    },
+    {
+      "recipe_id": "769",
+      "title": "Spanakopeta(Spinach Squares)",
+      "score": 0.7465034965034965,
+      "rrf_score": 0.024475524475524476,
+      "normalized_rrf": 0.7465034965034965,
+      "bm25_rank": 5,
+      "bm25_score": 9.75363057844596,
+      "semantic_rank": 50,
+      "semantic_score": 0.34829282760620117,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 11,
+      "name_feasible": null,
+      "rank": 5
+    }
+  ],
+  "evidence": [
+    {
+      "recipe_id": "769",
+      "title": "Spanakopeta(Spinach Squares)",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=138725",
+      "retrieval_rank": 5,
+      "statements": [
+        "melted butter or margarine"
+      ]
+    }
+  ],
+  "retrieval_seconds": 0.061840797000058956,
+  "generation_seconds": 0.9220348499998181
+}
+{
+  "question": "Find a low calorie dessert.",
+  "query_type": "nutrition",
+  "answer": "Low-Calorie Pumpkin Pie [Recipe 459]:\nMakes 8 servings (112 calories).",
+  "answer_status": "EXTRACTED_FROM_SOURCE",
+  "generated_answer": "A chocolate cake",
+  "generation_verified": false,
+  "retrieved_recipes": [
+    {
+      "recipe_id": "983",
+      "title": "Coconut Cream Pie(Low Calorie)",
+      "score": 1.0,
+      "rrf_score": 0.03278688524590164,
+      "normalized_rrf": 1.0,
+      "bm25_rank": 1,
+      "bm25_score": 9.663130864154887,
+      "semantic_rank": 1,
+      "semantic_score": 0.53217613697052,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 5,
+      "name_feasible": null,
+      "rank": 1
+    },
+    {
+      "recipe_id": "459",
+      "title": "Low-Calorie Pumpkin Pie",
+      "score": 0.9533577533577533,
+      "rrf_score": 0.03125763125763126,
+      "normalized_rrf": 0.9533577533577533,
+      "bm25_rank": 5,
+      "bm25_score": 7.13402290751144,
+      "semantic_rank": 3,
+      "semantic_score": 0.49328696727752686,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 9,
+      "name_feasible": null,
+      "rank": 2
+    },
+    {
+      "recipe_id": "14",
+      "title": "Pink Stuff(Frozen Dessert)",
+      "score": 0.866337630942788,
+      "rrf_score": 0.028404512489927477,
+      "normalized_rrf": 0.866337630942788,
+      "bm25_rank": 8,
+      "bm25_score": 5.328997509033324,
+      "semantic_rank": 13,
+      "semantic_score": 0.4503306746482849,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 5,
+      "name_feasible": null,
+      "rank": 3
+    },
+    {
+      "recipe_id": "762",
+      "title": "Barbara Mandrell'S Four Layer Dessert",
+      "score": 0.8234572230014024,
+      "rrf_score": 0.02699859747545582,
+      "normalized_rrf": 0.8234572230014024,
+      "bm25_rank": 32,
+      "bm25_score": 3.1057524545508457,
+      "semantic_rank": 2,
+      "semantic_score": 0.5012688636779785,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 9,
+      "name_feasible": null,
+      "rank": 4
+    },
+    {
+      "recipe_id": "220",
+      "title": "Any Flavor Pan Dessert",
+      "score": 0.7041847041847041,
+      "rrf_score": 0.023088023088023088,
+      "normalized_rrf": 0.7041847041847041,
+      "bm25_rank": 17,
+      "bm25_score": 4.007761187033992,
+      "semantic_rank": 39,
+      "semantic_score": 0.4243425130844116,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 8,
+      "name_feasible": null,
+      "rank": 5
+    }
+  ],
+  "evidence": [
+    {
+      "recipe_id": "459",
+      "title": "Low-Calorie Pumpkin Pie",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=326649",
+      "retrieval_rank": 2,
+      "statements": [
+        "Makes 8 servings (112 calories)."
+      ]
+    }
+  ],
+  "retrieval_seconds": 0.05407209699978921,
+  "generation_seconds": 0.22352155299995502
+}
+{
+  "question": "How do I make pancakes?",
+  "query_type": "cooking_instruction",
+  "answer": "Pancakes [Recipe 884]:\nBeat egg until fluffy.\nBeat in remaining ingredients until smooth.\nFor thinner pancakes, add 1/4 cup milk.\nCook on griddle or skillet until golden brown.\nMakes about 9 pancakes.",
+  "answer_status": "EXTRACTED_FROM_SOURCE",
+  "generated_answer": "Beat egg until fluffy. Beat in remaining ingredients until smooth. For thinner pancakes, add 1/4 cup milk. Cook on griddle or skillet until golden brown.",
+  "generation_verified": false,
+  "retrieved_recipes": [
+    {
+      "recipe_id": "884",
+      "title": "Pancakes",
+      "score": 0.9838709677419354,
+      "rrf_score": 0.03225806451612903,
+      "normalized_rrf": 0.9838709677419354,
+      "bm25_rank": 2,
+      "bm25_score": 8.853023850735005,
+      "semantic_rank": 2,
+      "semantic_score": 0.8045008778572083,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 8,
+      "name_feasible": null,
+      "rank": 1
+    },
+    {
+      "recipe_id": "218",
+      "title": "Colonial Cheese Biscuits",
+      "score": 0.9692307692307693,
+      "rrf_score": 0.03177805800756621,
+      "normalized_rrf": 0.9692307692307693,
+      "bm25_rank": 1,
+      "bm25_score": 9.772045894242941,
+      "semantic_rank": 5,
+      "semantic_score": 0.6849879026412964,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 6,
+      "name_feasible": null,
+      "rank": 2
+    },
+    {
+      "recipe_id": "100",
+      "title": "Pancakes",
+      "score": 0.9485294117647058,
+      "rrf_score": 0.031099324975891997,
+      "normalized_rrf": 0.9485294117647058,
+      "bm25_rank": 8,
+      "bm25_score": 5.806046067206214,
+      "semantic_rank": 1,
+      "semantic_score": 0.8091285824775696,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 7,
+      "name_feasible": null,
+      "rank": 3
+    },
+    {
+      "recipe_id": "175",
+      "title": "Mom'S Pancakes",
+      "score": 0.9198412698412697,
+      "rrf_score": 0.030158730158730156,
+      "normalized_rrf": 0.9198412698412697,
+      "bm25_rank": 10,
+      "bm25_score": 5.191805964983144,
+      "semantic_rank": 3,
+      "semantic_score": 0.7129548788070679,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 7,
+      "name_feasible": null,
+      "rank": 4
+    },
+    {
+      "recipe_id": "268",
+      "title": "Paw Paw'S Pancakes",
+      "score": 0.9041501976284585,
+      "rrf_score": 0.02964426877470356,
+      "normalized_rrf": 0.9041501976284585,
+      "bm25_rank": 9,
+      "bm25_score": 5.353628068249884,
+      "semantic_rank": 6,
+      "semantic_score": 0.6425336003303528,
+      "coverage": null,
+      "matched_ingredients": null,
+      "missing_ingredients": null,
+      "required_count": 6,
+      "name_feasible": null,
+      "rank": 5
+    }
+  ],
+  "evidence": [
+    {
+      "recipe_id": "884",
+      "title": "Pancakes",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=920329",
+      "retrieval_rank": 1,
+      "statements": [
+        "Beat egg until fluffy.",
+        "Beat in remaining ingredients until smooth.",
+        "For thinner pancakes, add 1/4 cup milk.",
+        "Cook on griddle or skillet until golden brown.",
+        "Makes about 9 pancakes."
+      ]
+    },
+    {
+      "recipe_id": "218",
+      "title": "Colonial Cheese Biscuits",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=637467",
+      "retrieval_rank": 2,
+      "statements": [
+        "These pancakes are as big as a dinner plate and formerly even bigger (12-inches in diameter!).",
+        "Nowadays you may find such big pancakes on the menu of a restaurant, but at home, we make them the dinner plate size.",
+        "They are either eaten as a savory (with smoked sausage or bacon) or as a sweet (plain with molasses or golden syrup or with apples).",
+        "Pancakes are best when made with yeast and they should be served piping hot.",
+        "Use two skillets when available. Keep the pancakes hot on steam, or covered in the oven.",
+        "Cold pancakes are awful!",
+        "The following recipe is a luxury one, for special occasions, as many eggs are used in preparing (instead of yeast)."
+      ]
+    },
+    {
+      "recipe_id": "100",
+      "title": "Pancakes",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=57556",
+      "retrieval_rank": 3,
+      "statements": [
+        "Mix dry ingredients.",
+        "Add egg, margarine and buttermilk. Stir by hand until well blended.",
+        "Pour onto non-stick pan or griddle with a little oil added.",
+        "Cook until bubbly and turn over."
+      ]
+    },
+    {
+      "recipe_id": "175",
+      "title": "Mom'S Pancakes",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=440419",
+      "retrieval_rank": 4,
+      "statements": [
+        "Sift flour with baking powder, salt and sugar into a medium bowl.",
+        "With rotary beater, beat egg.",
+        "Add milk and butter; beat until well mixed.",
+        "Pour this into dry ingredients; beat only until combined.",
+        "Batter will be lumpy."
+      ]
+    },
+    {
+      "recipe_id": "268",
+      "title": "Paw Paw'S Pancakes",
+      "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=464949",
+      "retrieval_rank": 5,
+      "statements": [
+        "Beat eggs.",
+        "Add sugar and mix well.",
+        "Stir in flour and milk. Beat until smooth.",
+        "Add melted oleo and stir thoroughly.",
+        "Add vanilla.",
+        "Pour onto preheated skillet or griddle.",
+        "Turn when bubbles appear."
+      ]
+    }
+  ],
+  "retrieval_seconds": 0.06233152799995878,
+  "generation_seconds": 1.5327187950001644
+}
+RAG V3 DEMO COMPLETED

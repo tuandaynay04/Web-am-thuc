@@ -1,0 +1,3218 @@
+[
+  {
+    "query_id": "N016",
+    "query": {
+      "query_id": "N016",
+      "query_type": "ingredient_search",
+      "query_text": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+      "ingredients": [
+        "flour",
+        "egg",
+        "buttermilk"
+      ],
+      "query_origin": "NEW_AI_ASSISTED",
+      "annotation_method": "AI_ASSISTED",
+      "independent_annotation": false,
+      "previously_evaluated": false,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "supervisor_approval": "PENDING",
+      "relevant_recipe_ids": [],
+      "proposed_relevant_recipe_ids": [
+        "188",
+        "326",
+        "865",
+        "904"
+      ],
+      "proposed_non_relevant_recipe_ids": [],
+      "uncertain_recipe_ids": [
+        "100",
+        "145",
+        "175",
+        "203",
+        "320",
+        "407",
+        "45",
+        "485",
+        "545",
+        "597",
+        "6",
+        "601",
+        "791",
+        "792",
+        "855",
+        "884",
+        "991"
+      ]
+    },
+    "results": {
+      "C1": {
+        "query_id": "N016",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+        "ingredients": [
+          "flour",
+          "egg",
+          "buttermilk"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "188",
+          "326",
+          "865",
+          "904"
+        ],
+        "retrieved_recipe_ids": [
+          "188",
+          "100",
+          "203",
+          "485",
+          "6"
+        ],
+        "matched_positive_ids": [
+          "188"
+        ],
+        "positive_count": 4,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 0.25,
+        "draft_hit_at_5": 1,
+        "returned_positive_count": 1,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 4,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 4,
+        "coverage_values": [
+          0.6666666666666666,
+          0.42857142857142855,
+          0.375,
+          0.42857142857142855,
+          0.3333333333333333
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.00575747800002091,
+        "total_seconds": 0.00575747800002091,
+        "top_5": [
+          {
+            "recipe_id": "188",
+            "title": "Homemade Noodles",
+            "score": 0.7612612612612613,
+            "bm25_rank": 14,
+            "bm25_score": 7.087408475280014,
+            "coverage": 0.6666666666666666,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "water"
+            ],
+            "rank": 1
+          },
+          {
+            "recipe_id": "100",
+            "title": "Pancakes",
+            "score": 0.7523809523809524,
+            "bm25_rank": 3,
+            "bm25_score": 9.614528485045097,
+            "coverage": 0.42857142857142855,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "margarine, melted",
+              "salt",
+              "soda",
+              "sugar"
+            ],
+            "rank": 2
+          },
+          {
+            "recipe_id": "203",
+            "title": "Nana'S Cornbread(For 9-Inch Iron Skillet Or 8 X 8-Inch Pan)",
+            "score": 0.7403225806451613,
+            "bm25_rank": 2,
+            "bm25_score": 11.546917674187663,
+            "coverage": 0.375,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "bacon fat",
+              "baking soda",
+              "corn meal",
+              "salt",
+              "to 2 tbsp. sugar"
+            ],
+            "rank": 3
+          },
+          {
+            "recipe_id": "485",
+            "title": "Oyster Fritters",
+            "score": 0.7259740259740259,
+            "bm25_rank": 6,
+            "bm25_score": 9.160189667037333,
+            "coverage": 0.42857142857142855,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "baking powder",
+              "baking soda",
+              "oysters (reserve juice)",
+              "salt to taste"
+            ],
+            "rank": 4
+          },
+          {
+            "recipe_id": "6",
+            "title": "Rhubarb Coffee Cake",
+            "score": 0.7052083333333333,
+            "bm25_rank": 4,
+            "bm25_score": 9.509074404130441,
+            "coverage": 0.3333333333333333,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "butter",
+              "rhubarb, finely cut",
+              "salt",
+              "soda",
+              "sugar",
+              "vanilla"
+            ],
+            "rank": 5
+          }
+        ]
+      },
+      "C2": {
+        "query_id": "N016",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+        "ingredients": [
+          "flour",
+          "egg",
+          "buttermilk"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "188",
+          "326",
+          "865",
+          "904"
+        ],
+        "retrieved_recipe_ids": [
+          "100",
+          "865",
+          "326",
+          "884",
+          "904"
+        ],
+        "matched_positive_ids": [
+          "326",
+          "865",
+          "904"
+        ],
+        "positive_count": 4,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 0.75,
+        "draft_hit_at_5": 1,
+        "returned_positive_count": 3,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 2,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 2,
+        "coverage_values": [
+          0.42857142857142855,
+          0.2,
+          0.2857142857142857,
+          0.25,
+          0.2222222222222222
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.07174243800000113,
+        "total_seconds": 0.07174243800000113,
+        "top_5": [
+          {
+            "recipe_id": "100",
+            "title": "Pancakes",
+            "score": 0.7570660522273425,
+            "rrf_score": 0.03200204813108039,
+            "normalized_rrf": 0.9760624679979518,
+            "bm25_rank": 3,
+            "bm25_score": 9.614528485045097,
+            "semantic_rank": 2,
+            "semantic_score": 0.612096905708313,
+            "coverage": 0.42857142857142855,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg",
+              "flour"
+            ],
+            "missing_ingredients": [
+              "margarine, melted",
+              "salt",
+              "soda",
+              "sugar"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 1
+          },
+          {
+            "recipe_id": "865",
+            "title": "Buttermilk Cake",
+            "score": 0.6615384615384616,
+            "rrf_score": 0.03177805800756621,
+            "normalized_rrf": 0.9692307692307693,
+            "bm25_rank": 5,
+            "bm25_score": 9.301486476677036,
+            "semantic_rank": 1,
+            "semantic_score": 0.6812052726745605,
+            "coverage": 0.2,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "all-purpose flour",
+              "almond flavoring",
+              "baking powder",
+              "baking soda",
+              "crisco",
+              "salt",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 10,
+            "name_feasible": false,
+            "rank": 2
+          },
+          {
+            "recipe_id": "326",
+            "title": "Old Time Buttermilk Pie",
+            "score": 0.5800516215912916,
+            "rrf_score": 0.025451688923802042,
+            "normalized_rrf": 0.7762765121759623,
+            "bm25_rank": 7,
+            "bm25_score": 9.00843086996369,
+            "semantic_rank": 35,
+            "semantic_score": 0.5093694925308228,
+            "coverage": 0.2857142857142857,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "butter",
+              "flour, rounded",
+              "inch unbaked pie shell",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 3
+          },
+          {
+            "recipe_id": "884",
+            "title": "Pancakes",
+            "score": 0.5500883652430043,
+            "rrf_score": 0.02459499263622975,
+            "normalized_rrf": 0.7501472754050073,
+            "bm25_rank": 10,
+            "bm25_score": 7.833158381053192,
+            "semantic_rank": 37,
+            "semantic_score": 0.506952702999115,
+            "coverage": 0.25,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "all-purpose flour",
+              "baking powder",
+              "baking soda",
+              "oil",
+              "salt",
+              "sugar"
+            ],
+            "required_count": 8,
+            "name_feasible": false,
+            "rank": 4
+          },
+          {
+            "recipe_id": "904",
+            "title": "Buttermilk Brownie Cake",
+            "score": 0.5260555555555555,
+            "rrf_score": 0.02388888888888889,
+            "normalized_rrf": 0.7286111111111111,
+            "bm25_rank": 12,
+            "bm25_score": 7.359480301133351,
+            "semantic_rank": 40,
+            "semantic_score": 0.5042721033096313,
+            "coverage": 0.2222222222222222,
+            "matched_ingredients": [
+              "buttermilk",
+              "flour"
+            ],
+            "missing_ingredients": [
+              "butter",
+              "cocoa",
+              "salt",
+              "slightly beaten eggs",
+              "soda",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 9,
+            "name_feasible": false,
+            "rank": 5
+          }
+        ]
+      },
+      "C3": {
+        "query_id": "N016",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+        "ingredients": [
+          "flour",
+          "egg",
+          "buttermilk"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "188",
+          "326",
+          "865",
+          "904"
+        ],
+        "retrieved_recipe_ids": [
+          "100",
+          "865",
+          "326",
+          "884",
+          "904"
+        ],
+        "matched_positive_ids": [
+          "326",
+          "865",
+          "904"
+        ],
+        "positive_count": 4,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 0.75,
+        "draft_hit_at_5": 1,
+        "returned_positive_count": 3,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 2,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 2,
+        "coverage_values": [
+          0.42857142857142855,
+          0.2,
+          0.2857142857142857,
+          0.25,
+          0.2222222222222222
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.07525803599997971,
+        "total_seconds": 0.07544495199999801,
+        "top_5": [
+          {
+            "recipe_id": "100",
+            "title": "Pancakes",
+            "score": 0.7570660522273425,
+            "rrf_score": 0.03200204813108039,
+            "normalized_rrf": 0.9760624679979518,
+            "bm25_rank": 3,
+            "bm25_score": 9.614528485045097,
+            "semantic_rank": 2,
+            "semantic_score": 0.612096905708313,
+            "coverage": 0.42857142857142855,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg",
+              "flour"
+            ],
+            "missing_ingredients": [
+              "margarine, melted",
+              "salt",
+              "soda",
+              "sugar"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 1
+          },
+          {
+            "recipe_id": "865",
+            "title": "Buttermilk Cake",
+            "score": 0.6615384615384616,
+            "rrf_score": 0.03177805800756621,
+            "normalized_rrf": 0.9692307692307693,
+            "bm25_rank": 5,
+            "bm25_score": 9.301486476677036,
+            "semantic_rank": 1,
+            "semantic_score": 0.6812052726745605,
+            "coverage": 0.2,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "all-purpose flour",
+              "almond flavoring",
+              "baking powder",
+              "baking soda",
+              "crisco",
+              "salt",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 10,
+            "name_feasible": false,
+            "rank": 2
+          },
+          {
+            "recipe_id": "326",
+            "title": "Old Time Buttermilk Pie",
+            "score": 0.5800516215912916,
+            "rrf_score": 0.025451688923802042,
+            "normalized_rrf": 0.7762765121759623,
+            "bm25_rank": 7,
+            "bm25_score": 9.00843086996369,
+            "semantic_rank": 35,
+            "semantic_score": 0.5093694925308228,
+            "coverage": 0.2857142857142857,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "butter",
+              "flour, rounded",
+              "inch unbaked pie shell",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 3
+          },
+          {
+            "recipe_id": "884",
+            "title": "Pancakes",
+            "score": 0.5500883652430043,
+            "rrf_score": 0.02459499263622975,
+            "normalized_rrf": 0.7501472754050073,
+            "bm25_rank": 10,
+            "bm25_score": 7.833158381053192,
+            "semantic_rank": 37,
+            "semantic_score": 0.506952702999115,
+            "coverage": 0.25,
+            "matched_ingredients": [
+              "buttermilk",
+              "egg"
+            ],
+            "missing_ingredients": [
+              "all-purpose flour",
+              "baking powder",
+              "baking soda",
+              "oil",
+              "salt",
+              "sugar"
+            ],
+            "required_count": 8,
+            "name_feasible": false,
+            "rank": 4
+          },
+          {
+            "recipe_id": "904",
+            "title": "Buttermilk Brownie Cake",
+            "score": 0.5260555555555555,
+            "rrf_score": 0.02388888888888889,
+            "normalized_rrf": 0.7286111111111111,
+            "bm25_rank": 12,
+            "bm25_score": 7.359480301133351,
+            "semantic_rank": 40,
+            "semantic_score": 0.5042721033096313,
+            "coverage": 0.2222222222222222,
+            "matched_ingredients": [
+              "buttermilk",
+              "flour"
+            ],
+            "missing_ingredients": [
+              "butter",
+              "cocoa",
+              "salt",
+              "slightly beaten eggs",
+              "soda",
+              "sugar",
+              "vanilla"
+            ],
+            "required_count": 9,
+            "name_feasible": false,
+            "rank": 5
+          }
+        ]
+      }
+    },
+    "assistant": {
+      "question": "Find recipes using these available ingredients: flour, egg, buttermilk.",
+      "query_type": "ingredient_search",
+      "answer": "Pancakes [Recipe 100]: coverage=42.9%; missing ingredients: margarine, melted, salt, soda, sugar.\nOld Time Buttermilk Pie [Recipe 326]: coverage=28.6%; missing ingredients: butter, flour, rounded, inch unbaked pie shell, sugar, vanilla.\nPancakes [Recipe 884]: coverage=25.0%; missing ingredients: all-purpose flour, baking powder, baking soda, oil, salt, sugar.\nButtermilk Brownie Cake [Recipe 904]: coverage=22.2%; missing ingredients: butter, cocoa, salt, slightly beaten eggs, soda, sugar, vanilla.\nButtermilk Cake [Recipe 865]: coverage=20.0%; missing ingredients: all-purpose flour, almond flavoring, baking powder, baking soda, crisco, salt, sugar, vanilla.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "generated_answer": null,
+      "generation_verified": false,
+      "retrieval_method": "HYBRID_RRF",
+      "retrieved_recipes": [
+        {
+          "recipe_id": "100",
+          "title": "Pancakes",
+          "score": 0.7570660522273425,
+          "rrf_score": 0.03200204813108039,
+          "normalized_rrf": 0.9760624679979518,
+          "bm25_rank": 3,
+          "bm25_score": 9.614528485045097,
+          "semantic_rank": 2,
+          "semantic_score": 0.612096905708313,
+          "coverage": 0.42857142857142855,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "margarine, melted",
+            "salt",
+            "soda",
+            "sugar"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "865",
+          "title": "Buttermilk Cake",
+          "score": 0.6615384615384616,
+          "rrf_score": 0.03177805800756621,
+          "normalized_rrf": 0.9692307692307693,
+          "bm25_rank": 5,
+          "bm25_score": 9.301486476677036,
+          "semantic_rank": 1,
+          "semantic_score": 0.6812052726745605,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "almond flavoring",
+            "baking powder",
+            "baking soda",
+            "crisco",
+            "salt",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "326",
+          "title": "Old Time Buttermilk Pie",
+          "score": 0.5800516215912916,
+          "rrf_score": 0.025451688923802042,
+          "normalized_rrf": 0.7762765121759623,
+          "bm25_rank": 7,
+          "bm25_score": 9.00843086996369,
+          "semantic_rank": 35,
+          "semantic_score": 0.5093694925308228,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "flour, rounded",
+            "inch unbaked pie shell",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "884",
+          "title": "Pancakes",
+          "score": 0.5500883652430043,
+          "rrf_score": 0.02459499263622975,
+          "normalized_rrf": 0.7501472754050073,
+          "bm25_rank": 10,
+          "bm25_score": 7.833158381053192,
+          "semantic_rank": 37,
+          "semantic_score": 0.506952702999115,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "baking powder",
+            "baking soda",
+            "oil",
+            "salt",
+            "sugar"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "904",
+          "title": "Buttermilk Brownie Cake",
+          "score": 0.5260555555555555,
+          "rrf_score": 0.02388888888888889,
+          "normalized_rrf": 0.7286111111111111,
+          "bm25_rank": 12,
+          "bm25_score": 7.359480301133351,
+          "semantic_rank": 40,
+          "semantic_score": 0.5042721033096313,
+          "coverage": 0.2222222222222222,
+          "matched_ingredients": [
+            "buttermilk",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "cocoa",
+            "salt",
+            "slightly beaten eggs",
+            "soda",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "evidence": [
+        {
+          "recipe_id": "100",
+          "title": "Pancakes",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=57556",
+          "retrieval_rank": 1,
+          "coverage": 0.42857142857142855,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "margarine, melted",
+            "salt",
+            "soda",
+            "sugar"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "326",
+          "title": "Old Time Buttermilk Pie",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=11665",
+          "retrieval_rank": 3,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "flour, rounded",
+            "inch unbaked pie shell",
+            "sugar",
+            "vanilla"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "884",
+          "title": "Pancakes",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=920329",
+          "retrieval_rank": 4,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "baking powder",
+            "baking soda",
+            "oil",
+            "salt",
+            "sugar"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "904",
+          "title": "Buttermilk Brownie Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=913506",
+          "retrieval_rank": 5,
+          "coverage": 0.2222222222222222,
+          "matched_ingredients": [
+            "buttermilk",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "cocoa",
+            "salt",
+            "slightly beaten eggs",
+            "soda",
+            "sugar",
+            "vanilla"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "865",
+          "title": "Buttermilk Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=483460",
+          "retrieval_rank": 2,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "buttermilk",
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "almond flavoring",
+            "baking powder",
+            "baking soda",
+            "crisco",
+            "salt",
+            "sugar",
+            "vanilla"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "retrieval_seconds": 0.07525803599997971,
+      "generation_seconds": 0.0
+    },
+    "ordered_matches": {
+      "C1": true,
+      "C2": true,
+      "C3": true
+    },
+    "status_match": true
+  },
+  {
+    "query_id": "N029",
+    "query": {
+      "query_id": "N029",
+      "query_type": "ingredient_search",
+      "query_text": "Find recipes using these available ingredients: pineapple, coconut, milk, sugar.",
+      "ingredients": [
+        "pineapple",
+        "coconut",
+        "milk",
+        "sugar"
+      ],
+      "query_origin": "NEW_AI_ASSISTED",
+      "annotation_method": "AI_ASSISTED",
+      "independent_annotation": false,
+      "previously_evaluated": false,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "supervisor_approval": "PENDING",
+      "relevant_recipe_ids": [],
+      "proposed_relevant_recipe_ids": [
+        "173"
+      ],
+      "proposed_non_relevant_recipe_ids": [],
+      "uncertain_recipe_ids": [
+        "147",
+        "218",
+        "258",
+        "294",
+        "309",
+        "333",
+        "363",
+        "367",
+        "394",
+        "440",
+        "453",
+        "516",
+        "557",
+        "563",
+        "597",
+        "633",
+        "64",
+        "686",
+        "730",
+        "755",
+        "819",
+        "921",
+        "924",
+        "974",
+        "983",
+        "999"
+      ]
+    },
+    "results": {
+      "C1": {
+        "query_id": "N029",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: pineapple, coconut, milk, sugar.",
+        "ingredients": [
+          "pineapple",
+          "coconut",
+          "milk",
+          "sugar"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "173"
+        ],
+        "retrieved_recipe_ids": [
+          "173",
+          "394",
+          "563",
+          "453",
+          "983"
+        ],
+        "matched_positive_ids": [
+          "173"
+        ],
+        "positive_count": 1,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 1.0,
+        "draft_hit_at_5": 1,
+        "returned_positive_count": 1,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 4,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 4,
+        "coverage_values": [
+          0.42857142857142855,
+          0.42857142857142855,
+          0.125,
+          0.2857142857142857,
+          0.2
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.004170858000009048,
+        "total_seconds": 0.004170858000009048,
+        "top_5": [
+          {
+            "recipe_id": "173",
+            "title": "Coconut Pie",
+            "score": 0.7345054945054945,
+            "bm25_rank": 5,
+            "bm25_score": 7.671216561566399,
+            "coverage": 0.42857142857142855,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "egg",
+              "melted butter",
+              "self-rising flour",
+              "vanilla"
+            ],
+            "rank": 1
+          },
+          {
+            "recipe_id": "394",
+            "title": "Coconut Custard Pie",
+            "score": 0.7018633540372672,
+            "bm25_rank": 9,
+            "bm25_score": 7.377567955819199,
+            "coverage": 0.42857142857142855,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "bisquick",
+              "egg",
+              "softened oleo",
+              "vanilla"
+            ],
+            "rank": 2
+          },
+          {
+            "recipe_id": "563",
+            "title": "Ambrosia",
+            "score": 0.6309523809523809,
+            "bm25_rank": 3,
+            "bm25_score": 8.859257435832633,
+            "coverage": 0.125,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "flaked coconut",
+              "mandarin orange segments, drained",
+              "miniature marshmallows",
+              "nuts",
+              "pineapple chunks, drained",
+              "seedless grapes",
+              "sour cream or vanilla yogurt"
+            ],
+            "rank": 3
+          },
+          {
+            "recipe_id": "453",
+            "title": "Coconut Cream Pie Or Lemon Meringue Pie",
+            "score": 0.6297786720321932,
+            "bm25_rank": 11,
+            "bm25_score": 7.045176446843568,
+            "coverage": 0.2857142857142857,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "butter",
+              "coconut flavoring",
+              "cornstarch",
+              "eggs, separated",
+              "unbaked pie shell"
+            ],
+            "rank": 4
+          },
+          {
+            "recipe_id": "983",
+            "title": "Coconut Cream Pie(Low Calorie)",
+            "score": 0.626268656716418,
+            "bm25_rank": 7,
+            "bm25_score": 7.587916221500705,
+            "coverage": 0.2,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "baked pie crust",
+              "boxes sugar-free instant vanilla pudding",
+              "cool whip (lite)",
+              "low-fat milk"
+            ],
+            "rank": 5
+          }
+        ]
+      },
+      "C2": {
+        "query_id": "N029",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: pineapple, coconut, milk, sugar.",
+        "ingredients": [
+          "pineapple",
+          "coconut",
+          "milk",
+          "sugar"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "173"
+        ],
+        "retrieved_recipe_ids": [
+          "563",
+          "258",
+          "557",
+          "363",
+          "516"
+        ],
+        "matched_positive_ids": [],
+        "positive_count": 1,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 0.0,
+        "draft_hit_at_5": 0,
+        "returned_positive_count": 0,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 5,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 5,
+        "coverage_values": [
+          0.125,
+          0.25,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.06611154899997018,
+        "total_seconds": 0.06611154899997018,
+        "top_5": [
+          {
+            "recipe_id": "563",
+            "title": "Ambrosia",
+            "score": 0.5692261904761905,
+            "rrf_score": 0.028373015873015873,
+            "normalized_rrf": 0.865376984126984,
+            "bm25_rank": 3,
+            "bm25_score": 8.859257435832633,
+            "semantic_rank": 20,
+            "semantic_score": 0.5731483101844788,
+            "coverage": 0.125,
+            "matched_ingredients": [
+              "sugar"
+            ],
+            "missing_ingredients": [
+              "flaked coconut",
+              "mandarin orange segments, drained",
+              "miniature marshmallows",
+              "nuts",
+              "pineapple chunks, drained",
+              "seedless grapes",
+              "sour cream or vanilla yogurt"
+            ],
+            "required_count": 8,
+            "name_feasible": false,
+            "rank": 1
+          },
+          {
+            "recipe_id": "258",
+            "title": "Pineapple Souffle",
+            "score": 0.5664123376623377,
+            "rrf_score": 0.02548701298701299,
+            "normalized_rrf": 0.7773538961038962,
+            "bm25_rank": 20,
+            "bm25_score": 6.1762554722612535,
+            "semantic_rank": 17,
+            "semantic_score": 0.5788918137550354,
+            "coverage": 0.25,
+            "matched_ingredients": [
+              "milk",
+              "sugar"
+            ],
+            "missing_ingredients": [
+              "butter",
+              "cinnamon",
+              "egg",
+              "pineapple, drained",
+              "roasted pecans",
+              "slices bread, cubed"
+            ],
+            "required_count": 8,
+            "name_feasible": false,
+            "rank": 2
+          },
+          {
+            "recipe_id": "557",
+            "title": "Skillet Pineapple Upside-Down Cake",
+            "score": 0.5383840256129413,
+            "rrf_score": 0.027432808155699723,
+            "normalized_rrf": 0.8367006487488415,
+            "bm25_rank": 23,
+            "bm25_score": 5.982047394364867,
+            "semantic_rank": 5,
+            "semantic_score": 0.6147079467773438,
+            "coverage": 0.09090909090909091,
+            "matched_ingredients": [
+              "sugar"
+            ],
+            "missing_ingredients": [
+              "baking powder",
+              "brown sugar",
+              "butter",
+              "cake flour, sifted",
+              "egg",
+              "maraschino cherries",
+              "salt",
+              "scalded milk",
+              "slices canned pineapple",
+              "vanilla"
+            ],
+            "required_count": 11,
+            "name_feasible": false,
+            "rank": 3
+          },
+          {
+            "recipe_id": "363",
+            "title": "Carrot-Pineapple Bread",
+            "score": 0.5175517551755174,
+            "rrf_score": 0.02629443272196072,
+            "normalized_rrf": 0.8019801980198019,
+            "bm25_rank": 41,
+            "bm25_score": 5.281331045694135,
+            "semantic_rank": 1,
+            "semantic_score": 0.6828821897506714,
+            "coverage": 0.09090909090909091,
+            "matched_ingredients": [
+              "sugar"
+            ],
+            "missing_ingredients": [
+              "cinnamon",
+              "crushed pineapple",
+              "egg",
+              "flour",
+              "grated carrots",
+              "nuts",
+              "oil",
+              "salt",
+              "soda",
+              "vanilla"
+            ],
+            "required_count": 11,
+            "name_feasible": false,
+            "rank": 4
+          },
+          {
+            "recipe_id": "516",
+            "title": "Layered Banana Pineapple Dessert",
+            "score": 0.5114909934011056,
+            "rrf_score": 0.02552166934189406,
+            "normalized_rrf": 0.7784109149277687,
+            "bm25_rank": 29,
+            "bm25_score": 5.685343350747388,
+            "semantic_rank": 10,
+            "semantic_score": 0.5922223925590515,
+            "coverage": 0.1111111111111111,
+            "matched_ingredients": [
+              "sugar"
+            ],
+            "missing_ingredients": [
+              "banana",
+              "cold milk",
+              "cream cheese, softened",
+              "crushed pineapple, drained",
+              "graham cracker crumbs",
+              "margarine or butter, melted",
+              "tub cool whip, thawed",
+              "vanilla instant pudding and pie filling"
+            ],
+            "required_count": 9,
+            "name_feasible": false,
+            "rank": 5
+          }
+        ]
+      },
+      "C3": {
+        "query_id": "N029",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: pineapple, coconut, milk, sugar.",
+        "ingredients": [
+          "pineapple",
+          "coconut",
+          "milk",
+          "sugar"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "173"
+        ],
+        "retrieved_recipe_ids": [
+          "563",
+          "258",
+          "557",
+          "363",
+          "516"
+        ],
+        "matched_positive_ids": [],
+        "positive_count": 1,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 0.0,
+        "draft_hit_at_5": 0,
+        "returned_positive_count": 0,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 5,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 5,
+        "coverage_values": [
+          0.125,
+          0.25,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.1111111111111111
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.052228530000036244,
+        "total_seconds": 0.052380956999968475,
+        "top_5": [
+          {
+            "recipe_id": "563",
+            "title": "Ambrosia",
+            "score": 0.5692261904761905,
+            "rrf_score": 0.028373015873015873,
+            "normalized_rrf": 0.865376984126984,
+            "bm25_rank": 3,
+            "bm25_score": 8.859257435832633,
+            "semantic_rank": 20,
+            "semantic_score": 0.5731483101844788,
+            "coverage": 0.125,
+            "matched_ingredients": [
+              "sugar"
+            ],
+            "missing_ingredients": [
+              "flaked coconut",
+              "mandarin orange segments, drained",
+              "miniature marshmallows",
+              "nuts",
+              "pineapple chunks, drained",
+              "seedless grapes",
+              "sour cream or vanilla yogurt"
+            ],
+            "required_count": 8,
+            "name_feasible": false,
+            "rank": 1
+          },
+          {
+            "recipe_id": "258",
+            "title": "Pineapple Souffle",
+            "score": 0.5664123376623377,
+            "rrf_score": 0.02548701298701299,
+            "normalized_rrf": 0.7773538961038962,
+            "bm25_rank": 20,
+            "bm25_score": 6.1762554722612535,
+            "semantic_rank": 17,
+            "semantic_score": 0.5788918137550354,
+            "coverage": 0.25,
+            "matched_ingredients": [
+              "milk",
+              "sugar"
+            ],
+            "missing_ingredients": [
+              "butter",
+              "cinnamon",
+              "egg",
+              "pineapple, drained",
+              "roasted pecans",
+              "slices bread, cubed"
+            ],
+            "required_count": 8,
+            "name_feasible": false,
+            "rank": 2
+          },
+          {
+            "recipe_id": "557",
+            "title": "Skillet Pineapple Upside-Down Cake",
+            "score": 0.5383840256129413,
+            "rrf_score": 0.027432808155699723,
+            "normalized_rrf": 0.8367006487488415,
+            "bm25_rank": 23,
+            "bm25_score": 5.982047394364867,
+            "semantic_rank": 5,
+            "semantic_score": 0.6147079467773438,
+            "coverage": 0.09090909090909091,
+            "matched_ingredients": [
+              "sugar"
+            ],
+            "missing_ingredients": [
+              "baking powder",
+              "brown sugar",
+              "butter",
+              "cake flour, sifted",
+              "egg",
+              "maraschino cherries",
+              "salt",
+              "scalded milk",
+              "slices canned pineapple",
+              "vanilla"
+            ],
+            "required_count": 11,
+            "name_feasible": false,
+            "rank": 3
+          },
+          {
+            "recipe_id": "363",
+            "title": "Carrot-Pineapple Bread",
+            "score": 0.5175517551755174,
+            "rrf_score": 0.02629443272196072,
+            "normalized_rrf": 0.8019801980198019,
+            "bm25_rank": 41,
+            "bm25_score": 5.281331045694135,
+            "semantic_rank": 1,
+            "semantic_score": 0.6828821897506714,
+            "coverage": 0.09090909090909091,
+            "matched_ingredients": [
+              "sugar"
+            ],
+            "missing_ingredients": [
+              "cinnamon",
+              "crushed pineapple",
+              "egg",
+              "flour",
+              "grated carrots",
+              "nuts",
+              "oil",
+              "salt",
+              "soda",
+              "vanilla"
+            ],
+            "required_count": 11,
+            "name_feasible": false,
+            "rank": 4
+          },
+          {
+            "recipe_id": "516",
+            "title": "Layered Banana Pineapple Dessert",
+            "score": 0.5114909934011056,
+            "rrf_score": 0.02552166934189406,
+            "normalized_rrf": 0.7784109149277687,
+            "bm25_rank": 29,
+            "bm25_score": 5.685343350747388,
+            "semantic_rank": 10,
+            "semantic_score": 0.5922223925590515,
+            "coverage": 0.1111111111111111,
+            "matched_ingredients": [
+              "sugar"
+            ],
+            "missing_ingredients": [
+              "banana",
+              "cold milk",
+              "cream cheese, softened",
+              "crushed pineapple, drained",
+              "graham cracker crumbs",
+              "margarine or butter, melted",
+              "tub cool whip, thawed",
+              "vanilla instant pudding and pie filling"
+            ],
+            "required_count": 9,
+            "name_feasible": false,
+            "rank": 5
+          }
+        ]
+      }
+    },
+    "assistant": {
+      "question": "Find recipes using these available ingredients: pineapple, coconut, milk, sugar.",
+      "query_type": "ingredient_search",
+      "answer": "Pineapple Souffle [Recipe 258]: coverage=25.0%; missing ingredients: butter, cinnamon, egg, pineapple, drained, roasted pecans, slices bread, cubed.\nAmbrosia [Recipe 563]: coverage=12.5%; missing ingredients: flaked coconut, mandarin orange segments, drained, miniature marshmallows, nuts, pineapple chunks, drained, seedless grapes, sour cream or vanilla yogurt.\nLayered Banana Pineapple Dessert [Recipe 516]: coverage=11.1%; missing ingredients: banana, cold milk, cream cheese, softened, crushed pineapple, drained, graham cracker crumbs, margarine or butter, melted, tub cool whip, thawed, vanilla instant pudding and pie filling.\nSkillet Pineapple Upside-Down Cake [Recipe 557]: coverage=9.1%; missing ingredients: baking powder, brown sugar, butter, cake flour, sifted, egg, maraschino cherries, salt, scalded milk, slices canned pineapple, vanilla.\nCarrot-Pineapple Bread [Recipe 363]: coverage=9.1%; missing ingredients: cinnamon, crushed pineapple, egg, flour, grated carrots, nuts, oil, salt, soda, vanilla.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "generated_answer": null,
+      "generation_verified": false,
+      "retrieval_method": "HYBRID_RRF",
+      "retrieved_recipes": [
+        {
+          "recipe_id": "563",
+          "title": "Ambrosia",
+          "score": 0.5692261904761905,
+          "rrf_score": 0.028373015873015873,
+          "normalized_rrf": 0.865376984126984,
+          "bm25_rank": 3,
+          "bm25_score": 8.859257435832633,
+          "semantic_rank": 20,
+          "semantic_score": 0.5731483101844788,
+          "coverage": 0.125,
+          "matched_ingredients": [
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "flaked coconut",
+            "mandarin orange segments, drained",
+            "miniature marshmallows",
+            "nuts",
+            "pineapple chunks, drained",
+            "seedless grapes",
+            "sour cream or vanilla yogurt"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "258",
+          "title": "Pineapple Souffle",
+          "score": 0.5664123376623377,
+          "rrf_score": 0.02548701298701299,
+          "normalized_rrf": 0.7773538961038962,
+          "bm25_rank": 20,
+          "bm25_score": 6.1762554722612535,
+          "semantic_rank": 17,
+          "semantic_score": 0.5788918137550354,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "milk",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "cinnamon",
+            "egg",
+            "pineapple, drained",
+            "roasted pecans",
+            "slices bread, cubed"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "557",
+          "title": "Skillet Pineapple Upside-Down Cake",
+          "score": 0.5383840256129413,
+          "rrf_score": 0.027432808155699723,
+          "normalized_rrf": 0.8367006487488415,
+          "bm25_rank": 23,
+          "bm25_score": 5.982047394364867,
+          "semantic_rank": 5,
+          "semantic_score": 0.6147079467773438,
+          "coverage": 0.09090909090909091,
+          "matched_ingredients": [
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "baking powder",
+            "brown sugar",
+            "butter",
+            "cake flour, sifted",
+            "egg",
+            "maraschino cherries",
+            "salt",
+            "scalded milk",
+            "slices canned pineapple",
+            "vanilla"
+          ],
+          "required_count": 11,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "363",
+          "title": "Carrot-Pineapple Bread",
+          "score": 0.5175517551755174,
+          "rrf_score": 0.02629443272196072,
+          "normalized_rrf": 0.8019801980198019,
+          "bm25_rank": 41,
+          "bm25_score": 5.281331045694135,
+          "semantic_rank": 1,
+          "semantic_score": 0.6828821897506714,
+          "coverage": 0.09090909090909091,
+          "matched_ingredients": [
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "cinnamon",
+            "crushed pineapple",
+            "egg",
+            "flour",
+            "grated carrots",
+            "nuts",
+            "oil",
+            "salt",
+            "soda",
+            "vanilla"
+          ],
+          "required_count": 11,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "516",
+          "title": "Layered Banana Pineapple Dessert",
+          "score": 0.5114909934011056,
+          "rrf_score": 0.02552166934189406,
+          "normalized_rrf": 0.7784109149277687,
+          "bm25_rank": 29,
+          "bm25_score": 5.685343350747388,
+          "semantic_rank": 10,
+          "semantic_score": 0.5922223925590515,
+          "coverage": 0.1111111111111111,
+          "matched_ingredients": [
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "banana",
+            "cold milk",
+            "cream cheese, softened",
+            "crushed pineapple, drained",
+            "graham cracker crumbs",
+            "margarine or butter, melted",
+            "tub cool whip, thawed",
+            "vanilla instant pudding and pie filling"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "evidence": [
+        {
+          "recipe_id": "258",
+          "title": "Pineapple Souffle",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=870995",
+          "retrieval_rank": 2,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "milk",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "cinnamon",
+            "egg",
+            "pineapple, drained",
+            "roasted pecans",
+            "slices bread, cubed"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "563",
+          "title": "Ambrosia",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=939598",
+          "retrieval_rank": 1,
+          "coverage": 0.125,
+          "matched_ingredients": [
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "flaked coconut",
+            "mandarin orange segments, drained",
+            "miniature marshmallows",
+            "nuts",
+            "pineapple chunks, drained",
+            "seedless grapes",
+            "sour cream or vanilla yogurt"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "516",
+          "title": "Layered Banana Pineapple Dessert",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=282775",
+          "retrieval_rank": 5,
+          "coverage": 0.1111111111111111,
+          "matched_ingredients": [
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "banana",
+            "cold milk",
+            "cream cheese, softened",
+            "crushed pineapple, drained",
+            "graham cracker crumbs",
+            "margarine or butter, melted",
+            "tub cool whip, thawed",
+            "vanilla instant pudding and pie filling"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "557",
+          "title": "Skillet Pineapple Upside-Down Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=698041",
+          "retrieval_rank": 3,
+          "coverage": 0.09090909090909091,
+          "matched_ingredients": [
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "baking powder",
+            "brown sugar",
+            "butter",
+            "cake flour, sifted",
+            "egg",
+            "maraschino cherries",
+            "salt",
+            "scalded milk",
+            "slices canned pineapple",
+            "vanilla"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "363",
+          "title": "Carrot-Pineapple Bread",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=588019",
+          "retrieval_rank": 4,
+          "coverage": 0.09090909090909091,
+          "matched_ingredients": [
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "cinnamon",
+            "crushed pineapple",
+            "egg",
+            "flour",
+            "grated carrots",
+            "nuts",
+            "oil",
+            "salt",
+            "soda",
+            "vanilla"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "retrieval_seconds": 0.052228530000036244,
+      "generation_seconds": 0.0
+    },
+    "ordered_matches": {
+      "C1": true,
+      "C2": true,
+      "C3": true
+    },
+    "status_match": true
+  },
+  {
+    "query_id": "N045",
+    "query": {
+      "query_id": "N045",
+      "query_type": "ingredient_search",
+      "query_text": "Find recipes using these available ingredients: rice, chicken, peas, carrot, egg, soy sauce, green onion.",
+      "ingredients": [
+        "rice",
+        "chicken",
+        "peas",
+        "carrot",
+        "egg",
+        "soy sauce",
+        "green onion"
+      ],
+      "query_origin": "NEW_AI_ASSISTED",
+      "annotation_method": "AI_ASSISTED",
+      "independent_annotation": false,
+      "previously_evaluated": false,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "supervisor_approval": "PENDING",
+      "relevant_recipe_ids": [],
+      "proposed_relevant_recipe_ids": [
+        "549"
+      ],
+      "proposed_non_relevant_recipe_ids": [],
+      "uncertain_recipe_ids": [
+        "111",
+        "126",
+        "166",
+        "181",
+        "183",
+        "188",
+        "267",
+        "295",
+        "302",
+        "303",
+        "440",
+        "457",
+        "470",
+        "476",
+        "554",
+        "657",
+        "668",
+        "78",
+        "801",
+        "934",
+        "96",
+        "98"
+      ]
+    },
+    "results": {
+      "C1": {
+        "query_id": "N045",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: rice, chicken, peas, carrot, egg, soy sauce, green onion.",
+        "ingredients": [
+          "rice",
+          "chicken",
+          "peas",
+          "carrot",
+          "egg",
+          "soy sauce",
+          "green onion"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "549"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "476",
+          "554",
+          "549",
+          "96"
+        ],
+        "matched_positive_ids": [
+          "549"
+        ],
+        "positive_count": 1,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 1.0,
+        "draft_hit_at_5": 1,
+        "returned_positive_count": 1,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 4,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 4,
+        "coverage_values": [
+          0.2857142857142857,
+          0.07692307692307693,
+          0.08333333333333333,
+          0.13333333333333333,
+          0.07142857142857142
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.007006362000026911,
+        "total_seconds": 0.007006362000026911,
+        "top_5": [
+          {
+            "recipe_id": "267",
+            "title": "Fried Rice",
+            "score": 0.6861607142857143,
+            "bm25_rank": 4,
+            "bm25_score": 18.013510504988897,
+            "coverage": 0.2857142857142857,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "cooked rice",
+              "green pepper",
+              "mushrooms",
+              "onion",
+              "salad oil"
+            ],
+            "rank": 1
+          },
+          {
+            "recipe_id": "476",
+            "title": "Turkey Vegetable Stir-Fry",
+            "score": 0.6307692307692307,
+            "bm25_rank": 1,
+            "bm25_score": 22.018028946539193,
+            "coverage": 0.07692307692307693,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "brown rice, cooked",
+              "carrot, cut into julienne strips",
+              "chicken broth",
+              "coarsely chopped, cooked turkey breast",
+              "cornstarch",
+              "green onions",
+              "ground ginger",
+              "mushrooms",
+              "slivered almonds, toasted",
+              "snow peas, thawed",
+              "stalk celery, diagonally sliced",
+              "vegetable oil"
+            ],
+            "rank": 2
+          },
+          {
+            "recipe_id": "554",
+            "title": "Cashew Chicken",
+            "score": 0.6236559139784946,
+            "bm25_rank": 2,
+            "bm25_score": 18.937063515663873,
+            "coverage": 0.08333333333333333,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "blanched cashews",
+              "chicken bouillon cube",
+              "chicken breast",
+              "cornstarch",
+              "frozen snow peas",
+              "green pepper",
+              "peanut oil",
+              "pineapple rings",
+              "powdered ginger",
+              "sherry",
+              "water"
+            ],
+            "rank": 3
+          },
+          {
+            "recipe_id": "549",
+            "title": "Chicken With Rice(Arroz Con Pollo)",
+            "score": 0.6164102564102564,
+            "bm25_rank": 5,
+            "bm25_score": 17.885851170656192,
+            "coverage": 0.13333333333333333,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "achiote coloring or bijol",
+              "capers",
+              "cloves garlic",
+              "green pepper",
+              "olives",
+              "onion",
+              "oregano",
+              "pimentos",
+              "ready to cook chicken, cut up",
+              "salt",
+              "tomato",
+              "tomato sauce",
+              "water or broth"
+            ],
+            "rank": 4
+          },
+          {
+            "recipe_id": "96",
+            "title": "Sweet-N-Sour Chicken",
+            "score": 0.583116883116883,
+            "bm25_rank": 6,
+            "bm25_score": 17.713787482706994,
+            "coverage": 0.07142857142857142,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "carrot chunks",
+              "catsup",
+              "chicken bouillon cubes",
+              "cooked chicken",
+              "cornstarch",
+              "ginger",
+              "green pepper (large chunks)",
+              "onion (large chunks)",
+              "packed brown sugar",
+              "pineapple chunks",
+              "shortening",
+              "vinegar",
+              "water"
+            ],
+            "rank": 5
+          }
+        ]
+      },
+      "C2": {
+        "query_id": "N045",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: rice, chicken, peas, carrot, egg, soy sauce, green onion.",
+        "ingredients": [
+          "rice",
+          "chicken",
+          "peas",
+          "carrot",
+          "egg",
+          "soy sauce",
+          "green onion"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "549"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "302",
+          "657",
+          "554",
+          "476"
+        ],
+        "matched_positive_ids": [],
+        "positive_count": 1,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 0.0,
+        "draft_hit_at_5": 0,
+        "returned_positive_count": 0,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 5,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 5,
+        "coverage_values": [
+          0.2857142857142857,
+          0.0,
+          0.09090909090909091,
+          0.08333333333333333,
+          0.07692307692307693
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.050916300999972464,
+        "total_seconds": 0.050916300999972464,
+        "top_5": [
+          {
+            "recipe_id": "267",
+            "title": "Fried Rice",
+            "score": 0.7002232142857143,
+            "rrf_score": 0.032018442622950824,
+            "normalized_rrf": 0.9765625000000001,
+            "bm25_rank": 4,
+            "bm25_score": 18.013510504988897,
+            "semantic_rank": 1,
+            "semantic_score": 0.6682508587837219,
+            "coverage": 0.2857142857142857,
+            "matched_ingredients": [
+              "egg",
+              "soy sauce"
+            ],
+            "missing_ingredients": [
+              "cooked rice",
+              "green pepper",
+              "mushrooms",
+              "onion",
+              "salad oil"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 1
+          },
+          {
+            "recipe_id": "302",
+            "title": "Chicken Over Rice",
+            "score": 0.5856374807987711,
+            "rrf_score": 0.03200204813108039,
+            "normalized_rrf": 0.9760624679979518,
+            "bm25_rank": 3,
+            "bm25_score": 18.171622324350206,
+            "semantic_rank": 2,
+            "semantic_score": 0.6594715714454651,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "bell peppers",
+              "bunch celery",
+              "chicken broth",
+              "little soy sauce and cornstarch",
+              "onion",
+              "potato"
+            ],
+            "required_count": 6,
+            "name_feasible": false,
+            "rank": 2
+          },
+          {
+            "recipe_id": "657",
+            "title": "Beef And Green Beans",
+            "score": 0.5669098548510313,
+            "rrf_score": 0.028991596638655463,
+            "normalized_rrf": 0.8842436974789916,
+            "bm25_rank": 8,
+            "bm25_score": 15.882863401352258,
+            "semantic_rank": 10,
+            "semantic_score": 0.5998275876045227,
+            "coverage": 0.09090909090909091,
+            "matched_ingredients": [
+              "soy sauce"
+            ],
+            "missing_ingredients": [
+              "beef",
+              "cloves garlic, pressed",
+              "green beans (french-cut)",
+              "hot cooked rice",
+              "oil",
+              "onion, quartered",
+              "pepper (black)",
+              "salt",
+              "tomato, quartered",
+              "water"
+            ],
+            "required_count": 11,
+            "name_feasible": false,
+            "rank": 3
+          },
+          {
+            "recipe_id": "554",
+            "title": "Cashew Chicken",
+            "score": 0.5661569613182516,
+            "rrf_score": 0.029116045245077504,
+            "normalized_rrf": 0.8880393799748638,
+            "bm25_rank": 2,
+            "bm25_score": 18.937063515663873,
+            "semantic_rank": 17,
+            "semantic_score": 0.5818760395050049,
+            "coverage": 0.08333333333333333,
+            "matched_ingredients": [
+              "soy sauce"
+            ],
+            "missing_ingredients": [
+              "blanched cashews",
+              "chicken bouillon cube",
+              "chicken breast",
+              "cornstarch",
+              "frozen snow peas",
+              "green pepper",
+              "peanut oil",
+              "pineapple rings",
+              "powdered ginger",
+              "sherry",
+              "water"
+            ],
+            "required_count": 12,
+            "name_feasible": false,
+            "rank": 4
+          },
+          {
+            "recipe_id": "476",
+            "title": "Turkey Vegetable Stir-Fry",
+            "score": 0.5539399624765479,
+            "rrf_score": 0.028588564574170333,
+            "normalized_rrf": 0.8719512195121951,
+            "bm25_rank": 1,
+            "bm25_score": 22.018028946539193,
+            "semantic_rank": 22,
+            "semantic_score": 0.5777949690818787,
+            "coverage": 0.07692307692307693,
+            "matched_ingredients": [
+              "soy sauce"
+            ],
+            "missing_ingredients": [
+              "brown rice, cooked",
+              "carrot, cut into julienne strips",
+              "chicken broth",
+              "coarsely chopped, cooked turkey breast",
+              "cornstarch",
+              "green onions",
+              "ground ginger",
+              "mushrooms",
+              "slivered almonds, toasted",
+              "snow peas, thawed",
+              "stalk celery, diagonally sliced",
+              "vegetable oil"
+            ],
+            "required_count": 13,
+            "name_feasible": false,
+            "rank": 5
+          }
+        ]
+      },
+      "C3": {
+        "query_id": "N045",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: rice, chicken, peas, carrot, egg, soy sauce, green onion.",
+        "ingredients": [
+          "rice",
+          "chicken",
+          "peas",
+          "carrot",
+          "egg",
+          "soy sauce",
+          "green onion"
+        ],
+        "proposed_relevant_recipe_ids": [
+          "549"
+        ],
+        "retrieved_recipe_ids": [
+          "267",
+          "302",
+          "657",
+          "554",
+          "476"
+        ],
+        "matched_positive_ids": [],
+        "positive_count": 1,
+        "retrieved_count": 5,
+        "draft_recall_at_5": 0.0,
+        "draft_hit_at_5": 0,
+        "returned_positive_count": 0,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 5,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 5,
+        "coverage_values": [
+          0.2857142857142857,
+          0.0,
+          0.09090909090909091,
+          0.08333333333333333,
+          0.07692307692307693
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0513495550000016,
+        "total_seconds": 0.05152852700001631,
+        "top_5": [
+          {
+            "recipe_id": "267",
+            "title": "Fried Rice",
+            "score": 0.7002232142857143,
+            "rrf_score": 0.032018442622950824,
+            "normalized_rrf": 0.9765625000000001,
+            "bm25_rank": 4,
+            "bm25_score": 18.013510504988897,
+            "semantic_rank": 1,
+            "semantic_score": 0.6682508587837219,
+            "coverage": 0.2857142857142857,
+            "matched_ingredients": [
+              "egg",
+              "soy sauce"
+            ],
+            "missing_ingredients": [
+              "cooked rice",
+              "green pepper",
+              "mushrooms",
+              "onion",
+              "salad oil"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 1
+          },
+          {
+            "recipe_id": "302",
+            "title": "Chicken Over Rice",
+            "score": 0.5856374807987711,
+            "rrf_score": 0.03200204813108039,
+            "normalized_rrf": 0.9760624679979518,
+            "bm25_rank": 3,
+            "bm25_score": 18.171622324350206,
+            "semantic_rank": 2,
+            "semantic_score": 0.6594715714454651,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "bell peppers",
+              "bunch celery",
+              "chicken broth",
+              "little soy sauce and cornstarch",
+              "onion",
+              "potato"
+            ],
+            "required_count": 6,
+            "name_feasible": false,
+            "rank": 2
+          },
+          {
+            "recipe_id": "657",
+            "title": "Beef And Green Beans",
+            "score": 0.5669098548510313,
+            "rrf_score": 0.028991596638655463,
+            "normalized_rrf": 0.8842436974789916,
+            "bm25_rank": 8,
+            "bm25_score": 15.882863401352258,
+            "semantic_rank": 10,
+            "semantic_score": 0.5998275876045227,
+            "coverage": 0.09090909090909091,
+            "matched_ingredients": [
+              "soy sauce"
+            ],
+            "missing_ingredients": [
+              "beef",
+              "cloves garlic, pressed",
+              "green beans (french-cut)",
+              "hot cooked rice",
+              "oil",
+              "onion, quartered",
+              "pepper (black)",
+              "salt",
+              "tomato, quartered",
+              "water"
+            ],
+            "required_count": 11,
+            "name_feasible": false,
+            "rank": 3
+          },
+          {
+            "recipe_id": "554",
+            "title": "Cashew Chicken",
+            "score": 0.5661569613182516,
+            "rrf_score": 0.029116045245077504,
+            "normalized_rrf": 0.8880393799748638,
+            "bm25_rank": 2,
+            "bm25_score": 18.937063515663873,
+            "semantic_rank": 17,
+            "semantic_score": 0.5818760395050049,
+            "coverage": 0.08333333333333333,
+            "matched_ingredients": [
+              "soy sauce"
+            ],
+            "missing_ingredients": [
+              "blanched cashews",
+              "chicken bouillon cube",
+              "chicken breast",
+              "cornstarch",
+              "frozen snow peas",
+              "green pepper",
+              "peanut oil",
+              "pineapple rings",
+              "powdered ginger",
+              "sherry",
+              "water"
+            ],
+            "required_count": 12,
+            "name_feasible": false,
+            "rank": 4
+          },
+          {
+            "recipe_id": "476",
+            "title": "Turkey Vegetable Stir-Fry",
+            "score": 0.5539399624765479,
+            "rrf_score": 0.028588564574170333,
+            "normalized_rrf": 0.8719512195121951,
+            "bm25_rank": 1,
+            "bm25_score": 22.018028946539193,
+            "semantic_rank": 22,
+            "semantic_score": 0.5777949690818787,
+            "coverage": 0.07692307692307693,
+            "matched_ingredients": [
+              "soy sauce"
+            ],
+            "missing_ingredients": [
+              "brown rice, cooked",
+              "carrot, cut into julienne strips",
+              "chicken broth",
+              "coarsely chopped, cooked turkey breast",
+              "cornstarch",
+              "green onions",
+              "ground ginger",
+              "mushrooms",
+              "slivered almonds, toasted",
+              "snow peas, thawed",
+              "stalk celery, diagonally sliced",
+              "vegetable oil"
+            ],
+            "required_count": 13,
+            "name_feasible": false,
+            "rank": 5
+          }
+        ]
+      }
+    },
+    "assistant": {
+      "question": "Find recipes using these available ingredients: rice, chicken, peas, carrot, egg, soy sauce, green onion.",
+      "query_type": "ingredient_search",
+      "answer": "Fried Rice [Recipe 267]: coverage=28.6%; missing ingredients: cooked rice, green pepper, mushrooms, onion, salad oil.\nBeef And Green Beans [Recipe 657]: coverage=9.1%; missing ingredients: beef, cloves garlic, pressed, green beans (french-cut), hot cooked rice, oil, onion, quartered, pepper (black), salt, tomato, quartered, water.\nCashew Chicken [Recipe 554]: coverage=8.3%; missing ingredients: blanched cashews, chicken bouillon cube, chicken breast, cornstarch, frozen snow peas, green pepper, peanut oil, pineapple rings, powdered ginger, sherry, water.\nTurkey Vegetable Stir-Fry [Recipe 476]: coverage=7.7%; missing ingredients: brown rice, cooked, carrot, cut into julienne strips, chicken broth, coarsely chopped, cooked turkey breast, cornstarch, green onions, ground ginger, mushrooms, slivered almonds, toasted, snow peas, thawed, stalk celery, diagonally sliced, vegetable oil.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "generated_answer": null,
+      "generation_verified": false,
+      "retrieval_method": "HYBRID_RRF",
+      "retrieved_recipes": [
+        {
+          "recipe_id": "267",
+          "title": "Fried Rice",
+          "score": 0.7002232142857143,
+          "rrf_score": 0.032018442622950824,
+          "normalized_rrf": 0.9765625000000001,
+          "bm25_rank": 4,
+          "bm25_score": 18.013510504988897,
+          "semantic_rank": 1,
+          "semantic_score": 0.6682508587837219,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "egg",
+            "soy sauce"
+          ],
+          "missing_ingredients": [
+            "cooked rice",
+            "green pepper",
+            "mushrooms",
+            "onion",
+            "salad oil"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "302",
+          "title": "Chicken Over Rice",
+          "score": 0.5856374807987711,
+          "rrf_score": 0.03200204813108039,
+          "normalized_rrf": 0.9760624679979518,
+          "bm25_rank": 3,
+          "bm25_score": 18.171622324350206,
+          "semantic_rank": 2,
+          "semantic_score": 0.6594715714454651,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "bell peppers",
+            "bunch celery",
+            "chicken broth",
+            "little soy sauce and cornstarch",
+            "onion",
+            "potato"
+          ],
+          "required_count": 6,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "657",
+          "title": "Beef And Green Beans",
+          "score": 0.5669098548510313,
+          "rrf_score": 0.028991596638655463,
+          "normalized_rrf": 0.8842436974789916,
+          "bm25_rank": 8,
+          "bm25_score": 15.882863401352258,
+          "semantic_rank": 10,
+          "semantic_score": 0.5998275876045227,
+          "coverage": 0.09090909090909091,
+          "matched_ingredients": [
+            "soy sauce"
+          ],
+          "missing_ingredients": [
+            "beef",
+            "cloves garlic, pressed",
+            "green beans (french-cut)",
+            "hot cooked rice",
+            "oil",
+            "onion, quartered",
+            "pepper (black)",
+            "salt",
+            "tomato, quartered",
+            "water"
+          ],
+          "required_count": 11,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "554",
+          "title": "Cashew Chicken",
+          "score": 0.5661569613182516,
+          "rrf_score": 0.029116045245077504,
+          "normalized_rrf": 0.8880393799748638,
+          "bm25_rank": 2,
+          "bm25_score": 18.937063515663873,
+          "semantic_rank": 17,
+          "semantic_score": 0.5818760395050049,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "soy sauce"
+          ],
+          "missing_ingredients": [
+            "blanched cashews",
+            "chicken bouillon cube",
+            "chicken breast",
+            "cornstarch",
+            "frozen snow peas",
+            "green pepper",
+            "peanut oil",
+            "pineapple rings",
+            "powdered ginger",
+            "sherry",
+            "water"
+          ],
+          "required_count": 12,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "476",
+          "title": "Turkey Vegetable Stir-Fry",
+          "score": 0.5539399624765479,
+          "rrf_score": 0.028588564574170333,
+          "normalized_rrf": 0.8719512195121951,
+          "bm25_rank": 1,
+          "bm25_score": 22.018028946539193,
+          "semantic_rank": 22,
+          "semantic_score": 0.5777949690818787,
+          "coverage": 0.07692307692307693,
+          "matched_ingredients": [
+            "soy sauce"
+          ],
+          "missing_ingredients": [
+            "brown rice, cooked",
+            "carrot, cut into julienne strips",
+            "chicken broth",
+            "coarsely chopped, cooked turkey breast",
+            "cornstarch",
+            "green onions",
+            "ground ginger",
+            "mushrooms",
+            "slivered almonds, toasted",
+            "snow peas, thawed",
+            "stalk celery, diagonally sliced",
+            "vegetable oil"
+          ],
+          "required_count": 13,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "evidence": [
+        {
+          "recipe_id": "267",
+          "title": "Fried Rice",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=633681",
+          "retrieval_rank": 1,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "egg",
+            "soy sauce"
+          ],
+          "missing_ingredients": [
+            "cooked rice",
+            "green pepper",
+            "mushrooms",
+            "onion",
+            "salad oil"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "657",
+          "title": "Beef And Green Beans",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=640866",
+          "retrieval_rank": 3,
+          "coverage": 0.09090909090909091,
+          "matched_ingredients": [
+            "soy sauce"
+          ],
+          "missing_ingredients": [
+            "beef",
+            "cloves garlic, pressed",
+            "green beans (french-cut)",
+            "hot cooked rice",
+            "oil",
+            "onion, quartered",
+            "pepper (black)",
+            "salt",
+            "tomato, quartered",
+            "water"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "554",
+          "title": "Cashew Chicken",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=962725",
+          "retrieval_rank": 4,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "soy sauce"
+          ],
+          "missing_ingredients": [
+            "blanched cashews",
+            "chicken bouillon cube",
+            "chicken breast",
+            "cornstarch",
+            "frozen snow peas",
+            "green pepper",
+            "peanut oil",
+            "pineapple rings",
+            "powdered ginger",
+            "sherry",
+            "water"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "476",
+          "title": "Turkey Vegetable Stir-Fry",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=526881",
+          "retrieval_rank": 5,
+          "coverage": 0.07692307692307693,
+          "matched_ingredients": [
+            "soy sauce"
+          ],
+          "missing_ingredients": [
+            "brown rice, cooked",
+            "carrot, cut into julienne strips",
+            "chicken broth",
+            "coarsely chopped, cooked turkey breast",
+            "cornstarch",
+            "green onions",
+            "ground ginger",
+            "mushrooms",
+            "slivered almonds, toasted",
+            "snow peas, thawed",
+            "stalk celery, diagonally sliced",
+            "vegetable oil"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "retrieval_seconds": 0.0513495550000016,
+      "generation_seconds": 0.0
+    },
+    "ordered_matches": {
+      "C1": true,
+      "C2": true,
+      "C3": true
+    },
+    "status_match": true
+  },
+  {
+    "query_id": "N004",
+    "query": {
+      "query_id": "N004",
+      "query_type": "ingredient_search",
+      "query_text": "Find recipes using these available ingredients: chickpeas.",
+      "ingredients": [
+        "chickpeas"
+      ],
+      "query_origin": "NEW_AI_ASSISTED",
+      "annotation_method": "AI_ASSISTED",
+      "independent_annotation": false,
+      "previously_evaluated": false,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "supervisor_approval": "PENDING",
+      "relevant_recipe_ids": [],
+      "proposed_relevant_recipe_ids": [],
+      "proposed_non_relevant_recipe_ids": [],
+      "uncertain_recipe_ids": [
+        "172",
+        "174",
+        "188",
+        "203",
+        "218",
+        "448",
+        "50",
+        "549",
+        "554",
+        "571",
+        "661",
+        "777",
+        "80",
+        "862",
+        "993"
+      ]
+    },
+    "results": {
+      "C1": {
+        "query_id": "N004",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: chickpeas.",
+        "ingredients": [
+          "chickpeas"
+        ],
+        "proposed_relevant_recipe_ids": [],
+        "retrieved_recipe_ids": [
+          "218",
+          "448",
+          "172",
+          "188",
+          "174"
+        ],
+        "matched_positive_ids": [],
+        "positive_count": 0,
+        "retrieved_count": 5,
+        "draft_recall_at_5": null,
+        "draft_hit_at_5": null,
+        "returned_positive_count": 0,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 5,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 5,
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.0035712000000103217,
+        "total_seconds": 0.0035712000000103217,
+        "top_5": [
+          {
+            "recipe_id": "218",
+            "title": "Colonial Cheese Biscuits",
+            "score": 0.6,
+            "bm25_rank": 1,
+            "bm25_score": 11.160021383896169,
+            "coverage": 0.0,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "confectioners sugar",
+              "paprika",
+              "plus 2 tbsp. flour",
+              "salt",
+              "sharp cheddar cheese",
+              "sticks butter, softened"
+            ],
+            "rank": 1
+          },
+          {
+            "recipe_id": "448",
+            "title": "Minestrone Soup",
+            "score": 0.5903225806451613,
+            "bm25_rank": 2,
+            "bm25_score": 7.607217536272563,
+            "coverage": 0.0,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "beef bouillon cubes",
+              "celery",
+              "chef boyardee beefogetti",
+              "chickpeas, drained",
+              "clove garlic",
+              "crushed basil",
+              "margarine",
+              "onion",
+              "parmesan cheese",
+              "pepper",
+              "salt",
+              "thinly sliced carrots",
+              "water"
+            ],
+            "rank": 2
+          },
+          {
+            "recipe_id": "172",
+            "title": "German Potato Salad",
+            "score": 0.5809523809523809,
+            "bm25_rank": 3,
+            "bm25_score": 5.118865900481564,
+            "coverage": 0.0,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "cider vinegar",
+              "good size onions, finely chopped",
+              "hot bacon drippings",
+              "new potatoes (red skin)",
+              "parsley",
+              "salt and pepper to taste",
+              "stalks celery, finely chopped",
+              "strips bacon, fried and crumbled"
+            ],
+            "rank": 3
+          },
+          {
+            "recipe_id": "188",
+            "title": "Homemade Noodles",
+            "score": 0.571875,
+            "bm25_rank": 4,
+            "bm25_score": 4.934731137838649,
+            "coverage": 0.0,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "egg",
+              "flour",
+              "water"
+            ],
+            "rank": 4
+          },
+          {
+            "recipe_id": "174",
+            "title": "Bullets",
+            "score": 0.563076923076923,
+            "bm25_rank": 5,
+            "bm25_score": 4.900541393672895,
+            "coverage": 0.0,
+            "name_feasible": false,
+            "missing_ingredients": [
+              "flour",
+              "ground beef",
+              "salt and pepper to taste"
+            ],
+            "rank": 5
+          }
+        ]
+      },
+      "C2": {
+        "query_id": "N004",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: chickpeas.",
+        "ingredients": [
+          "chickpeas"
+        ],
+        "proposed_relevant_recipe_ids": [],
+        "retrieved_recipe_ids": [
+          "993",
+          "80",
+          "218",
+          "554",
+          "448"
+        ],
+        "matched_positive_ids": [],
+        "positive_count": 0,
+        "retrieved_count": 5,
+        "draft_recall_at_5": null,
+        "draft_hit_at_5": null,
+        "returned_positive_count": 0,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 5,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 5,
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.05962340100001029,
+        "total_seconds": 0.05962340100001029,
+        "top_5": [
+          {
+            "recipe_id": "993",
+            "title": "Devils Chicken(Pollo Alla Diavola)",
+            "score": 0.504779897978462,
+            "rrf_score": 0.027583600982429624,
+            "normalized_rrf": 0.8412998299641035,
+            "bm25_rank": 7,
+            "bm25_score": 4.52400932152973,
+            "semantic_rank": 19,
+            "semantic_score": 0.5052823424339294,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "chicken",
+              "ground pepper to taste",
+              "hot pepper sauce (tabasco sauce) or to taste",
+              "juice of 2 lemons",
+              "olive oil",
+              "salt"
+            ],
+            "required_count": 6,
+            "name_feasible": false,
+            "rank": 1
+          },
+          {
+            "recipe_id": "80",
+            "title": "Sesame Ginger Chicken",
+            "score": 0.49786764705882347,
+            "rrf_score": 0.027205882352941177,
+            "normalized_rrf": 0.8297794117647058,
+            "bm25_rank": 20,
+            "bm25_score": 3.437283037401208,
+            "semantic_rank": 8,
+            "semantic_score": 0.5333813428878784,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "grated ginger",
+              "honey",
+              "reduced-sodium soy sauce",
+              "sesame seed, toasted",
+              "skinned chicken breast halves",
+              "thin green onion strips",
+              "vegetable cooking spray"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 2
+          },
+          {
+            "recipe_id": "218",
+            "title": "Colonial Cheese Biscuits",
+            "score": 0.3,
+            "rrf_score": 0.01639344262295082,
+            "normalized_rrf": 0.5,
+            "bm25_rank": 1,
+            "bm25_score": 11.160021383896169,
+            "semantic_rank": null,
+            "semantic_score": null,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "confectioners sugar",
+              "paprika",
+              "plus 2 tbsp. flour",
+              "salt",
+              "sharp cheddar cheese",
+              "sticks butter, softened"
+            ],
+            "required_count": 6,
+            "name_feasible": false,
+            "rank": 3
+          },
+          {
+            "recipe_id": "554",
+            "title": "Cashew Chicken",
+            "score": 0.3,
+            "rrf_score": 0.01639344262295082,
+            "normalized_rrf": 0.5,
+            "bm25_rank": null,
+            "bm25_score": null,
+            "semantic_rank": 1,
+            "semantic_score": 0.6012769937515259,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "blanched cashews",
+              "chicken bouillon cube",
+              "chicken breast",
+              "cornstarch",
+              "frozen snow peas",
+              "green pepper",
+              "peanut oil",
+              "pineapple rings",
+              "powdered ginger",
+              "sherry",
+              "soy sauce",
+              "water"
+            ],
+            "required_count": 12,
+            "name_feasible": false,
+            "rank": 4
+          },
+          {
+            "recipe_id": "448",
+            "title": "Minestrone Soup",
+            "score": 0.2951612903225806,
+            "rrf_score": 0.016129032258064516,
+            "normalized_rrf": 0.4919354838709677,
+            "bm25_rank": 2,
+            "bm25_score": 7.607217536272563,
+            "semantic_rank": null,
+            "semantic_score": null,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "beef bouillon cubes",
+              "celery",
+              "chef boyardee beefogetti",
+              "chickpeas, drained",
+              "clove garlic",
+              "crushed basil",
+              "margarine",
+              "onion",
+              "parmesan cheese",
+              "pepper",
+              "salt",
+              "thinly sliced carrots",
+              "water"
+            ],
+            "required_count": 13,
+            "name_feasible": false,
+            "rank": 5
+          }
+        ]
+      },
+      "C3": {
+        "query_id": "N004",
+        "query_origin": "NEW_AI_ASSISTED",
+        "query_text": "Find recipes using these available ingredients: chickpeas.",
+        "ingredients": [
+          "chickpeas"
+        ],
+        "proposed_relevant_recipe_ids": [],
+        "retrieved_recipe_ids": [
+          "993",
+          "80",
+          "218",
+          "554",
+          "448"
+        ],
+        "matched_positive_ids": [],
+        "positive_count": 0,
+        "retrieved_count": 5,
+        "draft_recall_at_5": null,
+        "draft_hit_at_5": null,
+        "returned_positive_count": 0,
+        "returned_negative_count": 0,
+        "returned_uncertain_count": 5,
+        "returned_outside_pool_count": 0,
+        "unjudged_count": 5,
+        "coverage_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "feasibility_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retrieval_seconds": 0.055599241000038546,
+        "total_seconds": 0.05571436600001789,
+        "top_5": [
+          {
+            "recipe_id": "993",
+            "title": "Devils Chicken(Pollo Alla Diavola)",
+            "score": 0.504779897978462,
+            "rrf_score": 0.027583600982429624,
+            "normalized_rrf": 0.8412998299641035,
+            "bm25_rank": 7,
+            "bm25_score": 4.52400932152973,
+            "semantic_rank": 19,
+            "semantic_score": 0.5052823424339294,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "chicken",
+              "ground pepper to taste",
+              "hot pepper sauce (tabasco sauce) or to taste",
+              "juice of 2 lemons",
+              "olive oil",
+              "salt"
+            ],
+            "required_count": 6,
+            "name_feasible": false,
+            "rank": 1
+          },
+          {
+            "recipe_id": "80",
+            "title": "Sesame Ginger Chicken",
+            "score": 0.49786764705882347,
+            "rrf_score": 0.027205882352941177,
+            "normalized_rrf": 0.8297794117647058,
+            "bm25_rank": 20,
+            "bm25_score": 3.437283037401208,
+            "semantic_rank": 8,
+            "semantic_score": 0.5333813428878784,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "grated ginger",
+              "honey",
+              "reduced-sodium soy sauce",
+              "sesame seed, toasted",
+              "skinned chicken breast halves",
+              "thin green onion strips",
+              "vegetable cooking spray"
+            ],
+            "required_count": 7,
+            "name_feasible": false,
+            "rank": 2
+          },
+          {
+            "recipe_id": "218",
+            "title": "Colonial Cheese Biscuits",
+            "score": 0.3,
+            "rrf_score": 0.01639344262295082,
+            "normalized_rrf": 0.5,
+            "bm25_rank": 1,
+            "bm25_score": 11.160021383896169,
+            "semantic_rank": null,
+            "semantic_score": null,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "confectioners sugar",
+              "paprika",
+              "plus 2 tbsp. flour",
+              "salt",
+              "sharp cheddar cheese",
+              "sticks butter, softened"
+            ],
+            "required_count": 6,
+            "name_feasible": false,
+            "rank": 3
+          },
+          {
+            "recipe_id": "554",
+            "title": "Cashew Chicken",
+            "score": 0.3,
+            "rrf_score": 0.01639344262295082,
+            "normalized_rrf": 0.5,
+            "bm25_rank": null,
+            "bm25_score": null,
+            "semantic_rank": 1,
+            "semantic_score": 0.6012769937515259,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "blanched cashews",
+              "chicken bouillon cube",
+              "chicken breast",
+              "cornstarch",
+              "frozen snow peas",
+              "green pepper",
+              "peanut oil",
+              "pineapple rings",
+              "powdered ginger",
+              "sherry",
+              "soy sauce",
+              "water"
+            ],
+            "required_count": 12,
+            "name_feasible": false,
+            "rank": 4
+          },
+          {
+            "recipe_id": "448",
+            "title": "Minestrone Soup",
+            "score": 0.2951612903225806,
+            "rrf_score": 0.016129032258064516,
+            "normalized_rrf": 0.4919354838709677,
+            "bm25_rank": 2,
+            "bm25_score": 7.607217536272563,
+            "semantic_rank": null,
+            "semantic_score": null,
+            "coverage": 0.0,
+            "matched_ingredients": [],
+            "missing_ingredients": [
+              "beef bouillon cubes",
+              "celery",
+              "chef boyardee beefogetti",
+              "chickpeas, drained",
+              "clove garlic",
+              "crushed basil",
+              "margarine",
+              "onion",
+              "parmesan cheese",
+              "pepper",
+              "salt",
+              "thinly sliced carrots",
+              "water"
+            ],
+            "required_count": 13,
+            "name_feasible": false,
+            "rank": 5
+          }
+        ]
+      }
+    },
+    "assistant": {
+      "question": "Find recipes using these available ingredients: chickpeas.",
+      "query_type": "ingredient_search",
+      "answer": "Insufficient information in the retrieved recipes.",
+      "answer_status": "NO_SUPPORTED_EVIDENCE",
+      "generated_answer": null,
+      "generation_verified": false,
+      "retrieval_method": "HYBRID_RRF",
+      "retrieved_recipes": [
+        {
+          "recipe_id": "993",
+          "title": "Devils Chicken(Pollo Alla Diavola)",
+          "score": 0.504779897978462,
+          "rrf_score": 0.027583600982429624,
+          "normalized_rrf": 0.8412998299641035,
+          "bm25_rank": 7,
+          "bm25_score": 4.52400932152973,
+          "semantic_rank": 19,
+          "semantic_score": 0.5052823424339294,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "chicken",
+            "ground pepper to taste",
+            "hot pepper sauce (tabasco sauce) or to taste",
+            "juice of 2 lemons",
+            "olive oil",
+            "salt"
+          ],
+          "required_count": 6,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "80",
+          "title": "Sesame Ginger Chicken",
+          "score": 0.49786764705882347,
+          "rrf_score": 0.027205882352941177,
+          "normalized_rrf": 0.8297794117647058,
+          "bm25_rank": 20,
+          "bm25_score": 3.437283037401208,
+          "semantic_rank": 8,
+          "semantic_score": 0.5333813428878784,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "grated ginger",
+            "honey",
+            "reduced-sodium soy sauce",
+            "sesame seed, toasted",
+            "skinned chicken breast halves",
+            "thin green onion strips",
+            "vegetable cooking spray"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "218",
+          "title": "Colonial Cheese Biscuits",
+          "score": 0.3,
+          "rrf_score": 0.01639344262295082,
+          "normalized_rrf": 0.5,
+          "bm25_rank": 1,
+          "bm25_score": 11.160021383896169,
+          "semantic_rank": null,
+          "semantic_score": null,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "confectioners sugar",
+            "paprika",
+            "plus 2 tbsp. flour",
+            "salt",
+            "sharp cheddar cheese",
+            "sticks butter, softened"
+          ],
+          "required_count": 6,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "554",
+          "title": "Cashew Chicken",
+          "score": 0.3,
+          "rrf_score": 0.01639344262295082,
+          "normalized_rrf": 0.5,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "semantic_rank": 1,
+          "semantic_score": 0.6012769937515259,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "blanched cashews",
+            "chicken bouillon cube",
+            "chicken breast",
+            "cornstarch",
+            "frozen snow peas",
+            "green pepper",
+            "peanut oil",
+            "pineapple rings",
+            "powdered ginger",
+            "sherry",
+            "soy sauce",
+            "water"
+          ],
+          "required_count": 12,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "448",
+          "title": "Minestrone Soup",
+          "score": 0.2951612903225806,
+          "rrf_score": 0.016129032258064516,
+          "normalized_rrf": 0.4919354838709677,
+          "bm25_rank": 2,
+          "bm25_score": 7.607217536272563,
+          "semantic_rank": null,
+          "semantic_score": null,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "beef bouillon cubes",
+            "celery",
+            "chef boyardee beefogetti",
+            "chickpeas, drained",
+            "clove garlic",
+            "crushed basil",
+            "margarine",
+            "onion",
+            "parmesan cheese",
+            "pepper",
+            "salt",
+            "thinly sliced carrots",
+            "water"
+          ],
+          "required_count": 13,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "evidence": [],
+      "retrieval_seconds": 0.055599241000038546,
+      "generation_seconds": 0.0
+    },
+    "ordered_matches": {
+      "C1": true,
+      "C2": true,
+      "C3": true
+    },
+    "status_match": true
+  }
+]

@@ -1,0 +1,85 @@
+===== DATE =====
+2026-12-02T17:18:33+00:00
+===== BRANCH =====
+main
+===== COMMIT HASH =====
+ff0bb4caa55ba4ddb53698bf884532b8fadb6120
+===== COMMIT DETAILS =====
+commit ff0bb4caa55ba4ddb53698bf884532b8fadb6120
+Author:     tuandaynay04 <congha1909@gmail.com>
+AuthorDate: Wed Dec 2 17:18:24 2026 +0000
+Commit:     tuandaynay04 <congha1909@gmail.com>
+CommitDate: Wed Dec 2 17:18:24 2026 +0000
+
+    feat(evaluation): Hoan thien danh gia tham do 50 truy van va demo Top-K
+===== COMMITTED FILES =====
+ff0bb4c feat(evaluation): Hoan thien danh gia tham do 50 truy van va demo Top-K
+ evaluation/EVALUATION_PROTOCOL.md                  | 263 +++++--
+ .../scripts/audit_extended_query_ingredients.py    | 224 ++++++
+ evaluation/scripts/demo_extended_topk_live.py      | 217 ++++++
+ evaluation/scripts/evaluate_extended_draft.py      | 787 +++++++++++++++++++++
+ evaluation/scripts/export_extended_label_review.py | 214 ++++++
+ evaluation/scripts/export_extended_topk_demo.py    | 241 +++++++
+ evaluation/scripts/export_uncertain_labels.py      | 112 +++
+ evaluation/scripts/freeze_extended_draft_qrels.py  | 313 ++++++++
+ evaluation/scripts/merge_extended_ai_labels.py     | 269 +++++++
+ .../scripts/prepare_extended_ingredient_queries.py | 351 +++++++++
+ evaluation/scripts/prepare_ingredient_answers.py   | 406 +++++++++++
+ evaluation/scripts/prepare_label_evidence.py       | 100 +++
+ evaluation/scripts/prepare_reference_answers.py    | 182 +++++
+ .../scripts/propose_extended_ingredient_labels.py  | 384 ++++++++++
+ evaluation/scripts/propose_ingredient_labels.py    | 159 +++++
+ evaluation/scripts/test_rag_v3_open.py             | 115 +++
+ evaluation/scripts/test_validate_official.py       | 175 +++++
+ evaluation/scripts/validate_extended_ai_labels.py  | 234 ++++++
+ evaluation/scripts/validate_official.py            |  46 +-
+ 19 files changed, 4712 insertions(+), 80 deletions(-)
+===== WORKING TREE STATUS =====
+?? evaluation/queries/
+?? reports/2026-11-30/canonical_report.json
+?? reports/2026-11-30/logs/apply_ingredient_names.log
+?? reports/2026-11-30/logs/audit_normalization.log
+?? reports/2026-11-30/logs/normalize_dataset.log
+?? reports/2026-11-30/normalization_audit.json
+?? reports/2026-11-30/normalization_report.json
+?? reports/2026-12-01/evidence/
+?? reports/2026-12-01/logs/analyze_corpus.log
+?? reports/2026-12-01/logs/environment.log
+?? reports/2026-12-02/I027_potato_source_evidence.json
+?? reports/2026-12-02/backups/
+?? reports/2026-12-02/extended_ai_label_validation.json
+?? reports/2026-12-02/extended_draft/
+?? reports/2026-12-02/extended_ingredient_audit.json
+?? reports/2026-12-02/extended_label_merge_report.json
+?? reports/2026-12-02/feasibility/
+?? reports/2026-12-02/logs/extended_ai_label_merge.log
+?? reports/2026-12-02/logs/extended_ai_label_validation.log
+?? reports/2026-12-02/logs/extended_draft_evaluation.log
+?? reports/2026-12-02/logs/extended_draft_qrels_freeze.log
+?? reports/2026-12-02/logs/extended_ingredient_audit.log
+?? reports/2026-12-02/logs/extended_label_candidates.log
+?? reports/2026-12-02/logs/extended_label_review.log
+?? reports/2026-12-02/logs/extended_uncertain_review.log
+?? reports/2026-12-02/logs/hybrid_demo.log
+?? reports/2026-12-02/logs/inspect_query_candidates.log
+?? reports/2026-12-02/logs/matching_demo.log
+?? reports/2026-12-02/logs/pilot_20261202_155241.log
+?? reports/2026-12-02/logs/prepare_label_evidence.log
+?? reports/2026-12-02/logs/prepare_reference_answers.log
+?? reports/2026-12-02/logs/propose_ingredient_labels.log
+?? reports/2026-12-02/logs/rag_demo.log
+?? reports/2026-12-02/logs/rag_v2_demo.log
+?? reports/2026-12-02/logs/rag_v3_demo.log
+?? reports/2026-12-02/logs/rag_v4_20261202_155459.log
+?? reports/2026-12-02/logs/semantic_demo.log
+?? reports/2026-12-02/logs/test_rag_v3_open.log
+?? reports/2026-12-02/logs/test_substitution_negative.log
+?? reports/2026-12-02/logs/test_substitution_negative_before_fix.log
+?? reports/2026-12-02/logs/test_substitution_parser.log
+?? reports/2026-12-02/logs/test_validate_official.log
+?? reports/2026-12-02/pending_14_queries_review.csv
+?? reports/2026-12-02/pilot/
+?? reports/2026-12-02/pilot_backup_20261202_155238/
+?? reports/2026-12-02/report_materials.txt
+?? reports/2026-12-02/retrieval_source_review.txt
+?? reports/2026-12-03/

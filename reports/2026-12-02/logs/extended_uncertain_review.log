@@ -1,0 +1,46 @@
+============================================================
+UNCERTAIN LABEL REVIEW
+============================================================
+Total queries: 50
+Total candidate pairs: 424
+Uncertain pairs: 341
+Priority queries: 26
+
+Priority distribution:
+HIGH: 308
+NORMAL: 33
+
+Priority queries:
+I006: 1 uncertain pairs
+I010: 1 uncertain pairs
+I012: 1 uncertain pairs
+I022: 1 uncertain pairs
+I024: 1 uncertain pairs
+I028: 14 uncertain pairs
+I029: 10 uncertain pairs
+I030: 12 uncertain pairs
+I031: 14 uncertain pairs
+I032: 15 uncertain pairs
+I033: 15 uncertain pairs
+I034: 16 uncertain pairs
+I036: 14 uncertain pairs
+I037: 15 uncertain pairs
+I038: 13 uncertain pairs
+I039: 15 uncertain pairs
+I040: 15 uncertain pairs
+I041: 16 uncertain pairs
+I042: 16 uncertain pairs
+I043: 16 uncertain pairs
+I044: 14 uncertain pairs
+I045: 13 uncertain pairs
+I046: 14 uncertain pairs
+I047: 15 uncertain pairs
+I049: 16 uncertain pairs
+I050: 15 uncertain pairs
+
+Output: /home/tuannat19/Projects/Web-am-thuc/evaluation/queries/ai_assisted/extended_uncertain_review.csv
+Original labels modified: NO
+Corpus modified: NO
+Queries modified: NO
+Retrieval modified: NO
+Export: COMPLETED

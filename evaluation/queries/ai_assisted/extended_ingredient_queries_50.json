@@ -1,0 +1,2228 @@
+[
+  {
+    "query_id": "I001",
+    "query_type": "ingredient_search",
+    "query_text": "What can I cook with cabbage onion and salt?",
+    "candidate_recipe_ids": [
+      "393"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Cabbage Rolls. Matched ingredients: head cabbage, onion, salt. Missing or unverified ingredients: cooked rice, egg, hamburger, pepper, tomato. Estimated ingredient coverage: 37.50%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "cabbage",
+      "onion",
+      "salt"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "393"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "393",
+      "exact_matches": [
+        "onion",
+        "salt"
+      ],
+      "semantic_matches": [
+        "head cabbage"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "cabbage",
+        "onion",
+        "salt"
+      ],
+      "missing_ingredients": [
+        "cooked rice",
+        "egg",
+        "hamburger",
+        "pepper",
+        "tomato"
+      ],
+      "missing_or_unverified": [
+        "cooked rice",
+        "egg",
+        "hamburger",
+        "pepper",
+        "tomato"
+      ],
+      "required_count": 8,
+      "coverage": 0.375,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q001",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I002",
+    "query_type": "ingredient_search",
+    "query_text": "Find a breakfast recipe using flour baking powder and sugar.",
+    "candidate_recipe_ids": [
+      "175"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Mom'S Pancakes. Matched ingredients: baking powder, sifted all-purpose flour, sugar. Missing or unverified ingredients: butter or margarine, melted, egg, milk, salt. Estimated ingredient coverage: 42.86%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "flour",
+      "baking powder",
+      "sugar"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "175"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "175",
+      "exact_matches": [
+        "baking powder",
+        "sugar"
+      ],
+      "semantic_matches": [
+        "sifted all-purpose flour"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "baking powder",
+        "flour",
+        "sugar"
+      ],
+      "missing_ingredients": [
+        "butter or margarine, melted",
+        "egg",
+        "milk",
+        "salt"
+      ],
+      "missing_or_unverified": [
+        "butter or margarine, melted",
+        "egg",
+        "milk",
+        "salt"
+      ],
+      "required_count": 7,
+      "coverage": 0.428571,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q002",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I003",
+    "query_type": "ingredient_search",
+    "query_text": "What dip can I make with cheddar cheese mayonnaise and taco sauce?",
+    "candidate_recipe_ids": [
+      "58"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Taco Dip. Matched ingredients: cheddar cheese, mayonnaise or salad dressing, mild taco sauce. Missing or unverified ingredients: cream cheese, softened, green pepper, mozzarella cheese, to 4 thinly sliced green onions, tomato, tortilla chips. Estimated ingredient coverage: 33.33%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "cheddar cheese",
+      "mayonnaise",
+      "taco sauce"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "58"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "58",
+      "exact_matches": [
+        "cheddar cheese"
+      ],
+      "semantic_matches": [
+        "mayonnaise or salad dressing",
+        "mild taco sauce"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "cheddar cheese",
+        "mayonnaise",
+        "taco sauce"
+      ],
+      "missing_ingredients": [
+        "cream cheese, softened",
+        "green pepper",
+        "mozzarella cheese",
+        "to 4 thinly sliced green onions",
+        "tomato",
+        "tortilla chips"
+      ],
+      "missing_or_unverified": [
+        "cream cheese, softened",
+        "green pepper",
+        "mozzarella cheese",
+        "to 4 thinly sliced green onions",
+        "tomato",
+        "tortilla chips"
+      ],
+      "required_count": 9,
+      "coverage": 0.333333,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q003",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I004",
+    "query_type": "ingredient_search",
+    "query_text": "Find a meatloaf recipe using tomato juice oats and pepper.",
+    "candidate_recipe_ids": [
+      "24"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Prize-Winning Meat Loaf. Matched ingredients: oats (uncooked), pepper, tomato juice. Missing or unverified ingredients: egg, ground beef, onion, salt. Estimated ingredient coverage: 42.86%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "tomato juice",
+      "oats",
+      "pepper"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "24"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "24",
+      "exact_matches": [
+        "pepper",
+        "tomato juice"
+      ],
+      "semantic_matches": [
+        "oats (uncooked)"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "oats",
+        "pepper",
+        "tomato juice"
+      ],
+      "missing_ingredients": [
+        "egg",
+        "ground beef",
+        "onion",
+        "salt"
+      ],
+      "missing_or_unverified": [
+        "egg",
+        "ground beef",
+        "onion",
+        "salt"
+      ],
+      "required_count": 7,
+      "coverage": 0.428571,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q004",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I005",
+    "query_type": "ingredient_search",
+    "query_text": "What can I prepare with chicken breasts onion and chicken bouillon?",
+    "candidate_recipe_ids": [
+      "344"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Chicken With Tarragon. Matched ingredients: chicken bouillon, chicken breasts, skin removed, onion, chopped fine. Missing or unverified ingredients: tarragon. Estimated ingredient coverage: 75.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "chicken breasts",
+      "onion",
+      "chicken bouillon"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "344"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "344",
+      "exact_matches": [
+        "chicken bouillon"
+      ],
+      "semantic_matches": [
+        "chicken breasts, skin removed",
+        "onion, chopped fine"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "chicken bouillon",
+        "chicken breasts",
+        "onion"
+      ],
+      "missing_ingredients": [
+        "tarragon"
+      ],
+      "missing_or_unverified": [
+        "tarragon"
+      ],
+      "required_count": 4,
+      "coverage": 0.75,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q005",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I006",
+    "query_type": "ingredient_search",
+    "query_text": "Find a dessert using peanut butter cream cheese and powdered sugar.",
+    "candidate_recipe_ids": [
+      "402"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Peanut Butter Cream Pie. Matched ingredients: powdered sugar. Missing or unverified ingredients: cool whip lite, fat-free cream cheese, low-fat baked pie shell, reduced-fat peanut butter, skim milk. Conditional ingredient matches require verification: fat-free cream cheese, reduced-fat peanut butter. Estimated ingredient coverage: 16.67%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "peanut butter",
+      "cream cheese",
+      "powdered sugar"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "402"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "402",
+      "exact_matches": [
+        "powdered sugar"
+      ],
+      "semantic_matches": [],
+      "conditional_matches": [
+        "fat-free cream cheese",
+        "reduced-fat peanut butter"
+      ],
+      "matched_pantry": [
+        "powdered sugar"
+      ],
+      "missing_ingredients": [
+        "cool whip lite",
+        "low-fat baked pie shell",
+        "skim milk"
+      ],
+      "missing_or_unverified": [
+        "cool whip lite",
+        "fat-free cream cheese",
+        "low-fat baked pie shell",
+        "reduced-fat peanut butter",
+        "skim milk"
+      ],
+      "required_count": 6,
+      "coverage": 0.166667,
+      "pantry_match": 0.333333,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q006",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I007",
+    "query_type": "ingredient_search",
+    "query_text": "Find a baked snack using butter confectioners sugar and orange peel.",
+    "candidate_recipe_ids": [
+      "191"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Cranberry Scones. Matched ingredients: (1 stick) softened butter or margarine, confectioners sugar, grated orange peel. Missing or unverified ingredients: none. Estimated ingredient coverage: 100.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "butter",
+      "confectioners sugar",
+      "orange peel"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "191"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "191",
+      "exact_matches": [
+        "confectioners sugar"
+      ],
+      "semantic_matches": [
+        "(1 stick) softened butter or margarine",
+        "grated orange peel"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "butter",
+        "confectioners sugar",
+        "orange peel"
+      ],
+      "missing_ingredients": [],
+      "missing_or_unverified": [],
+      "required_count": 3,
+      "coverage": 1.0,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q007",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I008",
+    "query_type": "ingredient_search",
+    "query_text": "What dessert can I make with eggs oil and yellow cake mix?",
+    "candidate_recipe_ids": [
+      "779"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Bonnie'S Lemon Jello Cake. Matched ingredients: egg, oil, yellow cake mix. Missing or unverified ingredients: lemon jello, water. Estimated ingredient coverage: 60.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "egg",
+      "oil",
+      "yellow cake mix"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "779"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "779",
+      "exact_matches": [
+        "egg",
+        "oil",
+        "yellow cake mix"
+      ],
+      "semantic_matches": [],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "egg",
+        "oil",
+        "yellow cake mix"
+      ],
+      "missing_ingredients": [
+        "lemon jello",
+        "water"
+      ],
+      "missing_or_unverified": [
+        "lemon jello",
+        "water"
+      ],
+      "required_count": 5,
+      "coverage": 0.6,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q008",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I009",
+    "query_type": "ingredient_search",
+    "query_text": "Find a breakfast dish using buttermilk baking soda and flour.",
+    "candidate_recipe_ids": [
+      "100"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Pancakes. Matched ingredients: buttermilk, flour. Missing or unverified ingredients: egg, margarine, melted, salt, soda, sugar. Conditional ingredient matches require verification: soda. Estimated ingredient coverage: 28.57%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "buttermilk",
+      "baking soda",
+      "flour"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "100"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "100",
+      "exact_matches": [
+        "buttermilk",
+        "flour"
+      ],
+      "semantic_matches": [],
+      "conditional_matches": [
+        "soda"
+      ],
+      "matched_pantry": [
+        "buttermilk",
+        "flour"
+      ],
+      "missing_ingredients": [
+        "egg",
+        "margarine, melted",
+        "salt",
+        "sugar"
+      ],
+      "missing_or_unverified": [
+        "egg",
+        "margarine, melted",
+        "salt",
+        "soda",
+        "sugar"
+      ],
+      "required_count": 7,
+      "coverage": 0.285714,
+      "pantry_match": 0.666667,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q009",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I010",
+    "query_type": "ingredient_search",
+    "query_text": "Find a bread dip using parsley mayonnaise and rye bread.",
+    "candidate_recipe_ids": [
+      "641"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Dill Rye Bread Dip. Matched ingredients: none. Missing or unverified ingredients: beau monde, corned beef lunch meat, dill weed, hellmann's mayonnaise (no miracle whip), onion, parsley flakes, round rye bread, sour cream. Conditional ingredient matches require verification: hellmann's mayonnaise (no miracle whip), parsley flakes, round rye bread. Estimated ingredient coverage: 0.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "parsley",
+      "mayonnaise",
+      "rye bread"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "641",
+      "exact_matches": [],
+      "semantic_matches": [],
+      "conditional_matches": [
+        "hellmann's mayonnaise (no miracle whip)",
+        "parsley flakes",
+        "round rye bread"
+      ],
+      "matched_pantry": [],
+      "missing_ingredients": [
+        "beau monde",
+        "corned beef lunch meat",
+        "dill weed",
+        "onion",
+        "sour cream"
+      ],
+      "missing_or_unverified": [
+        "beau monde",
+        "corned beef lunch meat",
+        "dill weed",
+        "hellmann's mayonnaise (no miracle whip)",
+        "onion",
+        "parsley flakes",
+        "round rye bread",
+        "sour cream"
+      ],
+      "required_count": 8,
+      "coverage": 0.0,
+      "pantry_match": 0.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q010",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I011",
+    "query_type": "ingredient_search",
+    "query_text": "What sweet snack uses margarine sugar and butter?",
+    "candidate_recipe_ids": [
+      "307"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Graham Cracker Bars. Matched ingredients: stick of butter, stick of margarine, sugar. Missing or unverified ingredients: graham crackers, pecans. Estimated ingredient coverage: 60.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "margarine",
+      "sugar",
+      "butter"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "307"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "307",
+      "exact_matches": [
+        "sugar"
+      ],
+      "semantic_matches": [
+        "stick of butter",
+        "stick of margarine"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "butter",
+        "margarine",
+        "sugar"
+      ],
+      "missing_ingredients": [
+        "graham crackers",
+        "pecans"
+      ],
+      "missing_or_unverified": [
+        "graham crackers",
+        "pecans"
+      ],
+      "required_count": 5,
+      "coverage": 0.6,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q011",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I012",
+    "query_type": "ingredient_search",
+    "query_text": "Find a chili recipe using pork tenderloin green chilies and garlic.",
+    "candidate_recipe_ids": [
+      "205"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Dad'S Chili. Matched ingredients: garlic, pork tenderloin, cubed. Missing or unverified ingredients: cornstarch, garlic salt to taste, oil, stewed tomatoes, to 10 roasted and peeled pueblo green chilies, water. Conditional ingredient matches require verification: to 10 roasted and peeled pueblo green chilies. Estimated ingredient coverage: 25.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "pork tenderloin",
+      "green chilies",
+      "garlic"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "205"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "205",
+      "exact_matches": [
+        "garlic"
+      ],
+      "semantic_matches": [
+        "pork tenderloin, cubed"
+      ],
+      "conditional_matches": [
+        "to 10 roasted and peeled pueblo green chilies"
+      ],
+      "matched_pantry": [
+        "garlic",
+        "pork tenderloin"
+      ],
+      "missing_ingredients": [
+        "cornstarch",
+        "garlic salt to taste",
+        "oil",
+        "stewed tomatoes",
+        "water"
+      ],
+      "missing_or_unverified": [
+        "cornstarch",
+        "garlic salt to taste",
+        "oil",
+        "stewed tomatoes",
+        "to 10 roasted and peeled pueblo green chilies",
+        "water"
+      ],
+      "required_count": 8,
+      "coverage": 0.25,
+      "pantry_match": 0.666667,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q012",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I013",
+    "query_type": "ingredient_search",
+    "query_text": "What cookies can I make with egg whites brown sugar and vanilla?",
+    "candidate_recipe_ids": [
+      "176"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Pecan Kisses. Matched ingredients: egg white, vanilla. Missing or unverified ingredients: light brown sugar, whole pecans. Conditional ingredient matches require verification: light brown sugar. Estimated ingredient coverage: 50.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "egg whites",
+      "brown sugar",
+      "vanilla"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "176"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "176",
+      "exact_matches": [
+        "vanilla"
+      ],
+      "semantic_matches": [
+        "egg white"
+      ],
+      "conditional_matches": [
+        "light brown sugar"
+      ],
+      "matched_pantry": [
+        "egg whites",
+        "vanilla"
+      ],
+      "missing_ingredients": [
+        "whole pecans"
+      ],
+      "missing_or_unverified": [
+        "light brown sugar",
+        "whole pecans"
+      ],
+      "required_count": 4,
+      "coverage": 0.5,
+      "pantry_match": 0.666667,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q013",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I014",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cupcake recipe using sugar cocoa and flour.",
+    "candidate_recipe_ids": [
+      "966"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Black Bottom Cupcakes. Matched ingredients: cocoa, flour, sugar. Missing or unverified ingredients: baking soda, chocolate chips, cooking oil, cream cheese, egg, salt, vanilla, vinegar, water. Estimated ingredient coverage: 25.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "sugar",
+      "cocoa",
+      "flour"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "966"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "966",
+      "exact_matches": [
+        "cocoa",
+        "flour",
+        "sugar"
+      ],
+      "semantic_matches": [],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "cocoa",
+        "flour",
+        "sugar"
+      ],
+      "missing_ingredients": [
+        "baking soda",
+        "chocolate chips",
+        "cooking oil",
+        "cream cheese",
+        "egg",
+        "salt",
+        "vanilla",
+        "vinegar",
+        "water"
+      ],
+      "missing_or_unverified": [
+        "baking soda",
+        "chocolate chips",
+        "cooking oil",
+        "cream cheese",
+        "egg",
+        "salt",
+        "vanilla",
+        "vinegar",
+        "water"
+      ],
+      "required_count": 12,
+      "coverage": 0.25,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q014",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I015",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cake using powdered sugar vanilla and cream cheese.",
+    "candidate_recipe_ids": [
+      "237"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Gooey Butter Cake. Matched ingredients: cream cheese, powdered sugar, vanilla. Missing or unverified ingredients: egg, stick butter, yellow or chocolate cake mix. Estimated ingredient coverage: 50.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "powdered sugar",
+      "vanilla",
+      "cream cheese"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "237"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "237",
+      "exact_matches": [
+        "cream cheese",
+        "powdered sugar",
+        "vanilla"
+      ],
+      "semantic_matches": [],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "cream cheese",
+        "powdered sugar",
+        "vanilla"
+      ],
+      "missing_ingredients": [
+        "egg",
+        "stick butter",
+        "yellow or chocolate cake mix"
+      ],
+      "missing_or_unverified": [
+        "egg",
+        "stick butter",
+        "yellow or chocolate cake mix"
+      ],
+      "required_count": 6,
+      "coverage": 0.5,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q015",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I016",
+    "query_type": "ingredient_search",
+    "query_text": "How can I make pastry using shortening sugar and ice water?",
+    "candidate_recipe_ids": [
+      "249"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Never Fail Pie Crust(Double Pie Crust). Matched ingredients: ice cold water, shortening, sugar. Missing or unverified ingredients: egg, salt, sifted flour, vinegar. Estimated ingredient coverage: 42.86%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "shortening",
+      "sugar",
+      "ice water"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "249"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "249",
+      "exact_matches": [
+        "shortening",
+        "sugar"
+      ],
+      "semantic_matches": [
+        "ice cold water"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "ice water",
+        "shortening",
+        "sugar"
+      ],
+      "missing_ingredients": [
+        "egg",
+        "salt",
+        "sifted flour",
+        "vinegar"
+      ],
+      "missing_or_unverified": [
+        "egg",
+        "salt",
+        "sifted flour",
+        "vinegar"
+      ],
+      "required_count": 7,
+      "coverage": 0.428571,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q016",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I017",
+    "query_type": "ingredient_search",
+    "query_text": "Find a pudding using sugar eggs and leftover biscuits.",
+    "candidate_recipe_ids": [
+      "753"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Cold Bread Pudding. Matched ingredients: egg, sugar. Missing or unverified ingredients: butter (cut into pieces), cold biscuits (crumbled), sweet milk (for soaking). Conditional ingredient matches require verification: cold biscuits (crumbled). Estimated ingredient coverage: 40.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "sugar",
+      "egg",
+      "leftover biscuits"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "753"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "753",
+      "exact_matches": [
+        "egg",
+        "sugar"
+      ],
+      "semantic_matches": [],
+      "conditional_matches": [
+        "cold biscuits (crumbled)"
+      ],
+      "matched_pantry": [
+        "egg",
+        "sugar"
+      ],
+      "missing_ingredients": [
+        "butter (cut into pieces)",
+        "sweet milk (for soaking)"
+      ],
+      "missing_or_unverified": [
+        "butter (cut into pieces)",
+        "cold biscuits (crumbled)",
+        "sweet milk (for soaking)"
+      ],
+      "required_count": 5,
+      "coverage": 0.4,
+      "pantry_match": 0.666667,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q017",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I018",
+    "query_type": "ingredient_search",
+    "query_text": "What salad uses onion cucumber and Italian dressing?",
+    "candidate_recipe_ids": [
+      "886"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Linguine Salad. Matched ingredients: cucumber, italian dressing (16 oz.), onion. Missing or unverified ingredients: linguine, cooked, salad supreme, tomato. Estimated ingredient coverage: 50.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "onion",
+      "cucumber",
+      "italian dressing"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "886"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "886",
+      "exact_matches": [
+        "cucumber",
+        "onion"
+      ],
+      "semantic_matches": [
+        "italian dressing (16 oz.)"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "cucumber",
+        "italian dressing",
+        "onion"
+      ],
+      "missing_ingredients": [
+        "linguine, cooked",
+        "salad supreme",
+        "tomato"
+      ],
+      "missing_or_unverified": [
+        "linguine, cooked",
+        "salad supreme",
+        "tomato"
+      ],
+      "required_count": 6,
+      "coverage": 0.5,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q018",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I019",
+    "query_type": "ingredient_search",
+    "query_text": "Find a bean dish using onion mustard and pork and beans.",
+    "candidate_recipe_ids": [
+      "894"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Sweet Baked Beans. Matched ingredients: mustard, onion, pork and beans. Missing or unverified ingredients: brown sugar, dill pickle, ketchup, sugar. Estimated ingredient coverage: 42.86%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "onion",
+      "mustard",
+      "pork and beans"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "894"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "894",
+      "exact_matches": [
+        "mustard",
+        "onion",
+        "pork and beans"
+      ],
+      "semantic_matches": [],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "mustard",
+        "onion",
+        "pork and beans"
+      ],
+      "missing_ingredients": [
+        "brown sugar",
+        "dill pickle",
+        "ketchup",
+        "sugar"
+      ],
+      "missing_or_unverified": [
+        "brown sugar",
+        "dill pickle",
+        "ketchup",
+        "sugar"
+      ],
+      "required_count": 7,
+      "coverage": 0.428571,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q019",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I020",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cheese snack using flour cheddar cheese and oleo.",
+    "candidate_recipe_ids": [
+      "432"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Hot Cheese Balls. Matched ingredients: cheddar cheese, shredded, flour, stick oleo. Missing or unverified ingredients: paprika, salt. Estimated ingredient coverage: 60.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "flour",
+      "cheddar cheese",
+      "oleo"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "432"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "432",
+      "exact_matches": [
+        "flour"
+      ],
+      "semantic_matches": [
+        "cheddar cheese, shredded",
+        "stick oleo"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "cheddar cheese",
+        "flour",
+        "oleo"
+      ],
+      "missing_ingredients": [
+        "paprika",
+        "salt"
+      ],
+      "missing_or_unverified": [
+        "paprika",
+        "salt"
+      ],
+      "required_count": 5,
+      "coverage": 0.6,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q020",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I021",
+    "query_type": "ingredient_search",
+    "query_text": "Find a potato dish using white potatoes milk salt and pepper.",
+    "candidate_recipe_ids": [
+      "652"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Ragu Cheese Potatoes. Matched ingredients: milk, salt and pepper to taste, to 10 white potatoes. Missing or unverified ingredients: ragu cheese sauce, shredded cheddar cheese. Estimated ingredient coverage: 60.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "white potatoes",
+      "milk",
+      "salt",
+      "pepper"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "652"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "652",
+      "exact_matches": [
+        "milk"
+      ],
+      "semantic_matches": [
+        "salt and pepper to taste",
+        "to 10 white potatoes"
+      ],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "milk",
+        "pepper",
+        "salt",
+        "white potatoes"
+      ],
+      "missing_ingredients": [
+        "ragu cheese sauce",
+        "shredded cheddar cheese"
+      ],
+      "missing_or_unverified": [
+        "ragu cheese sauce",
+        "shredded cheddar cheese"
+      ],
+      "required_count": 5,
+      "coverage": 0.6,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q021",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 4,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I022",
+    "query_type": "ingredient_search",
+    "query_text": "What dessert uses bourbon confectioners sugar and semisweet chocolate?",
+    "candidate_recipe_ids": [
+      "520"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Bourbon Balls. Matched ingredients: (1 box) 10x confectioners sugar, sq. (1 oz. each) semi-sweet chocolate, broken into pieces. Missing or unverified ingredients: (1 stick) butter, 100 proof bourbon, pecan halves. Conditional ingredient matches require verification: 100 proof bourbon. Estimated ingredient coverage: 40.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "bourbon",
+      "confectioners sugar",
+      "semisweet chocolate"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "520"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "520",
+      "exact_matches": [],
+      "semantic_matches": [
+        "(1 box) 10x confectioners sugar",
+        "sq. (1 oz. each) semi-sweet chocolate, broken into pieces"
+      ],
+      "conditional_matches": [
+        "100 proof bourbon"
+      ],
+      "matched_pantry": [
+        "confectioners sugar",
+        "semisweet chocolate"
+      ],
+      "missing_ingredients": [
+        "(1 stick) butter",
+        "pecan halves"
+      ],
+      "missing_or_unverified": [
+        "(1 stick) butter",
+        "100 proof bourbon",
+        "pecan halves"
+      ],
+      "required_count": 5,
+      "coverage": 0.4,
+      "pantry_match": 0.666667,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q022",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I023",
+    "query_type": "ingredient_search",
+    "query_text": "Find a chicken dish using lemon juice chicken broth and soy sauce.",
+    "candidate_recipe_ids": [
+      "509"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Lemon Chicken And Zucchini. Matched ingredients: chicken broth, lemon juice, soy sauce. Missing or unverified ingredients: chicken breasts and thighs, cooking oil, cornstarch, grated ginger root, sugar, zucchini. Estimated ingredient coverage: 33.33%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "lemon juice",
+      "chicken broth",
+      "soy sauce"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "509"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "509",
+      "exact_matches": [
+        "chicken broth",
+        "lemon juice",
+        "soy sauce"
+      ],
+      "semantic_matches": [],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "chicken broth",
+        "lemon juice",
+        "soy sauce"
+      ],
+      "missing_ingredients": [
+        "chicken breasts and thighs",
+        "cooking oil",
+        "cornstarch",
+        "grated ginger root",
+        "sugar",
+        "zucchini"
+      ],
+      "missing_or_unverified": [
+        "chicken breasts and thighs",
+        "cooking oil",
+        "cornstarch",
+        "grated ginger root",
+        "sugar",
+        "zucchini"
+      ],
+      "required_count": 9,
+      "coverage": 0.333333,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q023",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I024",
+    "query_type": "ingredient_search",
+    "query_text": "Find a drink using mineral water lemon juice and apple juice.",
+    "candidate_recipe_ids": [
+      "973"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Slinky(Apple Flavored, Low Calorie Quencher). Matched ingredients: freshly squeezed lemon juice. Missing or unverified ingredients: a few apple slices and sprig of mint, sparkling mineral water, unsweetened apple juice. Conditional ingredient matches require verification: sparkling mineral water, unsweetened apple juice. Estimated ingredient coverage: 25.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "mineral water",
+      "lemon juice",
+      "apple juice"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "973"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "973",
+      "exact_matches": [],
+      "semantic_matches": [
+        "freshly squeezed lemon juice"
+      ],
+      "conditional_matches": [
+        "sparkling mineral water",
+        "unsweetened apple juice"
+      ],
+      "matched_pantry": [
+        "lemon juice"
+      ],
+      "missing_ingredients": [
+        "a few apple slices and sprig of mint"
+      ],
+      "missing_or_unverified": [
+        "a few apple slices and sprig of mint",
+        "sparkling mineral water",
+        "unsweetened apple juice"
+      ],
+      "required_count": 4,
+      "coverage": 0.25,
+      "pantry_match": 0.333333,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q024",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I025",
+    "query_type": "ingredient_search",
+    "query_text": "Find a casserole using tomato soup vegetable oil and ground beef.",
+    "candidate_recipe_ids": [
+      "788"
+    ],
+    "relevant_recipe_ids": [],
+    "expected_answer": "Candidate recipe: Kidney Bean Casserole. Matched ingredients: ground beef, tomato soup, vegetable oil. Missing or unverified ingredients: chili powder, elbow macaroni, cooked, grated cheese, kidney beans, onion, pepper, salt. Estimated ingredient coverage: 30.00%. Ingredient quantities and cooking feasibility have not been independently verified.",
+    "annotation_method": "AI-assisted source-based annotation",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "notes": "Candidate recipe reviewed against corpus ingredient evidence. Semantic mappings are AI-assisted. Conditional matches are excluded from confirmed ingredient coverage. Relevance and feasibility require human review.",
+    "ingredients": [
+      "tomato soup",
+      "vegetable oil",
+      "ground beef"
+    ],
+    "unsupported": null,
+    "proposed_relevant_recipe_ids": [
+      "788"
+    ],
+    "reference_answer_status": "SOURCE_CHECKED_DRAFT",
+    "ingredient_review": {
+      "recipe_id": "788",
+      "exact_matches": [
+        "ground beef",
+        "tomato soup",
+        "vegetable oil"
+      ],
+      "semantic_matches": [],
+      "conditional_matches": [],
+      "matched_pantry": [
+        "ground beef",
+        "tomato soup",
+        "vegetable oil"
+      ],
+      "missing_ingredients": [
+        "chili powder",
+        "elbow macaroni, cooked",
+        "grated cheese",
+        "kidney beans",
+        "onion",
+        "pepper",
+        "salt"
+      ],
+      "missing_or_unverified": [
+        "chili powder",
+        "elbow macaroni, cooked",
+        "grated cheese",
+        "kidney beans",
+        "onion",
+        "pepper",
+        "salt"
+      ],
+      "required_count": 10,
+      "coverage": 0.3,
+      "pantry_match": 1.0,
+      "quantity_verified": false,
+      "feasibility_verified": false
+    },
+    "source_query_id": "Q025",
+    "query_origin": "REUSED_PILOT",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": true,
+    "ingredient_count": 3,
+    "ingredient_group": "3-4"
+  },
+  {
+    "query_id": "I026",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with chicken?",
+    "ingredients": [
+      "chicken"
+    ],
+    "ingredient_count": 1,
+    "ingredient_group": "1-2",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I027",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with potatoes?",
+    "ingredients": [
+      "potatoes"
+    ],
+    "ingredient_count": 1,
+    "ingredient_group": "1-2",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I028",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with egg, flour?",
+    "ingredients": [
+      "egg",
+      "flour"
+    ],
+    "ingredient_count": 2,
+    "ingredient_group": "1-2",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I029",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with rice, mushrooms?",
+    "ingredients": [
+      "rice",
+      "mushrooms"
+    ],
+    "ingredient_count": 2,
+    "ingredient_group": "1-2",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I030",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with apples, cinnamon?",
+    "ingredients": [
+      "apples",
+      "cinnamon"
+    ],
+    "ingredient_count": 2,
+    "ingredient_group": "1-2",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I031",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with chicken, onion, garlic, carrots, rice?",
+    "ingredients": [
+      "chicken",
+      "onion",
+      "garlic",
+      "carrots",
+      "rice"
+    ],
+    "ingredient_count": 5,
+    "ingredient_group": "5-6",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I032",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with ground beef, potatoes, carrots, onion, salt?",
+    "ingredients": [
+      "ground beef",
+      "potatoes",
+      "carrots",
+      "onion",
+      "salt"
+    ],
+    "ingredient_count": 5,
+    "ingredient_group": "5-6",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I033",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with flour, egg, milk, sugar, butter?",
+    "ingredients": [
+      "flour",
+      "egg",
+      "milk",
+      "sugar",
+      "butter"
+    ],
+    "ingredient_count": 5,
+    "ingredient_group": "5-6",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I034",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with pasta, tomatoes, garlic, onion, olive oil?",
+    "ingredients": [
+      "pasta",
+      "tomatoes",
+      "garlic",
+      "onion",
+      "olive oil"
+    ],
+    "ingredient_count": 5,
+    "ingredient_group": "5-6",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I035",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with tuna, celery, mayonnaise, onion, bread?",
+    "ingredients": [
+      "tuna",
+      "celery",
+      "mayonnaise",
+      "onion",
+      "bread"
+    ],
+    "ingredient_count": 5,
+    "ingredient_group": "5-6",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I036",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with chicken, mushrooms, cream, onion, butter, garlic?",
+    "ingredients": [
+      "chicken",
+      "mushrooms",
+      "cream",
+      "onion",
+      "butter",
+      "garlic"
+    ],
+    "ingredient_count": 6,
+    "ingredient_group": "5-6",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I037",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with flour, cocoa powder, sugar, egg, butter, milk?",
+    "ingredients": [
+      "flour",
+      "cocoa powder",
+      "sugar",
+      "egg",
+      "butter",
+      "milk"
+    ],
+    "ingredient_count": 6,
+    "ingredient_group": "5-6",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I038",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with fish, potatoes, lemon, butter, salt, pepper?",
+    "ingredients": [
+      "fish",
+      "potatoes",
+      "lemon",
+      "butter",
+      "salt",
+      "pepper"
+    ],
+    "ingredient_count": 6,
+    "ingredient_group": "5-6",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I039",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with cabbage, carrots, mayonnaise, vinegar, sugar, salt?",
+    "ingredients": [
+      "cabbage",
+      "carrots",
+      "mayonnaise",
+      "vinegar",
+      "sugar",
+      "salt"
+    ],
+    "ingredient_count": 6,
+    "ingredient_group": "5-6",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I040",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with banana, oats, milk, egg, honey, cinnamon?",
+    "ingredients": [
+      "banana",
+      "oats",
+      "milk",
+      "egg",
+      "honey",
+      "cinnamon"
+    ],
+    "ingredient_count": 6,
+    "ingredient_group": "5-6",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I041",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with chicken, rice, onion, garlic, carrots, celery, salt?",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "onion",
+      "garlic",
+      "carrots",
+      "celery",
+      "salt"
+    ],
+    "ingredient_count": 7,
+    "ingredient_group": "7+",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I042",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with ground beef, potatoes, onion, carrots, garlic, tomatoes, pepper?",
+    "ingredients": [
+      "ground beef",
+      "potatoes",
+      "onion",
+      "carrots",
+      "garlic",
+      "tomatoes",
+      "pepper"
+    ],
+    "ingredient_count": 7,
+    "ingredient_group": "7+",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I043",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with flour, sugar, egg, butter, milk, baking powder, vanilla?",
+    "ingredients": [
+      "flour",
+      "sugar",
+      "egg",
+      "butter",
+      "milk",
+      "baking powder",
+      "vanilla"
+    ],
+    "ingredient_count": 7,
+    "ingredient_group": "7+",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I044",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with pasta, tomatoes, garlic, onion, cheese, olive oil, basil?",
+    "ingredients": [
+      "pasta",
+      "tomatoes",
+      "garlic",
+      "onion",
+      "cheese",
+      "olive oil",
+      "basil"
+    ],
+    "ingredient_count": 7,
+    "ingredient_group": "7+",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I045",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with pork, rice, garlic, onion, ginger, soy sauce, carrots?",
+    "ingredients": [
+      "pork",
+      "rice",
+      "garlic",
+      "onion",
+      "ginger",
+      "soy sauce",
+      "carrots"
+    ],
+    "ingredient_count": 7,
+    "ingredient_group": "7+",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I046",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with potatoes, milk, butter, cheese, onion, salt, pepper?",
+    "ingredients": [
+      "potatoes",
+      "milk",
+      "butter",
+      "cheese",
+      "onion",
+      "salt",
+      "pepper"
+    ],
+    "ingredient_count": 7,
+    "ingredient_group": "7+",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I047",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with beans, tomatoes, onion, garlic, rice, cumin, vegetable oil?",
+    "ingredients": [
+      "beans",
+      "tomatoes",
+      "onion",
+      "garlic",
+      "rice",
+      "cumin",
+      "vegetable oil"
+    ],
+    "ingredient_count": 7,
+    "ingredient_group": "7+",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I048",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with apples, flour, sugar, butter, cinnamon, egg, baking powder?",
+    "ingredients": [
+      "apples",
+      "flour",
+      "sugar",
+      "butter",
+      "cinnamon",
+      "egg",
+      "baking powder"
+    ],
+    "ingredient_count": 7,
+    "ingredient_group": "7+",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I049",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with chicken, mushrooms, onion, cream, butter, garlic, flour, pepper?",
+    "ingredients": [
+      "chicken",
+      "mushrooms",
+      "onion",
+      "cream",
+      "butter",
+      "garlic",
+      "flour",
+      "pepper"
+    ],
+    "ingredient_count": 8,
+    "ingredient_group": "7+",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  },
+  {
+    "query_id": "I050",
+    "source_query_id": null,
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with oats, banana, egg, milk, honey, cinnamon, raisins, walnuts?",
+    "ingredients": [
+      "oats",
+      "banana",
+      "egg",
+      "milk",
+      "honey",
+      "cinnamon",
+      "raisins",
+      "walnuts"
+    ],
+    "ingredient_count": 8,
+    "ingredient_group": "7+",
+    "query_origin": "NEW_AI_ASSISTED",
+    "query_authoring_method": "AI_ASSISTED",
+    "previously_evaluated": false,
+    "candidate_recipe_ids": [],
+    "proposed_relevant_recipe_ids": [],
+    "relevant_recipe_ids": [],
+    "expected_answer": null,
+    "annotation_method": "NOT_ANNOTATED",
+    "review_status": "PENDING",
+    "independent_annotation": false,
+    "unsupported": null,
+    "notes": ""
+  }
+]

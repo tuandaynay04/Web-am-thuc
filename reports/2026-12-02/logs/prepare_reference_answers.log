@@ -1,0 +1,11 @@
+============================================================
+REFERENCE ANSWER PREPARATION
+============================================================
+Total queries: 50
+Reference answers prepared: 25
+Remaining queries: 25
+Answer distribution: {'substitution': 10, 'nutrition': 5, 'cooking_instruction': 10}
+Confirmed relevance labels: 0
+Independent annotations: 0
+Output: evaluation/queries/annotations/annotations_assisted.json
+REFERENCE ANSWERS PREPARED

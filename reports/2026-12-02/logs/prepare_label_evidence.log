@@ -1,0 +1,9 @@
+============================================================
+LABEL EVIDENCE PREPARATION
+============================================================
+Corpus: 1000
+Queries: 50
+Evidence records: 50
+Query distribution: {'ingredient_search': 25, 'substitution': 10, 'nutrition': 5, 'cooking_instruction': 10}
+Output: data/processed/label_evidence.json
+LABEL EVIDENCE PREPARED

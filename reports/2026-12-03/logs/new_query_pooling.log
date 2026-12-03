@@ -1,0 +1,74 @@
+===== INPUT VERIFICATION: PASS =====
+Initializing BM25...
+Initializing Hybrid Retriever...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1414.87it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Initialization seconds: 37.9028
+[1/50] N001 | Original: 19 | Expanded: 23 | Added: 4 | Top5 consistency: PASS
+[2/50] N002 | Original: 10 | Expanded: 20 | Added: 10 | Top5 consistency: PASS
+[3/50] N003 | Original: 10 | Expanded: 22 | Added: 12 | Top5 consistency: PASS
+[4/50] N004 | Original: 1 | Expanded: 15 | Added: 14 | Top5 consistency: PASS
+[5/50] N005 | Original: 10 | Expanded: 23 | Added: 13 | Top5 consistency: PASS
+[6/50] N006 | Original: 93 | Expanded: 100 | Added: 7 | Top5 consistency: PASS
+[7/50] N007 | Original: 10 | Expanded: 24 | Added: 14 | Top5 consistency: PASS
+[8/50] N008 | Original: 10 | Expanded: 22 | Added: 12 | Top5 consistency: PASS
+[9/50] N009 | Original: 10 | Expanded: 22 | Added: 12 | Top5 consistency: PASS
+[10/50] N010 | Original: 12 | Expanded: 24 | Added: 12 | Top5 consistency: PASS
+[11/50] N011 | Original: 10 | Expanded: 20 | Added: 10 | Top5 consistency: PASS
+[12/50] N012 | Original: 11 | Expanded: 18 | Added: 7 | Top5 consistency: PASS
+[13/50] N013 | Original: 96 | Expanded: 101 | Added: 5 | Top5 consistency: PASS
+[14/50] N014 | Original: 72 | Expanded: 79 | Added: 7 | Top5 consistency: PASS
+[15/50] N015 | Original: 10 | Expanded: 22 | Added: 12 | Top5 consistency: PASS
+[16/50] N016 | Original: 13 | Expanded: 21 | Added: 8 | Top5 consistency: PASS
+[17/50] N017 | Original: 12 | Expanded: 20 | Added: 8 | Top5 consistency: PASS
+[18/50] N018 | Original: 10 | Expanded: 20 | Added: 10 | Top5 consistency: PASS
+[19/50] N019 | Original: 12 | Expanded: 29 | Added: 17 | Top5 consistency: PASS
+[20/50] N020 | Original: 10 | Expanded: 22 | Added: 12 | Top5 consistency: PASS
+[21/50] N021 | Original: 10 | Expanded: 21 | Added: 11 | Top5 consistency: PASS
+[22/50] N022 | Original: 10 | Expanded: 24 | Added: 14 | Top5 consistency: PASS
+[23/50] N023 | Original: 10 | Expanded: 19 | Added: 9 | Top5 consistency: PASS
+[24/50] N024 | Original: 12 | Expanded: 25 | Added: 13 | Top5 consistency: PASS
+[25/50] N025 | Original: 12 | Expanded: 26 | Added: 14 | Top5 consistency: PASS
+[26/50] N026 | Original: 21 | Expanded: 25 | Added: 4 | Top5 consistency: PASS
+[27/50] N027 | Original: 75 | Expanded: 81 | Added: 6 | Top5 consistency: PASS
+[28/50] N028 | Original: 10 | Expanded: 21 | Added: 11 | Top5 consistency: PASS
+[29/50] N029 | Original: 11 | Expanded: 27 | Added: 16 | Top5 consistency: PASS
+[30/50] N030 | Original: 99 | Expanded: 103 | Added: 4 | Top5 consistency: PASS
+[31/50] N031 | Original: 13 | Expanded: 26 | Added: 13 | Top5 consistency: PASS
+[32/50] N032 | Original: 18 | Expanded: 29 | Added: 11 | Top5 consistency: PASS
+[33/50] N033 | Original: 10 | Expanded: 25 | Added: 15 | Top5 consistency: PASS
+[34/50] N034 | Original: 11 | Expanded: 25 | Added: 14 | Top5 consistency: PASS
+[35/50] N035 | Original: 13 | Expanded: 23 | Added: 10 | Top5 consistency: PASS
+[36/50] N036 | Original: 16 | Expanded: 23 | Added: 7 | Top5 consistency: PASS
+[37/50] N037 | Original: 79 | Expanded: 83 | Added: 4 | Top5 consistency: PASS
+[38/50] N038 | Original: 16 | Expanded: 24 | Added: 8 | Top5 consistency: PASS
+[39/50] N039 | Original: 12 | Expanded: 24 | Added: 12 | Top5 consistency: PASS
+[40/50] N040 | Original: 16 | Expanded: 26 | Added: 10 | Top5 consistency: PASS
+[41/50] N041 | Original: 15 | Expanded: 24 | Added: 9 | Top5 consistency: PASS
+[42/50] N042 | Original: 98 | Expanded: 104 | Added: 6 | Top5 consistency: PASS
+[43/50] N043 | Original: 78 | Expanded: 83 | Added: 5 | Top5 consistency: PASS
+[44/50] N044 | Original: 15 | Expanded: 22 | Added: 7 | Top5 consistency: PASS
+[45/50] N045 | Original: 12 | Expanded: 23 | Added: 11 | Top5 consistency: PASS
+[46/50] N046 | Original: 97 | Expanded: 107 | Added: 10 | Top5 consistency: PASS
+[47/50] N047 | Original: 15 | Expanded: 23 | Added: 8 | Top5 consistency: PASS
+[48/50] N048 | Original: 17 | Expanded: 24 | Added: 7 | Top5 consistency: PASS
+[49/50] N049 | Original: 11 | Expanded: 24 | Added: 13 | Top5 consistency: PASS
+[50/50] N050 | Original: 40 | Expanded: 45 | Added: 5 | Top5 consistency: PASS
+
+===== POOLING SUMMARY =====
+top5_consistency_checks: 100
+new_unique_pairs: 493
+original_pairs: 1313
+expanded_pairs: 1806
+c1_returned: 500
+c2_returned: 500
+Queries: 50
+Confirmed relevance labels: 0
+C1 TOP_K restored: 5
+Original inputs unchanged: PASS
+Output: evaluation/queries/ai_assisted/new_ingredient_queries/candidate_pool_expanded.json
+SHA256: 2eddec0bccc5bffc82ae1e9f5ed0dd5a8d829cdf61307bf0a26824f8ca9266f4
+POOLING: PASS

@@ -1,0 +1,164 @@
+============================================================
+QUERY CANDIDATE ANALYSIS
+============================================================
+Total recipes: 1000
+Unique ingredients: 2512
+
+TOP 20 INGREDIENTS
+sugar: 332
+salt: 309
+egg: 253
+onion: 202
+flour: 167
+vanilla: 139
+milk: 131
+water: 112
+cinnamon: 83
+pepper: 82
+butter: 78
+baking powder: 76
+nuts: 64
+sour cream: 57
+brown sugar: 54
+lemon juice: 49
+ground beef: 48
+soda: 47
+pecans: 47
+baking soda: 47
+
+============================================================
+SUBSTITUTION CANDIDATES
+Total candidates: 276
+============================================================
+
+ID: 0
+Title: No-Bake Nut Cookies
+Evidence: 2 Tbsp. butter or margarine
+
+ID: 5
+Title: Cheeseburger Potato Soup
+Evidence: 2/3 c. butter or margarine
+
+ID: 13
+Title: Taco Salad Chip Dip
+Evidence: shredded Colby or Cheddar cheese
+
+ID: 14
+Title: Pink Stuff(Frozen Dessert)
+Evidence: 1 can pie filling (cherry or strawberry)
+
+ID: 16
+Title: Easy German Chocolate Cake
+Evidence: 1/2 pkg. chocolate fudge cake mix without pudding or 1 Jiffy mix
+
+ID: 16
+Title: Easy German Chocolate Cake
+Evidence: 1/2 pkg. white cake mix without pudding or 1 Jiffy mix
+
+ID: 17
+Title: Broccoli Salad
+Evidence: 5 green onions, sliced or 1/4 c. chopped red onion
+
+ID: 22
+Title: Cuddy Farms Marinated Turkey
+Evidence: 2 c. 7-Up or Sprite
+
+ID: 25
+Title: Smothered Round Steak(Servings: 4)
+Evidence: 1 c. beef stock or water
+
+ID: 26
+Title: Corral Barbecued Beef Steak Strips
+Evidence: 2 lb. round steak 1/2 to 3/4-inch thick, sliced in strips 1/8-inch thick (or thinner) and 3 1/2 to 4-inches long (easily sliced if partially frozen)
+
+============================================================
+COOKING INSTRUCTION CANDIDATES
+Total candidates: 890
+============================================================
+
+ID: 0
+Title: No-Bake Nut Cookies
+Evidence: Boil and stir 5 minutes more. Take off heat.
+
+ID: 0
+Title: No-Bake Nut Cookies
+Evidence: Let stand until firm, about 30 minutes.
+
+ID: 1
+Title: Jewell Ball'S Chicken
+Evidence: Mix soup and cream together; pour over chicken. Bake, uncovered, at 275° for 3 hours.
+
+ID: 2
+Title: Creamy Corn
+Evidence: In a slow cooker, combine all ingredients. Cover and cook on low for 4 hours or until heated through and cheese is melted. Stir well before serving. Yields 6 servings.
+
+ID: 3
+Title: Chicken Funny
+Evidence: Sprinkle shredded cheese on top and bake at 350° for approximately 20 minutes or until golden and bubbly.
+
+ID: 4
+Title: Reeses Cups(Candy)
+Evidence: Melt chocolate chips and spread over mixture. Refrigerate for about 20 minutes and cut into pieces before chocolate gets hard.
+
+ID: 5
+Title: Cheeseburger Potato Soup
+Evidence: Microwave them with a wet paper towel covering the potatoes on high for 6-8 minutes.
+
+ID: 5
+Title: Cheeseburger Potato Soup
+Evidence: Cook 1 minute, stirring constantly. Gradually add milk; cook over medium heat, stirring constantly, until thickened and bubbly.
+
+ID: 7
+Title: Scalloped Corn
+Evidence: Bake at 350° for 1 hour.
+
+ID: 8
+Title: Nolan'S Pepper Steak
+Evidence: Combine tomato liquid, water, onions and browned steak. Cover and simmer for one and a quarter hours.
+
+============================================================
+NUTRITION CANDIDATES
+Total candidates: 12
+============================================================
+
+ID: 80
+Title: Sesame Ginger Chicken
+Evidence: 2 Tbsp. reduced-sodium soy sauce
+
+ID: 80
+Title: Sesame Ginger Chicken
+Evidence: Yields 4 servings, about 200 calories.
+
+ID: 254
+Title: Bacon And Egg Breakfast Bake
+Evidence: Yields 10 servings, 249 calories per serving.
+
+ID: 300
+Title: Brown Rice Pizza(Light)
+Evidence: Yields 4 servings (255 calories each).
+
+ID: 343
+Title: Working Mother'S "Mess"(Renamed Dad'S Quick Delight)
+Evidence: 1 to 3 Tbsp. tamari sauce (use smaller amount for low sodium diet)
+
+ID: 459
+Title: Low-Calorie Pumpkin Pie
+Evidence: Makes 8 servings (112 calories).
+
+ID: 513
+Title: Apple Waldorf Salad
+Evidence: Calories:
+
+ID: 750
+Title: Fat-Free Banana Crunch Muffins
+Evidence: 1/4 c. thawed frozen no-cholesterol egg substitute
+
+ID: 750
+Title: Fat-Free Banana Crunch Muffins
+Evidence: Each muffin contains 55 calories, 0 g fat, 0 mg cholesterol and 65 mg sodium.
+
+ID: 750
+Title: Fat-Free Banana Crunch Muffins
+Evidence: Calories from fat:
+
+Analysis completed.

@@ -1,0 +1,13 @@
+===== NORMALIZATION V3 REPORT =====
+Total recipes: 1000
+Total ingredients: 7467
+VALID_COOKING_UNIT: 4235 (56.72%)
+VALID_COUNT: 1268 (16.98%)
+STANDARDIZED: 816 (10.93%)
+VALID_PACKAGE_UNIT: 640 (8.57%)
+NO_QUANTITY: 434 (5.81%)
+QUALITATIVE_QUANTITY: 69 (0.92%)
+NEEDS_REVIEW: 5 (0.07%)
+
+Output: data/processed/recipenlg_normalized.json
+Report: data/processed/normalization_report.json

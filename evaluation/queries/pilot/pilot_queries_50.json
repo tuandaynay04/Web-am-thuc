@@ -1,0 +1,402 @@
+[
+  {
+    "query_id": "Q001",
+    "query_type": "ingredient_search",
+    "query_text": "What can I cook with cabbage onion and salt?",
+    "target_recipe_id": "393",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q002",
+    "query_type": "ingredient_search",
+    "query_text": "Find a breakfast recipe using flour baking powder and sugar.",
+    "target_recipe_id": "175",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q003",
+    "query_type": "ingredient_search",
+    "query_text": "What dip can I make with cheddar cheese mayonnaise and taco sauce?",
+    "target_recipe_id": "58",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q004",
+    "query_type": "ingredient_search",
+    "query_text": "Find a meatloaf recipe using tomato juice oats and pepper.",
+    "target_recipe_id": "24",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q005",
+    "query_type": "ingredient_search",
+    "query_text": "What can I prepare with chicken breasts onion and chicken bouillon?",
+    "target_recipe_id": "344",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q006",
+    "query_type": "ingredient_search",
+    "query_text": "Find a dessert using peanut butter cream cheese and powdered sugar.",
+    "target_recipe_id": "402",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q007",
+    "query_type": "ingredient_search",
+    "query_text": "Find a baked snack using butter confectioners sugar and orange peel.",
+    "target_recipe_id": "191",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q008",
+    "query_type": "ingredient_search",
+    "query_text": "What dessert can I make with eggs oil and yellow cake mix?",
+    "target_recipe_id": "779",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q009",
+    "query_type": "ingredient_search",
+    "query_text": "Find a breakfast dish using buttermilk baking soda and flour.",
+    "target_recipe_id": "100",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q010",
+    "query_type": "ingredient_search",
+    "query_text": "Find a bread dip using parsley mayonnaise and rye bread.",
+    "target_recipe_id": "641",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q011",
+    "query_type": "ingredient_search",
+    "query_text": "What sweet snack uses margarine sugar and butter?",
+    "target_recipe_id": "307",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q012",
+    "query_type": "ingredient_search",
+    "query_text": "Find a chili recipe using pork tenderloin green chilies and garlic.",
+    "target_recipe_id": "205",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q013",
+    "query_type": "ingredient_search",
+    "query_text": "What cookies can I make with egg whites brown sugar and vanilla?",
+    "target_recipe_id": "176",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q014",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cupcake recipe using sugar cocoa and flour.",
+    "target_recipe_id": "966",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q015",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cake using powdered sugar vanilla and cream cheese.",
+    "target_recipe_id": "237",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q016",
+    "query_type": "ingredient_search",
+    "query_text": "How can I make pastry using shortening sugar and ice water?",
+    "target_recipe_id": "249",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q017",
+    "query_type": "ingredient_search",
+    "query_text": "Find a pudding using sugar eggs and leftover biscuits.",
+    "target_recipe_id": "753",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q018",
+    "query_type": "ingredient_search",
+    "query_text": "What salad uses onion cucumber and Italian dressing?",
+    "target_recipe_id": "886",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q019",
+    "query_type": "ingredient_search",
+    "query_text": "Find a bean dish using onion mustard and pork and beans.",
+    "target_recipe_id": "894",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q020",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cheese snack using flour cheddar cheese and oleo.",
+    "target_recipe_id": "432",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q021",
+    "query_type": "ingredient_search",
+    "query_text": "Find a potato dish using white potatoes milk salt and pepper.",
+    "target_recipe_id": "652",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q022",
+    "query_type": "ingredient_search",
+    "query_text": "What dessert uses bourbon confectioners sugar and semisweet chocolate?",
+    "target_recipe_id": "520",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q023",
+    "query_type": "ingredient_search",
+    "query_text": "Find a chicken dish using lemon juice chicken broth and soy sauce.",
+    "target_recipe_id": "509",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q024",
+    "query_type": "ingredient_search",
+    "query_text": "Find a drink using mineral water lemon juice and apple juice.",
+    "target_recipe_id": "973",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q025",
+    "query_type": "ingredient_search",
+    "query_text": "Find a casserole using tomato soup vegetable oil and ground beef.",
+    "target_recipe_id": "788",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q026",
+    "query_type": "substitution",
+    "query_text": "What can replace instant nonfat dry milk in Quick-Energy Pickups?",
+    "target_recipe_id": "548",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q027",
+    "query_type": "substitution",
+    "query_text": "Can margarine replace butter in Meg's Power Peanut Butter Balls?",
+    "target_recipe_id": "495",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q028",
+    "query_type": "substitution",
+    "query_text": "Can bread flour replace all-purpose flour in One-Rise Monkey Bread?",
+    "target_recipe_id": "690",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q029",
+    "query_type": "substitution",
+    "query_text": "Which beans can be used instead of navy beans in Working Mother's Mess?",
+    "target_recipe_id": "343",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q030",
+    "query_type": "substitution",
+    "query_text": "Can white cake mix replace chocolate cake mix in Triple Fudge Cake?",
+    "target_recipe_id": "821",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q031",
+    "query_type": "substitution",
+    "query_text": "Can ham replace Canadian bacon in Bacon and Egg Breakfast Bake?",
+    "target_recipe_id": "254",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q032",
+    "query_type": "substitution",
+    "query_text": "What can replace green onions in Broccoli-Raisin Salad?",
+    "target_recipe_id": "410",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q033",
+    "query_type": "substitution",
+    "query_text": "How much dried dill can replace fresh dill in Hot Tomatoes and Cucumbers?",
+    "target_recipe_id": "319",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q034",
+    "query_type": "substitution",
+    "query_text": "Can cheddar cheese replace Swiss cheese in Cheesy Cornbread?",
+    "target_recipe_id": "489",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q035",
+    "query_type": "substitution",
+    "query_text": "Can cake yeast replace dry yeast in Cinnamon Pull-Aparts?",
+    "target_recipe_id": "825",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q036",
+    "query_type": "nutrition",
+    "query_text": "How many calories are in one serving of Brown Rice Pizza Light?",
+    "target_recipe_id": "300",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q037",
+    "query_type": "nutrition",
+    "query_text": "How many calories and how much fat are in one Fat-Free Banana Crunch Muffin?",
+    "target_recipe_id": "750",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q038",
+    "query_type": "nutrition",
+    "query_text": "What calorie and fat values are reported for Low-Fat Texas Trash?",
+    "target_recipe_id": "828",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q039",
+    "query_type": "nutrition",
+    "query_text": "How many calories per serving does Bacon and Egg Breakfast Bake contain?",
+    "target_recipe_id": "254",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q040",
+    "query_type": "nutrition",
+    "query_text": "How many calories per serving are reported for microwave Carrot Coins?",
+    "target_recipe_id": "816",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q041",
+    "query_type": "cooking_instruction",
+    "query_text": "What are the two baking stages for Gooey Coffee Cake?",
+    "target_recipe_id": "61",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q042",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Baked Beans cook in a slow cooker on low?",
+    "target_recipe_id": "95",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q043",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should garlic and onion be stir-fried for Beef and Green Beans?",
+    "target_recipe_id": "657",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q044",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Chicken Casserole be baked?",
+    "target_recipe_id": "653",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q045",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Pinto Beans cook until they swell and change color?",
+    "target_recipe_id": "521",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q046",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Souper Tuna Crunch be baked?",
+    "target_recipe_id": "111",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q047",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Monkey Bread be baked before turning it out?",
+    "target_recipe_id": "92",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q048",
+    "query_type": "cooking_instruction",
+    "query_text": "How can I tell when Gooey Butter Cake has finished baking?",
+    "target_recipe_id": "237",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q049",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Creamy Corn cook in a slow cooker on low?",
+    "target_recipe_id": "2",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  },
+  {
+    "query_id": "Q050",
+    "query_type": "cooking_instruction",
+    "query_text": "How long should Broccoli Salad be refrigerated before serving?",
+    "target_recipe_id": "17",
+    "label_status": "UNVERIFIED_CANDIDATE",
+    "independent_annotation": false
+  }
+]

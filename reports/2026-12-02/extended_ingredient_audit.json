@@ -1,0 +1,1467 @@
+{
+  "summary": {
+    "corpus_recipes": 1000,
+    "corpus_vocabulary_size": 2512,
+    "total_queries": 50,
+    "unique_query_ingredients": 83,
+    "exact_match_count": 67,
+    "unmatched_count": 16,
+    "exact_vocabulary_match_rate": 0.807229,
+    "queries_with_all_names_matched": 32,
+    "official_evaluation": false
+  },
+  "matched_ingredients": [
+    {
+      "ingredient": "apple juice",
+      "query_frequency": 1,
+      "recipe_frequency": 2,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "apples",
+      "query_frequency": 2,
+      "recipe_frequency": 5,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "baking powder",
+      "query_frequency": 3,
+      "recipe_frequency": 76,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "baking soda",
+      "query_frequency": 1,
+      "recipe_frequency": 47,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "banana",
+      "query_frequency": 2,
+      "recipe_frequency": 9,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "basil",
+      "query_frequency": 1,
+      "recipe_frequency": 7,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "bourbon",
+      "query_frequency": 1,
+      "recipe_frequency": 1,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "bread",
+      "query_frequency": 1,
+      "recipe_frequency": 1,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "brown sugar",
+      "query_frequency": 1,
+      "recipe_frequency": 53,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "butter",
+      "query_frequency": 10,
+      "recipe_frequency": 76,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "buttermilk",
+      "query_frequency": 1,
+      "recipe_frequency": 16,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "cabbage",
+      "query_frequency": 2,
+      "recipe_frequency": 1,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "carrots",
+      "query_frequency": 6,
+      "recipe_frequency": 9,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "celery",
+      "query_frequency": 2,
+      "recipe_frequency": 38,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "cheddar cheese",
+      "query_frequency": 2,
+      "recipe_frequency": 6,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "cheese",
+      "query_frequency": 2,
+      "recipe_frequency": 3,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "chicken",
+      "query_frequency": 5,
+      "recipe_frequency": 4,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "chicken bouillon",
+      "query_frequency": 1,
+      "recipe_frequency": 1,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "chicken breasts",
+      "query_frequency": 1,
+      "recipe_frequency": 5,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "chicken broth",
+      "query_frequency": 1,
+      "recipe_frequency": 13,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "cinnamon",
+      "query_frequency": 4,
+      "recipe_frequency": 83,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "cocoa",
+      "query_frequency": 1,
+      "recipe_frequency": 20,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "confectioners sugar",
+      "query_frequency": 2,
+      "recipe_frequency": 15,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "cream",
+      "query_frequency": 2,
+      "recipe_frequency": 3,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "cream cheese",
+      "query_frequency": 2,
+      "recipe_frequency": 45,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "cucumber",
+      "query_frequency": 1,
+      "recipe_frequency": 3,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "cumin",
+      "query_frequency": 1,
+      "recipe_frequency": 3,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "egg",
+      "query_frequency": 9,
+      "recipe_frequency": 250,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "egg whites",
+      "query_frequency": 1,
+      "recipe_frequency": 10,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "flour",
+      "query_frequency": 10,
+      "recipe_frequency": 164,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "garlic",
+      "query_frequency": 10,
+      "recipe_frequency": 11,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "ginger",
+      "query_frequency": 1,
+      "recipe_frequency": 10,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "green chilies",
+      "query_frequency": 1,
+      "recipe_frequency": 2,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "ground beef",
+      "query_frequency": 3,
+      "recipe_frequency": 48,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "honey",
+      "query_frequency": 2,
+      "recipe_frequency": 10,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "ice water",
+      "query_frequency": 1,
+      "recipe_frequency": 1,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "italian dressing",
+      "query_frequency": 1,
+      "recipe_frequency": 1,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "lemon juice",
+      "query_frequency": 2,
+      "recipe_frequency": 49,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "margarine",
+      "query_frequency": 1,
+      "recipe_frequency": 27,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "mayonnaise",
+      "query_frequency": 4,
+      "recipe_frequency": 34,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "milk",
+      "query_frequency": 7,
+      "recipe_frequency": 128,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "mushrooms",
+      "query_frequency": 3,
+      "recipe_frequency": 20,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "mustard",
+      "query_frequency": 1,
+      "recipe_frequency": 17,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "oats",
+      "query_frequency": 3,
+      "recipe_frequency": 4,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "oil",
+      "query_frequency": 1,
+      "recipe_frequency": 46,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "oleo",
+      "query_frequency": 1,
+      "recipe_frequency": 6,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "olive oil",
+      "query_frequency": 2,
+      "recipe_frequency": 13,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "onion",
+      "query_frequency": 16,
+      "recipe_frequency": 200,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "parsley",
+      "query_frequency": 1,
+      "recipe_frequency": 14,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "peanut butter",
+      "query_frequency": 1,
+      "recipe_frequency": 15,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "pepper",
+      "query_frequency": 6,
+      "recipe_frequency": 82,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "pork and beans",
+      "query_frequency": 1,
+      "recipe_frequency": 7,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "powdered sugar",
+      "query_frequency": 2,
+      "recipe_frequency": 24,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "raisins",
+      "query_frequency": 1,
+      "recipe_frequency": 19,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "rice",
+      "query_frequency": 5,
+      "recipe_frequency": 6,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "salt",
+      "query_frequency": 7,
+      "recipe_frequency": 305,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "shortening",
+      "query_frequency": 1,
+      "recipe_frequency": 30,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "soy sauce",
+      "query_frequency": 2,
+      "recipe_frequency": 18,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "sugar",
+      "query_frequency": 10,
+      "recipe_frequency": 314,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "taco sauce",
+      "query_frequency": 1,
+      "recipe_frequency": 1,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "tomato juice",
+      "query_frequency": 1,
+      "recipe_frequency": 6,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "tomato soup",
+      "query_frequency": 1,
+      "recipe_frequency": 11,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "vanilla",
+      "query_frequency": 3,
+      "recipe_frequency": 138,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "vegetable oil",
+      "query_frequency": 2,
+      "recipe_frequency": 17,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "vinegar",
+      "query_frequency": 1,
+      "recipe_frequency": 40,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "walnuts",
+      "query_frequency": 1,
+      "recipe_frequency": 20,
+      "status": "EXACT_MATCH"
+    },
+    {
+      "ingredient": "yellow cake mix",
+      "query_frequency": 1,
+      "recipe_frequency": 10,
+      "status": "EXACT_MATCH"
+    }
+  ],
+  "unmatched_ingredients": [
+    {
+      "ingredient": "beans",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "pecans",
+          "recipe_frequency": 47
+        },
+        {
+          "name": "red beans",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "dry beans",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "peas",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "peanuts",
+          "recipe_frequency": 2
+        }
+      ]
+    },
+    {
+      "ingredient": "cocoa powder",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "onion powder",
+          "recipe_frequency": 6
+        },
+        {
+          "name": "curry powder",
+          "recipe_frequency": 3
+        },
+        {
+          "name": "chili powder",
+          "recipe_frequency": 17
+        },
+        {
+          "name": "of baking powder",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "garlic powder",
+          "recipe_frequency": 22
+        }
+      ]
+    },
+    {
+      "ingredient": "fish",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "tuna fish",
+          "recipe_frequency": 1
+        }
+      ]
+    },
+    {
+      "ingredient": "leftover biscuits",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "flaky biscuits",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "biscuits",
+          "recipe_frequency": 1
+        }
+      ]
+    },
+    {
+      "ingredient": "lemon",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "lemons",
+          "recipe_frequency": 2
+        },
+        {
+          "name": "salmon",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "almond",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "oleo",
+          "recipe_frequency": 6
+        },
+        {
+          "name": "lemon peel",
+          "recipe_frequency": 1
+        }
+      ]
+    },
+    {
+      "ingredient": "mineral water",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "ice water",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "sparkling mineral water",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "ice cold water",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "gal. of water",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "boiling water",
+          "recipe_frequency": 18
+        }
+      ]
+    },
+    {
+      "ingredient": "orange peel",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "orange jello",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "grated orange peel",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "orange gelatin",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "orange slice",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "orange juice",
+          "recipe_frequency": 7
+        }
+      ]
+    },
+    {
+      "ingredient": "pasta",
+      "query_frequency": 2,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "peas",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "yeast",
+          "recipe_frequency": 4
+        }
+      ]
+    },
+    {
+      "ingredient": "pork",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "work",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "salt pork",
+          "recipe_frequency": 1
+        }
+      ]
+    },
+    {
+      "ingredient": "pork tenderloin",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "pork tenderloin roast",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "pork tenderloin, cubed",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "pork and beans",
+          "recipe_frequency": 7
+        }
+      ]
+    },
+    {
+      "ingredient": "potatoes",
+      "query_frequency": 5,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "potato",
+          "recipe_frequency": 11
+        },
+        {
+          "name": "red potatoes",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "to 4 potatoes",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "pared potatoes",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "baked potatoes",
+          "recipe_frequency": 1
+        }
+      ]
+    },
+    {
+      "ingredient": "rye bread",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "round rye bread",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "bread",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "dry beans",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "dry bread crumbs",
+          "recipe_frequency": 1
+        }
+      ]
+    },
+    {
+      "ingredient": "semisweet chocolate",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "semi-sweet chocolate",
+          "recipe_frequency": 3
+        },
+        {
+          "name": "sq. semi-sweet chocolate",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "semi-sweet chocolate chips",
+          "recipe_frequency": 6
+        },
+        {
+          "name": "semi-sweet chocolate morsels",
+          "recipe_frequency": 2
+        },
+        {
+          "name": "baker's semi-sweet chocolate",
+          "recipe_frequency": 1
+        }
+      ]
+    },
+    {
+      "ingredient": "tomatoes",
+      "query_frequency": 4,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "tomato",
+          "recipe_frequency": 36
+        },
+        {
+          "name": "peck tomatoes",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "gal. tomatoes",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "firm tomatoes",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "tomato soup",
+          "recipe_frequency": 11
+        }
+      ]
+    },
+    {
+      "ingredient": "tuna",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "tuna fish",
+          "recipe_frequency": 1
+        }
+      ]
+    },
+    {
+      "ingredient": "white potatoes",
+      "query_frequency": 1,
+      "recipe_frequency": 0,
+      "status": "NO_EXACT_MATCH",
+      "similar_names": [
+        {
+          "name": "to 10 white potatoes",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "red potatoes",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "mashed potatoes",
+          "recipe_frequency": 3
+        },
+        {
+          "name": "to 4 potatoes",
+          "recipe_frequency": 1
+        },
+        {
+          "name": "whole tomatoes",
+          "recipe_frequency": 2
+        }
+      ]
+    }
+  ],
+  "query_results": [
+    {
+      "query_id": "I001",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "cabbage",
+        "onion",
+        "salt"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I002",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "flour",
+        "baking powder",
+        "sugar"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I003",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "cheddar cheese",
+        "mayonnaise",
+        "taco sauce"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I004",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "tomato juice",
+        "oats",
+        "pepper"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I005",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "chicken breasts",
+        "onion",
+        "chicken bouillon"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I006",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "peanut butter",
+        "cream cheese",
+        "powdered sugar"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I007",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "butter",
+        "confectioners sugar"
+      ],
+      "unmatched_ingredients": [
+        "orange peel"
+      ],
+      "exact_vocabulary_match_rate": 0.666667
+    },
+    {
+      "query_id": "I008",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "egg",
+        "oil",
+        "yellow cake mix"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I009",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "buttermilk",
+        "baking soda",
+        "flour"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I010",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "parsley",
+        "mayonnaise"
+      ],
+      "unmatched_ingredients": [
+        "rye bread"
+      ],
+      "exact_vocabulary_match_rate": 0.666667
+    },
+    {
+      "query_id": "I011",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "margarine",
+        "sugar",
+        "butter"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I012",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "green chilies",
+        "garlic"
+      ],
+      "unmatched_ingredients": [
+        "pork tenderloin"
+      ],
+      "exact_vocabulary_match_rate": 0.666667
+    },
+    {
+      "query_id": "I013",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "egg whites",
+        "brown sugar",
+        "vanilla"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I014",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "sugar",
+        "cocoa",
+        "flour"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I015",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "powdered sugar",
+        "vanilla",
+        "cream cheese"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I016",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "shortening",
+        "sugar",
+        "ice water"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I017",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "sugar",
+        "egg"
+      ],
+      "unmatched_ingredients": [
+        "leftover biscuits"
+      ],
+      "exact_vocabulary_match_rate": 0.666667
+    },
+    {
+      "query_id": "I018",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "onion",
+        "cucumber",
+        "italian dressing"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I019",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "onion",
+        "mustard",
+        "pork and beans"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I020",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "flour",
+        "cheddar cheese",
+        "oleo"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I021",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 4,
+      "exact_matches": [
+        "milk",
+        "salt",
+        "pepper"
+      ],
+      "unmatched_ingredients": [
+        "white potatoes"
+      ],
+      "exact_vocabulary_match_rate": 0.75
+    },
+    {
+      "query_id": "I022",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "bourbon",
+        "confectioners sugar"
+      ],
+      "unmatched_ingredients": [
+        "semisweet chocolate"
+      ],
+      "exact_vocabulary_match_rate": 0.666667
+    },
+    {
+      "query_id": "I023",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "lemon juice",
+        "chicken broth",
+        "soy sauce"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I024",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "lemon juice",
+        "apple juice"
+      ],
+      "unmatched_ingredients": [
+        "mineral water"
+      ],
+      "exact_vocabulary_match_rate": 0.666667
+    },
+    {
+      "query_id": "I025",
+      "query_origin": "REUSED_PILOT",
+      "ingredient_count": 3,
+      "exact_matches": [
+        "tomato soup",
+        "vegetable oil",
+        "ground beef"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I026",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 1,
+      "exact_matches": [
+        "chicken"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I027",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 1,
+      "exact_matches": [],
+      "unmatched_ingredients": [
+        "potatoes"
+      ],
+      "exact_vocabulary_match_rate": 0.0
+    },
+    {
+      "query_id": "I028",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 2,
+      "exact_matches": [
+        "egg",
+        "flour"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I029",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 2,
+      "exact_matches": [
+        "rice",
+        "mushrooms"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I030",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 2,
+      "exact_matches": [
+        "apples",
+        "cinnamon"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I031",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 5,
+      "exact_matches": [
+        "chicken",
+        "onion",
+        "garlic",
+        "carrots",
+        "rice"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I032",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 5,
+      "exact_matches": [
+        "ground beef",
+        "carrots",
+        "onion",
+        "salt"
+      ],
+      "unmatched_ingredients": [
+        "potatoes"
+      ],
+      "exact_vocabulary_match_rate": 0.8
+    },
+    {
+      "query_id": "I033",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 5,
+      "exact_matches": [
+        "flour",
+        "egg",
+        "milk",
+        "sugar",
+        "butter"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I034",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 5,
+      "exact_matches": [
+        "garlic",
+        "onion",
+        "olive oil"
+      ],
+      "unmatched_ingredients": [
+        "pasta",
+        "tomatoes"
+      ],
+      "exact_vocabulary_match_rate": 0.6
+    },
+    {
+      "query_id": "I035",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 5,
+      "exact_matches": [
+        "celery",
+        "mayonnaise",
+        "onion",
+        "bread"
+      ],
+      "unmatched_ingredients": [
+        "tuna"
+      ],
+      "exact_vocabulary_match_rate": 0.8
+    },
+    {
+      "query_id": "I036",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 6,
+      "exact_matches": [
+        "chicken",
+        "mushrooms",
+        "cream",
+        "onion",
+        "butter",
+        "garlic"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I037",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 6,
+      "exact_matches": [
+        "flour",
+        "sugar",
+        "egg",
+        "butter",
+        "milk"
+      ],
+      "unmatched_ingredients": [
+        "cocoa powder"
+      ],
+      "exact_vocabulary_match_rate": 0.833333
+    },
+    {
+      "query_id": "I038",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 6,
+      "exact_matches": [
+        "butter",
+        "salt",
+        "pepper"
+      ],
+      "unmatched_ingredients": [
+        "fish",
+        "potatoes",
+        "lemon"
+      ],
+      "exact_vocabulary_match_rate": 0.5
+    },
+    {
+      "query_id": "I039",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 6,
+      "exact_matches": [
+        "cabbage",
+        "carrots",
+        "mayonnaise",
+        "vinegar",
+        "sugar",
+        "salt"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I040",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 6,
+      "exact_matches": [
+        "banana",
+        "oats",
+        "milk",
+        "egg",
+        "honey",
+        "cinnamon"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I041",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 7,
+      "exact_matches": [
+        "chicken",
+        "rice",
+        "onion",
+        "garlic",
+        "carrots",
+        "celery",
+        "salt"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I042",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 7,
+      "exact_matches": [
+        "ground beef",
+        "onion",
+        "carrots",
+        "garlic",
+        "pepper"
+      ],
+      "unmatched_ingredients": [
+        "potatoes",
+        "tomatoes"
+      ],
+      "exact_vocabulary_match_rate": 0.714286
+    },
+    {
+      "query_id": "I043",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 7,
+      "exact_matches": [
+        "flour",
+        "sugar",
+        "egg",
+        "butter",
+        "milk",
+        "baking powder",
+        "vanilla"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I044",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 7,
+      "exact_matches": [
+        "garlic",
+        "onion",
+        "cheese",
+        "olive oil",
+        "basil"
+      ],
+      "unmatched_ingredients": [
+        "pasta",
+        "tomatoes"
+      ],
+      "exact_vocabulary_match_rate": 0.714286
+    },
+    {
+      "query_id": "I045",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 7,
+      "exact_matches": [
+        "rice",
+        "garlic",
+        "onion",
+        "ginger",
+        "soy sauce",
+        "carrots"
+      ],
+      "unmatched_ingredients": [
+        "pork"
+      ],
+      "exact_vocabulary_match_rate": 0.857143
+    },
+    {
+      "query_id": "I046",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 7,
+      "exact_matches": [
+        "milk",
+        "butter",
+        "cheese",
+        "onion",
+        "salt",
+        "pepper"
+      ],
+      "unmatched_ingredients": [
+        "potatoes"
+      ],
+      "exact_vocabulary_match_rate": 0.857143
+    },
+    {
+      "query_id": "I047",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 7,
+      "exact_matches": [
+        "onion",
+        "garlic",
+        "rice",
+        "cumin",
+        "vegetable oil"
+      ],
+      "unmatched_ingredients": [
+        "beans",
+        "tomatoes"
+      ],
+      "exact_vocabulary_match_rate": 0.714286
+    },
+    {
+      "query_id": "I048",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 7,
+      "exact_matches": [
+        "apples",
+        "flour",
+        "sugar",
+        "butter",
+        "cinnamon",
+        "egg",
+        "baking powder"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I049",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 8,
+      "exact_matches": [
+        "chicken",
+        "mushrooms",
+        "onion",
+        "cream",
+        "butter",
+        "garlic",
+        "flour",
+        "pepper"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    },
+    {
+      "query_id": "I050",
+      "query_origin": "NEW_AI_ASSISTED",
+      "ingredient_count": 8,
+      "exact_matches": [
+        "oats",
+        "banana",
+        "egg",
+        "milk",
+        "honey",
+        "cinnamon",
+        "raisins",
+        "walnuts"
+      ],
+      "unmatched_ingredients": [],
+      "exact_vocabulary_match_rate": 1.0
+    }
+  ]
+}

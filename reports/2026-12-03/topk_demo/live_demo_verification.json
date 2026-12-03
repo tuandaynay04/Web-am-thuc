@@ -1,0 +1,186 @@
+{
+  "queries": 3,
+  "configurations": 3,
+  "top5_comparisons": 9,
+  "exact_ordered_matches": 9,
+  "answer_status_matches": 3,
+  "official_evaluation": false,
+  "scope": "THREE_QUERY_LIVE_DEMO",
+  "validation": "PASS",
+  "checks": [
+    {
+      "query_id": "I002",
+      "configuration": "C1",
+      "actual_top5": [
+        "486",
+        "42",
+        "239",
+        "485",
+        "584"
+      ],
+      "expected_top5": [
+        "486",
+        "42",
+        "239",
+        "485",
+        "584"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I002",
+      "configuration": "C2",
+      "actual_top5": [
+        "175",
+        "986",
+        "545",
+        "595",
+        "190"
+      ],
+      "expected_top5": [
+        "175",
+        "986",
+        "545",
+        "595",
+        "190"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I002",
+      "configuration": "C3",
+      "actual_top5": [
+        "175",
+        "986",
+        "545",
+        "595",
+        "190"
+      ],
+      "expected_top5": [
+        "175",
+        "986",
+        "545",
+        "595",
+        "190"
+      ],
+      "ordered_match": true,
+      "answer_status_match": true
+    },
+    {
+      "query_id": "I025",
+      "configuration": "C1",
+      "actual_top5": [
+        "788",
+        "962",
+        "55",
+        "49",
+        "736"
+      ],
+      "expected_top5": [
+        "788",
+        "962",
+        "55",
+        "49",
+        "736"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I025",
+      "configuration": "C2",
+      "actual_top5": [
+        "55",
+        "386",
+        "856",
+        "785",
+        "144"
+      ],
+      "expected_top5": [
+        "55",
+        "386",
+        "856",
+        "785",
+        "144"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I025",
+      "configuration": "C3",
+      "actual_top5": [
+        "55",
+        "386",
+        "856",
+        "785",
+        "144"
+      ],
+      "expected_top5": [
+        "55",
+        "386",
+        "856",
+        "785",
+        "144"
+      ],
+      "ordered_match": true,
+      "answer_status_match": true
+    },
+    {
+      "query_id": "I026",
+      "configuration": "C1",
+      "actual_top5": [
+        "575",
+        "646",
+        "3",
+        "76",
+        "261"
+      ],
+      "expected_top5": [
+        "575",
+        "646",
+        "3",
+        "76",
+        "261"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I026",
+      "configuration": "C2",
+      "actual_top5": [
+        "76",
+        "709",
+        "711",
+        "3",
+        "31"
+      ],
+      "expected_top5": [
+        "76",
+        "709",
+        "711",
+        "3",
+        "31"
+      ],
+      "ordered_match": true
+    },
+    {
+      "query_id": "I026",
+      "configuration": "C3",
+      "actual_top5": [
+        "76",
+        "709",
+        "711",
+        "3",
+        "31"
+      ],
+      "expected_top5": [
+        "76",
+        "709",
+        "711",
+        "3",
+        "31"
+      ],
+      "ordered_match": true,
+      "answer_status_match": true
+    }
+  ]
+}

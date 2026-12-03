@@ -1,0 +1,1 @@
+﻿query_id,query_type,query_text,target_recipe_id,hit_at_5,retrieval_method,same_top5_as_c2,answer_status,expected_answer_draft,actual_answer,generated_answer,evidence,reference_status,manual_correctness,manual_groundedness,manual_completeness,manual_review_notes

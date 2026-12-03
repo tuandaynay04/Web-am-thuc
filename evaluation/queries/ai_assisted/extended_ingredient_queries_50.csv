@@ -1,0 +1,51 @@
+﻿query_id,source_query_id,query_type,query_text,ingredients,ingredient_count,ingredient_group,query_origin,candidate_recipe_ids,proposed_relevant_recipe_ids,review_status
+I001,Q001,ingredient_search,What can I cook with cabbage onion and salt?,cabbage; onion; salt,3,3-4,REUSED_PILOT,393,393,PENDING
+I002,Q002,ingredient_search,Find a breakfast recipe using flour baking powder and sugar.,flour; baking powder; sugar,3,3-4,REUSED_PILOT,175,175,PENDING
+I003,Q003,ingredient_search,What dip can I make with cheddar cheese mayonnaise and taco sauce?,cheddar cheese; mayonnaise; taco sauce,3,3-4,REUSED_PILOT,58,58,PENDING
+I004,Q004,ingredient_search,Find a meatloaf recipe using tomato juice oats and pepper.,tomato juice; oats; pepper,3,3-4,REUSED_PILOT,24,24,PENDING
+I005,Q005,ingredient_search,What can I prepare with chicken breasts onion and chicken bouillon?,chicken breasts; onion; chicken bouillon,3,3-4,REUSED_PILOT,344,344,PENDING
+I006,Q006,ingredient_search,Find a dessert using peanut butter cream cheese and powdered sugar.,peanut butter; cream cheese; powdered sugar,3,3-4,REUSED_PILOT,402,402,PENDING
+I007,Q007,ingredient_search,Find a baked snack using butter confectioners sugar and orange peel.,butter; confectioners sugar; orange peel,3,3-4,REUSED_PILOT,191,191,PENDING
+I008,Q008,ingredient_search,What dessert can I make with eggs oil and yellow cake mix?,egg; oil; yellow cake mix,3,3-4,REUSED_PILOT,779,779,PENDING
+I009,Q009,ingredient_search,Find a breakfast dish using buttermilk baking soda and flour.,buttermilk; baking soda; flour,3,3-4,REUSED_PILOT,100,100,PENDING
+I010,Q010,ingredient_search,Find a bread dip using parsley mayonnaise and rye bread.,parsley; mayonnaise; rye bread,3,3-4,REUSED_PILOT,641,,PENDING
+I011,Q011,ingredient_search,What sweet snack uses margarine sugar and butter?,margarine; sugar; butter,3,3-4,REUSED_PILOT,307,307,PENDING
+I012,Q012,ingredient_search,Find a chili recipe using pork tenderloin green chilies and garlic.,pork tenderloin; green chilies; garlic,3,3-4,REUSED_PILOT,205,205,PENDING
+I013,Q013,ingredient_search,What cookies can I make with egg whites brown sugar and vanilla?,egg whites; brown sugar; vanilla,3,3-4,REUSED_PILOT,176,176,PENDING
+I014,Q014,ingredient_search,Find a cupcake recipe using sugar cocoa and flour.,sugar; cocoa; flour,3,3-4,REUSED_PILOT,966,966,PENDING
+I015,Q015,ingredient_search,Find a cake using powdered sugar vanilla and cream cheese.,powdered sugar; vanilla; cream cheese,3,3-4,REUSED_PILOT,237,237,PENDING
+I016,Q016,ingredient_search,How can I make pastry using shortening sugar and ice water?,shortening; sugar; ice water,3,3-4,REUSED_PILOT,249,249,PENDING
+I017,Q017,ingredient_search,Find a pudding using sugar eggs and leftover biscuits.,sugar; egg; leftover biscuits,3,3-4,REUSED_PILOT,753,753,PENDING
+I018,Q018,ingredient_search,What salad uses onion cucumber and Italian dressing?,onion; cucumber; italian dressing,3,3-4,REUSED_PILOT,886,886,PENDING
+I019,Q019,ingredient_search,Find a bean dish using onion mustard and pork and beans.,onion; mustard; pork and beans,3,3-4,REUSED_PILOT,894,894,PENDING
+I020,Q020,ingredient_search,Find a cheese snack using flour cheddar cheese and oleo.,flour; cheddar cheese; oleo,3,3-4,REUSED_PILOT,432,432,PENDING
+I021,Q021,ingredient_search,Find a potato dish using white potatoes milk salt and pepper.,white potatoes; milk; salt; pepper,4,3-4,REUSED_PILOT,652,652,PENDING
+I022,Q022,ingredient_search,What dessert uses bourbon confectioners sugar and semisweet chocolate?,bourbon; confectioners sugar; semisweet chocolate,3,3-4,REUSED_PILOT,520,520,PENDING
+I023,Q023,ingredient_search,Find a chicken dish using lemon juice chicken broth and soy sauce.,lemon juice; chicken broth; soy sauce,3,3-4,REUSED_PILOT,509,509,PENDING
+I024,Q024,ingredient_search,Find a drink using mineral water lemon juice and apple juice.,mineral water; lemon juice; apple juice,3,3-4,REUSED_PILOT,973,973,PENDING
+I025,Q025,ingredient_search,Find a casserole using tomato soup vegetable oil and ground beef.,tomato soup; vegetable oil; ground beef,3,3-4,REUSED_PILOT,788,788,PENDING
+I026,,ingredient_search,What recipes can I make with chicken?,chicken,1,1-2,NEW_AI_ASSISTED,,,PENDING
+I027,,ingredient_search,What recipes can I make with potatoes?,potatoes,1,1-2,NEW_AI_ASSISTED,,,PENDING
+I028,,ingredient_search,"What recipes can I make with egg, flour?",egg; flour,2,1-2,NEW_AI_ASSISTED,,,PENDING
+I029,,ingredient_search,"What recipes can I make with rice, mushrooms?",rice; mushrooms,2,1-2,NEW_AI_ASSISTED,,,PENDING
+I030,,ingredient_search,"What recipes can I make with apples, cinnamon?",apples; cinnamon,2,1-2,NEW_AI_ASSISTED,,,PENDING
+I031,,ingredient_search,"What recipes can I make with chicken, onion, garlic, carrots, rice?",chicken; onion; garlic; carrots; rice,5,5-6,NEW_AI_ASSISTED,,,PENDING
+I032,,ingredient_search,"What recipes can I make with ground beef, potatoes, carrots, onion, salt?",ground beef; potatoes; carrots; onion; salt,5,5-6,NEW_AI_ASSISTED,,,PENDING
+I033,,ingredient_search,"What recipes can I make with flour, egg, milk, sugar, butter?",flour; egg; milk; sugar; butter,5,5-6,NEW_AI_ASSISTED,,,PENDING
+I034,,ingredient_search,"What recipes can I make with pasta, tomatoes, garlic, onion, olive oil?",pasta; tomatoes; garlic; onion; olive oil,5,5-6,NEW_AI_ASSISTED,,,PENDING
+I035,,ingredient_search,"What recipes can I make with tuna, celery, mayonnaise, onion, bread?",tuna; celery; mayonnaise; onion; bread,5,5-6,NEW_AI_ASSISTED,,,PENDING
+I036,,ingredient_search,"What recipes can I make with chicken, mushrooms, cream, onion, butter, garlic?",chicken; mushrooms; cream; onion; butter; garlic,6,5-6,NEW_AI_ASSISTED,,,PENDING
+I037,,ingredient_search,"What recipes can I make with flour, cocoa powder, sugar, egg, butter, milk?",flour; cocoa powder; sugar; egg; butter; milk,6,5-6,NEW_AI_ASSISTED,,,PENDING
+I038,,ingredient_search,"What recipes can I make with fish, potatoes, lemon, butter, salt, pepper?",fish; potatoes; lemon; butter; salt; pepper,6,5-6,NEW_AI_ASSISTED,,,PENDING
+I039,,ingredient_search,"What recipes can I make with cabbage, carrots, mayonnaise, vinegar, sugar, salt?",cabbage; carrots; mayonnaise; vinegar; sugar; salt,6,5-6,NEW_AI_ASSISTED,,,PENDING
+I040,,ingredient_search,"What recipes can I make with banana, oats, milk, egg, honey, cinnamon?",banana; oats; milk; egg; honey; cinnamon,6,5-6,NEW_AI_ASSISTED,,,PENDING
+I041,,ingredient_search,"What recipes can I make with chicken, rice, onion, garlic, carrots, celery, salt?",chicken; rice; onion; garlic; carrots; celery; salt,7,7+,NEW_AI_ASSISTED,,,PENDING
+I042,,ingredient_search,"What recipes can I make with ground beef, potatoes, onion, carrots, garlic, tomatoes, pepper?",ground beef; potatoes; onion; carrots; garlic; tomatoes; pepper,7,7+,NEW_AI_ASSISTED,,,PENDING
+I043,,ingredient_search,"What recipes can I make with flour, sugar, egg, butter, milk, baking powder, vanilla?",flour; sugar; egg; butter; milk; baking powder; vanilla,7,7+,NEW_AI_ASSISTED,,,PENDING
+I044,,ingredient_search,"What recipes can I make with pasta, tomatoes, garlic, onion, cheese, olive oil, basil?",pasta; tomatoes; garlic; onion; cheese; olive oil; basil,7,7+,NEW_AI_ASSISTED,,,PENDING
+I045,,ingredient_search,"What recipes can I make with pork, rice, garlic, onion, ginger, soy sauce, carrots?",pork; rice; garlic; onion; ginger; soy sauce; carrots,7,7+,NEW_AI_ASSISTED,,,PENDING
+I046,,ingredient_search,"What recipes can I make with potatoes, milk, butter, cheese, onion, salt, pepper?",potatoes; milk; butter; cheese; onion; salt; pepper,7,7+,NEW_AI_ASSISTED,,,PENDING
+I047,,ingredient_search,"What recipes can I make with beans, tomatoes, onion, garlic, rice, cumin, vegetable oil?",beans; tomatoes; onion; garlic; rice; cumin; vegetable oil,7,7+,NEW_AI_ASSISTED,,,PENDING
+I048,,ingredient_search,"What recipes can I make with apples, flour, sugar, butter, cinnamon, egg, baking powder?",apples; flour; sugar; butter; cinnamon; egg; baking powder,7,7+,NEW_AI_ASSISTED,,,PENDING
+I049,,ingredient_search,"What recipes can I make with chicken, mushrooms, onion, cream, butter, garlic, flour, pepper?",chicken; mushrooms; onion; cream; butter; garlic; flour; pepper,8,7+,NEW_AI_ASSISTED,,,PENDING
+I050,,ingredient_search,"What recipes can I make with oats, banana, egg, milk, honey, cinnamon, raisins, walnuts?",oats; banana; egg; milk; honey; cinnamon; raisins; walnuts,8,7+,NEW_AI_ASSISTED,,,PENDING

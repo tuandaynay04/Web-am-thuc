@@ -1,0 +1,1450 @@
+[
+  {
+    "query_id": "I001",
+    "query_type": "ingredient_search",
+    "query_text": "What can I cook with cabbage onion and salt?",
+    "ingredients": [
+      "cabbage",
+      "onion",
+      "salt"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "393"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I002",
+    "query_type": "ingredient_search",
+    "query_text": "Find a breakfast recipe using flour baking powder and sugar.",
+    "ingredients": [
+      "flour",
+      "baking powder",
+      "sugar"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "175"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I003",
+    "query_type": "ingredient_search",
+    "query_text": "What dip can I make with cheddar cheese mayonnaise and taco sauce?",
+    "ingredients": [
+      "cheddar cheese",
+      "mayonnaise",
+      "taco sauce"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "58"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I004",
+    "query_type": "ingredient_search",
+    "query_text": "Find a meatloaf recipe using tomato juice oats and pepper.",
+    "ingredients": [
+      "tomato juice",
+      "oats",
+      "pepper"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "24"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I005",
+    "query_type": "ingredient_search",
+    "query_text": "What can I prepare with chicken breasts onion and chicken bouillon?",
+    "ingredients": [
+      "chicken breasts",
+      "onion",
+      "chicken bouillon"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "344"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I006",
+    "query_type": "ingredient_search",
+    "query_text": "Find a dessert using peanut butter cream cheese and powdered sugar.",
+    "ingredients": [
+      "peanut butter",
+      "cream cheese",
+      "powdered sugar"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "402"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I007",
+    "query_type": "ingredient_search",
+    "query_text": "Find a baked snack using butter confectioners sugar and orange peel.",
+    "ingredients": [
+      "butter",
+      "confectioners sugar",
+      "orange peel"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "191"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I008",
+    "query_type": "ingredient_search",
+    "query_text": "What dessert can I make with eggs oil and yellow cake mix?",
+    "ingredients": [
+      "egg",
+      "oil",
+      "yellow cake mix"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "779"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I009",
+    "query_type": "ingredient_search",
+    "query_text": "Find a breakfast dish using buttermilk baking soda and flour.",
+    "ingredients": [
+      "buttermilk",
+      "baking soda",
+      "flour"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "100"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I010",
+    "query_type": "ingredient_search",
+    "query_text": "Find a bread dip using parsley mayonnaise and rye bread.",
+    "ingredients": [
+      "parsley",
+      "mayonnaise",
+      "rye bread"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "641"
+    ],
+    "proposed_non_relevant_recipe_ids": [
+      "132",
+      "228",
+      "269",
+      "35",
+      "371",
+      "471",
+      "57",
+      "592",
+      "726",
+      "784"
+    ],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I011",
+    "query_type": "ingredient_search",
+    "query_text": "What sweet snack uses margarine sugar and butter?",
+    "ingredients": [
+      "margarine",
+      "sugar",
+      "butter"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "307"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I012",
+    "query_type": "ingredient_search",
+    "query_text": "Find a chili recipe using pork tenderloin green chilies and garlic.",
+    "ingredients": [
+      "pork tenderloin",
+      "green chilies",
+      "garlic"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "205"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I013",
+    "query_type": "ingredient_search",
+    "query_text": "What cookies can I make with egg whites brown sugar and vanilla?",
+    "ingredients": [
+      "egg whites",
+      "brown sugar",
+      "vanilla"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "176"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I014",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cupcake recipe using sugar cocoa and flour.",
+    "ingredients": [
+      "sugar",
+      "cocoa",
+      "flour"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "966"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I015",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cake using powdered sugar vanilla and cream cheese.",
+    "ingredients": [
+      "powdered sugar",
+      "vanilla",
+      "cream cheese"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "237"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I016",
+    "query_type": "ingredient_search",
+    "query_text": "How can I make pastry using shortening sugar and ice water?",
+    "ingredients": [
+      "shortening",
+      "sugar",
+      "ice water"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "249"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I017",
+    "query_type": "ingredient_search",
+    "query_text": "Find a pudding using sugar eggs and leftover biscuits.",
+    "ingredients": [
+      "sugar",
+      "egg",
+      "leftover biscuits"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "753"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I018",
+    "query_type": "ingredient_search",
+    "query_text": "What salad uses onion cucumber and Italian dressing?",
+    "ingredients": [
+      "onion",
+      "cucumber",
+      "italian dressing"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "886"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I019",
+    "query_type": "ingredient_search",
+    "query_text": "Find a bean dish using onion mustard and pork and beans.",
+    "ingredients": [
+      "onion",
+      "mustard",
+      "pork and beans"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "894"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I020",
+    "query_type": "ingredient_search",
+    "query_text": "Find a cheese snack using flour cheddar cheese and oleo.",
+    "ingredients": [
+      "flour",
+      "cheddar cheese",
+      "oleo"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "432"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I021",
+    "query_type": "ingredient_search",
+    "query_text": "Find a potato dish using white potatoes milk salt and pepper.",
+    "ingredients": [
+      "white potatoes",
+      "milk",
+      "salt",
+      "pepper"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "652"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I022",
+    "query_type": "ingredient_search",
+    "query_text": "What dessert uses bourbon confectioners sugar and semisweet chocolate?",
+    "ingredients": [
+      "bourbon",
+      "confectioners sugar",
+      "semisweet chocolate"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "520"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I023",
+    "query_type": "ingredient_search",
+    "query_text": "Find a chicken dish using lemon juice chicken broth and soy sauce.",
+    "ingredients": [
+      "lemon juice",
+      "chicken broth",
+      "soy sauce"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "509"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I024",
+    "query_type": "ingredient_search",
+    "query_text": "Find a drink using mineral water lemon juice and apple juice.",
+    "ingredients": [
+      "mineral water",
+      "lemon juice",
+      "apple juice"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "973"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I025",
+    "query_type": "ingredient_search",
+    "query_text": "Find a casserole using tomato soup vegetable oil and ground beef.",
+    "ingredients": [
+      "tomato soup",
+      "vegetable oil",
+      "ground beef"
+    ],
+    "query_origin": "REUSED_PILOT",
+    "proposed_relevant_recipe_ids": [
+      "788"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I026",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with chicken?",
+    "ingredients": [
+      "chicken"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "243",
+      "285",
+      "993"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "200"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I027",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with potatoes?",
+    "ingredients": [
+      "potatoes"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "103",
+      "104",
+      "144",
+      "172",
+      "243",
+      "288",
+      "298",
+      "302",
+      "304",
+      "33",
+      "331",
+      "362",
+      "365",
+      "372",
+      "377",
+      "379",
+      "391",
+      "40",
+      "411",
+      "493",
+      "5",
+      "515",
+      "517",
+      "535",
+      "538",
+      "542",
+      "572",
+      "583",
+      "594",
+      "614",
+      "646",
+      "652",
+      "709",
+      "71",
+      "716",
+      "726",
+      "741",
+      "768",
+      "805",
+      "841",
+      "982",
+      "998"
+    ],
+    "proposed_non_relevant_recipe_ids": [
+      "155",
+      "162",
+      "589",
+      "671",
+      "719",
+      "835"
+    ],
+    "uncertain_recipe_ids": [
+      "327",
+      "382",
+      "537",
+      "727",
+      "732",
+      "962"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I028",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with egg, flour?",
+    "ingredients": [
+      "egg",
+      "flour"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "136",
+      "188",
+      "407",
+      "45",
+      "550",
+      "597",
+      "791",
+      "792"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "100",
+      "12",
+      "174",
+      "888",
+      "98",
+      "992"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I029",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with rice, mushrooms?",
+    "ingredients": [
+      "rice",
+      "mushrooms"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "131",
+      "267",
+      "83"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "113",
+      "177",
+      "470",
+      "732",
+      "76",
+      "801",
+      "930"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I030",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with apples, cinnamon?",
+    "ingredients": [
+      "apples",
+      "cinnamon"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "134",
+      "415",
+      "691",
+      "70",
+      "74",
+      "958"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "317",
+      "330",
+      "452",
+      "472",
+      "487",
+      "552"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I031",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with chicken, onion, garlic, carrots, rice?",
+    "ingredients": [
+      "chicken",
+      "onion",
+      "garlic",
+      "carrots",
+      "rice"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "183",
+      "34",
+      "401",
+      "484",
+      "501",
+      "515",
+      "626",
+      "650",
+      "662",
+      "689",
+      "801",
+      "807",
+      "837",
+      "94"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I032",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with ground beef, potatoes, carrots, onion, salt?",
+    "ingredients": [
+      "ground beef",
+      "potatoes",
+      "carrots",
+      "onion",
+      "salt"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "174",
+      "24",
+      "298",
+      "323",
+      "331",
+      "416",
+      "433",
+      "515",
+      "55",
+      "650",
+      "727",
+      "785",
+      "788",
+      "877",
+      "95"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I033",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with flour, egg, milk, sugar, butter?",
+    "ingredients": [
+      "flour",
+      "egg",
+      "milk",
+      "sugar",
+      "butter"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "124",
+      "170",
+      "550",
+      "597",
+      "764",
+      "992"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "126",
+      "188",
+      "333",
+      "440",
+      "567",
+      "651",
+      "786",
+      "900",
+      "98"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I034",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with pasta, tomatoes, garlic, onion, olive oil?",
+    "ingredients": [
+      "pasta",
+      "tomatoes",
+      "garlic",
+      "onion",
+      "olive oil"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "142",
+      "262",
+      "269",
+      "34",
+      "401",
+      "484",
+      "501",
+      "553",
+      "590",
+      "639",
+      "662",
+      "689",
+      "837",
+      "920",
+      "94",
+      "988"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I035",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with tuna, celery, mayonnaise, onion, bread?",
+    "ingredients": [
+      "tuna",
+      "celery",
+      "mayonnaise",
+      "onion",
+      "bread"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "627"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "132",
+      "179",
+      "280",
+      "347",
+      "35",
+      "428",
+      "503",
+      "539",
+      "807",
+      "864",
+      "990"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I036",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with chicken, mushrooms, cream, onion, butter, garlic?",
+    "ingredients": [
+      "chicken",
+      "mushrooms",
+      "cream",
+      "onion",
+      "butter",
+      "garlic"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "101",
+      "243",
+      "267",
+      "288",
+      "331",
+      "34",
+      "401",
+      "470",
+      "484",
+      "501",
+      "65",
+      "662",
+      "72",
+      "726"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I037",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with flour, cocoa powder, sugar, egg, butter, milk?",
+    "ingredients": [
+      "flour",
+      "cocoa powder",
+      "sugar",
+      "egg",
+      "butter",
+      "milk"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "124",
+      "170",
+      "550",
+      "597",
+      "764",
+      "992"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "126",
+      "188",
+      "333",
+      "440",
+      "567",
+      "651",
+      "786",
+      "900",
+      "98"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I038",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with fish, potatoes, lemon, butter, salt, pepper?",
+    "ingredients": [
+      "fish",
+      "potatoes",
+      "lemon",
+      "butter",
+      "salt",
+      "pepper"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "198",
+      "2",
+      "238",
+      "298",
+      "331",
+      "584",
+      "611",
+      "621",
+      "700",
+      "72",
+      "77",
+      "813",
+      "881"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I039",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with cabbage, carrots, mayonnaise, vinegar, sugar, salt?",
+    "ingredients": [
+      "cabbage",
+      "carrots",
+      "mayonnaise",
+      "vinegar",
+      "sugar",
+      "salt"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "118",
+      "17",
+      "228",
+      "249",
+      "398",
+      "430",
+      "431",
+      "450",
+      "480",
+      "51",
+      "570",
+      "610",
+      "686",
+      "748",
+      "786"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I040",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with banana, oats, milk, egg, honey, cinnamon?",
+    "ingredients": [
+      "banana",
+      "oats",
+      "milk",
+      "egg",
+      "honey",
+      "cinnamon"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "212",
+      "258",
+      "284",
+      "403",
+      "404",
+      "440",
+      "486",
+      "500",
+      "593",
+      "597",
+      "606",
+      "680",
+      "739",
+      "814",
+      "996"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I041",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with chicken, rice, onion, garlic, carrots, celery, salt?",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "onion",
+      "garlic",
+      "carrots",
+      "celery",
+      "salt"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "144",
+      "243",
+      "298",
+      "304",
+      "448",
+      "515",
+      "626",
+      "627",
+      "650",
+      "662",
+      "77",
+      "785",
+      "807",
+      "813",
+      "85",
+      "993"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I042",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with ground beef, potatoes, onion, carrots, garlic, tomatoes, pepper?",
+    "ingredients": [
+      "ground beef",
+      "potatoes",
+      "onion",
+      "carrots",
+      "garlic",
+      "tomatoes",
+      "pepper"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "174",
+      "216",
+      "24",
+      "298",
+      "331",
+      "416",
+      "433",
+      "456",
+      "496",
+      "515",
+      "727",
+      "785",
+      "788",
+      "807",
+      "877",
+      "920"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I043",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with flour, sugar, egg, butter, milk, baking powder, vanilla?",
+    "ingredients": [
+      "flour",
+      "sugar",
+      "egg",
+      "butter",
+      "milk",
+      "baking powder",
+      "vanilla"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "107",
+      "124",
+      "170",
+      "250",
+      "316",
+      "595",
+      "606",
+      "651",
+      "680",
+      "986"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "188",
+      "327",
+      "333",
+      "440",
+      "597",
+      "98"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I044",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with pasta, tomatoes, garlic, onion, cheese, olive oil, basil?",
+    "ingredients": [
+      "pasta",
+      "tomatoes",
+      "garlic",
+      "onion",
+      "cheese",
+      "olive oil",
+      "basil"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "293",
+      "34",
+      "401",
+      "484",
+      "501",
+      "55",
+      "619",
+      "646",
+      "662",
+      "689",
+      "837",
+      "94",
+      "977",
+      "988"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I045",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with pork, rice, garlic, onion, ginger, soy sauce, carrots?",
+    "ingredients": [
+      "pork",
+      "rice",
+      "garlic",
+      "onion",
+      "ginger",
+      "soy sauce",
+      "carrots"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "183",
+      "204",
+      "262",
+      "267",
+      "293",
+      "34",
+      "401",
+      "470",
+      "501",
+      "515",
+      "689",
+      "801",
+      "807"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I046",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with potatoes, milk, butter, cheese, onion, salt, pepper?",
+    "ingredients": [
+      "potatoes",
+      "milk",
+      "butter",
+      "cheese",
+      "onion",
+      "salt",
+      "pepper"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "331"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "24",
+      "290",
+      "298",
+      "303",
+      "354",
+      "417",
+      "465",
+      "577",
+      "611",
+      "621",
+      "700",
+      "72",
+      "77"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I047",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with beans, tomatoes, onion, garlic, rice, cumin, vegetable oil?",
+    "ingredients": [
+      "beans",
+      "tomatoes",
+      "onion",
+      "garlic",
+      "rice",
+      "cumin",
+      "vegetable oil"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "183",
+      "22",
+      "306",
+      "34",
+      "401",
+      "484",
+      "501",
+      "578",
+      "662",
+      "663",
+      "689",
+      "801",
+      "837",
+      "920",
+      "94"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I048",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with apples, flour, sugar, butter, cinnamon, egg, baking powder?",
+    "ingredients": [
+      "apples",
+      "flour",
+      "sugar",
+      "butter",
+      "cinnamon",
+      "egg",
+      "baking powder"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [
+      "107",
+      "170",
+      "415",
+      "486",
+      "811"
+    ],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "126",
+      "134",
+      "188",
+      "213",
+      "239",
+      "311",
+      "45",
+      "597",
+      "651",
+      "660",
+      "98"
+    ],
+    "eligible_for_draft_recall": true,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I049",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with chicken, mushrooms, onion, cream, butter, garlic, flour, pepper?",
+    "ingredients": [
+      "chicken",
+      "mushrooms",
+      "onion",
+      "cream",
+      "butter",
+      "garlic",
+      "flour",
+      "pepper"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "12",
+      "238",
+      "243",
+      "298",
+      "328",
+      "331",
+      "437",
+      "465",
+      "470",
+      "484",
+      "621",
+      "711",
+      "72",
+      "726",
+      "728",
+      "743"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  },
+  {
+    "query_id": "I050",
+    "query_type": "ingredient_search",
+    "query_text": "What recipes can I make with oats, banana, egg, milk, honey, cinnamon, raisins, walnuts?",
+    "ingredients": [
+      "oats",
+      "banana",
+      "egg",
+      "milk",
+      "honey",
+      "cinnamon",
+      "raisins",
+      "walnuts"
+    ],
+    "query_origin": "NEW_AI_ASSISTED",
+    "proposed_relevant_recipe_ids": [],
+    "proposed_non_relevant_recipe_ids": [],
+    "uncertain_recipe_ids": [
+      "212",
+      "258",
+      "284",
+      "403",
+      "404",
+      "440",
+      "486",
+      "500",
+      "545",
+      "593",
+      "597",
+      "744",
+      "783",
+      "825",
+      "996"
+    ],
+    "eligible_for_draft_recall": false,
+    "review_status": "AI_DRAFT_PENDING_HUMAN",
+    "independent_annotation": false,
+    "unsupported": null
+  }
+]

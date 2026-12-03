@@ -1,0 +1,2748 @@
+{
+  "avocado": {
+    "matched_occurrences": 0,
+    "matched_recipes": 0,
+    "canonical_names": {},
+    "evidence": [],
+    "review_status": "PENDING_REVIEW"
+  },
+  "black beans": {
+    "matched_occurrences": 0,
+    "matched_recipes": 0,
+    "canonical_names": {},
+    "evidence": [],
+    "review_status": "PENDING_REVIEW"
+  },
+  "chickpeas": {
+    "matched_occurrences": 1,
+    "matched_recipes": 1,
+    "canonical_names": {
+      "chickpeas, drained": 1
+    },
+    "evidence": [
+      {
+        "recipe_id": "448",
+        "recipe_title": "Minestrone Soup",
+        "original_text": "1 can chickpeas, drained",
+        "canonical_name": "chickpeas, drained",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      }
+    ],
+    "review_status": "PENDING_REVIEW"
+  },
+  "chocolate": {
+    "matched_occurrences": 72,
+    "matched_recipes": 63,
+    "canonical_names": {
+      "chocolate chips": 22,
+      "chocolate fudge cake mix without pudding or 1 jiffy mix": 1,
+      "chocolate fudge pudding mix (instant)": 1,
+      "semi-sweet chocolate chips": 6,
+      "sq. unsweetened chocolate (if desired)": 1,
+      "chocolate syrup": 2,
+      "instant chocolate pudding mix": 1,
+      "chocolate wafers, finely crushed": 1,
+      "chocolate candy bars": 1,
+      "sq. baking chocolate": 1,
+      "bar milk chocolate": 1,
+      "semi-sweet chocolate": 3,
+      "chocolate pieces (semi-sweet)": 1,
+      "yellow or chocolate cake mix": 1,
+      "german chocolate cake mix": 3,
+      "bag chocolate chips": 1,
+      "baker's semi-sweet chocolate": 1,
+      "sweet chocolate chips": 1,
+      "sq. semi-sweet chocolate": 1,
+      "squares unsweetened chocolate, melted": 1,
+      "lemon instant pudding (can also use chocolate)": 1,
+      "chocolate cake mix": 1,
+      "chocolate jell-o instant pudding": 1,
+      "toll house chocolate chips or butterscotch chips": 1,
+      "sq. (1 oz. each) semi-sweet chocolate, broken into pieces": 1,
+      "german chocolate cake mix, mixed according to directions on box": 1,
+      "chocolate mini morsels": 1,
+      "raisins or chocolate chips or butterscotch chips": 1,
+      "milk chocolate pieces": 1,
+      "nestle semi-sweet chocolate, in pieces": 1,
+      "instant chocolate pudding": 2,
+      "chocolate instant pudding": 1,
+      "chocolate sandwich cookies, crushed": 1,
+      "chocolate pudding and pie filling": 1,
+      "chocolate or white cake mix": 1,
+      "semi-sweet chocolate morsels": 2,
+      "chocolate sundae syrup": 1,
+      "sq. unsweetened chocolate": 1,
+      "chocolate curls or chopped nuts": 1
+    },
+    "evidence": [
+      {
+        "recipe_id": "4",
+        "recipe_title": "Reeses Cups(Candy)",
+        "original_text": "1 large pkg. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "11",
+        "recipe_title": "Buckeye Candy",
+        "original_text": "12 oz. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "16",
+        "recipe_title": "Easy German Chocolate Cake",
+        "original_text": "1/2 pkg. chocolate fudge cake mix without pudding or 1 Jiffy mix",
+        "canonical_name": "chocolate fudge cake mix without pudding or 1 jiffy mix",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "21",
+        "recipe_title": "Chocolate Frango Mints",
+        "original_text": "1 pkg. chocolate fudge pudding mix (instant)",
+        "canonical_name": "chocolate fudge pudding mix (instant)",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "27",
+        "recipe_title": "Easy Fudge",
+        "original_text": "1 (12 oz.) pkg. semi-sweet chocolate chips",
+        "canonical_name": "semi-sweet chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "27",
+        "recipe_title": "Easy Fudge",
+        "original_text": "1 (1 oz.) sq. unsweetened chocolate (if desired)",
+        "canonical_name": "sq. unsweetened chocolate (if desired)",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "45",
+        "recipe_title": "Chocolate Mint Bars",
+        "original_text": "1 can chocolate syrup",
+        "canonical_name": "chocolate syrup",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "146",
+        "recipe_title": "Magic Cookie Bars",
+        "original_text": "6 oz. semi-sweet chocolate chips",
+        "canonical_name": "semi-sweet chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "148",
+        "recipe_title": "Chocolate \"Stuff\"",
+        "original_text": "1 large box instant chocolate pudding mix",
+        "canonical_name": "instant chocolate pudding mix",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "149",
+        "recipe_title": "Easy Chocolate Frosting",
+        "original_text": "1/2 c. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "152",
+        "recipe_title": "Puppy Chow",
+        "original_text": "1 c. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "178",
+        "recipe_title": "Chocolate Lover'S No-Bake Brownies",
+        "original_text": "1 (12 oz.) pkg. (2 c.) semi-sweet chocolate chips",
+        "canonical_name": "semi-sweet chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "178",
+        "recipe_title": "Chocolate Lover'S No-Bake Brownies",
+        "original_text": "1 (8 1/2 oz.) pkg. chocolate wafers, finely crushed",
+        "canonical_name": "chocolate wafers, finely crushed",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "180",
+        "recipe_title": "Fruit Bars",
+        "original_text": "1 (6 oz.) pkg. semi-sweet chocolate chips",
+        "canonical_name": "semi-sweet chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "182",
+        "recipe_title": "Almond Roco",
+        "original_text": "3 chocolate candy bars",
+        "canonical_name": "chocolate candy bars",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "189",
+        "recipe_title": "Chocolate Fudge",
+        "original_text": "4 sq. baking chocolate",
+        "canonical_name": "sq. baking chocolate",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "189",
+        "recipe_title": "Chocolate Fudge",
+        "original_text": "9 oz. bar milk chocolate",
+        "canonical_name": "bar milk chocolate",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "189",
+        "recipe_title": "Chocolate Fudge",
+        "original_text": "12 oz. pkg. semi-sweet chocolate",
+        "canonical_name": "semi-sweet chocolate",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "190",
+        "recipe_title": "Fruit Cake",
+        "original_text": "1 (6 oz.) pkg. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "193",
+        "recipe_title": "Cream Puff Dessert",
+        "original_text": "chocolate syrup",
+        "canonical_name": "chocolate syrup",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "207",
+        "recipe_title": "Chicago Crunchy Chocolate Chip Cookies",
+        "original_text": "1 (12 oz.) pkg. chocolate pieces (semi-sweet)",
+        "canonical_name": "chocolate pieces (semi-sweet)",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "230",
+        "recipe_title": "One Bowl Chocolate Fudge(Microwave)",
+        "original_text": "1 pkg. (8 oz.) semi-sweet chocolate",
+        "canonical_name": "semi-sweet chocolate",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "237",
+        "recipe_title": "Gooey Butter Cake",
+        "original_text": "1 box yellow or chocolate cake mix",
+        "canonical_name": "yellow or chocolate cake mix",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "248",
+        "recipe_title": "Skor Cake",
+        "original_text": "1 box German chocolate cake mix",
+        "canonical_name": "german chocolate cake mix",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "252",
+        "recipe_title": "Toffee Brickle",
+        "original_text": "12 oz. bag chocolate chips",
+        "canonical_name": "bag chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "279",
+        "recipe_title": "Martha Washington Candy",
+        "original_text": "1 box Baker's semi-sweet chocolate",
+        "canonical_name": "baker's semi-sweet chocolate",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "321",
+        "recipe_title": "Dishpan Cookies",
+        "original_text": "6 oz. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "322",
+        "recipe_title": "Toll House Pie",
+        "original_text": "6 oz. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "335",
+        "recipe_title": "Microwave Fudge",
+        "original_text": "2 c. semi-sweet chocolate chips",
+        "canonical_name": "semi-sweet chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "335",
+        "recipe_title": "Microwave Fudge",
+        "original_text": "1 c. sweet chocolate chips",
+        "canonical_name": "sweet chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "342",
+        "recipe_title": "Chocolate-Dipped Strawberries",
+        "original_text": "2 (1 oz.) sq. semi-sweet chocolate, chopped",
+        "canonical_name": "sq. semi-sweet chocolate",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "360",
+        "recipe_title": "Red Beet Cake",
+        "original_text": "2 squares unsweetened chocolate, melted",
+        "canonical_name": "squares unsweetened chocolate, melted",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "366",
+        "recipe_title": "Peanut Butter Oat Cookies",
+        "original_text": "1/2 c. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "380",
+        "recipe_title": "Lemon Crunch",
+        "original_text": "2 small pkg. lemon instant pudding (can also use chocolate)",
+        "canonical_name": "lemon instant pudding (can also use chocolate)",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "397",
+        "recipe_title": "Earthquake Cake",
+        "original_text": "1 box German chocolate cake mix",
+        "canonical_name": "german chocolate cake mix",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "409",
+        "recipe_title": "Buckeyes(Cookies)",
+        "original_text": "1 (12 oz.) chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "454",
+        "recipe_title": "Death By Chocolate",
+        "original_text": "1 chocolate cake mix",
+        "canonical_name": "chocolate cake mix",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "454",
+        "recipe_title": "Death By Chocolate",
+        "original_text": "2 pkg. chocolate Jell-O instant pudding",
+        "canonical_name": "chocolate jell-o instant pudding",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "468",
+        "recipe_title": "Toll House Cookies",
+        "original_text": "1 pkg. Toll House chocolate chips or butterscotch chips",
+        "canonical_name": "toll house chocolate chips or butterscotch chips",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "495",
+        "recipe_title": "Meg'S Power Peanut Butter Balls",
+        "original_text": "chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "507",
+        "recipe_title": "Earthquake Cake",
+        "original_text": "1 box German chocolate cake mix",
+        "canonical_name": "german chocolate cake mix",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "520",
+        "recipe_title": "Bourbon Balls",
+        "original_text": "8 sq. (1 oz. each) semi-sweet chocolate, broken into pieces",
+        "canonical_name": "sq. (1 oz. each) semi-sweet chocolate, broken into pieces",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "522",
+        "recipe_title": "Cook While You Sleep Cookies",
+        "original_text": "1 c. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "528",
+        "recipe_title": "Foolproof Fudge",
+        "original_text": "3 (6 oz.) pkg. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "548",
+        "recipe_title": "Quick-Energy Pickups",
+        "original_text": "1 c. semi-sweet chocolate chips",
+        "canonical_name": "semi-sweet chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "564",
+        "recipe_title": "Chocolate Covered Cherries",
+        "original_text": "12 oz. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "568",
+        "recipe_title": "Oatmeal Chocolate Chip Cookies",
+        "original_text": "2 c. (12 oz.) chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "591",
+        "recipe_title": "Earthquake Cake",
+        "original_text": "1 German chocolate cake mix, mixed according to directions on box",
+        "canonical_name": "german chocolate cake mix, mixed according to directions on box",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "613",
+        "recipe_title": "Power Cookies",
+        "original_text": "1 c. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "618",
+        "recipe_title": "7-Layer Cookies",
+        "original_text": "1 (6 oz.) pkg. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "642",
+        "recipe_title": "Lucy Policella'S Ricotta Cheese Cake",
+        "original_text": "chocolate mini morsels",
+        "canonical_name": "chocolate mini morsels",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "658",
+        "recipe_title": "Persimmon Cookies",
+        "original_text": "1 c. raisins or chocolate chips or butterscotch chips",
+        "canonical_name": "raisins or chocolate chips or butterscotch chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "679",
+        "recipe_title": "English Toffee Bars",
+        "original_text": "1 (6 oz.) pkg. milk chocolate pieces",
+        "canonical_name": "milk chocolate pieces",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "710",
+        "recipe_title": "Chocolate Macaroon Bars",
+        "original_text": "1 c. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "717",
+        "recipe_title": "Gran'S Toll House Cookies",
+        "original_text": "2 (14 oz.) pkg. Nestle semi-sweet chocolate, in pieces",
+        "canonical_name": "nestle semi-sweet chocolate, in pieces",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "762",
+        "recipe_title": "Barbara Mandrell'S Four Layer Dessert",
+        "original_text": "1 small pkg. instant chocolate pudding",
+        "canonical_name": "instant chocolate pudding",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "772",
+        "recipe_title": "Monster Cookies",
+        "original_text": "1 lb. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "799",
+        "recipe_title": "Dirt Cups",
+        "original_text": "1 (4 serving size) pkg. chocolate instant pudding",
+        "canonical_name": "chocolate instant pudding",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "799",
+        "recipe_title": "Dirt Cups",
+        "original_text": "1 (16 oz.) pkg. chocolate sandwich cookies, crushed",
+        "canonical_name": "chocolate sandwich cookies, crushed",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "821",
+        "recipe_title": "Triple Fudge Cake",
+        "original_text": "1 (3 oz.) pkg. chocolate pudding and pie filling",
+        "canonical_name": "chocolate pudding and pie filling",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "821",
+        "recipe_title": "Triple Fudge Cake",
+        "original_text": "1 chocolate or white cake mix",
+        "canonical_name": "chocolate or white cake mix",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "821",
+        "recipe_title": "Triple Fudge Cake",
+        "original_text": "1 (6 oz.) pkg. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "838",
+        "recipe_title": "Church Windows",
+        "original_text": "1 large package chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "866",
+        "recipe_title": "Foolproof Chocolate Fudge",
+        "original_text": "3 6 oz. pkg. semi-sweet chocolate morsels",
+        "canonical_name": "semi-sweet chocolate morsels",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "891",
+        "recipe_title": "Oreo Dirt Cake",
+        "original_text": "2 small packages instant chocolate pudding",
+        "canonical_name": "instant chocolate pudding",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "909",
+        "recipe_title": "Super Sundae Pie",
+        "original_text": "1 bottle chocolate sundae syrup",
+        "canonical_name": "chocolate sundae syrup",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "915",
+        "recipe_title": "Hello Dolly Bars",
+        "original_text": "1 c. Chocolate Chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "917",
+        "recipe_title": "Betsy'S Chocolate Fudge Cake",
+        "original_text": "3 sq. unsweetened chocolate",
+        "canonical_name": "sq. unsweetened chocolate",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "922",
+        "recipe_title": "Crispix Cookies",
+        "original_text": "1 (6 oz.) pkg. semi-sweet chocolate morsels",
+        "canonical_name": "semi-sweet chocolate morsels",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "923",
+        "recipe_title": "Rum Balls",
+        "original_text": "1 c. semi-sweet chocolate",
+        "canonical_name": "semi-sweet chocolate",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "966",
+        "recipe_title": "Black Bottom Cupcakes",
+        "original_text": "6 oz. chocolate chips",
+        "canonical_name": "chocolate chips",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "995",
+        "recipe_title": "Heath Bar Pie",
+        "original_text": "chocolate curls or chopped nuts",
+        "canonical_name": "chocolate curls or chopped nuts",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      }
+    ],
+    "review_status": "PENDING_REVIEW"
+  },
+  "dill": {
+    "matched_occurrences": 11,
+    "matched_recipes": 11,
+    "canonical_names": {
+      "dill weed": 5,
+      "fresh dill": 1,
+      "candied dill pickles": 1,
+      "fresh dill or 1 tsp. dried dill": 1,
+      "dill pickles": 1,
+      "dill pickle": 1,
+      "dry dill weed": 1
+    },
+    "evidence": [
+      {
+        "recipe_id": "101",
+        "recipe_title": "Crustless Vegetable Ham Pie",
+        "original_text": "1/2 tsp. dill weed",
+        "canonical_name": "dill weed",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "120",
+        "recipe_title": "Cucumber Salad With Dill",
+        "original_text": "fresh dill",
+        "canonical_name": "fresh dill",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "137",
+        "recipe_title": "Corned Beef Dip",
+        "original_text": "1 c. chopped candied dill pickles",
+        "canonical_name": "candied dill pickles",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "142",
+        "recipe_title": "Dill Dip",
+        "original_text": "1/2 Tbsp. dill weed",
+        "canonical_name": "dill weed",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "319",
+        "recipe_title": "Hot Tomatoes And Cucumbers",
+        "original_text": "1 Tbsp. fresh dill or 1 tsp. dried dill",
+        "canonical_name": "fresh dill or 1 tsp. dried dill",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "529",
+        "recipe_title": "Hamburger Party Balls",
+        "original_text": "1/2 c. chopped dill pickles",
+        "canonical_name": "dill pickles",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "641",
+        "recipe_title": "Dill Rye Bread Dip",
+        "original_text": "2 tsp. dill weed",
+        "canonical_name": "dill weed",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "714",
+        "recipe_title": "Dill Dip",
+        "original_text": "1/2 tsp. dill weed",
+        "canonical_name": "dill weed",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "894",
+        "recipe_title": "Sweet Baked Beans",
+        "original_text": "1 large dill pickle, chopped",
+        "canonical_name": "dill pickle",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "932",
+        "recipe_title": "Imitation Crabmeat Salad",
+        "original_text": "1/4 tsp. dill weed",
+        "canonical_name": "dill weed",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "944",
+        "recipe_title": "Salmon Casserole Baked In Sour Cream",
+        "original_text": "1/2 tsp. dry dill weed",
+        "canonical_name": "dry dill weed",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      }
+    ],
+    "review_status": "PENDING_REVIEW"
+  },
+  "lemon": {
+    "matched_occurrences": 92,
+    "matched_recipes": 87,
+    "canonical_names": {
+      "lemons": 2,
+      "lemon juice": 49,
+      "lemon yogurt": 1,
+      "to 2 tbsp. flavoring (lemon, vanilla or almond or a combination of the 3)": 1,
+      "lemon flavor": 1,
+      "instant lemon pudding": 2,
+      "lemon juice or wine vinegar": 1,
+      "wafer thin lemon slices and maraschino cherries for garnish": 1,
+      "sour milk (add 1 tbsp. vinegar or lemon juice to sour 1 c. milk)": 1,
+      "lemon jell-o": 3,
+      "juice of 1/2 lemon": 1,
+      "instant tea with lemon": 1,
+      "lemon jello": 4,
+      "soy sauce or lemon soy sauce": 1,
+      "lemon instant pudding (can also use chocolate)": 1,
+      "lemon extract": 3,
+      "lemon juice with pulp": 1,
+      "lemon pepper and salt to taste": 1,
+      "instant tea (not lemon flavored)": 1,
+      "lemon juice (fresh)": 1,
+      "lemons, squeezed, or approximately 4 tbsp. juice": 1,
+      "fresh lemon juice": 1,
+      "grated lemon rind": 1,
+      "dry lemon peel powder": 1,
+      "orange-lemon icing (recipe follows)": 1,
+      "lemon peel": 1,
+      "lemon supreme cake mix": 1,
+      "lemon chips": 1,
+      "flavoring (vanilla or lemon)": 1,
+      "grated rind of 1 lemon": 1,
+      "lemon lime soda": 1,
+      "lemon, thinly sliced": 1,
+      "lemon wedges": 1,
+      "freshly squeezed lemon juice": 1,
+      "juice of 2 lemons": 1
+    },
+    "evidence": [
+      {
+        "recipe_id": "9",
+        "recipe_title": "Millionaire Pie",
+        "original_text": "3 lemons",
+        "canonical_name": "lemons",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "14",
+        "recipe_title": "Pink Stuff(Frozen Dessert)",
+        "original_text": "2 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "38",
+        "recipe_title": "Pear-Lime Salad",
+        "original_text": "1 (8 oz.) carton lemon yogurt",
+        "canonical_name": "lemon yogurt",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "52",
+        "recipe_title": "Creole Flounder",
+        "original_text": "1/3 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "64",
+        "recipe_title": "Pineapple Nut Pie",
+        "original_text": "1/3 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "66",
+        "recipe_title": "Frozen Peach Mousse",
+        "original_text": "1/4 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "77",
+        "recipe_title": "Spanish Hamburgers",
+        "original_text": "2 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "89",
+        "recipe_title": "Cheese Ball",
+        "original_text": "1 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "91",
+        "recipe_title": "Pound Cake",
+        "original_text": "1 to 2 Tbsp. flavoring (lemon, vanilla or almond or a combination of the 3)",
+        "canonical_name": "to 2 tbsp. flavoring (lemon, vanilla or almond or a combination of the 3)",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "117",
+        "recipe_title": "Chicken Salad",
+        "original_text": "1 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "136",
+        "recipe_title": "7-Up Cake",
+        "original_text": "3 Tbsp. lemon flavor",
+        "canonical_name": "lemon flavor",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "184",
+        "recipe_title": "Lemon Pudding Pound Cake",
+        "original_text": "1 small pkg. instant lemon pudding",
+        "canonical_name": "instant lemon pudding",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "197",
+        "recipe_title": "Festive Fruit Salad",
+        "original_text": "2 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "208",
+        "recipe_title": "Salad Dressing",
+        "original_text": "2 Tbsp. lemon juice or wine vinegar",
+        "canonical_name": "lemon juice or wine vinegar",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "211",
+        "recipe_title": "Marinated Onions And Blue Cheese",
+        "original_text": "2 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "212",
+        "recipe_title": "Cheese Cake",
+        "original_text": "4 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "214",
+        "recipe_title": "Mistletoe Punch",
+        "original_text": "wafer thin lemon slices and maraschino cherries for garnish",
+        "canonical_name": "wafer thin lemon slices and maraschino cherries for garnish",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "216",
+        "recipe_title": "Cheeseburger Crescent Bake(1 Hour)",
+        "original_text": "1 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "227",
+        "recipe_title": "Fried Onion Rings",
+        "original_text": "1 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "232",
+        "recipe_title": "Etta'S Hungarian Coffee Cake",
+        "original_text": "1/2 c. sour milk (add 1 Tbsp. vinegar or lemon juice to sour 1 c. milk)",
+        "canonical_name": "sour milk (add 1 tbsp. vinegar or lemon juice to sour 1 c. milk)",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "244",
+        "recipe_title": "Cheese Ball",
+        "original_text": "1 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "264",
+        "recipe_title": "Cherry Pie",
+        "original_text": "1/3 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "274",
+        "recipe_title": "Cheese Cake",
+        "original_text": "1 pkg. lemon Jell-O",
+        "canonical_name": "lemon jell-o",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "274",
+        "recipe_title": "Cheese Cake",
+        "original_text": "3 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "292",
+        "recipe_title": "Frosty Pudding Cones",
+        "original_text": "2 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "297",
+        "recipe_title": "Mayonnaise",
+        "original_text": "juice of 1/2 lemon",
+        "canonical_name": "juice of 1/2 lemon",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "324",
+        "recipe_title": "Cheese Ball",
+        "original_text": "1 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "330",
+        "recipe_title": "Russian Tea",
+        "original_text": "1/2 c. instant tea with lemon",
+        "canonical_name": "instant tea with lemon",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "345",
+        "recipe_title": "Lemon Jello Vegetable Salad",
+        "original_text": "1 box lemon jello",
+        "canonical_name": "lemon jello",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "347",
+        "recipe_title": "Chicken-Cheese Ball",
+        "original_text": "2 Tbsp. soy sauce or lemon soy sauce",
+        "canonical_name": "soy sauce or lemon soy sauce",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "358",
+        "recipe_title": "Pineapple Parfait Pie",
+        "original_text": "1 pkg. lemon Jell-O",
+        "canonical_name": "lemon jell-o",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "380",
+        "recipe_title": "Lemon Crunch",
+        "original_text": "2 small pkg. lemon instant pudding (can also use chocolate)",
+        "canonical_name": "lemon instant pudding (can also use chocolate)",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "387",
+        "recipe_title": "Warm Crabmeat Dip",
+        "original_text": "3 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "414",
+        "recipe_title": "Original Mayfair Dressing",
+        "original_text": "1 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "418",
+        "recipe_title": "Jello Salad(This Is Almost Like A Dessert, Yummy.)",
+        "original_text": "1 pkg. lemon jello",
+        "canonical_name": "lemon jello",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "425",
+        "recipe_title": "Lemon Chicken",
+        "original_text": "3 large lemons",
+        "canonical_name": "lemons",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "434",
+        "recipe_title": "All-American Apple Pie",
+        "original_text": "1 Tbsp. lemon juice (optional)",
+        "canonical_name": "lemon juice",
+        "optional": true,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "445",
+        "recipe_title": "Orange-Coconut Pie",
+        "original_text": "1 tsp. lemon extract",
+        "canonical_name": "lemon extract",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "449",
+        "recipe_title": "Cherry Topped Cheesecake",
+        "original_text": "3 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "464",
+        "recipe_title": "Hattie Coffer'S Kool-Aid Punch",
+        "original_text": "1/2 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "477",
+        "recipe_title": "Mango With Tomatoes And Scallions Or Leeks",
+        "original_text": "lemon juice with pulp",
+        "canonical_name": "lemon juice with pulp",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "484",
+        "recipe_title": "No Fat Rice And Vegetable Dish",
+        "original_text": "lemon pepper and salt to taste",
+        "canonical_name": "lemon pepper and salt to taste",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "509",
+        "recipe_title": "Lemon Chicken And Zucchini",
+        "original_text": "2 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "512",
+        "recipe_title": "Tennessee Tea",
+        "original_text": "1/2 c. Instant Tea (not lemon flavored)",
+        "canonical_name": "instant tea (not lemon flavored)",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "513",
+        "recipe_title": "Apple Waldorf Salad",
+        "original_text": "1 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "517",
+        "recipe_title": "Scalloped Potatoes",
+        "original_text": "2 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "518",
+        "recipe_title": "Herb Butter",
+        "original_text": "1 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "534",
+        "recipe_title": "Vermicelli Salad",
+        "original_text": "4 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "539",
+        "recipe_title": "Chicken Casserole",
+        "original_text": "1 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "565",
+        "recipe_title": "Pork Medallions",
+        "original_text": "2 1/2 Tbsp. lemon juice (fresh)",
+        "canonical_name": "lemon juice (fresh)",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "567",
+        "recipe_title": "Lemon Chess Pie",
+        "original_text": "1/2 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "576",
+        "recipe_title": "Sour Cream Apple Pie",
+        "original_text": "1 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "609",
+        "recipe_title": "Pretty Party Punch",
+        "original_text": "1 1/2 lemons, squeezed, or approximately 4 Tbsp. juice",
+        "canonical_name": "lemons, squeezed, or approximately 4 tbsp. juice",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "625",
+        "recipe_title": "Hot Crab Meat Dip",
+        "original_text": "1/3 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "635",
+        "recipe_title": "Cabbage Soup",
+        "original_text": "2 Tbsp. fresh lemon juice",
+        "canonical_name": "fresh lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "670",
+        "recipe_title": "Cranberry Souffle",
+        "original_text": "2 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "670",
+        "recipe_title": "Cranberry Souffle",
+        "original_text": "1 tsp. grated lemon rind",
+        "canonical_name": "grated lemon rind",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "672",
+        "recipe_title": "Dry Meat Seasoning",
+        "original_text": "1 tsp dry lemon peel powder",
+        "canonical_name": "dry lemon peel powder",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "693",
+        "recipe_title": "Strawberry Pizza",
+        "original_text": "1 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "697",
+        "recipe_title": "Coconut Chews",
+        "original_text": "Orange-Lemon Icing (recipe follows)",
+        "canonical_name": "orange-lemon icing (recipe follows)",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "700",
+        "recipe_title": "Fettucini With Lemon Vegetables",
+        "original_text": "1 Tbsp. lemon peel",
+        "canonical_name": "lemon peel",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "702",
+        "recipe_title": "Apricot Nectar Cake",
+        "original_text": "1 box lemon supreme cake mix",
+        "canonical_name": "lemon supreme cake mix",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "711",
+        "recipe_title": "Chicken Breasts In Lemon Sauce",
+        "original_text": "2 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "745",
+        "recipe_title": "Lemon Chip Cookies",
+        "original_text": "1/3 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "745",
+        "recipe_title": "Lemon Chip Cookies",
+        "original_text": "1 c. lemon chips",
+        "canonical_name": "lemon chips",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "754",
+        "recipe_title": "Persimmon Cake",
+        "original_text": "1 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "779",
+        "recipe_title": "Bonnie'S Lemon Jello Cake",
+        "original_text": "1 pkg. (3 oz.) lemon jello",
+        "canonical_name": "lemon jello",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "784",
+        "recipe_title": "Flavorful Fish",
+        "original_text": "1 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "790",
+        "recipe_title": "Tomato Aspic",
+        "original_text": "1 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "791",
+        "recipe_title": "Texas Prize Cake",
+        "original_text": "1 Tbsp. flavoring (vanilla or lemon)",
+        "canonical_name": "flavoring (vanilla or lemon)",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "796",
+        "recipe_title": "Blueberry Heaven Supreme",
+        "original_text": "1/2 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "802",
+        "recipe_title": "California Cookies",
+        "original_text": "2 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "804",
+        "recipe_title": "Sour Cream Pound Cake",
+        "original_text": "1/2 tsp. lemon extract",
+        "canonical_name": "lemon extract",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "806",
+        "recipe_title": "Lemon Meringue Pie",
+        "original_text": "1/2 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "806",
+        "recipe_title": "Lemon Meringue Pie",
+        "original_text": "grated rind of 1 lemon",
+        "canonical_name": "grated rind of 1 lemon",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "811",
+        "recipe_title": "Life Saver Cookies",
+        "original_text": "1/2 tsp. lemon extract",
+        "canonical_name": "lemon extract",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "812",
+        "recipe_title": "Banana Chiffon Cake",
+        "original_text": "2 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "830",
+        "recipe_title": "Quick Macaroons",
+        "original_text": "1 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "839",
+        "recipe_title": "Blueberry Dumplings",
+        "original_text": "1 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "850",
+        "recipe_title": "Pineapple Mold",
+        "original_text": "1 small (3 oz.) pkg. lemon jello",
+        "canonical_name": "lemon jello",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "857",
+        "recipe_title": "Lemon Fluff Jello",
+        "original_text": "1 (3 oz.) pkg. lemon Jell-O",
+        "canonical_name": "lemon jell-o",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "881",
+        "recipe_title": "Marinated Beef Slices",
+        "original_text": "1 1/2 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "890",
+        "recipe_title": "Sundown Cooler",
+        "original_text": "34 oz. lemon lime soda",
+        "canonical_name": "lemon lime soda",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "890",
+        "recipe_title": "Sundown Cooler",
+        "original_text": "1 lemon, thinly sliced",
+        "canonical_name": "lemon, thinly sliced",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "899",
+        "recipe_title": "Orange Blossoms",
+        "original_text": "1/2 c. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "919",
+        "recipe_title": "Beef Barbecue",
+        "original_text": "4 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "929",
+        "recipe_title": "Fish And Broccoli Roll-Ups(Serves 4)",
+        "original_text": "8 lemon wedges",
+        "canonical_name": "lemon wedges",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "938",
+        "recipe_title": "Lazy Day Salad",
+        "original_text": "1 box instant lemon pudding",
+        "canonical_name": "instant lemon pudding",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "944",
+        "recipe_title": "Salmon Casserole Baked In Sour Cream",
+        "original_text": "1 Tbsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "973",
+        "recipe_title": "Slinky(Apple Flavored, Low Calorie Quencher)",
+        "original_text": "1 Tbsp. freshly squeezed lemon juice",
+        "canonical_name": "freshly squeezed lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "985",
+        "recipe_title": "Chicken Divan",
+        "original_text": "2 tsp. lemon juice",
+        "canonical_name": "lemon juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "993",
+        "recipe_title": "Devils Chicken(Pollo Alla Diavola)",
+        "original_text": "juice of 2 lemons",
+        "canonical_name": "juice of 2 lemons",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      }
+    ],
+    "review_status": "PENDING_REVIEW"
+  },
+  "lentils": {
+    "matched_occurrences": 0,
+    "matched_recipes": 0,
+    "canonical_names": {},
+    "evidence": [],
+    "review_status": "PENDING_REVIEW"
+  },
+  "lime": {
+    "matched_occurrences": 8,
+    "matched_recipes": 7,
+    "canonical_names": {
+      "lime gelatin": 1,
+      "lime, cut into wedges": 1,
+      "lime sherbet": 1,
+      "lime juice": 1,
+      "lime jell-o": 1,
+      "lime jello": 1,
+      "lemon lime soda": 1,
+      "lime, thinly sliced": 1
+    },
+    "evidence": [
+      {
+        "recipe_id": "38",
+        "recipe_title": "Pear-Lime Salad",
+        "original_text": "1 (3 oz.) pkg. lime gelatin",
+        "canonical_name": "lime gelatin",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "108",
+        "recipe_title": "Don Juan'S Sangria",
+        "original_text": "1 lime, cut into wedges",
+        "canonical_name": "lime, cut into wedges",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "202",
+        "recipe_title": "Fruit Medley",
+        "original_text": "lime sherbet",
+        "canonical_name": "lime sherbet",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "531",
+        "recipe_title": "Fresh Tomato Salsa",
+        "original_text": "2 Tbsp. lime juice",
+        "canonical_name": "lime juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "725",
+        "recipe_title": "Green Jello Salad",
+        "original_text": "2 pkg. lime Jell-O",
+        "canonical_name": "lime jell-o",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "850",
+        "recipe_title": "Pineapple Mold",
+        "original_text": "1 (3 oz.) pkg. lime jello",
+        "canonical_name": "lime jello",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "890",
+        "recipe_title": "Sundown Cooler",
+        "original_text": "34 oz. lemon lime soda",
+        "canonical_name": "lemon lime soda",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "890",
+        "recipe_title": "Sundown Cooler",
+        "original_text": "1 lime, thinly sliced",
+        "canonical_name": "lime, thinly sliced",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      }
+    ],
+    "review_status": "PENDING_REVIEW"
+  },
+  "orange": {
+    "matched_occurrences": 40,
+    "matched_recipes": 33,
+    "canonical_names": {
+      "orange sliced candy": 1,
+      "orange flavoring": 1,
+      "orange, peeled, seeded and broken in wedges": 1,
+      "orange gelatin": 1,
+      "to 10 juicy oranges, peeled and diced": 1,
+      "orange juice": 7,
+      "orange, cut into slices": 1,
+      "grated orange peel": 1,
+      "mandarin oranges": 3,
+      "frozen orange juice, thawed": 1,
+      "mandarin oranges, drained": 3,
+      "frozen orange juice concentrate, thawed": 1,
+      "whole orange": 1,
+      "peeled oranges": 1,
+      "orange jello": 1,
+      "mandarin orange segments, drained": 2,
+      "grated orange rind": 1,
+      "frozen orange juice": 1,
+      "couple of oranges": 1,
+      "oranges, ground up fine": 1,
+      "orange slice": 1,
+      "orange juice concentrate": 1,
+      "mandarin oranges, cut up (use juice, too)": 1,
+      "(8 oz. serving size) orange flavor gelatin": 1,
+      "or 2 small cans mandarin oranges": 1,
+      "orange-lemon icing (recipe follows)": 1,
+      "orange extract": 1,
+      "oranges, peeled and sectioned": 1,
+      "oranges": 1
+    },
+    "evidence": [
+      {
+        "recipe_id": "60",
+        "recipe_title": "Forever Amber",
+        "original_text": "1 lb. orange sliced candy, chopped",
+        "canonical_name": "orange sliced candy",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "60",
+        "recipe_title": "Forever Amber",
+        "original_text": "1 tsp. orange flavoring",
+        "canonical_name": "orange flavoring",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "82",
+        "recipe_title": "Cranberry-Apple-Orange Salad",
+        "original_text": "1 orange, peeled, seeded and broken in wedges",
+        "canonical_name": "orange, peeled, seeded and broken in wedges",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "82",
+        "recipe_title": "Cranberry-Apple-Orange Salad",
+        "original_text": "1 (3 oz.) pkg. orange gelatin",
+        "canonical_name": "orange gelatin",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "97",
+        "recipe_title": "Ambrosia",
+        "original_text": "8 to 10 juicy oranges, peeled and diced",
+        "canonical_name": "to 10 juicy oranges, peeled and diced",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "97",
+        "recipe_title": "Ambrosia",
+        "original_text": "1 c. orange juice",
+        "canonical_name": "orange juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "108",
+        "recipe_title": "Don Juan'S Sangria",
+        "original_text": "1 orange, cut into slices",
+        "canonical_name": "orange, cut into slices",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "151",
+        "recipe_title": "Baked French Toast",
+        "original_text": "2/3 c. orange juice",
+        "canonical_name": "orange juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "191",
+        "recipe_title": "Cranberry Scones",
+        "original_text": "1 tsp. grated orange peel",
+        "canonical_name": "grated orange peel",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "197",
+        "recipe_title": "Festive Fruit Salad",
+        "original_text": "1 (11 oz.) can mandarin oranges",
+        "canonical_name": "mandarin oranges",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "197",
+        "recipe_title": "Festive Fruit Salad",
+        "original_text": "2 tsp. orange juice",
+        "canonical_name": "orange juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "202",
+        "recipe_title": "Fruit Medley",
+        "original_text": "1 (6 oz.) can frozen orange juice, thawed",
+        "canonical_name": "frozen orange juice, thawed",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "202",
+        "recipe_title": "Fruit Medley",
+        "original_text": "1 (11 oz.) can Mandarin oranges, drained",
+        "canonical_name": "mandarin oranges, drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "214",
+        "recipe_title": "Mistletoe Punch",
+        "original_text": "1 (6 oz.) can frozen orange juice concentrate, thawed",
+        "canonical_name": "frozen orange juice concentrate, thawed",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "289",
+        "recipe_title": "Easy Cranberry Relish",
+        "original_text": "1 whole orange",
+        "canonical_name": "whole orange",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "309",
+        "recipe_title": "Ambrosia Salad",
+        "original_text": "1 can mandarin oranges",
+        "canonical_name": "mandarin oranges",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "315",
+        "recipe_title": "Florida Punch",
+        "original_text": "2 c. orange juice",
+        "canonical_name": "orange juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "317",
+        "recipe_title": "Fruity Ice",
+        "original_text": "2 peeled oranges",
+        "canonical_name": "peeled oranges",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "418",
+        "recipe_title": "Jello Salad(This Is Almost Like A Dessert, Yummy.)",
+        "original_text": "1 pkg. orange jello",
+        "canonical_name": "orange jello",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "445",
+        "recipe_title": "Orange-Coconut Pie",
+        "original_text": "1/2 c. orange juice",
+        "canonical_name": "orange juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "563",
+        "recipe_title": "Ambrosia",
+        "original_text": "1 (11 oz.) can mandarin orange segments, drained",
+        "canonical_name": "mandarin orange segments, drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "580",
+        "recipe_title": "Danish Cake",
+        "original_text": "1 Tbsp. orange juice",
+        "canonical_name": "orange juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "580",
+        "recipe_title": "Danish Cake",
+        "original_text": "1 grated orange rind",
+        "canonical_name": "grated orange rind",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "582",
+        "recipe_title": "Hot Fruit Punch",
+        "original_text": "1 (6 oz.) can frozen orange juice",
+        "canonical_name": "frozen orange juice",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "593",
+        "recipe_title": "Orange Julius",
+        "original_text": "couple of oranges",
+        "canonical_name": "couple of oranges",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "598",
+        "recipe_title": "Rhubarb And Orange Marmalade",
+        "original_text": "2 oranges, ground up fine",
+        "canonical_name": "oranges, ground up fine",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "600",
+        "recipe_title": "Shirley Temple(Nonalcoholic Mixed Drink)",
+        "original_text": "orange slice",
+        "canonical_name": "orange slice",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "663",
+        "recipe_title": "Sparerib Sauce",
+        "original_text": "1/4 c. orange juice concentrate",
+        "canonical_name": "orange juice concentrate",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "668",
+        "recipe_title": "Pineapple Cake",
+        "original_text": "1 (11 oz.) can mandarin oranges, cut up (use juice, too)",
+        "canonical_name": "mandarin oranges, cut up (use juice, too)",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "669",
+        "recipe_title": "Ambrosia Mold",
+        "original_text": "1 pkg. (8 oz. serving size) orange flavor gelatin",
+        "canonical_name": "(8 oz. serving size) orange flavor gelatin",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "669",
+        "recipe_title": "Ambrosia Mold",
+        "original_text": "1 can (11 oz.) mandarin orange segments, drained",
+        "canonical_name": "mandarin orange segments, drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "670",
+        "recipe_title": "Cranberry Souffle",
+        "original_text": "1 large or 2 small cans mandarin oranges",
+        "canonical_name": "or 2 small cans mandarin oranges",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "697",
+        "recipe_title": "Coconut Chews",
+        "original_text": "Orange-Lemon Icing (recipe follows)",
+        "canonical_name": "orange-lemon icing (recipe follows)",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "707",
+        "recipe_title": "Fruit Salad",
+        "original_text": "2 cans mandarin oranges",
+        "canonical_name": "mandarin oranges",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "804",
+        "recipe_title": "Sour Cream Pound Cake",
+        "original_text": "1/2 tsp. orange extract",
+        "canonical_name": "orange extract",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "818",
+        "recipe_title": "Orange-Pineapple Salad",
+        "original_text": "1 large can mandarin oranges, drained",
+        "canonical_name": "mandarin oranges, drained",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "899",
+        "recipe_title": "Orange Blossoms",
+        "original_text": "1 c. orange juice",
+        "canonical_name": "orange juice",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "910",
+        "recipe_title": "Cranberry-Orange Relish For Poultry",
+        "original_text": "2 oranges, peeled and sectioned",
+        "canonical_name": "oranges, peeled and sectioned",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "937",
+        "recipe_title": "Cranberry Salad",
+        "original_text": "3 oranges",
+        "canonical_name": "oranges",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "938",
+        "recipe_title": "Lazy Day Salad",
+        "original_text": "2 cans mandarin oranges, drained",
+        "canonical_name": "mandarin oranges, drained",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      }
+    ],
+    "review_status": "PENDING_REVIEW"
+  },
+  "pasta": {
+    "matched_occurrences": 71,
+    "matched_recipes": 63,
+    "canonical_names": {
+      "macaroni and cheese": 1,
+      "very thin spaghetti": 1,
+      "macaroni": 6,
+      "cooked wide noodles": 1,
+      "noodles, cooked and drained": 1,
+      "chinese noodles": 1,
+      "egg noodles": 3,
+      "spaghetti": 9,
+      "small macaroni, cooked": 1,
+      "ragu spaghetti sauce (plain)": 1,
+      "lasagne noodles (approximately 8 noodles)": 1,
+      "chow mein noodles": 3,
+      "spaghetti, cooked and drained": 3,
+      "ramen noodles, crushed": 1,
+      "medium size macaroni shells": 1,
+      "cooked rice or chow mein noodles": 1,
+      "spaghetti sauce with mushrooms": 1,
+      "chunky spaghetti sauce": 1,
+      "spaghetti sauce (garden-style)": 1,
+      "spinach noodles, cooked in broth": 1,
+      "dry packs lipton noodle soup": 1,
+      "medium noodles": 1,
+      "egg dumpling noodles": 1,
+      "vermicelli noodles, prepared according to pkg. and rinsed with cold water": 1,
+      "franco-american spaghetti": 1,
+      "spaghetti sauce": 4,
+      "hearty wide egg noodles": 1,
+      "elbow macaroni, prepared according to pkg. directions": 1,
+      "pasta of your choice": 1,
+      "wide noodles, cooked and drained": 1,
+      "dry macaroni, cooked": 1,
+      "rigatoni or other favorite pasta": 1,
+      "bag noodles": 1,
+      "small seashells pasta": 1,
+      "cooked spaghetti": 1,
+      "macaroni, cooked": 1,
+      "elbow macaroni, cooked": 1,
+      "spaghetti noodles": 2,
+      "cooked noodles": 1,
+      "macaroni, cooked and drained": 1,
+      "hot cooked noodles": 1,
+      "spiral pasta": 1,
+      "uncooked macaroni": 1,
+      "egg noodles, cooked and drained": 1,
+      "pasta (dececco; penne, plain or rigati)": 1,
+      "fine spaghetti, broken into bits or 7 oz. mexican angel hair pieces": 1,
+      "kraft macaroni and cheese dinner": 1,
+      "spaghetti sauce (approximately)": 1
+    },
+    "evidence": [
+      {
+        "recipe_id": "34",
+        "recipe_title": "Tuna Macaroni Casserole",
+        "original_text": "1 box macaroni and cheese",
+        "canonical_name": "macaroni and cheese",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "37",
+        "recipe_title": "Summer Spaghetti",
+        "original_text": "1 lb. very thin spaghetti",
+        "canonical_name": "very thin spaghetti",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "40",
+        "recipe_title": "Chicken Stew",
+        "original_text": "1 small box macaroni",
+        "canonical_name": "macaroni",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "55",
+        "recipe_title": "Casserole Italiano",
+        "original_text": "2 c. cooked wide noodles",
+        "canonical_name": "cooked wide noodles",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "106",
+        "recipe_title": "Barbecue Noodle Cheese Bake",
+        "original_text": "noodles, cooked and drained",
+        "canonical_name": "noodles, cooked and drained",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "111",
+        "recipe_title": "Souper Tuna Crunch",
+        "original_text": "1 can Chinese noodles",
+        "canonical_name": "chinese noodles",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "116",
+        "recipe_title": "Supreme Beef Casserole",
+        "original_text": "1 (5 oz.) pkg. egg noodles",
+        "canonical_name": "egg noodles",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "121",
+        "recipe_title": "Chicken Spaghetti",
+        "original_text": "1 (16 oz.) pkg. spaghetti",
+        "canonical_name": "spaghetti",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "144",
+        "recipe_title": "Vegetable Soup",
+        "original_text": "1 c. small macaroni, cooked",
+        "canonical_name": "small macaroni, cooked",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "171",
+        "recipe_title": "Lasagne",
+        "original_text": "1 jar Ragu spaghetti sauce (plain)",
+        "canonical_name": "ragu spaghetti sauce (plain)",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "171",
+        "recipe_title": "Lasagne",
+        "original_text": "1 pkg. lasagne noodles (approximately 8 noodles)",
+        "canonical_name": "lasagne noodles (approximately 8 noodles)",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "181",
+        "recipe_title": "Chinese Hamburger",
+        "original_text": "1 can chow mein noodles",
+        "canonical_name": "chow mein noodles",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "224",
+        "recipe_title": "Spaghetti Salad",
+        "original_text": "1 lb. spaghetti",
+        "canonical_name": "spaghetti",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "234",
+        "recipe_title": "Baked Spaghetti",
+        "original_text": "12 oz. spaghetti, cooked and drained",
+        "canonical_name": "spaghetti, cooked and drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "295",
+        "recipe_title": "Oriental Tossed Salad",
+        "original_text": "2 pkg. Ramen noodles, crushed",
+        "canonical_name": "ramen noodles, crushed",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "301",
+        "recipe_title": "Creamy Shells With Broccoli And Ham",
+        "original_text": "1 (1 lb.) box medium size macaroni shells",
+        "canonical_name": "medium size macaroni shells",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "303",
+        "recipe_title": "Meatball Chop Suey",
+        "original_text": "cooked rice or chow mein noodles",
+        "canonical_name": "cooked rice or chow mein noodles",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "314",
+        "recipe_title": "Pepperoni Spaghetti",
+        "original_text": "1 (32 oz.) jar spaghetti sauce with mushrooms",
+        "canonical_name": "spaghetti sauce with mushrooms",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "314",
+        "recipe_title": "Pepperoni Spaghetti",
+        "original_text": "1 (12 oz.) pkg. spaghetti",
+        "canonical_name": "spaghetti",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "343",
+        "recipe_title": "Working Mother'S \"Mess\"(Renamed Dad'S Quick Delight)",
+        "original_text": "16 oz. chunky spaghetti sauce",
+        "canonical_name": "chunky spaghetti sauce",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "395",
+        "recipe_title": "Zucchini Pizzas",
+        "original_text": "3/4 c. spaghetti sauce (Garden-Style)",
+        "canonical_name": "spaghetti sauce (garden-style)",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "401",
+        "recipe_title": "Country Style Beef And Macaroni",
+        "original_text": "8 oz. macaroni",
+        "canonical_name": "macaroni",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "428",
+        "recipe_title": "Chicken Casserole",
+        "original_text": "1 large pkg. spinach noodles, cooked in broth",
+        "canonical_name": "spinach noodles, cooked in broth",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "479",
+        "recipe_title": "Luau",
+        "original_text": "2 dry packs Lipton noodle soup",
+        "canonical_name": "dry packs lipton noodle soup",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "498",
+        "recipe_title": "Skillet Beef And Macaroni",
+        "original_text": "1 (7 oz.) pkg. macaroni",
+        "canonical_name": "macaroni",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "499",
+        "recipe_title": "Jiffy Beef Stroganoff",
+        "original_text": "3 c. medium noodles",
+        "canonical_name": "medium noodles",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "505",
+        "recipe_title": "Sour Cream Lasagna",
+        "original_text": "1 (8 oz.) pkg. egg dumpling noodles",
+        "canonical_name": "egg dumpling noodles",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "534",
+        "recipe_title": "Vermicelli Salad",
+        "original_text": "1 (12 oz.) vermicelli noodles, prepared according to pkg. and rinsed with cold water",
+        "canonical_name": "vermicelli noodles, prepared according to pkg. and rinsed with cold water",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "540",
+        "recipe_title": "Cabbage And Noodles",
+        "original_text": "1/2 pkg. egg noodles",
+        "canonical_name": "egg noodles",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "551",
+        "recipe_title": "Easy Hot Dish",
+        "original_text": "1 can Franco-American spaghetti",
+        "canonical_name": "franco-american spaghetti",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "553",
+        "recipe_title": "Easy Spaghetti",
+        "original_text": "1 (8 oz.) pkg. spaghetti",
+        "canonical_name": "spaghetti",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "559",
+        "recipe_title": "Don Hill'S Lasagna",
+        "original_text": "1 (15 1/4 oz.) jar spaghetti sauce",
+        "canonical_name": "spaghetti sauce",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "559",
+        "recipe_title": "Don Hill'S Lasagna",
+        "original_text": "1 (8 oz.) pkg. hearty wide egg noodles",
+        "canonical_name": "hearty wide egg noodles",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "611",
+        "recipe_title": "Macaroni Pie",
+        "original_text": "2 c. macaroni",
+        "canonical_name": "macaroni",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "620",
+        "recipe_title": "Thomas Jefferson'S Macaroni And Cheese Pudding",
+        "original_text": "2 c. (1/2 lb.) elbow macaroni, prepared according to pkg. directions",
+        "canonical_name": "elbow macaroni, prepared according to pkg. directions",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "630",
+        "recipe_title": "Chicken & Spaghetti Casserole",
+        "original_text": "1 box spaghetti",
+        "canonical_name": "spaghetti",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "667",
+        "recipe_title": "Easy Chicken Cacciatore",
+        "original_text": "1 pkg. pasta of your choice",
+        "canonical_name": "pasta of your choice",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "675",
+        "recipe_title": "Reuben Casserole",
+        "original_text": "8 oz. wide noodles, cooked and drained",
+        "canonical_name": "wide noodles, cooked and drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "689",
+        "recipe_title": "Hamburger And Macaroni Casserole",
+        "original_text": "1 c. macaroni",
+        "canonical_name": "macaroni",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "712",
+        "recipe_title": "Spaghetti Meat Sauce",
+        "original_text": "1 (14 oz.) jar spaghetti sauce",
+        "canonical_name": "spaghetti sauce",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "712",
+        "recipe_title": "Spaghetti Meat Sauce",
+        "original_text": "8 oz. spaghetti",
+        "canonical_name": "spaghetti",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "719",
+        "recipe_title": "\"Glop\"",
+        "original_text": "2 c. dry macaroni, cooked",
+        "canonical_name": "dry macaroni, cooked",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "719",
+        "recipe_title": "\"Glop\"",
+        "original_text": "8 oz. rigatoni or other favorite pasta",
+        "canonical_name": "rigatoni or other favorite pasta",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "723",
+        "recipe_title": "Crock Pot Pizza",
+        "original_text": "1 large bag noodles",
+        "canonical_name": "bag noodles",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "752",
+        "recipe_title": "Spaghetti Casserole",
+        "original_text": "1 small pkg. spaghetti",
+        "canonical_name": "spaghetti",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "761",
+        "recipe_title": "Sausages And Seashells",
+        "original_text": "1 lb. small seashells pasta",
+        "canonical_name": "small seashells pasta",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "765",
+        "recipe_title": "Spaghetti Salad",
+        "original_text": "1 lb. cooked spaghetti",
+        "canonical_name": "cooked spaghetti",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "782",
+        "recipe_title": "Sausage Casserole(Microwave)",
+        "original_text": "8 oz. macaroni, cooked",
+        "canonical_name": "macaroni, cooked",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "788",
+        "recipe_title": "Kidney Bean Casserole",
+        "original_text": "4 oz. elbow macaroni, cooked",
+        "canonical_name": "elbow macaroni, cooked",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "820",
+        "recipe_title": "Haystacks",
+        "original_text": "1 (3 oz.) can chow mein noodles",
+        "canonical_name": "chow mein noodles",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "837",
+        "recipe_title": "Homemade Chicken Noodle Soup",
+        "original_text": "1 pkg. spaghetti noodles",
+        "canonical_name": "spaghetti noodles",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "845",
+        "recipe_title": "Country Casserole",
+        "original_text": "5 oz. spaghetti, cooked and drained",
+        "canonical_name": "spaghetti, cooked and drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "856",
+        "recipe_title": "Ground Beef Casserole",
+        "original_text": "1 (8 oz.) pkg. egg noodles",
+        "canonical_name": "egg noodles",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "871",
+        "recipe_title": "Chicken Parmesan",
+        "original_text": "1 jar spaghetti sauce",
+        "canonical_name": "spaghetti sauce",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "871",
+        "recipe_title": "Chicken Parmesan",
+        "original_text": "spaghetti noodles",
+        "canonical_name": "spaghetti noodles",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "897",
+        "recipe_title": "Hungarian Goulash",
+        "original_text": "cooked noodles",
+        "canonical_name": "cooked noodles",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "916",
+        "recipe_title": "Macaroni And Cheese Casserole",
+        "original_text": "8 oz. macaroni, cooked and drained",
+        "canonical_name": "macaroni, cooked and drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "920",
+        "recipe_title": "Chicken Stroganoff",
+        "original_text": "hot cooked noodles",
+        "canonical_name": "hot cooked noodles",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "932",
+        "recipe_title": "Imitation Crabmeat Salad",
+        "original_text": "1 pkg. spiral pasta",
+        "canonical_name": "spiral pasta",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "933",
+        "recipe_title": "Macaroni And Cottage Cheese",
+        "original_text": "3 c. uncooked macaroni",
+        "canonical_name": "uncooked macaroni",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "934",
+        "recipe_title": "String Pie",
+        "original_text": "1 jar spaghetti sauce",
+        "canonical_name": "spaghetti sauce",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "934",
+        "recipe_title": "String Pie",
+        "original_text": "8 oz. spaghetti, cooked and drained",
+        "canonical_name": "spaghetti, cooked and drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "942",
+        "recipe_title": "Chili Beef Casserole",
+        "original_text": "1 c. macaroni",
+        "canonical_name": "macaroni",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "946",
+        "recipe_title": "Chicken And Pasta Salad",
+        "original_text": "1 (8 oz.) pkg. egg noodles, cooked and drained",
+        "canonical_name": "egg noodles, cooked and drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "949",
+        "recipe_title": "Penne Al'Arrabbiato",
+        "original_text": "pasta (DeCecco; penne, plain or rigati)",
+        "canonical_name": "pasta (dececco; penne, plain or rigati)",
+        "optional": false,
+        "normalization_status": "NO_QUANTITY"
+      },
+      {
+        "recipe_id": "965",
+        "recipe_title": "Best Ever Salad",
+        "original_text": "8 oz. fine spaghetti, broken into bits or 7 oz. Mexican angel hair pieces",
+        "canonical_name": "fine spaghetti, broken into bits or 7 oz. mexican angel hair pieces",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "967",
+        "recipe_title": "Tuna Casserole",
+        "original_text": "1 large box Kraft macaroni and cheese dinner",
+        "canonical_name": "kraft macaroni and cheese dinner",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "969",
+        "recipe_title": "Chili Con Carne",
+        "original_text": "1/2 lb. spaghetti",
+        "canonical_name": "spaghetti",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "981",
+        "recipe_title": "Pastry Crunch",
+        "original_text": "2 c. chow mein noodles",
+        "canonical_name": "chow mein noodles",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      },
+      {
+        "recipe_id": "988",
+        "recipe_title": "Spaghetti Pie",
+        "original_text": "6 oz. spaghetti",
+        "canonical_name": "spaghetti",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "988",
+        "recipe_title": "Spaghetti Pie",
+        "original_text": "2 c. spaghetti sauce (approximately)",
+        "canonical_name": "spaghetti sauce (approximately)",
+        "optional": false,
+        "normalization_status": "VALID_COOKING_UNIT"
+      }
+    ],
+    "review_status": "PENDING_REVIEW"
+  },
+  "spinach": {
+    "matched_occurrences": 9,
+    "matched_recipes": 9,
+    "canonical_names": {
+      "frozen spinach, thawed and drained": 1,
+      "spinach, rinsed, trimmed and thinly sliced (2 c.)": 1,
+      "spinach noodles, cooked in broth": 1,
+      "boxes frozen, chopped spinach (thaw and press all excess liquid from spinach)": 1,
+      "bag spinach": 1,
+      "frozen chopped spinach, thawed and drained": 1,
+      "creamed spinach, softened": 1,
+      "spinach, thawed and drained": 1,
+      "frozen chopped spinach": 1
+    },
+    "evidence": [
+      {
+        "recipe_id": "101",
+        "recipe_title": "Crustless Vegetable Ham Pie",
+        "original_text": "1 (10 oz.) pkg. frozen spinach, thawed and drained",
+        "canonical_name": "frozen spinach, thawed and drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "157",
+        "recipe_title": "Smoked Turkey Risotto",
+        "original_text": "4 oz. spinach, rinsed, trimmed and thinly sliced (2 c.)",
+        "canonical_name": "spinach, rinsed, trimmed and thinly sliced (2 c.)",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "428",
+        "recipe_title": "Chicken Casserole",
+        "original_text": "1 large pkg. spinach noodles, cooked in broth",
+        "canonical_name": "spinach noodles, cooked in broth",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "536",
+        "recipe_title": "Spinach Dip",
+        "original_text": "2 boxes frozen, chopped spinach (thaw and press all excess liquid from spinach)",
+        "canonical_name": "boxes frozen, chopped spinach (thaw and press all excess liquid from spinach)",
+        "optional": false,
+        "normalization_status": "VALID_COUNT"
+      },
+      {
+        "recipe_id": "624",
+        "recipe_title": "Spinach Layer Salad",
+        "original_text": "1 lb. bag spinach",
+        "canonical_name": "bag spinach",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "769",
+        "recipe_title": "Spanakopeta(Spinach Squares)",
+        "original_text": "2 pkg. frozen chopped spinach, thawed and drained",
+        "canonical_name": "frozen chopped spinach, thawed and drained",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "775",
+        "recipe_title": "Judy'S Vegetable Tortellini",
+        "original_text": "1 lb. pkg. creamed spinach, softened",
+        "canonical_name": "creamed spinach, softened",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "893",
+        "recipe_title": "Spinach Squares",
+        "original_text": "1 (10 oz.) pkg. chopped spinach, thawed and drained",
+        "canonical_name": "spinach, thawed and drained",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "952",
+        "recipe_title": "Spinach Dip",
+        "original_text": "1 (10 oz.) pkg. frozen chopped spinach",
+        "canonical_name": "frozen chopped spinach",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      }
+    ],
+    "review_status": "PENDING_REVIEW"
+  },
+  "tuna": {
+    "matched_occurrences": 4,
+    "matched_recipes": 4,
+    "canonical_names": {
+      "tuna, drained": 1,
+      "chicken of the sea tuna, drained and broken in chunks": 1,
+      "water-packed tuna, drained and flaked": 1,
+      "tuna fish": 1
+    },
+    "evidence": [
+      {
+        "recipe_id": "34",
+        "recipe_title": "Tuna Macaroni Casserole",
+        "original_text": "1 can tuna, drained",
+        "canonical_name": "tuna, drained",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      },
+      {
+        "recipe_id": "111",
+        "recipe_title": "Souper Tuna Crunch",
+        "original_text": "1 (6 1/2 oz.) can Chicken of the Sea tuna, drained and broken in chunks",
+        "canonical_name": "chicken of the sea tuna, drained and broken in chunks",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "827",
+        "recipe_title": "Hot Tuna Appetizer",
+        "original_text": "1 (7 oz.) can water-packed tuna, drained and flaked",
+        "canonical_name": "water-packed tuna, drained and flaked",
+        "optional": false,
+        "normalization_status": "STANDARDIZED"
+      },
+      {
+        "recipe_id": "967",
+        "recipe_title": "Tuna Casserole",
+        "original_text": "1 large can tuna fish",
+        "canonical_name": "tuna fish",
+        "optional": false,
+        "normalization_status": "VALID_PACKAGE_UNIT"
+      }
+    ],
+    "review_status": "PENDING_REVIEW"
+  }
+}

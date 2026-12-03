@@ -1,0 +1,239 @@
+Input checksum validation: PASS
+============================================================
+NEW QUERY DRAFT RETRIEVAL EVALUATION
+============================================================
+Corpus: 1000
+Queries: 50
+Draft Recall queries: 19
+Status: EXPLORATORY ONLY
+Official evaluation: NOT AUTHORIZED
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1817.27it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Loading generation model...
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 132/282 [00:00<00:00, 1307.57it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 1877.24it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+Initialization seconds: 33.5014
+[01/50] N001 C1: None C2: None C3: None Same C2/C3: True
+[02/50] N002 C1: None C2: None C3: None Same C2/C3: True
+[03/50] N003 C1: None C2: None C3: None Same C2/C3: True
+[04/50] N004 C1: None C2: None C3: None Same C2/C3: True
+[05/50] N005 C1: None C2: None C3: None Same C2/C3: True
+[06/50] N006 C1: None C2: None C3: None Same C2/C3: True
+[07/50] N007 C1: None C2: None C3: None Same C2/C3: True
+[08/50] N008 C1: 0.0 C2: 0.0 C3: 0.0 Same C2/C3: True
+[09/50] N009 C1: None C2: None C3: None Same C2/C3: True
+[10/50] N010 C1: None C2: None C3: None Same C2/C3: True
+[11/50] N011 C1: 1.0 C2: 1.0 C3: 1.0 Same C2/C3: True
+[12/50] N012 C1: 0.6666666666666666 C2: 0.3333333333333333 C3: 0.3333333333333333 Same C2/C3: True
+[13/50] N013 C1: None C2: None C3: None Same C2/C3: True
+[14/50] N014 C1: None C2: None C3: None Same C2/C3: True
+[15/50] N015 C1: None C2: None C3: None Same C2/C3: True
+[16/50] N016 C1: 0.25 C2: 0.75 C3: 0.75 Same C2/C3: True
+[17/50] N017 C1: 1.0 C2: 1.0 C3: 1.0 Same C2/C3: True
+[18/50] N018 C1: None C2: None C3: None Same C2/C3: True
+[19/50] N019 C1: None C2: None C3: None Same C2/C3: True
+[20/50] N020 C1: None C2: None C3: None Same C2/C3: True
+[21/50] N021 C1: None C2: None C3: None Same C2/C3: True
+[22/50] N022 C1: None C2: None C3: None Same C2/C3: True
+[23/50] N023 C1: 1.0 C2: 1.0 C3: 1.0 Same C2/C3: True
+[24/50] N024 C1: None C2: None C3: None Same C2/C3: True
+[25/50] N025 C1: None C2: None C3: None Same C2/C3: True
+[26/50] N026 C1: None C2: None C3: None Same C2/C3: True
+[27/50] N027 C1: 0.16666666666666666 C2: 0.0 C3: 0.0 Same C2/C3: True
+[28/50] N028 C1: None C2: None C3: None Same C2/C3: True
+[29/50] N029 C1: 1.0 C2: 0.0 C3: 0.0 Same C2/C3: True
+[30/50] N030 C1: None C2: None C3: None Same C2/C3: True
+[31/50] N031 C1: None C2: None C3: None Same C2/C3: True
+[32/50] N032 C1: 0.2 C2: 0.13333333333333333 C3: 0.13333333333333333 Same C2/C3: True
+[33/50] N033 C1: None C2: None C3: None Same C2/C3: True
+[34/50] N034 C1: None C2: None C3: None Same C2/C3: True
+[35/50] N035 C1: 0.6666666666666666 C2: 0.6666666666666666 C3: 0.6666666666666666 Same C2/C3: True
+[36/50] N036 C1: 1.0 C2: 1.0 C3: 1.0 Same C2/C3: True
+[37/50] N037 C1: None C2: None C3: None Same C2/C3: True
+[38/50] N038 C1: 0.25 C2: 0.25 C3: 0.25 Same C2/C3: True
+[39/50] N039 C1: 0.0 C2: 0.0 C3: 0.0 Same C2/C3: True
+[40/50] N040 C1: None C2: None C3: None Same C2/C3: True
+[41/50] N041 C1: None C2: None C3: None Same C2/C3: True
+[42/50] N042 C1: 0.3 C2: 0.2 C3: 0.2 Same C2/C3: True
+[43/50] N043 C1: 0.0 C2: 0.3333333333333333 C3: 0.3333333333333333 Same C2/C3: True
+[44/50] N044 C1: 0.42857142857142855 C2: 0.5714285714285714 C3: 0.5714285714285714 Same C2/C3: True
+[45/50] N045 C1: 1.0 C2: 0.0 C3: 0.0 Same C2/C3: True
+[46/50] N046 C1: None C2: None C3: None Same C2/C3: True
+[47/50] N047 C1: 0.5 C2: 0.75 C3: 0.75 Same C2/C3: True
+[48/50] N048 C1: 0.26666666666666666 C2: 0.26666666666666666 C3: 0.26666666666666666 Same C2/C3: True
+[49/50] N049 C1: None C2: None C3: None Same C2/C3: True
+[50/50] N050 C1: None C2: None C3: None Same C2/C3: True
+Input checksum validation: PASS
+
+============================================================
+NEW QUERY DRAFT RESULTS
+============================================================
+
+ C1
+{
+  "total_queries": 50,
+  "draft_recall_queries": 19,
+  "excluded_from_draft_recall": 31,
+  "mean_draft_recall_at_5": 0.5102756892230577,
+  "mean_draft_hit_at_5": 0.8421052631578947,
+  "mean_coverage": 0.20515125985125984,
+  "name_feasibility_rate": 0,
+  "queries_with_feasible_recipe": 0,
+  "query_success_rate": 0.0,
+  "returned_results": 250,
+  "zero_result_queries": 0,
+  "returned_positive_count": 29,
+  "returned_negative_count": 0,
+  "returned_uncertain_count": 221,
+  "returned_outside_pool_count": 0,
+  "unjudged_results": 221,
+  "unjudged_at_5_rate": 0.884,
+  "mean_retrieval_seconds": 0.005700470940137165,
+  "mean_total_seconds": 0.005700470940137165
+}
+
+ C2
+{
+  "total_queries": 50,
+  "draft_recall_queries": 19,
+  "excluded_from_draft_recall": 31,
+  "mean_draft_recall_at_5": 0.4344611528822055,
+  "mean_draft_hit_at_5": 0.7368421052631579,
+  "mean_coverage": 0.17628938838938837,
+  "name_feasibility_rate": 0,
+  "queries_with_feasible_recipe": 0,
+  "query_success_rate": 0.0,
+  "returned_results": 250,
+  "zero_result_queries": 0,
+  "returned_positive_count": 28,
+  "returned_negative_count": 0,
+  "returned_uncertain_count": 222,
+  "returned_outside_pool_count": 0,
+  "unjudged_results": 222,
+  "unjudged_at_5_rate": 0.888,
+  "mean_retrieval_seconds": 0.05479475848012953,
+  "mean_total_seconds": 0.05479475848012953
+}
+
+ C3
+{
+  "total_queries": 50,
+  "draft_recall_queries": 19,
+  "excluded_from_draft_recall": 31,
+  "mean_draft_recall_at_5": 0.4344611528822055,
+  "mean_draft_hit_at_5": 0.7368421052631579,
+  "mean_coverage": 0.17628938838938837,
+  "name_feasibility_rate": 0,
+  "queries_with_feasible_recipe": 0,
+  "query_success_rate": 0.0,
+  "returned_results": 250,
+  "zero_result_queries": 0,
+  "returned_positive_count": 28,
+  "returned_negative_count": 0,
+  "returned_uncertain_count": 222,
+  "returned_outside_pool_count": 0,
+  "unjudged_results": 222,
+  "unjudged_at_5_rate": 0.888,
+  "mean_retrieval_seconds": 0.0505420562200743,
+  "mean_total_seconds": 0.050713364459988954
+}
+
+RESULTS BY QUERY ORIGIN
+{
+  "C1": {
+    "NEW_AI_ASSISTED": {
+      "total_queries": 50,
+      "draft_recall_queries": 19,
+      "excluded_from_draft_recall": 31,
+      "mean_draft_recall_at_5": 0.5102756892230577,
+      "mean_draft_hit_at_5": 0.8421052631578947,
+      "mean_coverage": 0.20515125985125984,
+      "name_feasibility_rate": 0,
+      "queries_with_feasible_recipe": 0,
+      "query_success_rate": 0.0,
+      "returned_results": 250,
+      "zero_result_queries": 0,
+      "returned_positive_count": 29,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 221,
+      "returned_outside_pool_count": 0,
+      "unjudged_results": 221,
+      "unjudged_at_5_rate": 0.884,
+      "mean_retrieval_seconds": 0.005700470940137165,
+      "mean_total_seconds": 0.005700470940137165
+    }
+  },
+  "C2": {
+    "NEW_AI_ASSISTED": {
+      "total_queries": 50,
+      "draft_recall_queries": 19,
+      "excluded_from_draft_recall": 31,
+      "mean_draft_recall_at_5": 0.4344611528822055,
+      "mean_draft_hit_at_5": 0.7368421052631579,
+      "mean_coverage": 0.17628938838938837,
+      "name_feasibility_rate": 0,
+      "queries_with_feasible_recipe": 0,
+      "query_success_rate": 0.0,
+      "returned_results": 250,
+      "zero_result_queries": 0,
+      "returned_positive_count": 28,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 222,
+      "returned_outside_pool_count": 0,
+      "unjudged_results": 222,
+      "unjudged_at_5_rate": 0.888,
+      "mean_retrieval_seconds": 0.05479475848012953,
+      "mean_total_seconds": 0.05479475848012953
+    }
+  },
+  "C3": {
+    "NEW_AI_ASSISTED": {
+      "total_queries": 50,
+      "draft_recall_queries": 19,
+      "excluded_from_draft_recall": 31,
+      "mean_draft_recall_at_5": 0.4344611528822055,
+      "mean_draft_hit_at_5": 0.7368421052631579,
+      "mean_coverage": 0.17628938838938837,
+      "name_feasibility_rate": 0,
+      "queries_with_feasible_recipe": 0,
+      "query_success_rate": 0.0,
+      "returned_results": 250,
+      "zero_result_queries": 0,
+      "returned_positive_count": 28,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 222,
+      "returned_outside_pool_count": 0,
+      "unjudged_results": 222,
+      "unjudged_at_5_rate": 0.888,
+      "mean_retrieval_seconds": 0.0505420562200743,
+      "mean_total_seconds": 0.050713364459988954
+    }
+  }
+}
+
+RAG SUMMARY
+{
+  "same_top5_as_c2": 50,
+  "different_top5_from_c2": 0,
+  "answer_status_distribution": {
+    "COMPUTED_FROM_INGREDIENTS": 49,
+    "NO_SUPPORTED_EVIDENCE": 1
+  },
+  "generated_answers": 0,
+  "verified_answers": 0,
+  "answer_quality": "PENDING MANUAL REVIEW"
+}
+C1 vs C2: {'wins': 4, 'losses': 6, 'ties': 9, 'excluded': 31}
+C2 vs C3: {'wins': 0, 'losses': 0, 'ties': 19, 'excluded': 31}
+JSON: /home/tuannat19/Projects/Web-am-thuc/reports/2026-12-03/new_query_draft/new_query_draft_results.json
+CSV: /home/tuannat19/Projects/Web-am-thuc/reports/2026-12-03/new_query_draft/new_query_draft_summary.csv
+Answer review: /home/tuannat19/Projects/Web-am-thuc/reports/2026-12-03/new_query_draft/new_query_rag_answer_review.csv
+Corpus modified: NO
+Queries modified: NO
+Frozen qrels modified: NO
+Retrieval algorithm modified: NO
+Official evaluation: NOT AUTHORIZED
+NEW QUERY DRAFT EVALUATION COMPLETED

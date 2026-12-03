@@ -1,0 +1,51 @@
+query_id,query_type,query_text,expected_recipe_id
+Q001,ingredient_search,"What can I cook with cabbage onion and salt?",393
+Q002,ingredient_search,"Find a breakfast recipe using flour baking powder and sugar.",175
+Q003,ingredient_search,"What dip can I make with cheddar cheese mayonnaise and taco sauce?",58
+Q004,ingredient_search,"Find a meatloaf recipe using tomato juice oats and pepper.",24
+Q005,ingredient_search,"What can I prepare with chicken breasts onion and chicken bouillon?",344
+Q006,ingredient_search,"Find a dessert using peanut butter cream cheese and powdered sugar.",402
+Q007,ingredient_search,"Find a baked snack using butter confectioners sugar and orange peel.",191
+Q008,ingredient_search,"What dessert can I make with eggs oil and yellow cake mix?",779
+Q009,ingredient_search,"Find a breakfast dish using buttermilk baking soda and flour.",100
+Q010,ingredient_search,"Find a bread dip using parsley mayonnaise and rye bread.",641
+Q011,ingredient_search,"What sweet snack uses margarine sugar and butter?",307
+Q012,ingredient_search,"Find a chili recipe using pork tenderloin green chilies and garlic.",205
+Q013,ingredient_search,"What cookies can I make with egg whites brown sugar and vanilla?",176
+Q014,ingredient_search,"Find a cupcake recipe using sugar cocoa and flour.",966
+Q015,ingredient_search,"Find a cake using powdered sugar vanilla and cream cheese.",237
+Q016,ingredient_search,"How can I make pastry using shortening sugar and ice water?",249
+Q017,ingredient_search,"Find a pudding using sugar eggs and leftover biscuits.",753
+Q018,ingredient_search,"What salad uses onion cucumber and Italian dressing?",886
+Q019,ingredient_search,"Find a bean dish using onion mustard and pork and beans.",894
+Q020,ingredient_search,"Find a cheese snack using flour cheddar cheese and oleo.",432
+Q021,ingredient_search,"Find a potato dish using white potatoes milk salt and pepper.",652
+Q022,ingredient_search,"What dessert uses bourbon confectioners sugar and semisweet chocolate?",520
+Q023,ingredient_search,"Find a chicken dish using lemon juice chicken broth and soy sauce.",509
+Q024,ingredient_search,"Find a drink using mineral water lemon juice and apple juice.",973
+Q025,ingredient_search,"Find a casserole using tomato soup vegetable oil and ground beef.",788
+Q026,substitution,"What can replace instant nonfat dry milk in Quick-Energy Pickups?",548
+Q027,substitution,"Can margarine replace butter in Meg's Power Peanut Butter Balls?",495
+Q028,substitution,"Can bread flour replace all-purpose flour in One-Rise Monkey Bread?",690
+Q029,substitution,"Which beans can be used instead of navy beans in Working Mother's Mess?",343
+Q030,substitution,"Can white cake mix replace chocolate cake mix in Triple Fudge Cake?",821
+Q031,substitution,"Can ham replace Canadian bacon in Bacon and Egg Breakfast Bake?",254
+Q032,substitution,"What can replace green onions in Broccoli-Raisin Salad?",410
+Q033,substitution,"How much dried dill can replace fresh dill in Hot Tomatoes and Cucumbers?",319
+Q034,substitution,"Can cheddar cheese replace Swiss cheese in Cheesy Cornbread?",489
+Q035,substitution,"Can cake yeast replace dry yeast in Cinnamon Pull-Aparts?",825
+Q036,nutrition,"How many calories are in one serving of Brown Rice Pizza Light?",300
+Q037,nutrition,"How many calories and how much fat are in one Fat-Free Banana Crunch Muffin?",750
+Q038,nutrition,"What calorie and fat values are reported for Low-Fat Texas Trash?",828
+Q039,nutrition,"How many calories per serving does Bacon and Egg Breakfast Bake contain?",254
+Q040,nutrition,"How many calories per serving are reported for microwave Carrot Coins?",816
+Q041,cooking_instruction,"What are the two baking stages for Gooey Coffee Cake?",61
+Q042,cooking_instruction,"How long should Baked Beans cook in a slow cooker on low?",95
+Q043,cooking_instruction,"How long should garlic and onion be stir-fried for Beef and Green Beans?",657
+Q044,cooking_instruction,"How long should Chicken Casserole be baked?",653
+Q045,cooking_instruction,"How long should Pinto Beans cook until they swell and change color?",521
+Q046,cooking_instruction,"How long should Souper Tuna Crunch be baked?",111
+Q047,cooking_instruction,"How long should Monkey Bread be baked before turning it out?",92
+Q048,cooking_instruction,"How can I tell when Gooey Butter Cake has finished baking?",237
+Q049,cooking_instruction,"How long should Creamy Corn cook in a slow cooker on low?",2
+Q050,cooking_instruction,"How long should Broccoli Salad be refrigerated before serving?",17

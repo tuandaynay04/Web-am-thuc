@@ -1,0 +1,6287 @@
+[
+  {
+    "query_id": "I002",
+    "comparison_status": "WIN",
+    "query_text": "Find a breakfast recipe using flour baking powder and sugar.",
+    "ingredients": [
+      "flour",
+      "baking powder",
+      "sugar"
+    ],
+    "C1": {
+      "query_id": "I002",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a breakfast recipe using flour baking powder and sugar.",
+      "ingredients": [
+        "flour",
+        "baking powder",
+        "sugar"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "175"
+      ],
+      "retrieved_recipe_ids": [
+        "486",
+        "42",
+        "239",
+        "485",
+        "584"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 5,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.375,
+        0.375,
+        0.3333333333333333,
+        0.2857142857142857,
+        0.09090909090909091
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.0038407390002248576,
+      "total_seconds": 0.0038407390002248576,
+      "top_5": [
+        {
+          "recipe_id": "486",
+          "title": "Quick Coffee Cake(Double Recipe)",
+          "score": 0.75,
+          "bm25_rank": 1,
+          "bm25_score": 10.864137307827209,
+          "coverage": 0.375,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "cinnamon",
+            "egg",
+            "melted oleo or butter",
+            "milk",
+            "salt"
+          ],
+          "rank": 1
+        },
+        {
+          "recipe_id": "42",
+          "title": "Angel Biscuits",
+          "score": 0.6728571428571428,
+          "bm25_rank": 10,
+          "bm25_score": 9.287426621115014,
+          "coverage": 0.375,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "buttermilk",
+            "dry yeast",
+            "soda",
+            "sticks margarine",
+            "warm water"
+          ],
+          "rank": 2
+        },
+        {
+          "recipe_id": "239",
+          "title": "Honey Cake",
+          "score": 0.6715686274509803,
+          "bm25_rank": 8,
+          "bm25_score": 9.374267284017495,
+          "coverage": 0.3333333333333333,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "??? c. honey",
+            "baking soda",
+            "cinnamon",
+            "egg",
+            "soft margarine",
+            "strong black coffee"
+          ],
+          "rank": 3
+        },
+        {
+          "recipe_id": "485",
+          "title": "Oyster Fritters",
+          "score": 0.6688311688311688,
+          "bm25_rank": 6,
+          "bm25_score": 9.472698280386517,
+          "coverage": 0.2857142857142857,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "baking soda",
+            "buttermilk",
+            "egg",
+            "oysters (reserve juice)",
+            "salt to taste"
+          ],
+          "rank": 4
+        },
+        {
+          "recipe_id": "584",
+          "title": "Walla-Walla Onion Pie",
+          "score": 0.6266862170087977,
+          "bm25_rank": 2,
+          "bm25_score": 10.416823158649308,
+          "coverage": 0.09090909090909091,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "butter",
+            "egg",
+            "half and half",
+            "nutmeg",
+            "olive oil",
+            "parsley (garnish)",
+            "pepper",
+            "salt",
+            "sweet onions, thinly sliced",
+            "swiss cheese, grated"
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    "C2": {
+      "query_id": "I002",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a breakfast recipe using flour baking powder and sugar.",
+      "ingredients": [
+        "flour",
+        "baking powder",
+        "sugar"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "175"
+      ],
+      "retrieved_recipe_ids": [
+        "175",
+        "986",
+        "545",
+        "595",
+        "190"
+      ],
+      "matched_positive_ids": [
+        "175"
+      ],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 1.0,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 1,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 4,
+      "unjudged_count": 4,
+      "coverage_values": [
+        0.2857142857142857,
+        0.25,
+        0.08333333333333333,
+        0.3,
+        0.375
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.048529693000091356,
+      "total_seconds": 0.048529693000091356,
+      "top_5": [
+        {
+          "recipe_id": "175",
+          "title": "Mom'S Pancakes",
+          "score": 0.6471093422706325,
+          "rrf_score": 0.029116045245077504,
+          "normalized_rrf": 0.8880393799748638,
+          "bm25_rank": 17,
+          "bm25_score": 8.70110430137339,
+          "semantic_rank": 2,
+          "semantic_score": 0.6051878929138184,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "baking powder",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter or margarine, melted",
+            "egg",
+            "milk",
+            "salt",
+            "sifted all-purpose flour"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "986",
+          "title": "Old Fashioned Tea Cakes",
+          "score": 0.5981666666666666,
+          "rrf_score": 0.027222222222222224,
+          "normalized_rrf": 0.8302777777777778,
+          "bm25_rank": 12,
+          "bm25_score": 8.814023568114383,
+          "semantic_rank": 15,
+          "semantic_score": 0.5656691789627075,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "baking powder",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "egg",
+            "flour (sifted 3 times)",
+            "milk",
+            "nutmeg",
+            "vanilla"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "545",
+          "title": "Banana Nut Muffins",
+          "score": 0.5924051616915422,
+          "rrf_score": 0.03055037313432836,
+          "normalized_rrf": 0.9317863805970149,
+          "bm25_rank": 4,
+          "bm25_score": 9.685291503599323,
+          "semantic_rank": 7,
+          "semantic_score": 0.5861814618110657,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "baking powder"
+          ],
+          "missing_ingredients": [
+            "brown sugar",
+            "cinnamon",
+            "egg",
+            "ground nutmeg",
+            "melted butter",
+            "milk",
+            "ripe bananas, mashed",
+            "salt",
+            "toasted wheat germ",
+            "walnuts",
+            "whole-wheat flour"
+          ],
+          "required_count": 12,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "595",
+          "title": "Banana Bread",
+          "score": 0.5810297590930562,
+          "rrf_score": 0.02519288301054952,
+          "normalized_rrf": 0.7683829318217603,
+          "bm25_rank": 13,
+          "bm25_score": 8.777215874080488,
+          "semantic_rank": 27,
+          "semantic_score": 0.5497400164604187,
+          "coverage": 0.3,
+          "matched_ingredients": [
+            "baking powder",
+            "flour",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "egg",
+            "margarine",
+            "mashed bananas",
+            "milk",
+            "pecans",
+            "salt",
+            "vanilla"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "190",
+          "title": "Fruit Cake",
+          "score": 0.56463133640553,
+          "rrf_score": 0.022657450076804916,
+          "normalized_rrf": 0.6910522273425499,
+          "bm25_rank": 24,
+          "bm25_score": 8.326813518233479,
+          "semantic_rank": 33,
+          "semantic_score": 0.5444601774215698,
+          "coverage": 0.375,
+          "matched_ingredients": [
+            "baking powder",
+            "flour",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "candied cherries, halved",
+            "chocolate chips",
+            "egg",
+            "nuts",
+            "salt"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ]
+    },
+    "C3": {
+      "query_id": "I002",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a breakfast recipe using flour baking powder and sugar.",
+      "ingredients": [
+        "flour",
+        "baking powder",
+        "sugar"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "175"
+      ],
+      "retrieved_recipe_ids": [
+        "175",
+        "986",
+        "545",
+        "595",
+        "190"
+      ],
+      "matched_positive_ids": [
+        "175"
+      ],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 1.0,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 1,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 4,
+      "unjudged_count": 4,
+      "coverage_values": [
+        0.2857142857142857,
+        0.25,
+        0.08333333333333333,
+        0.3,
+        0.375
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.048812920998898335,
+      "total_seconds": 0.048950402000627946,
+      "top_5": [
+        {
+          "recipe_id": "175",
+          "title": "Mom'S Pancakes",
+          "score": 0.6471093422706325,
+          "rrf_score": 0.029116045245077504,
+          "normalized_rrf": 0.8880393799748638,
+          "bm25_rank": 17,
+          "bm25_score": 8.70110430137339,
+          "semantic_rank": 2,
+          "semantic_score": 0.6051878929138184,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "baking powder",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter or margarine, melted",
+            "egg",
+            "milk",
+            "salt",
+            "sifted all-purpose flour"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "986",
+          "title": "Old Fashioned Tea Cakes",
+          "score": 0.5981666666666666,
+          "rrf_score": 0.027222222222222224,
+          "normalized_rrf": 0.8302777777777778,
+          "bm25_rank": 12,
+          "bm25_score": 8.814023568114383,
+          "semantic_rank": 15,
+          "semantic_score": 0.5656691789627075,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "baking powder",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "egg",
+            "flour (sifted 3 times)",
+            "milk",
+            "nutmeg",
+            "vanilla"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "545",
+          "title": "Banana Nut Muffins",
+          "score": 0.5924051616915422,
+          "rrf_score": 0.03055037313432836,
+          "normalized_rrf": 0.9317863805970149,
+          "bm25_rank": 4,
+          "bm25_score": 9.685291503599323,
+          "semantic_rank": 7,
+          "semantic_score": 0.5861814618110657,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "baking powder"
+          ],
+          "missing_ingredients": [
+            "brown sugar",
+            "cinnamon",
+            "egg",
+            "ground nutmeg",
+            "melted butter",
+            "milk",
+            "ripe bananas, mashed",
+            "salt",
+            "toasted wheat germ",
+            "walnuts",
+            "whole-wheat flour"
+          ],
+          "required_count": 12,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "595",
+          "title": "Banana Bread",
+          "score": 0.5810297590930562,
+          "rrf_score": 0.02519288301054952,
+          "normalized_rrf": 0.7683829318217603,
+          "bm25_rank": 13,
+          "bm25_score": 8.777215874080488,
+          "semantic_rank": 27,
+          "semantic_score": 0.5497400164604187,
+          "coverage": 0.3,
+          "matched_ingredients": [
+            "baking powder",
+            "flour",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "egg",
+            "margarine",
+            "mashed bananas",
+            "milk",
+            "pecans",
+            "salt",
+            "vanilla"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "190",
+          "title": "Fruit Cake",
+          "score": 0.56463133640553,
+          "rrf_score": 0.022657450076804916,
+          "normalized_rrf": 0.6910522273425499,
+          "bm25_rank": 24,
+          "bm25_score": 8.326813518233479,
+          "semantic_rank": 33,
+          "semantic_score": 0.5444601774215698,
+          "coverage": 0.375,
+          "matched_ingredients": [
+            "baking powder",
+            "flour",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "candied cherries, halved",
+            "chocolate chips",
+            "egg",
+            "nuts",
+            "salt"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "answer": "Fruit Cake [Recipe 190]: coverage=37.5%; missing ingredients: candied cherries, halved, chocolate chips, egg, nuts, salt.\nBanana Bread [Recipe 595]: coverage=30.0%; missing ingredients: egg, margarine, mashed bananas, milk, pecans, salt, vanilla.\nMom'S Pancakes [Recipe 175]: coverage=28.6%; missing ingredients: butter or margarine, melted, egg, milk, salt, sifted all-purpose flour.\nOld Fashioned Tea Cakes [Recipe 986]: coverage=25.0%; missing ingredients: butter, egg, flour (sifted 3 times), milk, nutmeg, vanilla.\nBanana Nut Muffins [Recipe 545]: coverage=8.3%; missing ingredients: brown sugar, cinnamon, egg, ground nutmeg, melted butter, milk, ripe bananas, mashed, salt, toasted wheat germ, walnuts, whole-wheat flour.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "retrieval_method": "HYBRID_RRF",
+      "generated_answer": null,
+      "generation_seconds": 0.0,
+      "generation_verified": false,
+      "evidence": [
+        {
+          "recipe_id": "190",
+          "title": "Fruit Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=267592",
+          "retrieval_rank": 5,
+          "coverage": 0.375,
+          "matched_ingredients": [
+            "baking powder",
+            "flour",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "candied cherries, halved",
+            "chocolate chips",
+            "egg",
+            "nuts",
+            "salt"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "595",
+          "title": "Banana Bread",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=959438",
+          "retrieval_rank": 4,
+          "coverage": 0.3,
+          "matched_ingredients": [
+            "baking powder",
+            "flour",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "egg",
+            "margarine",
+            "mashed bananas",
+            "milk",
+            "pecans",
+            "salt",
+            "vanilla"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "175",
+          "title": "Mom'S Pancakes",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=440419",
+          "retrieval_rank": 1,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "baking powder",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter or margarine, melted",
+            "egg",
+            "milk",
+            "salt",
+            "sifted all-purpose flour"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "986",
+          "title": "Old Fashioned Tea Cakes",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=375405",
+          "retrieval_rank": 2,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "baking powder",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter",
+            "egg",
+            "flour (sifted 3 times)",
+            "milk",
+            "nutmeg",
+            "vanilla"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "545",
+          "title": "Banana Nut Muffins",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=58239",
+          "retrieval_rank": 3,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "baking powder"
+          ],
+          "missing_ingredients": [
+            "brown sugar",
+            "cinnamon",
+            "egg",
+            "ground nutmeg",
+            "melted butter",
+            "milk",
+            "ripe bananas, mashed",
+            "salt",
+            "toasted wheat germ",
+            "walnuts",
+            "whole-wheat flour"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "answer_review": "PENDING",
+      "same_top5_as_c2": true
+    }
+  },
+  {
+    "query_id": "I007",
+    "comparison_status": "LOSS",
+    "query_text": "Find a baked snack using butter confectioners sugar and orange peel.",
+    "ingredients": [
+      "butter",
+      "confectioners sugar",
+      "orange peel"
+    ],
+    "C1": {
+      "query_id": "I007",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a baked snack using butter confectioners sugar and orange peel.",
+      "ingredients": [
+        "butter",
+        "confectioners sugar",
+        "orange peel"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "191"
+      ],
+      "retrieved_recipe_ids": [
+        "728",
+        "191",
+        "463",
+        "697",
+        "495"
+      ],
+      "matched_positive_ids": [
+        "191"
+      ],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 1.0,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 1,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 4,
+      "unjudged_count": 4,
+      "coverage_values": [
+        0.5,
+        0.3333333333333333,
+        0.2857142857142857,
+        0.08333333333333333,
+        0.16666666666666666
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.004175595000560861,
+      "total_seconds": 0.004175595000560861,
+      "top_5": [
+        {
+          "recipe_id": "728",
+          "title": "Sauteed Bananas",
+          "score": 0.7903225806451613,
+          "bm25_rank": 2,
+          "bm25_score": 14.786325554320033,
+          "coverage": 0.5,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "banana",
+            "flour"
+          ],
+          "rank": 1
+        },
+        {
+          "recipe_id": "191",
+          "title": "Cranberry Scones",
+          "score": 0.7333333333333333,
+          "bm25_rank": 1,
+          "bm25_score": 23.202137939569717,
+          "coverage": 0.3333333333333333,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "(1 stick) softened butter or margarine",
+            "grated orange peel"
+          ],
+          "rank": 2
+        },
+        {
+          "recipe_id": "463",
+          "title": "Butternut Cookies",
+          "score": 0.6525210084033614,
+          "bm25_rank": 8,
+          "bm25_score": 10.10504872942183,
+          "coverage": 0.2857142857142857,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "finely chopped walnuts",
+            "flour",
+            "salt",
+            "sugar",
+            "vanilla"
+          ],
+          "rank": 3
+        },
+        {
+          "recipe_id": "697",
+          "title": "Coconut Chews",
+          "score": 0.6142857142857142,
+          "bm25_rank": 3,
+          "bm25_score": 13.994404310171912,
+          "coverage": 0.08333333333333333,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "baking powder",
+            "brown sugar, packed",
+            "egg",
+            "flaked coconut",
+            "flour",
+            "gold medal flour",
+            "orange-lemon icing (recipe follows)",
+            "salt",
+            "shortening (half butter or margarine)",
+            "vanilla",
+            "walnuts"
+          ],
+          "rank": 4
+        },
+        {
+          "recipe_id": "495",
+          "title": "Meg'S Power Peanut Butter Balls",
+          "score": 0.5971014492753624,
+          "bm25_rank": 9,
+          "bm25_score": 10.098100319132477,
+          "coverage": 0.16666666666666666,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "chocolate chips",
+            "crunchy peanut butter",
+            "graham cracker crumbs",
+            "paraffin",
+            "sticks butter or margarine"
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    "C2": {
+      "query_id": "I007",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a baked snack using butter confectioners sugar and orange peel.",
+      "ingredients": [
+        "butter",
+        "confectioners sugar",
+        "orange peel"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "191"
+      ],
+      "retrieved_recipe_ids": [
+        "463",
+        "564",
+        "697",
+        "279",
+        "87"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 5,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.2857142857142857,
+        0.14285714285714285,
+        0.08333333333333333,
+        0.0,
+        0.16666666666666666
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.05242925400125387,
+      "total_seconds": 0.05242925400125387,
+      "top_5": [
+        {
+          "recipe_id": "463",
+          "title": "Butternut Cookies",
+          "score": 0.5961940590189564,
+          "rrf_score": 0.026333789329685362,
+          "normalized_rrf": 0.8031805745554035,
+          "bm25_rank": 8,
+          "bm25_score": 10.10504872942183,
+          "semantic_rank": 26,
+          "semantic_score": 0.5180428624153137,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "butter",
+            "confectioners sugar"
+          ],
+          "missing_ingredients": [
+            "finely chopped walnuts",
+            "flour",
+            "salt",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "564",
+          "title": "Chocolate Covered Cherries",
+          "score": 0.5520989974937343,
+          "rrf_score": 0.027046783625730993,
+          "normalized_rrf": 0.8249269005847952,
+          "bm25_rank": 16,
+          "bm25_score": 8.82356973543403,
+          "semantic_rank": 12,
+          "semantic_score": 0.5368481278419495,
+          "coverage": 0.14285714285714285,
+          "matched_ingredients": [
+            "butter"
+          ],
+          "missing_ingredients": [
+            "almond flavoring",
+            "chocolate chips",
+            "confectioners sugar, sifted",
+            "maraschino cherries",
+            "marshmallow cream",
+            "salt"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "697",
+          "title": "Coconut Chews",
+          "score": 0.5469802555168408,
+          "rrf_score": 0.028068137824235385,
+          "normalized_rrf": 0.8560782036391792,
+          "bm25_rank": 3,
+          "bm25_score": 13.994404310171912,
+          "semantic_rank": 22,
+          "semantic_score": 0.5266554951667786,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "confectioners sugar"
+          ],
+          "missing_ingredients": [
+            "baking powder",
+            "brown sugar, packed",
+            "egg",
+            "flaked coconut",
+            "flour",
+            "gold medal flour",
+            "orange-lemon icing (recipe follows)",
+            "salt",
+            "shortening (half butter or margarine)",
+            "vanilla",
+            "walnuts"
+          ],
+          "required_count": 12,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "279",
+          "title": "Martha Washington Candy",
+          "score": 0.5161538461538461,
+          "rrf_score": 0.028205128205128206,
+          "normalized_rrf": 0.8602564102564102,
+          "bm25_rank": 5,
+          "bm25_score": 11.355964231201462,
+          "semantic_rank": 18,
+          "semantic_score": 0.5279875993728638,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "baker's semi-sweet chocolate",
+            "boxes confectioners sugar",
+            "coconut (not frozen)",
+            "eagle brand milk",
+            "paraffin",
+            "pecans",
+            "vanilla"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "87",
+          "title": "Fast Real Good Fudge",
+          "score": 0.5011031978773914,
+          "rrf_score": 0.023739701159056,
+          "normalized_rrf": 0.7240608853512079,
+          "bm25_rank": 17,
+          "bm25_score": 8.698010076242982,
+          "semantic_rank": 33,
+          "semantic_score": 0.5132285952568054,
+          "coverage": 0.16666666666666666,
+          "matched_ingredients": [
+            "confectioners sugar"
+          ],
+          "missing_ingredients": [
+            "cocoa",
+            "margarine (not whipped)",
+            "nuts",
+            "vanilla",
+            "velveeta"
+          ],
+          "required_count": 6,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ]
+    },
+    "C3": {
+      "query_id": "I007",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a baked snack using butter confectioners sugar and orange peel.",
+      "ingredients": [
+        "butter",
+        "confectioners sugar",
+        "orange peel"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "191"
+      ],
+      "retrieved_recipe_ids": [
+        "463",
+        "564",
+        "697",
+        "279",
+        "87"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 5,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.2857142857142857,
+        0.14285714285714285,
+        0.08333333333333333,
+        0.0,
+        0.16666666666666666
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.04712784600087616,
+      "total_seconds": 0.04725823000080709,
+      "top_5": [
+        {
+          "recipe_id": "463",
+          "title": "Butternut Cookies",
+          "score": 0.5961940590189564,
+          "rrf_score": 0.026333789329685362,
+          "normalized_rrf": 0.8031805745554035,
+          "bm25_rank": 8,
+          "bm25_score": 10.10504872942183,
+          "semantic_rank": 26,
+          "semantic_score": 0.5180428624153137,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "butter",
+            "confectioners sugar"
+          ],
+          "missing_ingredients": [
+            "finely chopped walnuts",
+            "flour",
+            "salt",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "564",
+          "title": "Chocolate Covered Cherries",
+          "score": 0.5520989974937343,
+          "rrf_score": 0.027046783625730993,
+          "normalized_rrf": 0.8249269005847952,
+          "bm25_rank": 16,
+          "bm25_score": 8.82356973543403,
+          "semantic_rank": 12,
+          "semantic_score": 0.5368481278419495,
+          "coverage": 0.14285714285714285,
+          "matched_ingredients": [
+            "butter"
+          ],
+          "missing_ingredients": [
+            "almond flavoring",
+            "chocolate chips",
+            "confectioners sugar, sifted",
+            "maraschino cherries",
+            "marshmallow cream",
+            "salt"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "697",
+          "title": "Coconut Chews",
+          "score": 0.5469802555168408,
+          "rrf_score": 0.028068137824235385,
+          "normalized_rrf": 0.8560782036391792,
+          "bm25_rank": 3,
+          "bm25_score": 13.994404310171912,
+          "semantic_rank": 22,
+          "semantic_score": 0.5266554951667786,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "confectioners sugar"
+          ],
+          "missing_ingredients": [
+            "baking powder",
+            "brown sugar, packed",
+            "egg",
+            "flaked coconut",
+            "flour",
+            "gold medal flour",
+            "orange-lemon icing (recipe follows)",
+            "salt",
+            "shortening (half butter or margarine)",
+            "vanilla",
+            "walnuts"
+          ],
+          "required_count": 12,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "279",
+          "title": "Martha Washington Candy",
+          "score": 0.5161538461538461,
+          "rrf_score": 0.028205128205128206,
+          "normalized_rrf": 0.8602564102564102,
+          "bm25_rank": 5,
+          "bm25_score": 11.355964231201462,
+          "semantic_rank": 18,
+          "semantic_score": 0.5279875993728638,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "baker's semi-sweet chocolate",
+            "boxes confectioners sugar",
+            "coconut (not frozen)",
+            "eagle brand milk",
+            "paraffin",
+            "pecans",
+            "vanilla"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "87",
+          "title": "Fast Real Good Fudge",
+          "score": 0.5011031978773914,
+          "rrf_score": 0.023739701159056,
+          "normalized_rrf": 0.7240608853512079,
+          "bm25_rank": 17,
+          "bm25_score": 8.698010076242982,
+          "semantic_rank": 33,
+          "semantic_score": 0.5132285952568054,
+          "coverage": 0.16666666666666666,
+          "matched_ingredients": [
+            "confectioners sugar"
+          ],
+          "missing_ingredients": [
+            "cocoa",
+            "margarine (not whipped)",
+            "nuts",
+            "vanilla",
+            "velveeta"
+          ],
+          "required_count": 6,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "answer": "Butternut Cookies [Recipe 463]: coverage=28.6%; missing ingredients: finely chopped walnuts, flour, salt, sugar, vanilla.\nFast Real Good Fudge [Recipe 87]: coverage=16.7%; missing ingredients: cocoa, margarine (not whipped), nuts, vanilla, velveeta.\nChocolate Covered Cherries [Recipe 564]: coverage=14.3%; missing ingredients: almond flavoring, chocolate chips, confectioners sugar, sifted, maraschino cherries, marshmallow cream, salt.\nCoconut Chews [Recipe 697]: coverage=8.3%; missing ingredients: baking powder, brown sugar, packed, egg, flaked coconut, flour, gold medal flour, orange-lemon icing (recipe follows), salt, shortening (half butter or margarine), vanilla, walnuts.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "retrieval_method": "HYBRID_RRF",
+      "generated_answer": null,
+      "generation_seconds": 0.0,
+      "generation_verified": false,
+      "evidence": [
+        {
+          "recipe_id": "463",
+          "title": "Butternut Cookies",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=676056",
+          "retrieval_rank": 1,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "butter",
+            "confectioners sugar"
+          ],
+          "missing_ingredients": [
+            "finely chopped walnuts",
+            "flour",
+            "salt",
+            "sugar",
+            "vanilla"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "87",
+          "title": "Fast Real Good Fudge",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=505741",
+          "retrieval_rank": 5,
+          "coverage": 0.16666666666666666,
+          "matched_ingredients": [
+            "confectioners sugar"
+          ],
+          "missing_ingredients": [
+            "cocoa",
+            "margarine (not whipped)",
+            "nuts",
+            "vanilla",
+            "velveeta"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "564",
+          "title": "Chocolate Covered Cherries",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=892059",
+          "retrieval_rank": 2,
+          "coverage": 0.14285714285714285,
+          "matched_ingredients": [
+            "butter"
+          ],
+          "missing_ingredients": [
+            "almond flavoring",
+            "chocolate chips",
+            "confectioners sugar, sifted",
+            "maraschino cherries",
+            "marshmallow cream",
+            "salt"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "697",
+          "title": "Coconut Chews",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=1002375",
+          "retrieval_rank": 3,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "confectioners sugar"
+          ],
+          "missing_ingredients": [
+            "baking powder",
+            "brown sugar, packed",
+            "egg",
+            "flaked coconut",
+            "flour",
+            "gold medal flour",
+            "orange-lemon icing (recipe follows)",
+            "salt",
+            "shortening (half butter or margarine)",
+            "vanilla",
+            "walnuts"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "answer_review": "PENDING",
+      "same_top5_as_c2": true
+    }
+  },
+  {
+    "query_id": "I008",
+    "comparison_status": "LOSS",
+    "query_text": "What dessert can I make with eggs oil and yellow cake mix?",
+    "ingredients": [
+      "egg",
+      "oil",
+      "yellow cake mix"
+    ],
+    "C1": {
+      "query_id": "I008",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "What dessert can I make with eggs oil and yellow cake mix?",
+      "ingredients": [
+        "egg",
+        "oil",
+        "yellow cake mix"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "779"
+      ],
+      "retrieved_recipe_ids": [
+        "779",
+        "184",
+        "449",
+        "350",
+        "381"
+      ],
+      "matched_positive_ids": [
+        "779"
+      ],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 1.0,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 1,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 4,
+      "unjudged_count": 4,
+      "coverage_values": [
+        0.6,
+        0.6,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.004147203999309568,
+      "total_seconds": 0.004147203999309568,
+      "top_5": [
+        {
+          "recipe_id": "779",
+          "title": "Bonnie'S Lemon Jello Cake",
+          "score": 0.8303225806451613,
+          "bm25_rank": 2,
+          "bm25_score": 16.353408681437088,
+          "coverage": 0.6,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "lemon jello",
+            "water"
+          ],
+          "rank": 1
+        },
+        {
+          "recipe_id": "184",
+          "title": "Lemon Pudding Pound Cake",
+          "score": 0.8209523809523809,
+          "bm25_rank": 3,
+          "bm25_score": 15.829614961209845,
+          "coverage": 0.6,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "instant lemon pudding",
+            "water"
+          ],
+          "rank": 2
+        },
+        {
+          "recipe_id": "449",
+          "title": "Cherry Topped Cheesecake",
+          "score": 0.7052083333333333,
+          "bm25_rank": 4,
+          "bm25_score": 14.60862467459184,
+          "coverage": 0.3333333333333333,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "cherry pie filling",
+            "cream cheese",
+            "lemon juice",
+            "milk",
+            "sugar",
+            "vanilla"
+          ],
+          "rank": 3
+        },
+        {
+          "recipe_id": "350",
+          "title": "Crescent Cake",
+          "score": 0.6964102564102563,
+          "bm25_rank": 5,
+          "bm25_score": 14.575933838211105,
+          "coverage": 0.3333333333333333,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "confectioners sugar",
+            "cream cheese",
+            "nuts",
+            "stick margarine"
+          ],
+          "rank": 4
+        },
+        {
+          "recipe_id": "381",
+          "title": "No Name Cake",
+          "score": 0.6715686274509803,
+          "bm25_rank": 8,
+          "bm25_score": 13.845510966260798,
+          "coverage": 0.3333333333333333,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "duncan hines butter recipe cake mix",
+            "milk",
+            "pecans",
+            "ready to spread coconut pecan icing"
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    "C2": {
+      "query_id": "I008",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "What dessert can I make with eggs oil and yellow cake mix?",
+      "ingredients": [
+        "egg",
+        "oil",
+        "yellow cake mix"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "779"
+      ],
+      "retrieved_recipe_ids": [
+        "184",
+        "918",
+        "350",
+        "136",
+        "449"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 5,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.6,
+        0.4,
+        0.3333333333333333,
+        0.16666666666666666,
+        0.3333333333333333
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.05220368299887923,
+      "total_seconds": 0.05220368299887923,
+      "top_5": [
+        {
+          "recipe_id": "184",
+          "title": "Lemon Pudding Pound Cake",
+          "score": 0.7509581181870338,
+          "rrf_score": 0.02792120864410021,
+          "normalized_rrf": 0.8515968636450564,
+          "bm25_rank": 3,
+          "bm25_score": 15.829614961209845,
+          "semantic_rank": 23,
+          "semantic_score": 0.5284715294837952,
+          "coverage": 0.6,
+          "matched_ingredients": [
+            "egg",
+            "oil",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "instant lemon pudding",
+            "water"
+          ],
+          "required_count": 5,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "918",
+          "title": "Cream Cheese Squares",
+          "score": 0.7046428571428571,
+          "rrf_score": 0.02976190476190476,
+          "normalized_rrf": 0.9077380952380951,
+          "bm25_rank": 12,
+          "bm25_score": 13.505819383182603,
+          "semantic_rank": 3,
+          "semantic_score": 0.6072596907615662,
+          "coverage": 0.4,
+          "matched_ingredients": [
+            "egg",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "10x sugar",
+            "cream cheese, softened",
+            "stick margarine"
+          ],
+          "required_count": 5,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "350",
+          "title": "Crescent Cake",
+          "score": 0.6763003663003662,
+          "rrf_score": 0.02967032967032967,
+          "normalized_rrf": 0.9049450549450548,
+          "bm25_rank": 5,
+          "bm25_score": 14.575933838211105,
+          "semantic_rank": 10,
+          "semantic_score": 0.5542449951171875,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "egg",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "confectioners sugar",
+            "cream cheese",
+            "nuts",
+            "stick margarine"
+          ],
+          "required_count": 6,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "136",
+          "title": "7-Up Cake",
+          "score": 0.6195744358624867,
+          "rrf_score": 0.03021353930031804,
+          "normalized_rrf": 0.9215129486597001,
+          "bm25_rank": 11,
+          "bm25_score": 13.548736462779955,
+          "semantic_rank": 2,
+          "semantic_score": 0.6171886920928955,
+          "coverage": 0.16666666666666666,
+          "matched_ingredients": [
+            "egg"
+          ],
+          "missing_ingredients": [
+            "7-up",
+            "flour",
+            "lemon flavor",
+            "sticks real butter (preferably land o lakes)",
+            "sugar"
+          ],
+          "required_count": 6,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "449",
+          "title": "Cherry Topped Cheesecake",
+          "score": 0.6022708333333333,
+          "rrf_score": 0.025625000000000002,
+          "normalized_rrf": 0.7815625,
+          "bm25_rank": 4,
+          "bm25_score": 14.60862467459184,
+          "semantic_rank": 40,
+          "semantic_score": 0.5098544955253601,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "egg",
+            "oil",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "cherry pie filling",
+            "cream cheese",
+            "lemon juice",
+            "milk",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ]
+    },
+    "C3": {
+      "query_id": "I008",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "What dessert can I make with eggs oil and yellow cake mix?",
+      "ingredients": [
+        "egg",
+        "oil",
+        "yellow cake mix"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "779"
+      ],
+      "retrieved_recipe_ids": [
+        "184",
+        "918",
+        "350",
+        "136",
+        "449"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 5,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.6,
+        0.4,
+        0.3333333333333333,
+        0.16666666666666666,
+        0.3333333333333333
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.04710820600121224,
+      "total_seconds": 0.047238298000593204,
+      "top_5": [
+        {
+          "recipe_id": "184",
+          "title": "Lemon Pudding Pound Cake",
+          "score": 0.7509581181870338,
+          "rrf_score": 0.02792120864410021,
+          "normalized_rrf": 0.8515968636450564,
+          "bm25_rank": 3,
+          "bm25_score": 15.829614961209845,
+          "semantic_rank": 23,
+          "semantic_score": 0.5284715294837952,
+          "coverage": 0.6,
+          "matched_ingredients": [
+            "egg",
+            "oil",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "instant lemon pudding",
+            "water"
+          ],
+          "required_count": 5,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "918",
+          "title": "Cream Cheese Squares",
+          "score": 0.7046428571428571,
+          "rrf_score": 0.02976190476190476,
+          "normalized_rrf": 0.9077380952380951,
+          "bm25_rank": 12,
+          "bm25_score": 13.505819383182603,
+          "semantic_rank": 3,
+          "semantic_score": 0.6072596907615662,
+          "coverage": 0.4,
+          "matched_ingredients": [
+            "egg",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "10x sugar",
+            "cream cheese, softened",
+            "stick margarine"
+          ],
+          "required_count": 5,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "350",
+          "title": "Crescent Cake",
+          "score": 0.6763003663003662,
+          "rrf_score": 0.02967032967032967,
+          "normalized_rrf": 0.9049450549450548,
+          "bm25_rank": 5,
+          "bm25_score": 14.575933838211105,
+          "semantic_rank": 10,
+          "semantic_score": 0.5542449951171875,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "egg",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "confectioners sugar",
+            "cream cheese",
+            "nuts",
+            "stick margarine"
+          ],
+          "required_count": 6,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "136",
+          "title": "7-Up Cake",
+          "score": 0.6195744358624867,
+          "rrf_score": 0.03021353930031804,
+          "normalized_rrf": 0.9215129486597001,
+          "bm25_rank": 11,
+          "bm25_score": 13.548736462779955,
+          "semantic_rank": 2,
+          "semantic_score": 0.6171886920928955,
+          "coverage": 0.16666666666666666,
+          "matched_ingredients": [
+            "egg"
+          ],
+          "missing_ingredients": [
+            "7-up",
+            "flour",
+            "lemon flavor",
+            "sticks real butter (preferably land o lakes)",
+            "sugar"
+          ],
+          "required_count": 6,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "449",
+          "title": "Cherry Topped Cheesecake",
+          "score": 0.6022708333333333,
+          "rrf_score": 0.025625000000000002,
+          "normalized_rrf": 0.7815625,
+          "bm25_rank": 4,
+          "bm25_score": 14.60862467459184,
+          "semantic_rank": 40,
+          "semantic_score": 0.5098544955253601,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "egg",
+            "oil",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "cherry pie filling",
+            "cream cheese",
+            "lemon juice",
+            "milk",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "answer": "Lemon Pudding Pound Cake [Recipe 184]: coverage=60.0%; missing ingredients: instant lemon pudding, water.\nCream Cheese Squares [Recipe 918]: coverage=40.0%; missing ingredients: 10x sugar, cream cheese, softened, stick margarine.\nCrescent Cake [Recipe 350]: coverage=33.3%; missing ingredients: confectioners sugar, cream cheese, nuts, stick margarine.\nCherry Topped Cheesecake [Recipe 449]: coverage=33.3%; missing ingredients: cherry pie filling, cream cheese, lemon juice, milk, sugar, vanilla.\n7-Up Cake [Recipe 136]: coverage=16.7%; missing ingredients: 7-up, flour, lemon flavor, sticks real butter (preferably land o lakes), sugar.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "retrieval_method": "HYBRID_RRF",
+      "generated_answer": null,
+      "generation_seconds": 0.0,
+      "generation_verified": false,
+      "evidence": [
+        {
+          "recipe_id": "184",
+          "title": "Lemon Pudding Pound Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=1068808",
+          "retrieval_rank": 1,
+          "coverage": 0.6,
+          "matched_ingredients": [
+            "egg",
+            "oil",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "instant lemon pudding",
+            "water"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "918",
+          "title": "Cream Cheese Squares",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=949240",
+          "retrieval_rank": 2,
+          "coverage": 0.4,
+          "matched_ingredients": [
+            "egg",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "10x sugar",
+            "cream cheese, softened",
+            "stick margarine"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "350",
+          "title": "Crescent Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=742956",
+          "retrieval_rank": 3,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "egg",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "confectioners sugar",
+            "cream cheese",
+            "nuts",
+            "stick margarine"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "449",
+          "title": "Cherry Topped Cheesecake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=58741",
+          "retrieval_rank": 5,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "egg",
+            "oil",
+            "yellow cake mix"
+          ],
+          "missing_ingredients": [
+            "cherry pie filling",
+            "cream cheese",
+            "lemon juice",
+            "milk",
+            "sugar",
+            "vanilla"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "136",
+          "title": "7-Up Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=769751",
+          "retrieval_rank": 4,
+          "coverage": 0.16666666666666666,
+          "matched_ingredients": [
+            "egg"
+          ],
+          "missing_ingredients": [
+            "7-up",
+            "flour",
+            "lemon flavor",
+            "sticks real butter (preferably land o lakes)",
+            "sugar"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "answer_review": "PENDING",
+      "same_top5_as_c2": true
+    }
+  },
+  {
+    "query_id": "I021",
+    "comparison_status": "LOSS",
+    "query_text": "Find a potato dish using white potatoes milk salt and pepper.",
+    "ingredients": [
+      "white potatoes",
+      "milk",
+      "salt",
+      "pepper"
+    ],
+    "C1": {
+      "query_id": "I021",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a potato dish using white potatoes milk salt and pepper.",
+      "ingredients": [
+        "white potatoes",
+        "milk",
+        "salt",
+        "pepper"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "652"
+      ],
+      "retrieved_recipe_ids": [
+        "835",
+        "33",
+        "652",
+        "5",
+        "365"
+      ],
+      "matched_positive_ids": [
+        "652"
+      ],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 1.0,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 1,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 4,
+      "unjudged_count": 4,
+      "coverage_values": [
+        0.2857142857142857,
+        0.2857142857142857,
+        0.2,
+        0.3333333333333333,
+        0.0
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.004312103999836836,
+      "total_seconds": 0.004312103999836836,
+      "top_5": [
+        {
+          "recipe_id": "835",
+          "title": "Sweet Potato Casserole",
+          "score": 0.7046082949308756,
+          "bm25_rank": 2,
+          "bm25_score": 15.800882105526517,
+          "coverage": 0.2857142857142857,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "cooked sweet potatoes, mashed",
+            "egg",
+            "stick margarine, melted",
+            "sugar",
+            "vanilla"
+          ],
+          "rank": 1
+        },
+        {
+          "recipe_id": "33",
+          "title": "Potato And Cheese Pie",
+          "score": 0.6605543710021322,
+          "bm25_rank": 7,
+          "bm25_score": 14.223850502305588,
+          "coverage": 0.2857142857142857,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "cheddar cheese, coarsely shredded",
+            "egg",
+            "green onions",
+            "half and half",
+            "potatoes, shredded coarse"
+          ],
+          "rank": 2
+        },
+        {
+          "recipe_id": "652",
+          "title": "Ragu Cheese Potatoes",
+          "score": 0.651875,
+          "bm25_rank": 4,
+          "bm25_score": 15.625324338436386,
+          "coverage": 0.2,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "ragu cheese sauce",
+            "salt and pepper to taste",
+            "shredded cheddar cheese",
+            "to 10 white potatoes"
+          ],
+          "rank": 3
+        },
+        {
+          "recipe_id": "5",
+          "title": "Cheeseburger Potato Soup",
+          "score": 0.627927927927928,
+          "bm25_rank": 14,
+          "bm25_score": 11.737199454256745,
+          "coverage": 0.3333333333333333,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "bacon, cooked, crumbled and divided",
+            "baking potatoes",
+            "butter or margarine",
+            "green onion, chopped and divided",
+            "of extra lean ground beef",
+            "shredded cheddar cheese, divided"
+          ],
+          "rank": 4
+        },
+        {
+          "recipe_id": "365",
+          "title": "\"Delicious\" Scalloped Potatoes(Without Cheese)",
+          "score": 0.6,
+          "bm25_rank": 1,
+          "bm25_score": 16.91246619264303,
+          "coverage": 0.0,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "evaporated milk",
+            "potato",
+            "salt and pepper",
+            "stick margarine"
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    "C2": {
+      "query_id": "I021",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a potato dish using white potatoes milk salt and pepper.",
+      "ingredients": [
+        "white potatoes",
+        "milk",
+        "salt",
+        "pepper"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "652"
+      ],
+      "retrieved_recipe_ids": [
+        "835",
+        "33",
+        "5",
+        "842",
+        "365"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 5,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.2857142857142857,
+        0.2857142857142857,
+        0.3333333333333333,
+        0.18181818181818182,
+        0.0
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.04731015100151126,
+      "total_seconds": 0.04731015100151126,
+      "top_5": [
+        {
+          "recipe_id": "835",
+          "title": "Sweet Potato Casserole",
+          "score": 0.6708755760368663,
+          "rrf_score": 0.0304147465437788,
+          "normalized_rrf": 0.9276497695852534,
+          "bm25_rank": 2,
+          "bm25_score": 15.800882105526517,
+          "semantic_rank": 10,
+          "semantic_score": 0.5421296954154968,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "milk",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "cooked sweet potatoes, mashed",
+            "egg",
+            "stick margarine, melted",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "33",
+          "title": "Potato And Cheese Pie",
+          "score": 0.6347173399412206,
+          "rrf_score": 0.028438886647841874,
+          "normalized_rrf": 0.8673860427591771,
+          "bm25_rank": 7,
+          "bm25_score": 14.223850502305588,
+          "semantic_rank": 14,
+          "semantic_score": 0.5324183702468872,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "pepper",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "cheddar cheese, coarsely shredded",
+            "egg",
+            "green onions",
+            "half and half",
+            "potatoes, shredded coarse"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "5",
+          "title": "Cheeseburger Potato Soup",
+          "score": 0.6122762002508837,
+          "rrf_score": 0.026171741361614778,
+          "normalized_rrf": 0.7982381115292507,
+          "bm25_rank": 14,
+          "bm25_score": 11.737199454256745,
+          "semantic_rank": 19,
+          "semantic_score": 0.5119683146476746,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "milk",
+            "pepper",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "bacon, cooked, crumbled and divided",
+            "baking potatoes",
+            "butter or margarine",
+            "green onion, chopped and divided",
+            "of extra lean ground beef",
+            "shredded cheddar cheese, divided"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "842",
+          "title": "Potatoes Romanoff",
+          "score": 0.6084324009324009,
+          "rrf_score": 0.029273504273504274,
+          "normalized_rrf": 0.8928418803418803,
+          "bm25_rank": 12,
+          "bm25_score": 11.952661269598433,
+          "semantic_rank": 5,
+          "semantic_score": 0.5607735514640808,
+          "coverage": 0.18181818181818182,
+          "matched_ingredients": [
+            "pepper",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "cheddar cheese soup",
+            "cream of chicken soup",
+            "crushed cornflakes",
+            "evaporated milk (not diluted)",
+            "frozen hash browns",
+            "margarine",
+            "oleo",
+            "onion",
+            "sour cream"
+          ],
+          "required_count": 11,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "365",
+          "title": "\"Delicious\" Scalloped Potatoes(Without Cheese)",
+          "score": 0.5904761904761905,
+          "rrf_score": 0.032266458495966696,
+          "normalized_rrf": 0.9841269841269842,
+          "bm25_rank": 1,
+          "bm25_score": 16.91246619264303,
+          "semantic_rank": 3,
+          "semantic_score": 0.5819200873374939,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "evaporated milk",
+            "potato",
+            "salt and pepper",
+            "stick margarine"
+          ],
+          "required_count": 4,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ]
+    },
+    "C3": {
+      "query_id": "I021",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a potato dish using white potatoes milk salt and pepper.",
+      "ingredients": [
+        "white potatoes",
+        "milk",
+        "salt",
+        "pepper"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "652"
+      ],
+      "retrieved_recipe_ids": [
+        "835",
+        "33",
+        "5",
+        "842",
+        "365"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 5,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.2857142857142857,
+        0.2857142857142857,
+        0.3333333333333333,
+        0.18181818181818182,
+        0.0
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.04738093300147739,
+      "total_seconds": 0.047513845000139554,
+      "top_5": [
+        {
+          "recipe_id": "835",
+          "title": "Sweet Potato Casserole",
+          "score": 0.6708755760368663,
+          "rrf_score": 0.0304147465437788,
+          "normalized_rrf": 0.9276497695852534,
+          "bm25_rank": 2,
+          "bm25_score": 15.800882105526517,
+          "semantic_rank": 10,
+          "semantic_score": 0.5421296954154968,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "milk",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "cooked sweet potatoes, mashed",
+            "egg",
+            "stick margarine, melted",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "33",
+          "title": "Potato And Cheese Pie",
+          "score": 0.6347173399412206,
+          "rrf_score": 0.028438886647841874,
+          "normalized_rrf": 0.8673860427591771,
+          "bm25_rank": 7,
+          "bm25_score": 14.223850502305588,
+          "semantic_rank": 14,
+          "semantic_score": 0.5324183702468872,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "pepper",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "cheddar cheese, coarsely shredded",
+            "egg",
+            "green onions",
+            "half and half",
+            "potatoes, shredded coarse"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "5",
+          "title": "Cheeseburger Potato Soup",
+          "score": 0.6122762002508837,
+          "rrf_score": 0.026171741361614778,
+          "normalized_rrf": 0.7982381115292507,
+          "bm25_rank": 14,
+          "bm25_score": 11.737199454256745,
+          "semantic_rank": 19,
+          "semantic_score": 0.5119683146476746,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "milk",
+            "pepper",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "bacon, cooked, crumbled and divided",
+            "baking potatoes",
+            "butter or margarine",
+            "green onion, chopped and divided",
+            "of extra lean ground beef",
+            "shredded cheddar cheese, divided"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "842",
+          "title": "Potatoes Romanoff",
+          "score": 0.6084324009324009,
+          "rrf_score": 0.029273504273504274,
+          "normalized_rrf": 0.8928418803418803,
+          "bm25_rank": 12,
+          "bm25_score": 11.952661269598433,
+          "semantic_rank": 5,
+          "semantic_score": 0.5607735514640808,
+          "coverage": 0.18181818181818182,
+          "matched_ingredients": [
+            "pepper",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "cheddar cheese soup",
+            "cream of chicken soup",
+            "crushed cornflakes",
+            "evaporated milk (not diluted)",
+            "frozen hash browns",
+            "margarine",
+            "oleo",
+            "onion",
+            "sour cream"
+          ],
+          "required_count": 11,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "365",
+          "title": "\"Delicious\" Scalloped Potatoes(Without Cheese)",
+          "score": 0.5904761904761905,
+          "rrf_score": 0.032266458495966696,
+          "normalized_rrf": 0.9841269841269842,
+          "bm25_rank": 1,
+          "bm25_score": 16.91246619264303,
+          "semantic_rank": 3,
+          "semantic_score": 0.5819200873374939,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "evaporated milk",
+            "potato",
+            "salt and pepper",
+            "stick margarine"
+          ],
+          "required_count": 4,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "answer": "Cheeseburger Potato Soup [Recipe 5]: coverage=33.3%; missing ingredients: bacon, cooked, crumbled and divided, baking potatoes, butter or margarine, green onion, chopped and divided, of extra lean ground beef, shredded cheddar cheese, divided.\nSweet Potato Casserole [Recipe 835]: coverage=28.6%; missing ingredients: cooked sweet potatoes, mashed, egg, stick margarine, melted, sugar, vanilla.\nPotato And Cheese Pie [Recipe 33]: coverage=28.6%; missing ingredients: cheddar cheese, coarsely shredded, egg, green onions, half and half, potatoes, shredded coarse.\nPotatoes Romanoff [Recipe 842]: coverage=18.2%; missing ingredients: cheddar cheese soup, cream of chicken soup, crushed cornflakes, evaporated milk (not diluted), frozen hash browns, margarine, oleo, onion, sour cream.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "retrieval_method": "HYBRID_RRF",
+      "generated_answer": null,
+      "generation_seconds": 0.0,
+      "generation_verified": false,
+      "evidence": [
+        {
+          "recipe_id": "5",
+          "title": "Cheeseburger Potato Soup",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=20115",
+          "retrieval_rank": 3,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "milk",
+            "pepper",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "bacon, cooked, crumbled and divided",
+            "baking potatoes",
+            "butter or margarine",
+            "green onion, chopped and divided",
+            "of extra lean ground beef",
+            "shredded cheddar cheese, divided"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "835",
+          "title": "Sweet Potato Casserole",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=699621",
+          "retrieval_rank": 1,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "milk",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "cooked sweet potatoes, mashed",
+            "egg",
+            "stick margarine, melted",
+            "sugar",
+            "vanilla"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "33",
+          "title": "Potato And Cheese Pie",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=784386",
+          "retrieval_rank": 2,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "pepper",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "cheddar cheese, coarsely shredded",
+            "egg",
+            "green onions",
+            "half and half",
+            "potatoes, shredded coarse"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "842",
+          "title": "Potatoes Romanoff",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=330730",
+          "retrieval_rank": 4,
+          "coverage": 0.18181818181818182,
+          "matched_ingredients": [
+            "pepper",
+            "salt"
+          ],
+          "missing_ingredients": [
+            "cheddar cheese soup",
+            "cream of chicken soup",
+            "crushed cornflakes",
+            "evaporated milk (not diluted)",
+            "frozen hash browns",
+            "margarine",
+            "oleo",
+            "onion",
+            "sour cream"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "answer_review": "PENDING",
+      "same_top5_as_c2": true
+    }
+  },
+  {
+    "query_id": "I025",
+    "comparison_status": "LOSS",
+    "query_text": "Find a casserole using tomato soup vegetable oil and ground beef.",
+    "ingredients": [
+      "tomato soup",
+      "vegetable oil",
+      "ground beef"
+    ],
+    "C1": {
+      "query_id": "I025",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a casserole using tomato soup vegetable oil and ground beef.",
+      "ingredients": [
+        "tomato soup",
+        "vegetable oil",
+        "ground beef"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "788"
+      ],
+      "retrieved_recipe_ids": [
+        "788",
+        "962",
+        "55",
+        "49",
+        "736"
+      ],
+      "matched_positive_ids": [
+        "788"
+      ],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 1.0,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 1,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 4,
+      "unjudged_count": 4,
+      "coverage_values": [
+        0.3,
+        0.21428571428571427,
+        0.25,
+        0.14285714285714285,
+        0.16666666666666666
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.004001166000307421,
+      "total_seconds": 0.004001166000307421,
+      "top_5": [
+        {
+          "recipe_id": "788",
+          "title": "Kidney Bean Casserole",
+          "score": 0.72,
+          "bm25_rank": 1,
+          "bm25_score": 22.200252722138053,
+          "coverage": 0.3,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "chili powder",
+            "elbow macaroni, cooked",
+            "grated cheese",
+            "kidney beans",
+            "onion",
+            "pepper",
+            "salt"
+          ],
+          "rank": 1
+        },
+        {
+          "recipe_id": "962",
+          "title": "Meatball Stew",
+          "score": 0.676036866359447,
+          "bm25_rank": 2,
+          "bm25_score": 18.876691200546148,
+          "coverage": 0.21428571428571427,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "beef broth",
+            "cornflakes cereal",
+            "dried parsley flakes",
+            "egg",
+            "frozen sliced carrots *",
+            "onion, sliced and separated into rings",
+            "pepper",
+            "salt",
+            "thyme",
+            "water",
+            "whole white potatoes, drained*"
+          ],
+          "rank": 2
+        },
+        {
+          "recipe_id": "55",
+          "title": "Casserole Italiano",
+          "score": 0.671875,
+          "bm25_rank": 4,
+          "bm25_score": 17.42054294834245,
+          "coverage": 0.25,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "cheese",
+            "cooked wide noodles",
+            "onion",
+            "oregano",
+            "salt",
+            "water"
+          ],
+          "rank": 3
+        },
+        {
+          "recipe_id": "49",
+          "title": "Vegetable-Burger Soup",
+          "score": 0.638095238095238,
+          "bm25_rank": 3,
+          "bm25_score": 17.83426872866566,
+          "coverage": 0.14285714285714285,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "can stewed tomatoes",
+            "cup-a-soup onion soup mix (dry)",
+            "frozen mixed vegetables",
+            "sugar",
+            "tomato sauce",
+            "water"
+          ],
+          "rank": 4
+        },
+        {
+          "recipe_id": "736",
+          "title": "Vegetable Burger Soup",
+          "score": 0.6297435897435897,
+          "bm25_rank": 5,
+          "bm25_score": 17.256773733283488,
+          "coverage": 0.16666666666666666,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "dry onion soup mix",
+            "frozen mixed vegetables",
+            "sugar",
+            "tomato",
+            "tomato sauce"
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    "C2": {
+      "query_id": "I025",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a casserole using tomato soup vegetable oil and ground beef.",
+      "ingredients": [
+        "tomato soup",
+        "vegetable oil",
+        "ground beef"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "788"
+      ],
+      "retrieved_recipe_ids": [
+        "55",
+        "386",
+        "856",
+        "785",
+        "144"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 5,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.25,
+        0.1111111111111111,
+        0.08333333333333333,
+        0.1,
+        0.0
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.0486478269995132,
+      "total_seconds": 0.0486478269995132,
+      "top_5": [
+        {
+          "recipe_id": "55",
+          "title": "Casserole Italiano",
+          "score": 0.6810987903225806,
+          "rrf_score": 0.031754032258064516,
+          "normalized_rrf": 0.9684979838709676,
+          "bm25_rank": 4,
+          "bm25_score": 17.42054294834245,
+          "semantic_rank": 2,
+          "semantic_score": 0.6350584030151367,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "ground beef",
+            "tomato soup"
+          ],
+          "missing_ingredients": [
+            "cheese",
+            "cooked wide noodles",
+            "onion",
+            "oregano",
+            "salt",
+            "water"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "386",
+          "title": "Taco Casserole",
+          "score": 0.6058730158730158,
+          "rrf_score": 0.030679156908665108,
+          "normalized_rrf": 0.9357142857142857,
+          "bm25_rank": 10,
+          "bm25_score": 14.059868028232888,
+          "semantic_rank": 1,
+          "semantic_score": 0.6464283466339111,
+          "coverage": 0.1111111111111111,
+          "matched_ingredients": [
+            "ground beef"
+          ],
+          "missing_ingredients": [
+            "cottage cheese",
+            "crushed tortilla chips",
+            "envelope taco seasoning mix",
+            "garlic powder",
+            "onion",
+            "shredded cheddar or monterey jack cheese",
+            "sour cream",
+            "tomato sauce"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "856",
+          "title": "Ground Beef Casserole",
+          "score": 0.5929271708683472,
+          "rrf_score": 0.03057889822595705,
+          "normalized_rrf": 0.9326563958916899,
+          "bm25_rank": 8,
+          "bm25_score": 14.696168029083363,
+          "semantic_rank": 3,
+          "semantic_score": 0.6320010423660278,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "ground beef"
+          ],
+          "missing_ingredients": [
+            "bell pepper",
+            "celery",
+            "clove garlic",
+            "creamed corn",
+            "egg noodles",
+            "mushrooms (stems and pieces)",
+            "olives",
+            "onion",
+            "stick sharp cheese",
+            "tomato paste",
+            "tomato sauce"
+          ],
+          "required_count": 12,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "785",
+          "title": "Beef And Shell Bake",
+          "score": 0.5714393939393939,
+          "rrf_score": 0.02904040404040404,
+          "normalized_rrf": 0.8857323232323232,
+          "bm25_rank": 12,
+          "bm25_score": 13.641535415540904,
+          "semantic_rank": 6,
+          "semantic_score": 0.6127667427062988,
+          "coverage": 0.1,
+          "matched_ingredients": [
+            "ground beef"
+          ],
+          "missing_ingredients": [
+            "american cheese, grated",
+            "celery",
+            "creamette shells",
+            "onion",
+            "oregano",
+            "pepper",
+            "salt",
+            "tomato paste",
+            "whole tomatoes"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "144",
+          "title": "Vegetable Soup",
+          "score": 0.5462686567164179,
+          "rrf_score": 0.029850746268656716,
+          "normalized_rrf": 0.9104477611940298,
+          "bm25_rank": 7,
+          "bm25_score": 14.746040754461589,
+          "semantic_rank": 7,
+          "semantic_score": 0.6026079654693604,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "bay leaf",
+            "can french green beans",
+            "carrots",
+            "celery",
+            "green sweet peppers",
+            "ground turkey or beef",
+            "italian seasoning",
+            "onion",
+            "potato",
+            "small macaroni, cooked",
+            "sweet peas",
+            "tomato juice"
+          ],
+          "required_count": 12,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ]
+    },
+    "C3": {
+      "query_id": "I025",
+      "query_origin": "REUSED_PILOT",
+      "query_text": "Find a casserole using tomato soup vegetable oil and ground beef.",
+      "ingredients": [
+        "tomato soup",
+        "vegetable oil",
+        "ground beef"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "788"
+      ],
+      "retrieved_recipe_ids": [
+        "55",
+        "386",
+        "856",
+        "785",
+        "144"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 5,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.25,
+        0.1111111111111111,
+        0.08333333333333333,
+        0.1,
+        0.0
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.046873690000211354,
+      "total_seconds": 0.04703460299970175,
+      "top_5": [
+        {
+          "recipe_id": "55",
+          "title": "Casserole Italiano",
+          "score": 0.6810987903225806,
+          "rrf_score": 0.031754032258064516,
+          "normalized_rrf": 0.9684979838709676,
+          "bm25_rank": 4,
+          "bm25_score": 17.42054294834245,
+          "semantic_rank": 2,
+          "semantic_score": 0.6350584030151367,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "ground beef",
+            "tomato soup"
+          ],
+          "missing_ingredients": [
+            "cheese",
+            "cooked wide noodles",
+            "onion",
+            "oregano",
+            "salt",
+            "water"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "386",
+          "title": "Taco Casserole",
+          "score": 0.6058730158730158,
+          "rrf_score": 0.030679156908665108,
+          "normalized_rrf": 0.9357142857142857,
+          "bm25_rank": 10,
+          "bm25_score": 14.059868028232888,
+          "semantic_rank": 1,
+          "semantic_score": 0.6464283466339111,
+          "coverage": 0.1111111111111111,
+          "matched_ingredients": [
+            "ground beef"
+          ],
+          "missing_ingredients": [
+            "cottage cheese",
+            "crushed tortilla chips",
+            "envelope taco seasoning mix",
+            "garlic powder",
+            "onion",
+            "shredded cheddar or monterey jack cheese",
+            "sour cream",
+            "tomato sauce"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "856",
+          "title": "Ground Beef Casserole",
+          "score": 0.5929271708683472,
+          "rrf_score": 0.03057889822595705,
+          "normalized_rrf": 0.9326563958916899,
+          "bm25_rank": 8,
+          "bm25_score": 14.696168029083363,
+          "semantic_rank": 3,
+          "semantic_score": 0.6320010423660278,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "ground beef"
+          ],
+          "missing_ingredients": [
+            "bell pepper",
+            "celery",
+            "clove garlic",
+            "creamed corn",
+            "egg noodles",
+            "mushrooms (stems and pieces)",
+            "olives",
+            "onion",
+            "stick sharp cheese",
+            "tomato paste",
+            "tomato sauce"
+          ],
+          "required_count": 12,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "785",
+          "title": "Beef And Shell Bake",
+          "score": 0.5714393939393939,
+          "rrf_score": 0.02904040404040404,
+          "normalized_rrf": 0.8857323232323232,
+          "bm25_rank": 12,
+          "bm25_score": 13.641535415540904,
+          "semantic_rank": 6,
+          "semantic_score": 0.6127667427062988,
+          "coverage": 0.1,
+          "matched_ingredients": [
+            "ground beef"
+          ],
+          "missing_ingredients": [
+            "american cheese, grated",
+            "celery",
+            "creamette shells",
+            "onion",
+            "oregano",
+            "pepper",
+            "salt",
+            "tomato paste",
+            "whole tomatoes"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "144",
+          "title": "Vegetable Soup",
+          "score": 0.5462686567164179,
+          "rrf_score": 0.029850746268656716,
+          "normalized_rrf": 0.9104477611940298,
+          "bm25_rank": 7,
+          "bm25_score": 14.746040754461589,
+          "semantic_rank": 7,
+          "semantic_score": 0.6026079654693604,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "bay leaf",
+            "can french green beans",
+            "carrots",
+            "celery",
+            "green sweet peppers",
+            "ground turkey or beef",
+            "italian seasoning",
+            "onion",
+            "potato",
+            "small macaroni, cooked",
+            "sweet peas",
+            "tomato juice"
+          ],
+          "required_count": 12,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "answer": "Casserole Italiano [Recipe 55]: coverage=25.0%; missing ingredients: cheese, cooked wide noodles, onion, oregano, salt, water.\nTaco Casserole [Recipe 386]: coverage=11.1%; missing ingredients: cottage cheese, crushed tortilla chips, envelope taco seasoning mix, garlic powder, onion, shredded cheddar or monterey jack cheese, sour cream, tomato sauce.\nBeef And Shell Bake [Recipe 785]: coverage=10.0%; missing ingredients: american cheese, grated, celery, creamette shells, onion, oregano, pepper, salt, tomato paste, whole tomatoes.\nGround Beef Casserole [Recipe 856]: coverage=8.3%; missing ingredients: bell pepper, celery, clove garlic, creamed corn, egg noodles, mushrooms (stems and pieces), olives, onion, stick sharp cheese, tomato paste, tomato sauce.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "retrieval_method": "HYBRID_RRF",
+      "generated_answer": null,
+      "generation_seconds": 0.0,
+      "generation_verified": false,
+      "evidence": [
+        {
+          "recipe_id": "55",
+          "title": "Casserole Italiano",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=233784",
+          "retrieval_rank": 1,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "ground beef",
+            "tomato soup"
+          ],
+          "missing_ingredients": [
+            "cheese",
+            "cooked wide noodles",
+            "onion",
+            "oregano",
+            "salt",
+            "water"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "386",
+          "title": "Taco Casserole",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=113139",
+          "retrieval_rank": 2,
+          "coverage": 0.1111111111111111,
+          "matched_ingredients": [
+            "ground beef"
+          ],
+          "missing_ingredients": [
+            "cottage cheese",
+            "crushed tortilla chips",
+            "envelope taco seasoning mix",
+            "garlic powder",
+            "onion",
+            "shredded cheddar or monterey jack cheese",
+            "sour cream",
+            "tomato sauce"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "785",
+          "title": "Beef And Shell Bake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=801325",
+          "retrieval_rank": 4,
+          "coverage": 0.1,
+          "matched_ingredients": [
+            "ground beef"
+          ],
+          "missing_ingredients": [
+            "american cheese, grated",
+            "celery",
+            "creamette shells",
+            "onion",
+            "oregano",
+            "pepper",
+            "salt",
+            "tomato paste",
+            "whole tomatoes"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "856",
+          "title": "Ground Beef Casserole",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=449639",
+          "retrieval_rank": 3,
+          "coverage": 0.08333333333333333,
+          "matched_ingredients": [
+            "ground beef"
+          ],
+          "missing_ingredients": [
+            "bell pepper",
+            "celery",
+            "clove garlic",
+            "creamed corn",
+            "egg noodles",
+            "mushrooms (stems and pieces)",
+            "olives",
+            "onion",
+            "stick sharp cheese",
+            "tomato paste",
+            "tomato sauce"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "answer_review": "PENDING",
+      "same_top5_as_c2": true
+    }
+  },
+  {
+    "query_id": "I027",
+    "comparison_status": "WIN",
+    "query_text": "What recipes can I make with potatoes?",
+    "ingredients": [
+      "potatoes"
+    ],
+    "C1": {
+      "query_id": "I027",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with potatoes?",
+      "ingredients": [
+        "potatoes"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "103",
+        "104",
+        "144",
+        "172",
+        "243",
+        "288",
+        "298",
+        "302",
+        "304",
+        "33",
+        "331",
+        "362",
+        "365",
+        "372",
+        "377",
+        "379",
+        "391",
+        "40",
+        "411",
+        "493",
+        "5",
+        "515",
+        "517",
+        "535",
+        "538",
+        "542",
+        "572",
+        "583",
+        "594",
+        "614",
+        "646",
+        "652",
+        "709",
+        "71",
+        "716",
+        "726",
+        "741",
+        "768",
+        "805",
+        "841",
+        "982",
+        "998"
+      ],
+      "retrieved_recipe_ids": [
+        "646",
+        "365",
+        "962",
+        "575",
+        "377"
+      ],
+      "matched_positive_ids": [
+        "365",
+        "377",
+        "646"
+      ],
+      "positive_count": 42,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.07142857142857142,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 3,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 1,
+      "returned_outside_pool_count": 1,
+      "unjudged_count": 2,
+      "coverage_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.0035291200001665857,
+      "total_seconds": 0.0035291200001665857,
+      "top_5": [
+        {
+          "recipe_id": "646",
+          "title": "Spicy Home Fried Potatoes",
+          "score": 0.6,
+          "bm25_rank": 1,
+          "bm25_score": 13.276231346914777,
+          "coverage": 0.0,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "basil",
+            "black pepper",
+            "garlic powder",
+            "onion",
+            "red cayenne pepper",
+            "red potatoes",
+            "salt",
+            "spanish paprika",
+            "stick butter",
+            "white pepper"
+          ],
+          "rank": 1
+        },
+        {
+          "recipe_id": "365",
+          "title": "\"Delicious\" Scalloped Potatoes(Without Cheese)",
+          "score": 0.5903225806451613,
+          "bm25_rank": 2,
+          "bm25_score": 10.798566590086633,
+          "coverage": 0.0,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "evaporated milk",
+            "potato",
+            "salt and pepper",
+            "stick margarine"
+          ],
+          "rank": 2
+        },
+        {
+          "recipe_id": "962",
+          "title": "Meatball Stew",
+          "score": 0.5809523809523809,
+          "bm25_rank": 3,
+          "bm25_score": 9.398430807003354,
+          "coverage": 0.0,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "beef broth",
+            "cornflakes cereal",
+            "dried parsley flakes",
+            "egg",
+            "frozen sliced carrots *",
+            "ground beef",
+            "onion, sliced and separated into rings",
+            "pepper",
+            "salt",
+            "thyme",
+            "tomato soup",
+            "vegetable oil",
+            "water",
+            "whole white potatoes, drained*"
+          ],
+          "rank": 3
+        },
+        {
+          "recipe_id": "575",
+          "title": "Punch Bowl Cake",
+          "score": 0.571875,
+          "bm25_rank": 4,
+          "bm25_score": 8.727129417159922,
+          "coverage": 0.0,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "box yellow cake mix",
+            "can cherry pie filling",
+            "can crushed pineapple, drained",
+            "container cool whip",
+            "frozen coconut",
+            "instant vanilla pudding",
+            "pecans"
+          ],
+          "rank": 4
+        },
+        {
+          "recipe_id": "377",
+          "title": "Double Baked Potatoes",
+          "score": 0.563076923076923,
+          "bm25_rank": 5,
+          "bm25_score": 8.52981110103853,
+          "coverage": 0.0,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "bacon, cooked and crumbled",
+            "butter or margarine",
+            "cheese (i use part mozzarella and part cheddar)",
+            "cooked, smoked ham, cut in small cubes",
+            "milk",
+            "size baking potatoes",
+            "to large onion"
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    "C2": {
+      "query_id": "I027",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with potatoes?",
+      "ingredients": [
+        "potatoes"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "103",
+        "104",
+        "144",
+        "172",
+        "243",
+        "288",
+        "298",
+        "302",
+        "304",
+        "33",
+        "331",
+        "362",
+        "365",
+        "372",
+        "377",
+        "379",
+        "391",
+        "40",
+        "411",
+        "493",
+        "5",
+        "515",
+        "517",
+        "535",
+        "538",
+        "542",
+        "572",
+        "583",
+        "594",
+        "614",
+        "646",
+        "652",
+        "709",
+        "71",
+        "716",
+        "726",
+        "741",
+        "768",
+        "805",
+        "841",
+        "982",
+        "998"
+      ],
+      "retrieved_recipe_ids": [
+        "646",
+        "365",
+        "377",
+        "103",
+        "537"
+      ],
+      "matched_positive_ids": [
+        "103",
+        "365",
+        "377",
+        "646"
+      ],
+      "positive_count": 42,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.09523809523809523,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 4,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 1,
+      "returned_outside_pool_count": 0,
+      "unjudged_count": 1,
+      "coverage_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.050126678999731666,
+      "total_seconds": 0.050126678999731666,
+      "top_5": [
+        {
+          "recipe_id": "646",
+          "title": "Spicy Home Fried Potatoes",
+          "score": 0.5815384615384616,
+          "rrf_score": 0.03177805800756621,
+          "normalized_rrf": 0.9692307692307693,
+          "bm25_rank": 1,
+          "bm25_score": 13.276231346914777,
+          "semantic_rank": 5,
+          "semantic_score": 0.6494730114936829,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "basil",
+            "black pepper",
+            "garlic powder",
+            "onion",
+            "red cayenne pepper",
+            "red potatoes",
+            "salt",
+            "spanish paprika",
+            "stick butter",
+            "white pepper"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "365",
+          "title": "\"Delicious\" Scalloped Potatoes(Without Cheese)",
+          "score": 0.5529077691958201,
+          "rrf_score": 0.03021353930031804,
+          "normalized_rrf": 0.9215129486597001,
+          "bm25_rank": 2,
+          "bm25_score": 10.798566590086633,
+          "semantic_rank": 11,
+          "semantic_score": 0.6348483562469482,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "evaporated milk",
+            "potato",
+            "salt and pepper",
+            "stick margarine"
+          ],
+          "required_count": 4,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "377",
+          "title": "Double Baked Potatoes",
+          "score": 0.5467558528428094,
+          "rrf_score": 0.029877369007803793,
+          "normalized_rrf": 0.9112597547380157,
+          "bm25_rank": 5,
+          "bm25_score": 8.52981110103853,
+          "semantic_rank": 9,
+          "semantic_score": 0.6372733116149902,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "bacon, cooked and crumbled",
+            "butter or margarine",
+            "cheese (i use part mozzarella and part cheddar)",
+            "cooked, smoked ham, cut in small cubes",
+            "milk",
+            "size baking potatoes",
+            "to large onion"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "103",
+          "title": "German Potato Salad",
+          "score": 0.5089182968929803,
+          "rrf_score": 0.027809742999616416,
+          "normalized_rrf": 0.8481971614883006,
+          "bm25_rank": 6,
+          "bm25_score": 8.11954176548095,
+          "semantic_rank": 19,
+          "semantic_score": 0.5933478474617004,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "cider vinegar",
+            "flour",
+            "green onions",
+            "pepper",
+            "potatoes, cooked",
+            "salt",
+            "slices bacon",
+            "sugar",
+            "water"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "537",
+          "title": "Scalloped Potatoes",
+          "score": 0.5055061179087875,
+          "rrf_score": 0.027623285131627734,
+          "normalized_rrf": 0.8425101965146459,
+          "bm25_rank": 27,
+          "bm25_score": 5.184910680763952,
+          "semantic_rank": 2,
+          "semantic_score": 0.660305917263031,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "chives",
+            "cream of chicken soup",
+            "frozen hash brown potatoes",
+            "shredded cheddar cheese",
+            "sour cream"
+          ],
+          "required_count": 5,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ]
+    },
+    "C3": {
+      "query_id": "I027",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with potatoes?",
+      "ingredients": [
+        "potatoes"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "103",
+        "104",
+        "144",
+        "172",
+        "243",
+        "288",
+        "298",
+        "302",
+        "304",
+        "33",
+        "331",
+        "362",
+        "365",
+        "372",
+        "377",
+        "379",
+        "391",
+        "40",
+        "411",
+        "493",
+        "5",
+        "515",
+        "517",
+        "535",
+        "538",
+        "542",
+        "572",
+        "583",
+        "594",
+        "614",
+        "646",
+        "652",
+        "709",
+        "71",
+        "716",
+        "726",
+        "741",
+        "768",
+        "805",
+        "841",
+        "982",
+        "998"
+      ],
+      "retrieved_recipe_ids": [
+        "646",
+        "365",
+        "377",
+        "103",
+        "537"
+      ],
+      "matched_positive_ids": [
+        "103",
+        "365",
+        "377",
+        "646"
+      ],
+      "positive_count": 42,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.09523809523809523,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 4,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 1,
+      "returned_outside_pool_count": 0,
+      "unjudged_count": 1,
+      "coverage_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.04769848300020385,
+      "total_seconds": 0.04779979600061779,
+      "top_5": [
+        {
+          "recipe_id": "646",
+          "title": "Spicy Home Fried Potatoes",
+          "score": 0.5815384615384616,
+          "rrf_score": 0.03177805800756621,
+          "normalized_rrf": 0.9692307692307693,
+          "bm25_rank": 1,
+          "bm25_score": 13.276231346914777,
+          "semantic_rank": 5,
+          "semantic_score": 0.6494730114936829,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "basil",
+            "black pepper",
+            "garlic powder",
+            "onion",
+            "red cayenne pepper",
+            "red potatoes",
+            "salt",
+            "spanish paprika",
+            "stick butter",
+            "white pepper"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "365",
+          "title": "\"Delicious\" Scalloped Potatoes(Without Cheese)",
+          "score": 0.5529077691958201,
+          "rrf_score": 0.03021353930031804,
+          "normalized_rrf": 0.9215129486597001,
+          "bm25_rank": 2,
+          "bm25_score": 10.798566590086633,
+          "semantic_rank": 11,
+          "semantic_score": 0.6348483562469482,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "evaporated milk",
+            "potato",
+            "salt and pepper",
+            "stick margarine"
+          ],
+          "required_count": 4,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "377",
+          "title": "Double Baked Potatoes",
+          "score": 0.5467558528428094,
+          "rrf_score": 0.029877369007803793,
+          "normalized_rrf": 0.9112597547380157,
+          "bm25_rank": 5,
+          "bm25_score": 8.52981110103853,
+          "semantic_rank": 9,
+          "semantic_score": 0.6372733116149902,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "bacon, cooked and crumbled",
+            "butter or margarine",
+            "cheese (i use part mozzarella and part cheddar)",
+            "cooked, smoked ham, cut in small cubes",
+            "milk",
+            "size baking potatoes",
+            "to large onion"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "103",
+          "title": "German Potato Salad",
+          "score": 0.5089182968929803,
+          "rrf_score": 0.027809742999616416,
+          "normalized_rrf": 0.8481971614883006,
+          "bm25_rank": 6,
+          "bm25_score": 8.11954176548095,
+          "semantic_rank": 19,
+          "semantic_score": 0.5933478474617004,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "cider vinegar",
+            "flour",
+            "green onions",
+            "pepper",
+            "potatoes, cooked",
+            "salt",
+            "slices bacon",
+            "sugar",
+            "water"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "537",
+          "title": "Scalloped Potatoes",
+          "score": 0.5055061179087875,
+          "rrf_score": 0.027623285131627734,
+          "normalized_rrf": 0.8425101965146459,
+          "bm25_rank": 27,
+          "bm25_score": 5.184910680763952,
+          "semantic_rank": 2,
+          "semantic_score": 0.660305917263031,
+          "coverage": 0.0,
+          "matched_ingredients": [],
+          "missing_ingredients": [
+            "chives",
+            "cream of chicken soup",
+            "frozen hash brown potatoes",
+            "shredded cheddar cheese",
+            "sour cream"
+          ],
+          "required_count": 5,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "answer": "Insufficient information in the retrieved recipes.",
+      "answer_status": "NO_SUPPORTED_EVIDENCE",
+      "retrieval_method": "HYBRID_RRF",
+      "generated_answer": null,
+      "generation_seconds": 0.0,
+      "generation_verified": false,
+      "evidence": [],
+      "answer_review": "PENDING",
+      "same_top5_as_c2": true
+    }
+  },
+  {
+    "query_id": "I028",
+    "comparison_status": "WIN",
+    "query_text": "What recipes can I make with egg, flour?",
+    "ingredients": [
+      "egg",
+      "flour"
+    ],
+    "C1": {
+      "query_id": "I028",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with egg, flour?",
+      "ingredients": [
+        "egg",
+        "flour"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "136",
+        "188",
+        "407",
+        "45",
+        "550",
+        "597",
+        "791",
+        "792"
+      ],
+      "retrieved_recipe_ids": [
+        "188",
+        "316",
+        "299",
+        "694",
+        "575"
+      ],
+      "matched_positive_ids": [
+        "188"
+      ],
+      "positive_count": 8,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.125,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 1,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 4,
+      "unjudged_count": 4,
+      "coverage_values": [
+        0.6666666666666666,
+        0.25,
+        0.18181818181818182,
+        0.2,
+        0.0
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.0035488570010784315,
+      "total_seconds": 0.0035488570010784315,
+      "top_5": [
+        {
+          "recipe_id": "188",
+          "title": "Homemade Noodles",
+          "score": 0.729957805907173,
+          "bm25_rank": 19,
+          "bm25_score": 5.388643067349038,
+          "coverage": 0.6666666666666666,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "water"
+          ],
+          "rank": 1
+        },
+        {
+          "recipe_id": "316",
+          "title": "\"Peachy\" Cake",
+          "score": 0.6809523809523809,
+          "bm25_rank": 3,
+          "bm25_score": 8.120300005105534,
+          "coverage": 0.25,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "baking powder",
+            "oil",
+            "peach juice from can",
+            "peaches",
+            "sugar",
+            "vanilla"
+          ],
+          "rank": 2
+        },
+        {
+          "recipe_id": "299",
+          "title": "Fresh Apple Cake",
+          "score": 0.6446022727272728,
+          "bm25_rank": 4,
+          "bm25_score": 7.9073023711442785,
+          "coverage": 0.18181818181818182,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "baking soda",
+            "chopped, raw apple",
+            "cinnamon",
+            "nutmeg",
+            "nuts",
+            "salt",
+            "shortening (i used 1 stick oleo)",
+            "sugar",
+            "vanilla"
+          ],
+          "rank": 3
+        },
+        {
+          "recipe_id": "694",
+          "title": "Pumpkin Bread",
+          "score": 0.6430769230769231,
+          "bm25_rank": 5,
+          "bm25_score": 7.560187025344261,
+          "coverage": 0.2,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "baking soda",
+            "canned pumpkin",
+            "cinnamon",
+            "nutmeg",
+            "oil",
+            "salt",
+            "sugar",
+            "water"
+          ],
+          "rank": 4
+        },
+        {
+          "recipe_id": "575",
+          "title": "Punch Bowl Cake",
+          "score": 0.6,
+          "bm25_rank": 1,
+          "bm25_score": 8.727129417159922,
+          "coverage": 0.0,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "box yellow cake mix",
+            "can cherry pie filling",
+            "can crushed pineapple, drained",
+            "container cool whip",
+            "frozen coconut",
+            "instant vanilla pudding",
+            "pecans"
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    "C2": {
+      "query_id": "I028",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with egg, flour?",
+      "ingredients": [
+        "egg",
+        "flour"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "136",
+        "188",
+        "407",
+        "45",
+        "550",
+        "597",
+        "791",
+        "792"
+      ],
+      "retrieved_recipe_ids": [
+        "991",
+        "188",
+        "339",
+        "126",
+        "792"
+      ],
+      "matched_positive_ids": [
+        "188",
+        "792"
+      ],
+      "positive_count": 8,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.25,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 2,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 3,
+      "unjudged_count": 3,
+      "coverage_values": [
+        0.2,
+        0.6666666666666666,
+        0.14285714285714285,
+        0.2,
+        0.4
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.048862605000977055,
+      "total_seconds": 0.048862605000977055,
+      "top_5": [
+        {
+          "recipe_id": "991",
+          "title": "Favorite Chocolate Cake",
+          "score": 0.5884314103800887,
+          "rrf_score": 0.027783137179239824,
+          "normalized_rrf": 0.8473856839668146,
+          "bm25_rank": 13,
+          "bm25_score": 5.810460137616224,
+          "semantic_rank": 11,
+          "semantic_score": 0.5542765855789185,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "baking powder",
+            "buttermilk",
+            "cocoa",
+            "red food coloring",
+            "salt",
+            "shortening",
+            "soda",
+            "sugar"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "188",
+          "title": "Homemade Noodles",
+          "score": 0.4983122362869198,
+          "rrf_score": 0.012658227848101266,
+          "normalized_rrf": 0.38607594936708856,
+          "bm25_rank": 19,
+          "bm25_score": 5.388643067349038,
+          "semantic_rank": null,
+          "semantic_score": null,
+          "coverage": 0.6666666666666666,
+          "matched_ingredients": [
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "water"
+          ],
+          "required_count": 3,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "339",
+          "title": "Rolls",
+          "score": 0.48324276238179037,
+          "rrf_score": 0.023284147827264113,
+          "normalized_rrf": 0.7101665087315554,
+          "bm25_rank": 23,
+          "bm25_score": 5.3079318150756185,
+          "semantic_rank": 29,
+          "semantic_score": 0.5312921404838562,
+          "coverage": 0.14285714285714285,
+          "matched_ingredients": [
+            "egg"
+          ],
+          "missing_ingredients": [
+            "milk",
+            "salt",
+            "sifted flour",
+            "stick butter",
+            "sugar",
+            "yeast cake, dissolved in 1/4 c. warm water"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "126",
+          "title": "St. Joseph'S Zeppole",
+          "score": 0.45618595825426944,
+          "rrf_score": 0.020556609740670462,
+          "normalized_rrf": 0.6269765970904491,
+          "bm25_rank": 42,
+          "bm25_score": 4.329335720388965,
+          "semantic_rank": 33,
+          "semantic_score": 0.5251829028129578,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "butter",
+            "sugar",
+            "water"
+          ],
+          "required_count": 5,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "792",
+          "title": "Springerle",
+          "score": 0.44153846153846155,
+          "rrf_score": 0.015384615384615385,
+          "normalized_rrf": 0.46923076923076923,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "semantic_rank": 5,
+          "semantic_score": 0.5684559345245361,
+          "coverage": 0.4,
+          "matched_ingredients": [
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "almond extract",
+            "baking soda",
+            "sugar"
+          ],
+          "required_count": 5,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ]
+    },
+    "C3": {
+      "query_id": "I028",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with egg, flour?",
+      "ingredients": [
+        "egg",
+        "flour"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "136",
+        "188",
+        "407",
+        "45",
+        "550",
+        "597",
+        "791",
+        "792"
+      ],
+      "retrieved_recipe_ids": [
+        "991",
+        "188",
+        "339",
+        "126",
+        "792"
+      ],
+      "matched_positive_ids": [
+        "188",
+        "792"
+      ],
+      "positive_count": 8,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.25,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 2,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 3,
+      "unjudged_count": 3,
+      "coverage_values": [
+        0.2,
+        0.6666666666666666,
+        0.14285714285714285,
+        0.2,
+        0.4
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.04580193500078167,
+      "total_seconds": 0.04594330600048124,
+      "top_5": [
+        {
+          "recipe_id": "991",
+          "title": "Favorite Chocolate Cake",
+          "score": 0.5884314103800887,
+          "rrf_score": 0.027783137179239824,
+          "normalized_rrf": 0.8473856839668146,
+          "bm25_rank": 13,
+          "bm25_score": 5.810460137616224,
+          "semantic_rank": 11,
+          "semantic_score": 0.5542765855789185,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "baking powder",
+            "buttermilk",
+            "cocoa",
+            "red food coloring",
+            "salt",
+            "shortening",
+            "soda",
+            "sugar"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "188",
+          "title": "Homemade Noodles",
+          "score": 0.4983122362869198,
+          "rrf_score": 0.012658227848101266,
+          "normalized_rrf": 0.38607594936708856,
+          "bm25_rank": 19,
+          "bm25_score": 5.388643067349038,
+          "semantic_rank": null,
+          "semantic_score": null,
+          "coverage": 0.6666666666666666,
+          "matched_ingredients": [
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "water"
+          ],
+          "required_count": 3,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "339",
+          "title": "Rolls",
+          "score": 0.48324276238179037,
+          "rrf_score": 0.023284147827264113,
+          "normalized_rrf": 0.7101665087315554,
+          "bm25_rank": 23,
+          "bm25_score": 5.3079318150756185,
+          "semantic_rank": 29,
+          "semantic_score": 0.5312921404838562,
+          "coverage": 0.14285714285714285,
+          "matched_ingredients": [
+            "egg"
+          ],
+          "missing_ingredients": [
+            "milk",
+            "salt",
+            "sifted flour",
+            "stick butter",
+            "sugar",
+            "yeast cake, dissolved in 1/4 c. warm water"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "126",
+          "title": "St. Joseph'S Zeppole",
+          "score": 0.45618595825426944,
+          "rrf_score": 0.020556609740670462,
+          "normalized_rrf": 0.6269765970904491,
+          "bm25_rank": 42,
+          "bm25_score": 4.329335720388965,
+          "semantic_rank": 33,
+          "semantic_score": 0.5251829028129578,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "butter",
+            "sugar",
+            "water"
+          ],
+          "required_count": 5,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "792",
+          "title": "Springerle",
+          "score": 0.44153846153846155,
+          "rrf_score": 0.015384615384615385,
+          "normalized_rrf": 0.46923076923076923,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "semantic_rank": 5,
+          "semantic_score": 0.5684559345245361,
+          "coverage": 0.4,
+          "matched_ingredients": [
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "almond extract",
+            "baking soda",
+            "sugar"
+          ],
+          "required_count": 5,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "answer": "Homemade Noodles [Recipe 188]: coverage=66.7%; missing ingredients: water.\nSpringerle [Recipe 792]: coverage=40.0%; missing ingredients: almond extract, baking soda, sugar.\nSt. Joseph'S Zeppole [Recipe 126]: coverage=20.0%; missing ingredients: all-purpose flour, butter, sugar, water.\nFavorite Chocolate Cake [Recipe 991]: coverage=20.0%; missing ingredients: baking powder, buttermilk, cocoa, red food coloring, salt, shortening, soda, sugar.\nRolls [Recipe 339]: coverage=14.3%; missing ingredients: milk, salt, sifted flour, stick butter, sugar, yeast cake, dissolved in 1/4 c. warm water.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "retrieval_method": "HYBRID_RRF",
+      "generated_answer": null,
+      "generation_seconds": 0.0,
+      "generation_verified": false,
+      "evidence": [
+        {
+          "recipe_id": "188",
+          "title": "Homemade Noodles",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=1079264",
+          "retrieval_rank": 2,
+          "coverage": 0.6666666666666666,
+          "matched_ingredients": [
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "water"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "792",
+          "title": "Springerle",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=295842",
+          "retrieval_rank": 5,
+          "coverage": 0.4,
+          "matched_ingredients": [
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "almond extract",
+            "baking soda",
+            "sugar"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "126",
+          "title": "St. Joseph'S Zeppole",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=482599",
+          "retrieval_rank": 4,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "egg"
+          ],
+          "missing_ingredients": [
+            "all-purpose flour",
+            "butter",
+            "sugar",
+            "water"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "991",
+          "title": "Favorite Chocolate Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=684926",
+          "retrieval_rank": 1,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "egg",
+            "flour"
+          ],
+          "missing_ingredients": [
+            "baking powder",
+            "buttermilk",
+            "cocoa",
+            "red food coloring",
+            "salt",
+            "shortening",
+            "soda",
+            "sugar"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "339",
+          "title": "Rolls",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=824206",
+          "retrieval_rank": 3,
+          "coverage": 0.14285714285714285,
+          "matched_ingredients": [
+            "egg"
+          ],
+          "missing_ingredients": [
+            "milk",
+            "salt",
+            "sifted flour",
+            "stick butter",
+            "sugar",
+            "yeast cake, dissolved in 1/4 c. warm water"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "answer_review": "PENDING",
+      "same_top5_as_c2": true
+    }
+  },
+  {
+    "query_id": "I030",
+    "comparison_status": "LOSS",
+    "query_text": "What recipes can I make with apples, cinnamon?",
+    "ingredients": [
+      "apples",
+      "cinnamon"
+    ],
+    "C1": {
+      "query_id": "I030",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with apples, cinnamon?",
+      "ingredients": [
+        "apples",
+        "cinnamon"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "134",
+        "415",
+        "691",
+        "70",
+        "74",
+        "958"
+      ],
+      "retrieved_recipe_ids": [
+        "74",
+        "691",
+        "415",
+        "688",
+        "134"
+      ],
+      "matched_positive_ids": [
+        "134",
+        "415",
+        "691",
+        "74"
+      ],
+      "positive_count": 6,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.6666666666666666,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 4,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 1,
+      "unjudged_count": 1,
+      "coverage_values": [
+        0.2857142857142857,
+        0.2857142857142857,
+        0.2,
+        0.125,
+        0.2
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.0036315989982540486,
+      "total_seconds": 0.0036315989982540486,
+      "top_5": [
+        {
+          "recipe_id": "74",
+          "title": "Apple Crisp",
+          "score": 0.7142857142857143,
+          "bm25_rank": 1,
+          "bm25_score": 10.060078532968346,
+          "coverage": 0.2857142857142857,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "corn flake crumbs",
+            "flour",
+            "salt",
+            "stick oleo",
+            "sugar"
+          ],
+          "rank": 1
+        },
+        {
+          "recipe_id": "691",
+          "title": "Easy \"Apple Festival\" Pie(Microwave)",
+          "score": 0.7046082949308756,
+          "bm25_rank": 2,
+          "bm25_score": 9.632877703712582,
+          "coverage": 0.2857142857142857,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "brown sugar",
+            "nutmeg",
+            "plain flour",
+            "quick cooking oats",
+            "stick butter"
+          ],
+          "rank": 2
+        },
+        {
+          "recipe_id": "415",
+          "title": "Apple Cake",
+          "score": 0.660952380952381,
+          "bm25_rank": 3,
+          "bm25_score": 9.405934369503058,
+          "coverage": 0.2,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "coconut",
+            "egg",
+            "flour",
+            "oil",
+            "pecans",
+            "salt",
+            "soda",
+            "sugar"
+          ],
+          "rank": 3
+        },
+        {
+          "recipe_id": "688",
+          "title": "Warm Apple Crisp",
+          "score": 0.6218750000000001,
+          "bm25_rank": 4,
+          "bm25_score": 9.03515556497099,
+          "coverage": 0.125,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "and peeled apples (slice thin)",
+            "butter or margarine",
+            "butter or margarine, melted",
+            "flour",
+            "salt",
+            "sugar",
+            "whipped topping"
+          ],
+          "rank": 4
+        },
+        {
+          "recipe_id": "134",
+          "title": "Apple Pie",
+          "score": 0.6104347826086958,
+          "bm25_rank": 9,
+          "bm25_score": 8.324158058926017,
+          "coverage": 0.2,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "flour",
+            "salt and nutmeg",
+            "sugar",
+            "to 7 apples"
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    "C2": {
+      "query_id": "I030",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with apples, cinnamon?",
+      "ingredients": [
+        "apples",
+        "cinnamon"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "134",
+        "415",
+        "691",
+        "70",
+        "74",
+        "958"
+      ],
+      "retrieved_recipe_ids": [
+        "74",
+        "691",
+        "688",
+        "415",
+        "299"
+      ],
+      "matched_positive_ids": [
+        "415",
+        "691",
+        "74"
+      ],
+      "positive_count": 6,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.5,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 3,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 2,
+      "unjudged_count": 2,
+      "coverage_values": [
+        0.2857142857142857,
+        0.2857142857142857,
+        0.125,
+        0.2,
+        0.09090909090909091
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.04801039300036791,
+      "total_seconds": 0.04801039300036791,
+      "top_5": [
+        {
+          "recipe_id": "74",
+          "title": "Apple Crisp",
+          "score": 0.7002232142857143,
+          "rrf_score": 0.032018442622950824,
+          "normalized_rrf": 0.9765625000000001,
+          "bm25_rank": 1,
+          "bm25_score": 10.060078532968346,
+          "semantic_rank": 4,
+          "semantic_score": 0.6615882515907288,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "apples",
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "corn flake crumbs",
+            "flour",
+            "salt",
+            "stick oleo",
+            "sugar"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "691",
+          "title": "Easy \"Apple Festival\" Pie(Microwave)",
+          "score": 0.6746643959126427,
+          "rrf_score": 0.030621785881252923,
+          "normalized_rrf": 0.9339644693782141,
+          "bm25_rank": 2,
+          "bm25_score": 9.632877703712582,
+          "semantic_rank": 9,
+          "semantic_score": 0.6384775638580322,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "apples",
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "brown sugar",
+            "nutmeg",
+            "plain flour",
+            "quick cooking oats",
+            "stick butter"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "688",
+          "title": "Warm Apple Crisp",
+          "score": 0.6310987903225806,
+          "rrf_score": 0.031754032258064516,
+          "normalized_rrf": 0.9684979838709676,
+          "bm25_rank": 4,
+          "bm25_score": 9.03515556497099,
+          "semantic_rank": 2,
+          "semantic_score": 0.6748582124710083,
+          "coverage": 0.125,
+          "matched_ingredients": [
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "and peeled apples (slice thin)",
+            "butter or margarine",
+            "butter or margarine, melted",
+            "flour",
+            "salt",
+            "sugar",
+            "whipped topping"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "415",
+          "title": "Apple Cake",
+          "score": 0.6144761904761904,
+          "rrf_score": 0.029206349206349208,
+          "normalized_rrf": 0.8907936507936508,
+          "bm25_rank": 3,
+          "bm25_score": 9.405934369503058,
+          "semantic_rank": 15,
+          "semantic_score": 0.5947742462158203,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "apples",
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "coconut",
+            "egg",
+            "flour",
+            "oil",
+            "pecans",
+            "salt",
+            "soda",
+            "sugar"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "299",
+          "title": "Fresh Apple Cake",
+          "score": 0.5793306693306692,
+          "rrf_score": 0.02967032967032967,
+          "normalized_rrf": 0.9049450549450548,
+          "bm25_rank": 10,
+          "bm25_score": 8.313883321522546,
+          "semantic_rank": 5,
+          "semantic_score": 0.6494964957237244,
+          "coverage": 0.09090909090909091,
+          "matched_ingredients": [
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "baking soda",
+            "chopped, raw apple",
+            "egg",
+            "flour",
+            "nutmeg",
+            "nuts",
+            "salt",
+            "shortening (i used 1 stick oleo)",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 11,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ]
+    },
+    "C3": {
+      "query_id": "I030",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with apples, cinnamon?",
+      "ingredients": [
+        "apples",
+        "cinnamon"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "134",
+        "415",
+        "691",
+        "70",
+        "74",
+        "958"
+      ],
+      "retrieved_recipe_ids": [
+        "74",
+        "691",
+        "688",
+        "415",
+        "299"
+      ],
+      "matched_positive_ids": [
+        "415",
+        "691",
+        "74"
+      ],
+      "positive_count": 6,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.5,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 3,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 2,
+      "unjudged_count": 2,
+      "coverage_values": [
+        0.2857142857142857,
+        0.2857142857142857,
+        0.125,
+        0.2,
+        0.09090909090909091
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.04796975099998235,
+      "total_seconds": 0.04810908100080269,
+      "top_5": [
+        {
+          "recipe_id": "74",
+          "title": "Apple Crisp",
+          "score": 0.7002232142857143,
+          "rrf_score": 0.032018442622950824,
+          "normalized_rrf": 0.9765625000000001,
+          "bm25_rank": 1,
+          "bm25_score": 10.060078532968346,
+          "semantic_rank": 4,
+          "semantic_score": 0.6615882515907288,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "apples",
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "corn flake crumbs",
+            "flour",
+            "salt",
+            "stick oleo",
+            "sugar"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "691",
+          "title": "Easy \"Apple Festival\" Pie(Microwave)",
+          "score": 0.6746643959126427,
+          "rrf_score": 0.030621785881252923,
+          "normalized_rrf": 0.9339644693782141,
+          "bm25_rank": 2,
+          "bm25_score": 9.632877703712582,
+          "semantic_rank": 9,
+          "semantic_score": 0.6384775638580322,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "apples",
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "brown sugar",
+            "nutmeg",
+            "plain flour",
+            "quick cooking oats",
+            "stick butter"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "688",
+          "title": "Warm Apple Crisp",
+          "score": 0.6310987903225806,
+          "rrf_score": 0.031754032258064516,
+          "normalized_rrf": 0.9684979838709676,
+          "bm25_rank": 4,
+          "bm25_score": 9.03515556497099,
+          "semantic_rank": 2,
+          "semantic_score": 0.6748582124710083,
+          "coverage": 0.125,
+          "matched_ingredients": [
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "and peeled apples (slice thin)",
+            "butter or margarine",
+            "butter or margarine, melted",
+            "flour",
+            "salt",
+            "sugar",
+            "whipped topping"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "415",
+          "title": "Apple Cake",
+          "score": 0.6144761904761904,
+          "rrf_score": 0.029206349206349208,
+          "normalized_rrf": 0.8907936507936508,
+          "bm25_rank": 3,
+          "bm25_score": 9.405934369503058,
+          "semantic_rank": 15,
+          "semantic_score": 0.5947742462158203,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "apples",
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "coconut",
+            "egg",
+            "flour",
+            "oil",
+            "pecans",
+            "salt",
+            "soda",
+            "sugar"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "299",
+          "title": "Fresh Apple Cake",
+          "score": 0.5793306693306692,
+          "rrf_score": 0.02967032967032967,
+          "normalized_rrf": 0.9049450549450548,
+          "bm25_rank": 10,
+          "bm25_score": 8.313883321522546,
+          "semantic_rank": 5,
+          "semantic_score": 0.6494964957237244,
+          "coverage": 0.09090909090909091,
+          "matched_ingredients": [
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "baking soda",
+            "chopped, raw apple",
+            "egg",
+            "flour",
+            "nutmeg",
+            "nuts",
+            "salt",
+            "shortening (i used 1 stick oleo)",
+            "sugar",
+            "vanilla"
+          ],
+          "required_count": 11,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "answer": "Apple Crisp [Recipe 74]: coverage=28.6%; missing ingredients: corn flake crumbs, flour, salt, stick oleo, sugar.\nEasy \"Apple Festival\" Pie(Microwave) [Recipe 691]: coverage=28.6%; missing ingredients: brown sugar, nutmeg, plain flour, quick cooking oats, stick butter.\nApple Cake [Recipe 415]: coverage=20.0%; missing ingredients: coconut, egg, flour, oil, pecans, salt, soda, sugar.\nWarm Apple Crisp [Recipe 688]: coverage=12.5%; missing ingredients: and peeled apples (slice thin), butter or margarine, butter or margarine, melted, flour, salt, sugar, whipped topping.\nFresh Apple Cake [Recipe 299]: coverage=9.1%; missing ingredients: baking soda, chopped, raw apple, egg, flour, nutmeg, nuts, salt, shortening (i used 1 stick oleo), sugar, vanilla.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "retrieval_method": "HYBRID_RRF",
+      "generated_answer": null,
+      "generation_seconds": 0.0,
+      "generation_verified": false,
+      "evidence": [
+        {
+          "recipe_id": "74",
+          "title": "Apple Crisp",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=935714",
+          "retrieval_rank": 1,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "apples",
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "corn flake crumbs",
+            "flour",
+            "salt",
+            "stick oleo",
+            "sugar"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "691",
+          "title": "Easy \"Apple Festival\" Pie(Microwave)",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=718720",
+          "retrieval_rank": 2,
+          "coverage": 0.2857142857142857,
+          "matched_ingredients": [
+            "apples",
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "brown sugar",
+            "nutmeg",
+            "plain flour",
+            "quick cooking oats",
+            "stick butter"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "415",
+          "title": "Apple Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=464975",
+          "retrieval_rank": 4,
+          "coverage": 0.2,
+          "matched_ingredients": [
+            "apples",
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "coconut",
+            "egg",
+            "flour",
+            "oil",
+            "pecans",
+            "salt",
+            "soda",
+            "sugar"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "688",
+          "title": "Warm Apple Crisp",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=319988",
+          "retrieval_rank": 3,
+          "coverage": 0.125,
+          "matched_ingredients": [
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "and peeled apples (slice thin)",
+            "butter or margarine",
+            "butter or margarine, melted",
+            "flour",
+            "salt",
+            "sugar",
+            "whipped topping"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "299",
+          "title": "Fresh Apple Cake",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=448050",
+          "retrieval_rank": 5,
+          "coverage": 0.09090909090909091,
+          "matched_ingredients": [
+            "cinnamon"
+          ],
+          "missing_ingredients": [
+            "baking soda",
+            "chopped, raw apple",
+            "egg",
+            "flour",
+            "nutmeg",
+            "nuts",
+            "salt",
+            "shortening (i used 1 stick oleo)",
+            "sugar",
+            "vanilla"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "answer_review": "PENDING",
+      "same_top5_as_c2": true
+    }
+  },
+  {
+    "query_id": "I035",
+    "comparison_status": "LOSS",
+    "query_text": "What recipes can I make with tuna, celery, mayonnaise, onion, bread?",
+    "ingredients": [
+      "tuna",
+      "celery",
+      "mayonnaise",
+      "onion",
+      "bread"
+    ],
+    "C1": {
+      "query_id": "I035",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with tuna, celery, mayonnaise, onion, bread?",
+      "ingredients": [
+        "tuna",
+        "celery",
+        "mayonnaise",
+        "onion",
+        "bread"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "627"
+      ],
+      "retrieved_recipe_ids": [
+        "627",
+        "967",
+        "34",
+        "503",
+        "111"
+      ],
+      "matched_positive_ids": [
+        "627"
+      ],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 1.0,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 1,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 1,
+      "returned_outside_pool_count": 3,
+      "unjudged_count": 4,
+      "coverage_values": [
+        0.5,
+        0.25,
+        0.25,
+        0.2857142857142857,
+        0.1111111111111111
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.005916674001127831,
+      "total_seconds": 0.005916674001127831,
+      "top_5": [
+        {
+          "recipe_id": "627",
+          "title": "Mixed Vegetable Casserole",
+          "score": 0.7462686567164178,
+          "bm25_rank": 7,
+          "bm25_score": 10.194392684930943,
+          "coverage": 0.5,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "frozen mixed vegetables",
+            "grated sharp cheese",
+            "salt and pepper to taste"
+          ],
+          "rank": 1
+        },
+        {
+          "recipe_id": "967",
+          "title": "Tuna Casserole",
+          "score": 0.7,
+          "bm25_rank": 1,
+          "bm25_score": 15.357140410362712,
+          "coverage": 0.25,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "cream of mushroom soup",
+            "frozen or canned peas, drained",
+            "kraft macaroni and cheese dinner",
+            "salt and pepper to taste",
+            "tuna fish",
+            "water"
+          ],
+          "rank": 2
+        },
+        {
+          "recipe_id": "34",
+          "title": "Tuna Macaroni Casserole",
+          "score": 0.6809523809523809,
+          "bm25_rank": 3,
+          "bm25_score": 11.97986586658271,
+          "coverage": 0.25,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "macaroni and cheese",
+            "pimentos",
+            "tuna, drained"
+          ],
+          "rank": 3
+        },
+        {
+          "recipe_id": "503",
+          "title": "Baked Salmon Loaf",
+          "score": 0.6688311688311688,
+          "bm25_rank": 6,
+          "bm25_score": 11.185373692737635,
+          "coverage": 0.2857142857142857,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "bread crumbs or oat bran cereal",
+            "egg whites or egg substitute to equal 1 egg",
+            "evaporated skim milk",
+            "fresh mushrooms",
+            "salmon"
+          ],
+          "rank": 4
+        },
+        {
+          "recipe_id": "111",
+          "title": "Souper Tuna Crunch",
+          "score": 0.6347670250896057,
+          "bm25_rank": 2,
+          "bm25_score": 12.349679526587844,
+          "coverage": 0.1111111111111111,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "campbell's cream of mushroom soup",
+            "cashews or peanuts",
+            "chicken of the sea tuna, drained and broken in chunks",
+            "chinese noodles",
+            "cooked peas",
+            "finely chopped onion",
+            "soy sauce",
+            "water"
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    "C2": {
+      "query_id": "I035",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with tuna, celery, mayonnaise, onion, bread?",
+      "ingredients": [
+        "tuna",
+        "celery",
+        "mayonnaise",
+        "onion",
+        "bread"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "627"
+      ],
+      "retrieved_recipe_ids": [
+        "967",
+        "34",
+        "280",
+        "965",
+        "111"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 1,
+      "returned_outside_pool_count": 4,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.25,
+        0.25,
+        0.3333333333333333,
+        0.2222222222222222,
+        0.1111111111111111
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.05314437400011229,
+      "total_seconds": 0.05314437400011229,
+      "top_5": [
+        {
+          "recipe_id": "967",
+          "title": "Tuna Casserole",
+          "score": 0.7,
+          "rrf_score": 0.03278688524590164,
+          "normalized_rrf": 1.0,
+          "bm25_rank": 1,
+          "bm25_score": 15.357140410362712,
+          "semantic_rank": 1,
+          "semantic_score": 0.7081747651100159,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "celery",
+            "onion"
+          ],
+          "missing_ingredients": [
+            "cream of mushroom soup",
+            "frozen or canned peas, drained",
+            "kraft macaroni and cheese dinner",
+            "salt and pepper to taste",
+            "tuna fish",
+            "water"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "34",
+          "title": "Tuna Macaroni Casserole",
+          "score": 0.6764136904761904,
+          "rrf_score": 0.03149801587301587,
+          "normalized_rrf": 0.9606894841269841,
+          "bm25_rank": 3,
+          "bm25_score": 11.97986586658271,
+          "semantic_rank": 4,
+          "semantic_score": 0.6215870976448059,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "onion"
+          ],
+          "missing_ingredients": [
+            "macaroni and cheese",
+            "pimentos",
+            "tuna, drained"
+          ],
+          "required_count": 4,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "280",
+          "title": "24 Hour Salad",
+          "score": 0.624476650563607,
+          "rrf_score": 0.026838432635534086,
+          "normalized_rrf": 0.8185721953837896,
+          "bm25_rank": 21,
+          "bm25_score": 7.630288468215079,
+          "semantic_rank": 9,
+          "semantic_score": 0.6015551090240479,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "celery",
+            "mayonnaise",
+            "onion"
+          ],
+          "missing_ingredients": [
+            "bacon bits",
+            "cauliflower (in pieces)",
+            "frozen peas",
+            "head lettuce",
+            "shredded swiss cheese",
+            "sugar"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "965",
+          "title": "Best Ever Salad",
+          "score": 0.5972222222222221,
+          "rrf_score": 0.027777777777777776,
+          "normalized_rrf": 0.8472222222222221,
+          "bm25_rank": 12,
+          "bm25_score": 9.230086384601188,
+          "semantic_rank": 12,
+          "semantic_score": 0.5910106301307678,
+          "coverage": 0.2222222222222222,
+          "matched_ingredients": [
+            "celery",
+            "onion"
+          ],
+          "missing_ingredients": [
+            "amount of mayonnaise",
+            "cream of celery",
+            "curry",
+            "fine spaghetti, broken into bits or 7 oz. mexican angel hair pieces",
+            "green pepper",
+            "salt and pepper",
+            "tomato"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "111",
+          "title": "Souper Tuna Crunch",
+          "score": 0.5902906662738743,
+          "rrf_score": 0.029827662395050816,
+          "normalized_rrf": 0.9097437030490498,
+          "bm25_rank": 2,
+          "bm25_score": 12.349679526587844,
+          "semantic_rank": 13,
+          "semantic_score": 0.5892237424850464,
+          "coverage": 0.1111111111111111,
+          "matched_ingredients": [
+            "celery"
+          ],
+          "missing_ingredients": [
+            "campbell's cream of mushroom soup",
+            "cashews or peanuts",
+            "chicken of the sea tuna, drained and broken in chunks",
+            "chinese noodles",
+            "cooked peas",
+            "finely chopped onion",
+            "soy sauce",
+            "water"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ]
+    },
+    "C3": {
+      "query_id": "I035",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with tuna, celery, mayonnaise, onion, bread?",
+      "ingredients": [
+        "tuna",
+        "celery",
+        "mayonnaise",
+        "onion",
+        "bread"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "627"
+      ],
+      "retrieved_recipe_ids": [
+        "967",
+        "34",
+        "280",
+        "965",
+        "111"
+      ],
+      "matched_positive_ids": [],
+      "positive_count": 1,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.0,
+      "draft_hit_at_5": 0,
+      "returned_positive_count": 0,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 1,
+      "returned_outside_pool_count": 4,
+      "unjudged_count": 5,
+      "coverage_values": [
+        0.25,
+        0.25,
+        0.3333333333333333,
+        0.2222222222222222,
+        0.1111111111111111
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.04769819100147288,
+      "total_seconds": 0.04785706300026504,
+      "top_5": [
+        {
+          "recipe_id": "967",
+          "title": "Tuna Casserole",
+          "score": 0.7,
+          "rrf_score": 0.03278688524590164,
+          "normalized_rrf": 1.0,
+          "bm25_rank": 1,
+          "bm25_score": 15.357140410362712,
+          "semantic_rank": 1,
+          "semantic_score": 0.7081747651100159,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "celery",
+            "onion"
+          ],
+          "missing_ingredients": [
+            "cream of mushroom soup",
+            "frozen or canned peas, drained",
+            "kraft macaroni and cheese dinner",
+            "salt and pepper to taste",
+            "tuna fish",
+            "water"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "34",
+          "title": "Tuna Macaroni Casserole",
+          "score": 0.6764136904761904,
+          "rrf_score": 0.03149801587301587,
+          "normalized_rrf": 0.9606894841269841,
+          "bm25_rank": 3,
+          "bm25_score": 11.97986586658271,
+          "semantic_rank": 4,
+          "semantic_score": 0.6215870976448059,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "onion"
+          ],
+          "missing_ingredients": [
+            "macaroni and cheese",
+            "pimentos",
+            "tuna, drained"
+          ],
+          "required_count": 4,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "280",
+          "title": "24 Hour Salad",
+          "score": 0.624476650563607,
+          "rrf_score": 0.026838432635534086,
+          "normalized_rrf": 0.8185721953837896,
+          "bm25_rank": 21,
+          "bm25_score": 7.630288468215079,
+          "semantic_rank": 9,
+          "semantic_score": 0.6015551090240479,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "celery",
+            "mayonnaise",
+            "onion"
+          ],
+          "missing_ingredients": [
+            "bacon bits",
+            "cauliflower (in pieces)",
+            "frozen peas",
+            "head lettuce",
+            "shredded swiss cheese",
+            "sugar"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "965",
+          "title": "Best Ever Salad",
+          "score": 0.5972222222222221,
+          "rrf_score": 0.027777777777777776,
+          "normalized_rrf": 0.8472222222222221,
+          "bm25_rank": 12,
+          "bm25_score": 9.230086384601188,
+          "semantic_rank": 12,
+          "semantic_score": 0.5910106301307678,
+          "coverage": 0.2222222222222222,
+          "matched_ingredients": [
+            "celery",
+            "onion"
+          ],
+          "missing_ingredients": [
+            "amount of mayonnaise",
+            "cream of celery",
+            "curry",
+            "fine spaghetti, broken into bits or 7 oz. mexican angel hair pieces",
+            "green pepper",
+            "salt and pepper",
+            "tomato"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "111",
+          "title": "Souper Tuna Crunch",
+          "score": 0.5902906662738743,
+          "rrf_score": 0.029827662395050816,
+          "normalized_rrf": 0.9097437030490498,
+          "bm25_rank": 2,
+          "bm25_score": 12.349679526587844,
+          "semantic_rank": 13,
+          "semantic_score": 0.5892237424850464,
+          "coverage": 0.1111111111111111,
+          "matched_ingredients": [
+            "celery"
+          ],
+          "missing_ingredients": [
+            "campbell's cream of mushroom soup",
+            "cashews or peanuts",
+            "chicken of the sea tuna, drained and broken in chunks",
+            "chinese noodles",
+            "cooked peas",
+            "finely chopped onion",
+            "soy sauce",
+            "water"
+          ],
+          "required_count": 9,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "answer": "24 Hour Salad [Recipe 280]: coverage=33.3%; missing ingredients: bacon bits, cauliflower (in pieces), frozen peas, head lettuce, shredded swiss cheese, sugar.\nTuna Macaroni Casserole [Recipe 34]: coverage=25.0%; missing ingredients: macaroni and cheese, pimentos, tuna, drained.\nTuna Casserole [Recipe 967]: coverage=25.0%; missing ingredients: cream of mushroom soup, frozen or canned peas, drained, kraft macaroni and cheese dinner, salt and pepper to taste, tuna fish, water.\nBest Ever Salad [Recipe 965]: coverage=22.2%; missing ingredients: amount of mayonnaise, cream of celery, curry, fine spaghetti, broken into bits or 7 oz. mexican angel hair pieces, green pepper, salt and pepper, tomato.\nSouper Tuna Crunch [Recipe 111]: coverage=11.1%; missing ingredients: campbell's cream of mushroom soup, cashews or peanuts, chicken of the sea tuna, drained and broken in chunks, chinese noodles, cooked peas, finely chopped onion, soy sauce, water.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "retrieval_method": "HYBRID_RRF",
+      "generated_answer": null,
+      "generation_seconds": 0.0,
+      "generation_verified": false,
+      "evidence": [
+        {
+          "recipe_id": "280",
+          "title": "24 Hour Salad",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=921231",
+          "retrieval_rank": 3,
+          "coverage": 0.3333333333333333,
+          "matched_ingredients": [
+            "celery",
+            "mayonnaise",
+            "onion"
+          ],
+          "missing_ingredients": [
+            "bacon bits",
+            "cauliflower (in pieces)",
+            "frozen peas",
+            "head lettuce",
+            "shredded swiss cheese",
+            "sugar"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "34",
+          "title": "Tuna Macaroni Casserole",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=906870",
+          "retrieval_rank": 2,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "onion"
+          ],
+          "missing_ingredients": [
+            "macaroni and cheese",
+            "pimentos",
+            "tuna, drained"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "967",
+          "title": "Tuna Casserole",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=847552",
+          "retrieval_rank": 1,
+          "coverage": 0.25,
+          "matched_ingredients": [
+            "celery",
+            "onion"
+          ],
+          "missing_ingredients": [
+            "cream of mushroom soup",
+            "frozen or canned peas, drained",
+            "kraft macaroni and cheese dinner",
+            "salt and pepper to taste",
+            "tuna fish",
+            "water"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "965",
+          "title": "Best Ever Salad",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=824519",
+          "retrieval_rank": 4,
+          "coverage": 0.2222222222222222,
+          "matched_ingredients": [
+            "celery",
+            "onion"
+          ],
+          "missing_ingredients": [
+            "amount of mayonnaise",
+            "cream of celery",
+            "curry",
+            "fine spaghetti, broken into bits or 7 oz. mexican angel hair pieces",
+            "green pepper",
+            "salt and pepper",
+            "tomato"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "111",
+          "title": "Souper Tuna Crunch",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=668606",
+          "retrieval_rank": 5,
+          "coverage": 0.1111111111111111,
+          "matched_ingredients": [
+            "celery"
+          ],
+          "missing_ingredients": [
+            "campbell's cream of mushroom soup",
+            "cashews or peanuts",
+            "chicken of the sea tuna, drained and broken in chunks",
+            "chinese noodles",
+            "cooked peas",
+            "finely chopped onion",
+            "soy sauce",
+            "water"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "answer_review": "PENDING",
+      "same_top5_as_c2": true
+    }
+  },
+  {
+    "query_id": "I043",
+    "comparison_status": "LOSS",
+    "query_text": "What recipes can I make with flour, sugar, egg, butter, milk, baking powder, vanilla?",
+    "ingredients": [
+      "flour",
+      "sugar",
+      "egg",
+      "butter",
+      "milk",
+      "baking powder",
+      "vanilla"
+    ],
+    "C1": {
+      "query_id": "I043",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with flour, sugar, egg, butter, milk, baking powder, vanilla?",
+      "ingredients": [
+        "flour",
+        "sugar",
+        "egg",
+        "butter",
+        "milk",
+        "baking powder",
+        "vanilla"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "107",
+        "124",
+        "170",
+        "250",
+        "316",
+        "595",
+        "606",
+        "651",
+        "680",
+        "986"
+      ],
+      "retrieved_recipe_ids": [
+        "986",
+        "316",
+        "651",
+        "971",
+        "874"
+      ],
+      "matched_positive_ids": [
+        "316",
+        "651",
+        "986"
+      ],
+      "positive_count": 10,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.3,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 3,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 2,
+      "unjudged_count": 2,
+      "coverage_values": [
+        0.75,
+        0.625,
+        0.5454545454545454,
+        0.5555555555555556,
+        0.5714285714285714
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.004959940999469836,
+      "total_seconds": 0.004959940999469836,
+      "top_5": [
+        {
+          "recipe_id": "986",
+          "title": "Old Fashioned Tea Cakes",
+          "score": 0.8545454545454545,
+          "bm25_rank": 6,
+          "bm25_score": 11.790146207992132,
+          "coverage": 0.75,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "flour (sifted 3 times)",
+            "nutmeg"
+          ],
+          "rank": 1
+        },
+        {
+          "recipe_id": "316",
+          "title": "\"Peachy\" Cake",
+          "score": 0.8403225806451613,
+          "bm25_rank": 2,
+          "bm25_score": 14.024881798809687,
+          "coverage": 0.625,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "oil",
+            "peach juice from can",
+            "peaches"
+          ],
+          "rank": 2
+        },
+        {
+          "recipe_id": "651",
+          "title": "Peaches And Cream Cheesecake",
+          "score": 0.8181818181818181,
+          "bm25_rank": 1,
+          "bm25_score": 15.018800067371338,
+          "coverage": 0.5454545454545454,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "can peaches (reserve 2 tbsp. juice)",
+            "cinnamon",
+            "cream cheese",
+            "salt",
+            "vanilla pudding (not instant)"
+          ],
+          "rank": 3
+        },
+        {
+          "recipe_id": "971",
+          "title": "Happy Face Cookies",
+          "score": 0.8031746031746031,
+          "bm25_rank": 3,
+          "bm25_score": 13.481166756070419,
+          "coverage": 0.5555555555555556,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "powdered milk",
+            "salt",
+            "sugar (6 c.)",
+            "water"
+          ],
+          "rank": 4
+        },
+        {
+          "recipe_id": "874",
+          "title": "Cherry Torte",
+          "score": 0.7916483516483516,
+          "bm25_rank": 5,
+          "bm25_score": 11.807229206998908,
+          "coverage": 0.5714285714285714,
+          "name_feasible": false,
+          "missing_ingredients": [
+            "soda",
+            "soft butter",
+            "to 5 egg yolks"
+          ],
+          "rank": 5
+        }
+      ]
+    },
+    "C2": {
+      "query_id": "I043",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with flour, sugar, egg, butter, milk, baking powder, vanilla?",
+      "ingredients": [
+        "flour",
+        "sugar",
+        "egg",
+        "butter",
+        "milk",
+        "baking powder",
+        "vanilla"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "107",
+        "124",
+        "170",
+        "250",
+        "316",
+        "595",
+        "606",
+        "651",
+        "680",
+        "986"
+      ],
+      "retrieved_recipe_ids": [
+        "107",
+        "606",
+        "320",
+        "41",
+        "175"
+      ],
+      "matched_positive_ids": [
+        "107",
+        "606"
+      ],
+      "positive_count": 10,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.2,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 2,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 3,
+      "unjudged_count": 3,
+      "coverage_values": [
+        0.75,
+        0.6,
+        0.5714285714285714,
+        0.45454545454545453,
+        0.5714285714285714
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.050546999998914544,
+      "total_seconds": 0.050546999998914544,
+      "top_5": [
+        {
+          "recipe_id": "107",
+          "title": "Cutout Cookie",
+          "score": 0.7647619047619048,
+          "rrf_score": 0.025396825396825397,
+          "normalized_rrf": 0.7746031746031745,
+          "bm25_rank": 30,
+          "bm25_score": 9.25825919595709,
+          "semantic_rank": 10,
+          "semantic_score": 0.59386146068573,
+          "coverage": 0.75,
+          "matched_ingredients": [
+            "baking powder",
+            "butter",
+            "egg",
+            "flour",
+            "sugar",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "salt",
+            "shortening"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "606",
+          "title": "Doughnuts",
+          "score": 0.6975714955461789,
+          "rrf_score": 0.025003906860446942,
+          "normalized_rrf": 0.7626191592436317,
+          "bm25_rank": 19,
+          "bm25_score": 10.170829148453798,
+          "semantic_rank": 21,
+          "semantic_score": 0.5740050077438354,
+          "coverage": 0.6,
+          "matched_ingredients": [
+            "baking powder",
+            "egg",
+            "flour",
+            "milk",
+            "sugar",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "cinnamon",
+            "margarine",
+            "nutmeg",
+            "salt"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "320",
+          "title": "Fluffy White Icing",
+          "score": 0.6839533730158729,
+          "rrf_score": 0.02488425925925926,
+          "normalized_rrf": 0.7589699074074073,
+          "bm25_rank": 48,
+          "bm25_score": 8.355921470437975,
+          "semantic_rank": 4,
+          "semantic_score": 0.6130719780921936,
+          "coverage": 0.5714285714285714,
+          "matched_ingredients": [
+            "butter",
+            "flour",
+            "milk",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "10x sugar",
+            "crisco",
+            "egg white"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "41",
+          "title": "Quick Coffee Cake(6 Servings)",
+          "score": 0.6714177565878487,
+          "rrf_score": 0.026754075124025514,
+          "normalized_rrf": 0.8159992912827781,
+          "bm25_rank": 8,
+          "bm25_score": 11.555342406563607,
+          "semantic_rank": 23,
+          "semantic_score": 0.5680623650550842,
+          "coverage": 0.45454545454545453,
+          "matched_ingredients": [
+            "baking powder",
+            "egg",
+            "flour",
+            "milk",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "brown sugar, packed",
+            "butter or margarine",
+            "cinnamon",
+            "granulated sugar",
+            "salt",
+            "softened butter or margarine"
+          ],
+          "required_count": 11,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "175",
+          "title": "Mom'S Pancakes",
+          "score": 0.650628003494976,
+          "rrf_score": 0.023063200815494393,
+          "normalized_rrf": 0.7034276248725789,
+          "bm25_rank": 12,
+          "bm25_score": 10.981898081005982,
+          "semantic_rank": 49,
+          "semantic_score": 0.5436819195747375,
+          "coverage": 0.5714285714285714,
+          "matched_ingredients": [
+            "baking powder",
+            "egg",
+            "milk",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter or margarine, melted",
+            "salt",
+            "sifted all-purpose flour"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ]
+    },
+    "C3": {
+      "query_id": "I043",
+      "query_origin": "NEW_AI_ASSISTED",
+      "query_text": "What recipes can I make with flour, sugar, egg, butter, milk, baking powder, vanilla?",
+      "ingredients": [
+        "flour",
+        "sugar",
+        "egg",
+        "butter",
+        "milk",
+        "baking powder",
+        "vanilla"
+      ],
+      "proposed_relevant_recipe_ids": [
+        "107",
+        "124",
+        "170",
+        "250",
+        "316",
+        "595",
+        "606",
+        "651",
+        "680",
+        "986"
+      ],
+      "retrieved_recipe_ids": [
+        "107",
+        "606",
+        "320",
+        "41",
+        "175"
+      ],
+      "matched_positive_ids": [
+        "107",
+        "606"
+      ],
+      "positive_count": 10,
+      "retrieved_count": 5,
+      "draft_recall_at_5": 0.2,
+      "draft_hit_at_5": 1,
+      "returned_positive_count": 2,
+      "returned_negative_count": 0,
+      "returned_uncertain_count": 0,
+      "returned_outside_pool_count": 3,
+      "unjudged_count": 3,
+      "coverage_values": [
+        0.75,
+        0.6,
+        0.5714285714285714,
+        0.45454545454545453,
+        0.5714285714285714
+      ],
+      "feasibility_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retrieval_seconds": 0.04672492999998212,
+      "total_seconds": 0.046872426000845735,
+      "top_5": [
+        {
+          "recipe_id": "107",
+          "title": "Cutout Cookie",
+          "score": 0.7647619047619048,
+          "rrf_score": 0.025396825396825397,
+          "normalized_rrf": 0.7746031746031745,
+          "bm25_rank": 30,
+          "bm25_score": 9.25825919595709,
+          "semantic_rank": 10,
+          "semantic_score": 0.59386146068573,
+          "coverage": 0.75,
+          "matched_ingredients": [
+            "baking powder",
+            "butter",
+            "egg",
+            "flour",
+            "sugar",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "salt",
+            "shortening"
+          ],
+          "required_count": 8,
+          "name_feasible": false,
+          "rank": 1
+        },
+        {
+          "recipe_id": "606",
+          "title": "Doughnuts",
+          "score": 0.6975714955461789,
+          "rrf_score": 0.025003906860446942,
+          "normalized_rrf": 0.7626191592436317,
+          "bm25_rank": 19,
+          "bm25_score": 10.170829148453798,
+          "semantic_rank": 21,
+          "semantic_score": 0.5740050077438354,
+          "coverage": 0.6,
+          "matched_ingredients": [
+            "baking powder",
+            "egg",
+            "flour",
+            "milk",
+            "sugar",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "cinnamon",
+            "margarine",
+            "nutmeg",
+            "salt"
+          ],
+          "required_count": 10,
+          "name_feasible": false,
+          "rank": 2
+        },
+        {
+          "recipe_id": "320",
+          "title": "Fluffy White Icing",
+          "score": 0.6839533730158729,
+          "rrf_score": 0.02488425925925926,
+          "normalized_rrf": 0.7589699074074073,
+          "bm25_rank": 48,
+          "bm25_score": 8.355921470437975,
+          "semantic_rank": 4,
+          "semantic_score": 0.6130719780921936,
+          "coverage": 0.5714285714285714,
+          "matched_ingredients": [
+            "butter",
+            "flour",
+            "milk",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "10x sugar",
+            "crisco",
+            "egg white"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 3
+        },
+        {
+          "recipe_id": "41",
+          "title": "Quick Coffee Cake(6 Servings)",
+          "score": 0.6714177565878487,
+          "rrf_score": 0.026754075124025514,
+          "normalized_rrf": 0.8159992912827781,
+          "bm25_rank": 8,
+          "bm25_score": 11.555342406563607,
+          "semantic_rank": 23,
+          "semantic_score": 0.5680623650550842,
+          "coverage": 0.45454545454545453,
+          "matched_ingredients": [
+            "baking powder",
+            "egg",
+            "flour",
+            "milk",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "brown sugar, packed",
+            "butter or margarine",
+            "cinnamon",
+            "granulated sugar",
+            "salt",
+            "softened butter or margarine"
+          ],
+          "required_count": 11,
+          "name_feasible": false,
+          "rank": 4
+        },
+        {
+          "recipe_id": "175",
+          "title": "Mom'S Pancakes",
+          "score": 0.650628003494976,
+          "rrf_score": 0.023063200815494393,
+          "normalized_rrf": 0.7034276248725789,
+          "bm25_rank": 12,
+          "bm25_score": 10.981898081005982,
+          "semantic_rank": 49,
+          "semantic_score": 0.5436819195747375,
+          "coverage": 0.5714285714285714,
+          "matched_ingredients": [
+            "baking powder",
+            "egg",
+            "milk",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter or margarine, melted",
+            "salt",
+            "sifted all-purpose flour"
+          ],
+          "required_count": 7,
+          "name_feasible": false,
+          "rank": 5
+        }
+      ],
+      "answer": "Cutout Cookie [Recipe 107]: coverage=75.0%; missing ingredients: salt, shortening.\nDoughnuts [Recipe 606]: coverage=60.0%; missing ingredients: cinnamon, margarine, nutmeg, salt.\nFluffy White Icing [Recipe 320]: coverage=57.1%; missing ingredients: 10x sugar, crisco, egg white.\nMom'S Pancakes [Recipe 175]: coverage=57.1%; missing ingredients: butter or margarine, melted, salt, sifted all-purpose flour.\nQuick Coffee Cake(6 Servings) [Recipe 41]: coverage=45.5%; missing ingredients: brown sugar, packed, butter or margarine, cinnamon, granulated sugar, salt, softened butter or margarine.",
+      "answer_status": "COMPUTED_FROM_INGREDIENTS",
+      "retrieval_method": "HYBRID_RRF",
+      "generated_answer": null,
+      "generation_seconds": 0.0,
+      "generation_verified": false,
+      "evidence": [
+        {
+          "recipe_id": "107",
+          "title": "Cutout Cookie",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=29109",
+          "retrieval_rank": 1,
+          "coverage": 0.75,
+          "matched_ingredients": [
+            "baking powder",
+            "butter",
+            "egg",
+            "flour",
+            "sugar",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "salt",
+            "shortening"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "606",
+          "title": "Doughnuts",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=760467",
+          "retrieval_rank": 2,
+          "coverage": 0.6,
+          "matched_ingredients": [
+            "baking powder",
+            "egg",
+            "flour",
+            "milk",
+            "sugar",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "cinnamon",
+            "margarine",
+            "nutmeg",
+            "salt"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "320",
+          "title": "Fluffy White Icing",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=812880",
+          "retrieval_rank": 3,
+          "coverage": 0.5714285714285714,
+          "matched_ingredients": [
+            "butter",
+            "flour",
+            "milk",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "10x sugar",
+            "crisco",
+            "egg white"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "175",
+          "title": "Mom'S Pancakes",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=440419",
+          "retrieval_rank": 5,
+          "coverage": 0.5714285714285714,
+          "matched_ingredients": [
+            "baking powder",
+            "egg",
+            "milk",
+            "sugar"
+          ],
+          "missing_ingredients": [
+            "butter or margarine, melted",
+            "salt",
+            "sifted all-purpose flour"
+          ],
+          "name_feasible": false
+        },
+        {
+          "recipe_id": "41",
+          "title": "Quick Coffee Cake(6 Servings)",
+          "source_url": "www.cookbooks.com/Recipe-Details.aspx?id=532166",
+          "retrieval_rank": 4,
+          "coverage": 0.45454545454545453,
+          "matched_ingredients": [
+            "baking powder",
+            "egg",
+            "flour",
+            "milk",
+            "vanilla"
+          ],
+          "missing_ingredients": [
+            "brown sugar, packed",
+            "butter or margarine",
+            "cinnamon",
+            "granulated sugar",
+            "salt",
+            "softened butter or margarine"
+          ],
+          "name_feasible": false
+        }
+      ],
+      "answer_review": "PENDING",
+      "same_top5_as_c2": true
+    }
+  }
+]

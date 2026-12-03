@@ -1,0 +1,94 @@
+============================================================
+PILOT RETRIEVAL EVALUATION
+============================================================
+Corpus: 1000
+Queries: 50
+Corpus SHA256: 196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8
+Queries SHA256: 60595ec650918885c37facc5e0af17a5cb30534e431a0e77c8abf2e2c47ebd9d
+Status: PILOT ONLY
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1716.35it/s]
+Recipes: 1000
+Total chunks: 1067
+Building semantic index...
+Indexed chunks: 1067
+Initialization seconds: 33.58557159999964
+[01/50] Q001 C1: 1 C2: 1
+[02/50] Q002 C1: 0 C2: 1
+[03/50] Q003 C1: 1 C2: 1
+[04/50] Q004 C1: 1 C2: 1
+[05/50] Q005 C1: 1 C2: 1
+[06/50] Q006 C1: 1 C2: 1
+[07/50] Q007 C1: 1 C2: 0
+[08/50] Q008 C1: 1 C2: 0
+[09/50] Q009 C1: 1 C2: 1
+[10/50] Q010 C1: 1 C2: 1
+[11/50] Q011 C1: 0 C2: 0
+[12/50] Q012 C1: 1 C2: 1
+[13/50] Q013 C1: 0 C2: 0
+[14/50] Q014 C1: 1 C2: 1
+[15/50] Q015 C1: 1 C2: 1
+[16/50] Q016 C1: 1 C2: 1
+[17/50] Q017 C1: 1 C2: 1
+[18/50] Q018 C1: 1 C2: 1
+[19/50] Q019 C1: 1 C2: 1
+[20/50] Q020 C1: 1 C2: 1
+[21/50] Q021 C1: 1 C2: 0
+[22/50] Q022 C1: 1 C2: 1
+[23/50] Q023 C1: 1 C2: 1
+[24/50] Q024 C1: 1 C2: 1
+[25/50] Q025 C1: 1 C2: 0
+[26/50] Q026 C1: 1 C2: 1
+[27/50] Q027 C1: 1 C2: 1
+[28/50] Q028 C1: 1 C2: 1
+[29/50] Q029 C1: 1 C2: 1
+[30/50] Q030 C1: 1 C2: 1
+[31/50] Q031 C1: 1 C2: 1
+[32/50] Q032 C1: 1 C2: 1
+[33/50] Q033 C1: 1 C2: 1
+[34/50] Q034 C1: 1 C2: 1
+[35/50] Q035 C1: 1 C2: 1
+[36/50] Q036 C1: 1 C2: 1
+[37/50] Q037 C1: 1 C2: 1
+[38/50] Q038 C1: 1 C2: 1
+[39/50] Q039 C1: 1 C2: 1
+[40/50] Q040 C1: 1 C2: 1
+[41/50] Q041 C1: 1 C2: 1
+[42/50] Q042 C1: 1 C2: 1
+[43/50] Q043 C1: 1 C2: 1
+[44/50] Q044 C1: 0 C2: 0
+[45/50] Q045 C1: 1 C2: 1
+[46/50] Q046 C1: 1 C2: 1
+[47/50] Q047 C1: 1 C2: 1
+[48/50] Q048 C1: 1 C2: 1
+[49/50] Q049 C1: 1 C2: 1
+[50/50] Q050 C1: 0 C2: 0
+
+============================================================
+PILOT RESULTS
+============================================================
+C1
+{
+  "queries": 50,
+  "hits": 45,
+  "hit_at_5": 0.9,
+  "mean_coverage": 0.2285988233988234,
+  "name_feasibility_rate": 0,
+  "ingredient_results": 125,
+  "mean_retrieval_seconds": 0.004346070880019397
+}
+C2
+{
+  "queries": 50,
+  "hits": 42,
+  "hit_at_5": 0.84,
+  "mean_coverage": 0.18651273171273172,
+  "name_feasibility_rate": 0,
+  "ingredient_results": 125,
+  "mean_retrieval_seconds": 0.04748516402009045
+}
+C2 wins: 1
+C2 losses: 4
+Ties: 45
+JSON: /home/tuannat19/Projects/Web-am-thuc/reports/2026-12-02/pilot/pilot_results.json
+CSV: /home/tuannat19/Projects/Web-am-thuc/reports/2026-12-02/pilot/pilot_summary.csv
+PILOT EVALUATION COMPLETED

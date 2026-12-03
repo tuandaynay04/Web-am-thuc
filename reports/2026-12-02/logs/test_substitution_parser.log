@@ -1,0 +1,15 @@
+test_cooccurrence (__main__.TestSubstitutionParser.test_cooccurrence) ... ok
+test_different_quantities (__main__.TestSubstitutionParser.test_different_quantities) ... ok
+test_no_evidence (__main__.TestSubstitutionParser.test_no_evidence) ... ok
+test_open_question (__main__.TestSubstitutionParser.test_open_question) ... ok
+test_preserve_original_evidence (__main__.TestSubstitutionParser.test_preserve_original_evidence) ... ok
+test_reverse_order (__main__.TestSubstitutionParser.test_reverse_order) ... ok
+test_same_ingredient (__main__.TestSubstitutionParser.test_same_ingredient) ... ok
+test_shared_suffix_cheese (__main__.TestSubstitutionParser.test_shared_suffix_cheese) ... ok
+test_shared_suffix_flour (__main__.TestSubstitutionParser.test_shared_suffix_flour) ... ok
+test_simple_alternative (__main__.TestSubstitutionParser.test_simple_alternative) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK

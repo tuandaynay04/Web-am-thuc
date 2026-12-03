@@ -1,0 +1,57 @@
+{
+  "query_count": 50,
+  "original_rows": 424,
+  "draft_rows": 424,
+  "unique_pairs": 424,
+  "queries_with_evidence": 50,
+  "relevance_distribution": {
+    "RELEVANT": 67,
+    "UNCERTAIN": 341,
+    "NOT_RELEVANT": 16
+  },
+  "feasibility_distribution": {
+    "NAME_NOT_FEASIBLE": 88,
+    "UNVERIFIED": 336
+  },
+  "review_status_distribution": {
+    "AI_DRAFT_PENDING_HUMAN": 424
+  },
+  "queries_with_proposed_relevance": 24,
+  "queries_without_proposed_relevance": [
+    "I006",
+    "I010",
+    "I012",
+    "I022",
+    "I024",
+    "I028",
+    "I029",
+    "I030",
+    "I031",
+    "I032",
+    "I033",
+    "I034",
+    "I036",
+    "I037",
+    "I038",
+    "I039",
+    "I040",
+    "I041",
+    "I042",
+    "I043",
+    "I044",
+    "I045",
+    "I046",
+    "I047",
+    "I049",
+    "I050"
+  ],
+  "original_sha256": "e5b8fe2319b8ea740971ec2ecff64aa09648aba3d3bdc08bef189eadee31f22f",
+  "draft_sha256": "21c32a1af45775e8bba474e4cc7272de43b15b2f2d72ac0d576aa8cc9b9f387c",
+  "queries_sha256": "5a437947b534c159c7cee83ad70e389e93a3dabc1a70cc16e30925a765991def",
+  "independent_annotations": 0,
+  "confirmed_labels": 0,
+  "official_evaluation": false,
+  "candidate_pool_exhaustive": false,
+  "validation_errors": [],
+  "validation_status": "PASS"
+}

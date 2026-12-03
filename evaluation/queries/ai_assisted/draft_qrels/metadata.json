@@ -1,0 +1,60 @@
+{
+  "version": "0.1",
+  "freeze_date": "2026-12-02",
+  "freeze_status": "FROZEN_EXPLORATORY_DRAFT",
+  "corpus_size": 1000,
+  "query_count": 50,
+  "query_type": "ingredient_search",
+  "candidate_pairs": 424,
+  "label_distribution": {
+    "RELEVANT": 116,
+    "NOT_RELEVANT": 16,
+    "UNCERTAIN": 292
+  },
+  "query_origin_distribution": {
+    "REUSED_PILOT": 25,
+    "NEW_AI_ASSISTED": 25
+  },
+  "eligible_origin_distribution": {
+    "REUSED_PILOT": 25,
+    "NEW_AI_ASSISTED": 11
+  },
+  "queries_eligible_for_draft_recall": 36,
+  "queries_without_positive_labels": 14,
+  "excluded_from_draft_recall": [
+    "I031",
+    "I032",
+    "I034",
+    "I036",
+    "I038",
+    "I039",
+    "I040",
+    "I041",
+    "I042",
+    "I044",
+    "I045",
+    "I047",
+    "I049",
+    "I050"
+  ],
+  "annotation_method": "AI-assisted draft, two review rounds",
+  "independent_annotations": 0,
+  "confirmed_labels": 0,
+  "candidate_pool_exhaustive": false,
+  "independent_test_set": false,
+  "official_evaluation": false,
+  "license_verification": "PENDING",
+  "supervisor_approval": "PENDING",
+  "corpus_sha256": "196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8",
+  "queries_sha256": "5a437947b534c159c7cee83ad70e389e93a3dabc1a70cc16e30925a765991def",
+  "source_labels_sha256": "1c1eeda4d53f4f78bf3af0d1579140c810ed240e9787262cebd8d641b12a31fa",
+  "metric_policy": {
+    "retrieval_query_count": 50,
+    "draft_recall_query_count": 36,
+    "draft_hit_query_count": 36,
+    "uncertain_as_negative": false,
+    "missing_positive_as_zero": false,
+    "report_origin_groups_separately": true,
+    "allow_test_set_tuning": false
+  }
+}
