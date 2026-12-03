@@ -51,3 +51,12 @@ __pycache__/
 
 # Local Python test backups
 *.py.bak
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Windows metadata
+*:Zone.Identifier
