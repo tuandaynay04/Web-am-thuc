@@ -104,6 +104,6 @@ flowchart TD
 
 ## Giai đoạn 5 — Đóng gói nộp hồ sơ & Chuẩn bị bảo vệ
 
-- [ ] **5.1. Chốt bảng đối chiếu đề cương:** Cập nhật `reports/2026-12-03/BANG_DOI_CHIEU_DE_CUONG.md` (mọi mục đạt/điều chỉnh rõ ràng, in ký xác nhận).
+- [x] **5.1. Chốt bảng đối chiếu đề cương & Gói tái lập:** Đã cập nhật `reports/2026-12-03/BANG_DOI_CHIEU_DE_CUONG.md` và lập gói tái lập `reports/2026-12-09/REPRODUCIBILITY_MANIFEST.md` & `manifest.json` *(còn in/ký xác nhận khi nộp)*.
 - [ ] **5.2. Chốt commit/tag cuối trên Git:** Commit toàn bộ mã nguồn, script, log, `evidence/` và gắn tag phiên bản nộp (ví dụ `v1.0-final`) để điền vào báo cáo nộp thầy đủ 8 mục.
 - [ ] **5.3. Chuẩn bị bảo vệ (Tuần 15):** Làm slide bảo vệ từ số liệu đã khóa, tập chạy demo (kèm video dự phòng), sửa góp ý cuối của GVHD và nộp bản quyển hoàn chỉnh.

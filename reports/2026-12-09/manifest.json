@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-12-09T21:05:00+07:00",
+  "base_git_commit": "f4673c99413c8f1dfbdd04b6b75993c3a5f3df6f",
+  "recommended_release_tag": "v1.0-final",
+  "repository_cleanliness": {
+    "env_files_tracked": false,
+    "raw_or_processed_data_tracked": false,
+    "license_freeze_status": "NON_COMMERCIAL_ACADEMIC_LOCAL_ONLY"
+  },
+  "scientific_evaluation_status": {
+    "configs_evaluated": [
+      "TF-IDF",
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "total_queries": 50,
+    "positive_queries": 47,
+    "evaluation_method": "AI_ASSISTED",
+    "independent_human_queries": 0,
+    "cohens_kappa": null,
+    "independent_human_validation_met": false,
+    "dev_test_split_applied": false,
+    "name_feasibility_rate": 0.0,
+    "software_tests_note": "Unit and E2E test passes verify engineering integration only; they do not substitute for independent human relevance validation or positive name-feasibility proof."
+  },
+  "mvp_scope": {
+    "web_pages_implemented": [
+      "/",
+      "/recommend",
+      "/recipes/[slug]",
+      "/pantry",
+      "/favorites",
+      "/login",
+      "/register",
+      "/admin",
+      "/admin/recipes",
+      "/admin/recipes/new",
+      "/admin/recipes/[id]/edit",
+      "/admin/ingredients"
+    ],
+    "admin_ui_cut_from_mvp": [
+      "/admin/categories",
+      "/admin/users"
+    ],
+    "admin_scope_note": "Backend API endpoints for /categories and /users exist in apps/api, while dedicated admin web UI routes for /admin/categories and /admin/users were explicitly cut from the MVP scope."
+  },
+  "sha256": {
+    "data/processed/recipenlg_canonical.json": "196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8",
+    "evaluation/queries/ai_assisted/new_ingredient_queries/queries_50.json": "42758e8531c24bf070dcaea7db7d7410dd45f5ae8a072dd628f5d9be1caeb549",
+    "evaluation/queries/ai_assisted/new_ingredient_queries/relabel_v2/candidate_pool.json": "e3f1166306fbf19533768d429275592c9c8505cfa7104b3ee1774ecf9380b4ee",
+    "evaluation/queries/ai_assisted/new_ingredient_queries/relabel_v2/label_sheet_AI.csv": "1155714a250cd55f6d77d72c39f450d0b300d39ff302edd80d52791f022f0aa4",
+    "reports/2026-12-03/rerun_without_labels/rerun_results.json": "2e2f37915ac109d98c1751ce3d03acc4e9eb7d3ba8e48e337a3c3eb4b8a2a05f",
+    "evaluation/scripts/retrieval_service.py": "9d2a80ab43ad468d9c988bb89aeacf6e4f3af0c17a5ef5c3b9768c804e51d426",
+    "evaluation/scripts/evaluate_matching_v2.py": "d164fc22a514e0ec57b18b721abe7483fa1a79daf9a1c02b5e3b29ab1dd67d00",
+    "apps/api/prisma/seed.cjs": "cc36715e5bb21dd47a58ac0827e06e17ea857091c6ccb72a69333d57e8f2a031"
+  },
+  "logs": {
+    "reports/2026-12-03/logs/checksums_verify.log": "b777e6143c1700c9348d40ac735401a19df38423ddd50ba076f88cb6f53252a5",
+    "reports/2026-12-03/logs/python_all_tests.log": "ae402a0ec82f5537cef33c9fbfad5c944d89ccae2a67aa097a47a7b614b3db8e",
+    "reports/2026-12-03/logs/api_unit_test.log": "96f07b0d382c6dae27a9ad4feaf27a1cea0089687049b94ed6223e9a173516bc",
+    "reports/2026-12-03/logs/api_e2e_test.log": "3a7561560d653b6e2ee7beb0d1253d9b5f0bcfbbcffed24c8445905b44462fed",
+    "reports/2026-12-03/logs/demo_top5_current.log": "b5d14ab6ac13035360abd798dceec1078598a914d7398e402eb3bbfc89c4c92a"
+  }
+}
