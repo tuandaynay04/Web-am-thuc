@@ -117,7 +117,7 @@ def usecase():
                    "Đăng ký tài khoản", "Đăng nhập"]),
         ("Người dùng", ["Quản lý Bếp của tôi", "Quản lý món yêu thích", "Viết, sửa, xoá đánh giá",
                         "Gợi ý món theo nguyên liệu"]),
-        ("Quản trị viên", ["Quản lý công thức", "Quản lý nguyên liệu", "Quản lý danh mục*", "Quản lý người dùng*"]),
+        ("Quản trị viên", ["Quản lý công thức", "Quản lý nguyên liệu", "Quản lý danh mục", "Quản lý người dùng"]),
     ]
     y, cx, rx = 100, 760, 230
     actor_pos = {}
@@ -138,7 +138,6 @@ def usecase():
         y += 50
     out.append(line(120, actor_pos["Người dùng"] - 18, 120, actor_pos["Khách"] + 108, marker="tri", width=1.4))
     out.append(line(120, actor_pos["Quản trị viên"] - 18, 120, actor_pos["Người dùng"] + 108, marker="tri", width=1.4))
-    out.append(text(330, 1178, "Nét đứt: chức năng mới có API, chưa có trang trên giao diện web", 13, style="italic"))
     out.append(text(20, 1150, "Mũi tên tam giác: kế thừa quyền", 13, style="italic"))
     return svg(W, H, "".join(out))
 

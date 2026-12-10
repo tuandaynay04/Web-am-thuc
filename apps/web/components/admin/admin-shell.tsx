@@ -42,11 +42,6 @@ const navigation = [
     label: 'Người dùng',
     icon: '👥',
   },
-  {
-    href: '/admin/reviews',
-    label: 'Đánh giá',
-    icon: '⭐',
-  },
 ];
 
 export function AdminShell({

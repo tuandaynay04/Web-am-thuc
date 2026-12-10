@@ -1,19 +1,15 @@
 {
-  "generated_at": "2026-12-09T21:05:00+07:00",
-  "base_git_commit": "f4673c99413c8f1dfbdd04b6b75993c3a5f3df6f",
-  "recommended_release_tag": "v1.0-final",
+  "generated_at": "2026-12-10T12:40:00+07:00",
+  "pinned_git_commit": "ac1c749",
+  "pinned_git_tag": "v1.0-final",
+  "pending_next_tag": "v1.1-final",
   "repository_cleanliness": {
     "env_files_tracked": false,
     "raw_or_processed_data_tracked": false,
     "license_freeze_status": "NON_COMMERCIAL_ACADEMIC_LOCAL_ONLY"
   },
   "scientific_evaluation_status": {
-    "configs_evaluated": [
-      "TF-IDF",
-      "C1",
-      "C2",
-      "C3"
-    ],
+    "configs_evaluated": ["TF-IDF", "C1", "C2", "C3"],
     "total_queries": 50,
     "positive_queries": 47,
     "evaluation_method": "AI_ASSISTED",
@@ -37,13 +33,12 @@
       "/admin/recipes",
       "/admin/recipes/new",
       "/admin/recipes/[id]/edit",
-      "/admin/ingredients"
-    ],
-    "admin_ui_cut_from_mvp": [
       "/admin/categories",
+      "/admin/ingredients",
       "/admin/users"
     ],
-    "admin_scope_note": "Backend API endpoints for /categories and /users exist in apps/api, while dedicated admin web UI routes for /admin/categories and /admin/users were explicitly cut from the MVP scope."
+    "admin_ui_cut_from_mvp": [],
+    "admin_scope_note": "All 14 routes (including /admin/categories and /admin/users) are implemented in apps/web with 0 404 console errors; removed unused /admin/reviews link from AdminShell."
   },
   "sha256": {
     "data/processed/recipenlg_canonical.json": "196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8",
@@ -56,7 +51,7 @@
     "apps/api/prisma/seed.cjs": "cc36715e5bb21dd47a58ac0827e06e17ea857091c6ccb72a69333d57e8f2a031"
   },
   "logs": {
-    "reports/2026-12-03/logs/checksums_verify.log": "b777e6143c1700c9348d40ac735401a19df38423ddd50ba076f88cb6f53252a5",
+    "reports/2026-12-03/logs/checksums_verify.log": "b777e6143c1700c9348d40ac735401a19df38423ddd50ba076f88cb6f53252a",
     "reports/2026-12-03/logs/python_all_tests.log": "ae402a0ec82f5537cef33c9fbfad5c944d89ccae2a67aa097a47a7b614b3db8e",
     "reports/2026-12-03/logs/api_unit_test.log": "96f07b0d382c6dae27a9ad4feaf27a1cea0089687049b94ed6223e9a173516bc",
     "reports/2026-12-03/logs/api_e2e_test.log": "3a7561560d653b6e2ee7beb0d1253d9b5f0bcfbbcffed24c8445905b44462fed",

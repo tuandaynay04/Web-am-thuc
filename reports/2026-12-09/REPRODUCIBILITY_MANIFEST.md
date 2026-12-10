@@ -1,8 +1,8 @@
 # Gói Tái Lập Hệ Thống & Thực Nghiệm (Reproducibility Manifest)
 
-- **Ngày chốt gói tài liệu:** `09/12/2026`
-- **Commit nền trước tích hợp:** `f4673c99413c8f1dfbdd04b6b75993c3a5f3df6f`
-- **Trạng thái Git:** Các tệp tích hợp MVP, log kiểm thử, `evidence/` và quyển `.docx` đang sẵn sàng ở cây làm việc cục bộ; trước khi gửi GVHD chạy lại độc lập cần khóa trên một commit và tag cố định (ví dụ `v1.0-final`).
+- **Ngày cập nhật:** `10/12/2026`
+- **Commit / Tag cố định đã đẩy lên `origin/main`:** `ac1c749` (tag `v1.0-final`)
+- **Bản cập nhật bổ sung (chờ gắn tag `v1.1-final`):** Đã hoàn thiện thêm 2 trang quản trị `/admin/categories` và `/admin/users`, gỡ liên kết `404` `/admin/reviews` khỏi `AdminShell`, cập nhật `Hình 2.1`, thêm `Hình 3.6–3.7` và đồng bộ [DATN_Nguyen_Anh_Tuan.docx](../../Tuan-DATN/DATN_Nguyen_Anh_Tuan.docx).
 - **Cam kết bảo mật & dữ liệu:** Không commit và không đăng tải công khai `data/raw/`, `data/processed/`, tệp `.env*`, mật khẩu hoặc khóa bí mật (`git ls-files` đã kiểm tra sạch).
 
 ---
@@ -56,13 +56,16 @@
 | Unit test NestJS API | `reports/2026-12-03/logs/api_unit_test.log` | `3/3 suite, 11/11 test PASS` |
 | E2E test API + DB + Python | `reports/2026-12-03/logs/api_e2e_test.log` | `2/2 suite, 7/7 test PASS` |
 
-*(Ghi chú trung thực: mọi kết quả trên hiện là do sinh viên chạy tự kiểm chứng trên máy cục bộ, chưa có lượt chạy lại độc lập từ GVHD trên một commit/tag cố định; kiểm thử phần mềm đạt `PASS` không thay thế cho nghiệm thu khoa học của bộ dữ liệu đánh giá.)*
+*(Ghi chú trung thực: mọi kết quả trên hiện là do sinh viên chạy tự kiểm chứng trên máy cục bộ, chờ GVHD chạy lại độc lập từ commit/tag cố định; kiểm thử phần mềm đạt `PASS` không thay thế cho nghiệm thu khoa học của bộ dữ liệu đánh giá.)*
 
 ---
 
 ## 4. Lệnh tái lập đầy đủ (chạy lại độc lập)
 
 ```bash
+# 0. Checkout đúng tag cố định
+git checkout v1.1-final   # (hoặc v1.0-final trước khi bổ sung 2 trang quản trị)
+
 # 1. Kiểm tra toàn vẹn dữ liệu và chạy toàn bộ test Python
 shasum -a 256 -c evaluation/corpus/checksums.sha256
 for f in evaluation/scripts/test_*.py; do .venv/bin/python -u "$f"; done

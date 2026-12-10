@@ -30,7 +30,7 @@ Hệ thống sử dụng kiến trúc gọn nhẹ gồm 4 thành phần chính:
 | Dịch vụ truy hồi Python | Python 3.12, `rank-bm25`, `sentence-transformers` (`all-MiniLM-L6-v2`), ChromaDB | `evaluation/scripts/retrieval_service.py` |
 
 Hệ thống đã tích hợp hoàn chỉnh **End-to-End**:
-- Web (`apps/web`): `/`, `/recommend`, `/recipes/[slug]`, `/pantry`, `/favorites`, `/login`, `/register`, `/admin/recipes`, `/admin/ingredients`.
+- Web (`apps/web`): `/`, `/recommend`, `/recipes/[slug]`, `/pantry`, `/favorites`, `/login`, `/register`, `/admin`, `/admin/recipes`, `/admin/categories`, `/admin/ingredients`, `/admin/users`.
 - API (`apps/api`): bảo vệ nhánh cá nhân `/recipes/recommendations/by-pantry/me` và `/recipes/recommendations/by-pantry/me/hybrid` bằng `JwtAuthGuard` + `@CurrentUser()`; tích hợp endpoint `POST /recipes/recommendations/retrieve` gọi dịch vụ HTTP Python tại `RETRIEVAL_SERVICE_URL` (`http://127.0.0.1:8000`) và ánh xạ `recipenlg-<id>` về bảng `recipes` trong PostgreSQL.
 
 ## 2. Cấu trúc thư mục
@@ -49,7 +49,7 @@ evaluation/
   scripts/                 Truy hồi, retrieval_service.py, matching V2, RAGPipelineV4, unit test Python
   requirements*.txt        Thư viện Python
 reports/<ngày>/        Log kiểm thử và kết quả thực nghiệm theo ngày
-evidence/              Ảnh chụp màn hình (Hình 3.1–3.5), kịch bản demo và video dự phòng
+evidence/              Ảnh chụp màn hình (Hình 3.1–3.7), kịch bản demo và video dự phòng
 data/                  Dữ liệu thô và đã xử lý (không commit, xem mục 4)
 compose.yaml           PostgreSQL 17 phục vụ phát triển cục bộ
 ```
@@ -223,5 +223,5 @@ SHA-256 các tệp cốt lõi:
 ## 8. Hạn chế hiện tại
 
 - Corpus thử nghiệm gồm 1.000 công thức tiếng Anh (RecipeNLG), chưa mở rộng sang dữ liệu công thức tiếng Việt bản địa có chuẩn định lượng thống nhất.
-- Bộ nhãn đánh giá hiện sử dụng quy tắc AI hỗ trợ (`label_sheet_AI.csv`) chứ chưa phải đối chiếu độc lập 2 người chấm tay (có thể bổ sung qua `evaluation/scripts/label_ui.py` khi cần).
-- Độ phủ trung bình (~18,45%–21,33%) và tỷ lệ khả thi theo tên (`0%`) vẫn bị giới hạn bởi sự khác biệt cách viết định lượng/tên chi tiết nguyên liệu trong công thức gốc (ví dụ `butter or margarine, melted` so với `butter`).
+- Bộ nhãn đánh giá hiện sử dụng quy tắc AI hỗ trợ (`label_sheet_AI.csv`, `independent_human_queries = 0`), chưa đạt kiểm định độc lập 2 người chấm (`Cohen's kappa`) và chưa tách tập phát triển/kiểm thử (`dev/test`).
+- Độ phủ trung bình (~18,45%–21,33%) và tỷ lệ khả thi theo tên (`0%`) vẫn bị giới hạn bởi sự khác biệt cách viết định lượng/tên chi tiết nguyên liệu trong công thức gốc (ví dụ `butter or margarine, melted` so với `butter`, hay `'couple of oranges'` so với `'orange'`).

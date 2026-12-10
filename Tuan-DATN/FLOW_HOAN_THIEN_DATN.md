@@ -69,13 +69,15 @@ flowchart TD
   - Đã chạy lại toàn bộ **14/14** bộ test Python (`evaluation/scripts/test_*.py`) + `demo_top5_current.py` và lưu log vào `reports/2026-12-03/logs/python_all_tests.log` và `demo_top5_current.log`.
   - Đã viết và chạy bộ kiểm thử unit test (`apps/api`: **3/3 suite, 11/11 test PASS** → `reports/2026-12-03/logs/api_unit_test.log`) và E2E test (`apps/api/test/app.e2e-spec.ts`, `api-flow.e2e-spec.ts`: **2/2 suite, 7/7 test PASS** trên PostgreSQL 17 + dịch vụ Python → `reports/2026-12-03/logs/api_e2e_test.log`).
 - [x] **3.2. Chụp ảnh màn hình giao diện thật & Cập nhật sơ đồ:**
-  - Đã chụp đủ 5 ảnh giao diện thật từ hệ thống chạy local trong `evidence/`:
+  - Đã chụp đủ **7** ảnh giao diện thật từ hệ thống chạy local trong `evidence/`:
     1. Trang danh sách công thức (`/`) → `evidence/hinh_3_1_home.png` (`Hình 3.1`).
     2. Trang chi tiết công thức (`/recipes/recipenlg-320`) → `evidence/hinh_3_2_recipe_detail.png` (`Hình 3.2`).
     3. Trang Bếp của tôi (`/pantry`) → `evidence/hinh_3_3_pantry.png` (`Hình 3.3`).
     4. Trang quản trị công thức (`/admin/recipes`) → `evidence/hinh_3_4_admin_recipes.png` (`Hình 3.4`).
     5. Trang gợi ý Top 5 kèm nguyên liệu đã có/còn thiếu & minh chứng (`/recommend`) → `evidence/hinh_3_5_recommend.png` (`Hình 3.5`).
-  - Đã cập nhật sơ đồ `Hình 2.2` (`Tuan-DATN/hinh/diagrams.py` → `hinh_2_2_kien_truc.svg` & `hinh_2_2_kien_truc.png` 2560×1360) phản ánh kết nối `Next.js ↔ NestJS ↔ Dịch vụ Python (:8000) & PostgreSQL`.
+    6. Trang quản lý danh mục (`/admin/categories`) → `evidence/hinh_3_6_admin_categories.png` (`Hình 3.6`).
+    7. Trang quản lý người dùng (`/admin/users`) → `evidence/hinh_3_7_admin_users.png` (`Hình 3.7`).
+  - Đã cập nhật sơ đồ `Hình 2.1` (toàn bộ use case nét liền sau khi đủ 14 route web) và `Hình 2.2` (`Tuan-DATN/hinh/diagrams.py`) phản ánh kết nối `Next.js ↔ NestJS ↔ Dịch vụ Python (:8000) & PostgreSQL`.
 - [x] **3.3. Hoàn thiện tài liệu chạy lại & Video demo:**
   - Đã cập nhật `README.md` ở thư mục gốc với hướng dẫn cài đặt, seed dữ liệu, khởi chạy 3 dịch vụ, kiểm thử và số liệu chốt cuối.
   - Đã viết kịch bản demo (`evidence/KICH_BAN_DEMO.md`) và xuất video màn hình hệ thống chạy thực tế dài **4 phút 31 giây** (`evidence/demo_he_thong.mp4`).
@@ -91,11 +93,11 @@ flowchart TD
   - **Chương 1:** Đã cập nhật `Bảng 1.1` và `Mục 1.3` sang trạng thái đã tích hợp hoàn chỉnh đầu cuối.
   - **Chương 2:** Đã cập nhật `Bảng 2.3`, thay `Hình 2.1` & `Hình 2.2` mới, viết lại `Mục 2.4.4`/`2.5` theo luồng thực tế (`Next.js ↔ NestJS ↔ Python :8000 ↔ PostgreSQL`); cập nhật `Bảng 2.9` và `Mục 2.7` với `JwtAuthGuard` + `@CurrentUser()` cho `/by-pantry/me` và 2 endpoint Hybrid RAG.
   - **Chương 3:**
-    - `Mục 3.2.1` & `3.4`: Đã đồng bộ trạng thái điều khoản dữ liệu `NON_COMMERCIAL_ACADEMIC_LOCAL_ONLY` và khóa dùng bộ nhãn quy tắc AI (`label_sheet_AI.csv`) theo thống nhất với GVHD.
-    - `Mục 3.8.1 & 3.8.2`: Đã chèn đủ 4 ảnh màn hình `Hình 3.1–3.4` (xóa sạch 4 khung tô vàng) + mô tả và chèn thêm `Hình 3.5` (gợi ý Top 5 + minh chứng trên `/recommend`).
-    - `Mục 3.9 & Bảng 3.12–3.13`: Đã bổ sung đủ `14/14` bộ test Python và `Bảng 3.13` kết quả chạy thật NestJS unit (`11/11`) + E2E (`7/7`).
-    - `Phụ lục B & C`: Đã bổ sung lệnh chạy end-to-end toàn hệ thống và mã SHA-256 của `retrieval_service.py` và `seed.cjs` trong `Bảng C.1`.
-  - **Chương 4:** Đã cập nhật `4.1 Kết quả đạt được`, bỏ hạn chế chưa tích hợp web ở `4.2` và cập nhật `4.3 Hướng phát triển`.
+    - `Mục 3.2.1` & `3.4–3.6`: Đã đồng bộ `NON_COMMERCIAL_ACADEMIC_LOCAL_ONLY`, ghi nhận trung thực nhãn `AI-assisted` (`independent_human_queries = 0`, chưa tách `dev/test`), phân tích `name feasibility = 0%` và bổ sung **6 ca lỗi tiêu biểu** (`N018, N022, N041, N042, N005, N004/N050`).
+    - `Mục 3.8.1 & 3.8.2`: Đã chèn đủ 7 ảnh màn hình `Hình 3.1–3.7` (gồm `/admin/categories` và `/admin/users`) cùng mô tả tích hợp đầy đủ.
+    - `Mục 3.9 & Bảng 3.12–3.13`: Đã bổ sung đủ `14/14` bộ test Python, `Bảng 3.13` kết quả NestJS unit (`11/11`) + E2E (`7/7`), và ghi rõ test `PASS` không thay thế nghiệm thu khoa học.
+    - `Phụ lục B & C`: Đã bổ sung lệnh chạy end-to-end toàn hệ thống và mã SHA-256 của `retrieval_service.py`, `evaluate_matching_v2.py` và `seed.cjs` trong `Bảng C.1`.
+  - **Chương 4:** Đã cập nhật `4.1 Kết quả đạt được`, bổ sung `Bảng 4.1` tổng hợp các hạn chế và trạng thái chưa đạt ở `4.2`, và cập nhật `4.3 Hướng phát triển`.
 - [ ] **4.3. Rà soát quy chuẩn định dạng ĐH Thủy Lợi (`Huong dan trinh bay DATN (26-2-2020).pdf`):**
   - [x] Đã kiểm tra XML thực tế: lề trên `2,5 cm` (`1418`), dưới `2,5 cm` (`1418`), trái `3,0 cm` (`1701`), phải `2,0 cm` (`1134`); Footer `0,5 cm` (`284`), không dùng Header; đánh số trang 4 section chuẩn (`none / none / i, ii… / 1, 2…`); Font `Times New Roman`, Heading 1–4, OMML `(2-1)–(2-9)`, trích dẫn IEEE `[1]–[11]`; **0 còn chữ tô vàng** trong toàn bộ `.docx`; đã bật `<w:updateFields/>`.
   - *(Sinh viên thao tác trong Word trước khi nộp/in)*: Mở file trong Microsoft Word, bấm chuột phải vào **Mục lục**, **Danh mục hình**, **Danh mục bảng** → **Update Field** → **Update entire table** (nhận thêm `Hình 3.5` và `Bảng 3.13`), rồi xuất PDF và soát từng trang bằng mắt.
