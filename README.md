@@ -56,7 +56,7 @@ compose.yaml           PostgreSQL 17 phục vụ phát triển cục bộ
 
 ## 3. Hướng dẫn cài đặt và chạy toàn hệ thống (End-to-End)
 
-Yêu cầu: **Node.js 20+**, **pnpm 11**, **Docker** (hoặc Colima trên macOS), **Python 3.12**.
+Yêu cầu: **Node.js 20+**, **pnpm 11**, **Docker** (Linux / Ubuntu WSL), **Python 3.12**.
 
 ### 3.1 Biến môi trường
 
