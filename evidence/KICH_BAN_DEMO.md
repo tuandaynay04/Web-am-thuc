@@ -17,12 +17,12 @@ Tài liệu này phục vụ phần demo trực tiếp tại buổi bảo vệ (
      ```
    - **API NestJS (cổng `3001`):**
      ```bash
-     export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+     export PATH="$HOME/.nvm/versions/node/v24.22.3/bin:/usr/local/bin:$PATH"
      cd apps/api && node dist/src/main.js
      ```
    - **Web Next.js (cổng `3000`):**
      ```bash
-     export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+     export PATH="$HOME/.nvm/versions/node/v24.22.3/bin:/usr/local/bin:$PATH"
      npx pnpm@11.15.1 --filter web start
      ```
 3. Tài khoản demo đã seed sẵn trong PostgreSQL:

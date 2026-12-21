@@ -47,7 +47,7 @@ flowchart TD
 
 - [x] **2.1. Khởi tạo môi trường cục bộ & Cơ sở dữ liệu:**
   - Đã tạo `.env` (gốc), `apps/api/.env`, `apps/web/.env.local`.
-  - Đã bật PostgreSQL 17 container (`web-am-thuc-postgres`) qua `colima start && docker compose up -d`.
+  - Đã bật PostgreSQL 17 container (`web-am-thuc-postgres`) qua `docker compose up -d`.
   - Đã cài dependencies Node (`npx pnpm@11.15.1 install`).
   - Đã chạy `prisma migrate deploy` & `prisma generate` + nạp dữ liệu bằng `apps/api/prisma/seed.cjs` (`1.000` công thức `recipenlg-0..999`, `2.512` nguyên liệu, 2 tài khoản `admin@bepviet.local` và `tuan@bepviet.local` kèm 6 nguyên liệu mẫu trong bếp).
 - [x] **2.2. Đóng gói dịch vụ truy hồi Python nội bộ:**

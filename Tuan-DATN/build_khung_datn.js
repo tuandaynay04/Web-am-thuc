@@ -351,7 +351,7 @@ const ch3 = [
   capT('Bảng 3.1 Môi trường và phiên bản thư viện'),
   table([34, 33, 33], [
     ['Thành phần', 'Lần chạy theo báo cáo T12', 'Lần chạy lại 03/12/2026'],
-    ['Hệ điều hành', 'Ubuntu 24.04 (WSL2)', 'macOS, Apple M1 Pro'],
+    ['Hệ điều hành', 'Ubuntu 24.04 (WSL2)', 'Ubuntu 24.04 LTS (WSL2)'],
     ['Python', '3.12', '3.12.14'],
     ['PyTorch', '2.15.0+cpu', '2.15.0'],
     ['Sentence-Transformers / Transformers', '6.3.0 / 5.25.0', '6.3.0 / 5.25.0'],
