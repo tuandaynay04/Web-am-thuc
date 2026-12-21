@@ -1,5 +1,6 @@
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 import {
+  ArrayMaxSize,
   ArrayMinSize,
   IsArray,
   IsInt,
@@ -8,16 +9,20 @@ import {
   Max,
   MaxLength,
   Min,
+  MinLength,
 } from 'class-validator';
 
 export class RecommendByIngredientsDto {
   @ApiProperty({
     example: ['egg', 'flour', 'milk'],
-    description: 'Danh sách tên nguyên liệu sẵn có',
+    description: 'Danh sách tên nguyên liệu sẵn có (tối đa 30)',
   })
   @IsArray()
   @ArrayMinSize(1)
+  @ArrayMaxSize(30)
   @IsString({ each: true })
+  @MinLength(1, { each: true })
+  @MaxLength(100, { each: true })
   ingredients: string[];
 
   @ApiPropertyOptional({

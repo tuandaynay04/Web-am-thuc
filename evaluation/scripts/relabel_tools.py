@@ -12,6 +12,7 @@ import argparse
 import csv
 import json
 import hashlib
+import random
 from pathlib import Path
 from statistics import mean
 from datetime import datetime, timezone
@@ -128,6 +129,30 @@ def write_qrels(final, out, status, sources):
     return qrels
 
 
+def cmd_split(args):
+    qids = sorted({k[0] for k in pool_pairs()})
+    rng = random.Random(args.seed)
+    shuffled = list(qids)
+    rng.shuffle(shuffled)
+    n_test = max(1, min(len(shuffled) - 1, round(len(shuffled) * args.test_ratio)))
+    test_ids = sorted(shuffled[:n_test])
+    dev_ids = sorted(shuffled[n_test:])
+    out_path = Path(args.out)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "created_at": datetime.now(timezone.utc).isoformat(),
+        "seed": args.seed,
+        "test_ratio": args.test_ratio,
+        "total_queries": len(qids),
+        "dev_count": len(dev_ids),
+        "test_count": len(test_ids),
+        "dev_query_ids": dev_ids,
+        "test_query_ids": test_ids,
+    }
+    out_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Wrote fixed dev/test split ({len(dev_ids)} dev / {len(test_ids)} test) to {out_path}")
+
+
 def cmd_evaluate(args):
     if args.labels:
         sheet = read_sheet(args.labels)
@@ -140,14 +165,28 @@ def cmd_evaluate(args):
     else:
         qrels = json.loads(Path(args.qrels).read_text(encoding="utf-8"))
         source = {"qrels": str(args.qrels), "qrels_sha256": sha256(args.qrels)}
+
+    allowed_qids = None
+    if args.split_file:
+        split_data = json.loads(Path(args.split_file).read_text(encoding="utf-8"))
+        key = f"{args.subset}_query_ids"
+        allowed_qids = set(split_data[key])
+        source["split_file"] = str(args.split_file)
+        source["subset"] = args.subset
+
     rerun = json.loads(RERUN.read_text(encoding="utf-8"))
     judged = pool_pairs()
-    eligible = sorted(q for q, rel in qrels.items() if rel)
+    eligible = sorted(
+        q for q, rel in qrels.items()
+        if rel and (allowed_qids is None or q in allowed_qids)
+    )
     summary, per_query = {}, {}
     for cfg in CONFIGS:
         recalls, hits = [], []
         for row in rerun["records"][cfg]:
             q, top = row["query_id"], row["retrieved_recipe_ids"][:TOP_K]
+            if allowed_qids is not None and q not in allowed_qids:
+                continue
             assert all((q, rid) in judged for rid in top), f"{cfg} {q}: Top 5 có cặp chưa được gán nhãn"
             rel = set(qrels.get(q, []))
             if not rel:
@@ -188,11 +227,13 @@ def main():
     sub = p.add_subparsers(dest="cmd", required=True)
     a = sub.add_parser("agree"); a.add_argument("a"); a.add_argument("b"); a.add_argument("--out", default=str(BASE / "agreement"))
     f = sub.add_parser("freeze"); f.add_argument("a"); f.add_argument("b"); f.add_argument("--resolved", required=True); f.add_argument("--out", default=str(BASE / "qrels_final"))
+    s = sub.add_parser("split"); s.add_argument("--seed", type=int, default=20261203); s.add_argument("--test-ratio", type=float, default=0.6); s.add_argument("--out", default=str(BASE / "dev_test_split.json"))
     e = sub.add_parser("evaluate"); g = e.add_mutually_exclusive_group(required=True)
     g.add_argument("--labels"); g.add_argument("--qrels")
+    e.add_argument("--split-file"); e.add_argument("--subset", choices=["dev", "test"], default="test")
     e.add_argument("--tag", required=True); e.add_argument("--out", default=str(ROOT / "reports/2026-12-03"))
     args = p.parse_args()
-    {"agree": cmd_agree, "freeze": cmd_freeze, "evaluate": cmd_evaluate}[args.cmd](args)
+    {"agree": cmd_agree, "freeze": cmd_freeze, "split": cmd_split, "evaluate": cmd_evaluate}[args.cmd](args)
 
 
 if __name__ == "__main__":

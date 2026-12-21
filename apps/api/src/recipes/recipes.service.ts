@@ -776,9 +776,18 @@ availableIngredients.push({
       });
 
       if (!response.ok) {
-        const errBody = await response.text().catch(() => '');
-        throw new BadRequestException(
-          `Lỗi dịch vụ truy hồi (${response.status}): ${errBody}`,
+        if (response.status === 429) {
+          throw new ServiceUnavailableException(
+            'Dịch vụ truy hồi đang quá tải, vui lòng thử lại sau.',
+          );
+        }
+        if (response.status === 400 || response.status === 413 || response.status === 422) {
+          throw new BadRequestException(
+            'Dữ liệu truy vấn nguyên liệu không hợp lệ hoặc vượt quá giới hạn cho phép.',
+          );
+        }
+        throw new ServiceUnavailableException(
+          'Dịch vụ truy hồi gặp lỗi khi xử lý yêu cầu.',
         );
       }
 

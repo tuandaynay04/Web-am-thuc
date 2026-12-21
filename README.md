@@ -31,7 +31,7 @@ Hệ thống sử dụng kiến trúc gọn nhẹ gồm 4 thành phần chính:
 
 Hệ thống đã tích hợp hoàn chỉnh **End-to-End**:
 - Web (`apps/web`): `/`, `/recommend`, `/recipes/[slug]`, `/pantry`, `/favorites`, `/login`, `/register`, `/admin`, `/admin/recipes`, `/admin/categories`, `/admin/ingredients`, `/admin/users`.
-- API (`apps/api`): bảo vệ nhánh cá nhân `/recipes/recommendations/by-pantry/me` và `/recipes/recommendations/by-pantry/me/hybrid` bằng `JwtAuthGuard` + `@CurrentUser()`; tích hợp endpoint `POST /recipes/recommendations/retrieve` gọi dịch vụ HTTP Python tại `RETRIEVAL_SERVICE_URL` (`http://127.0.0.1:8000`) và ánh xạ `recipenlg-<id>` về bảng `recipes` trong PostgreSQL.
+- API (`apps/api`): bảo vệ nhánh cá nhân `/recipes/recommendations/by-pantry/me`, `/recipes/recommendations/by-pantry/me/hybrid` và `POST /recipes/recommendations/retrieve` bằng `JwtAuthGuard` + `RateLimitGuard`; gọi dịch vụ HTTP Python tại `RETRIEVAL_SERVICE_URL` (`http://127.0.0.1:8000`, tích hợp Matching V2) và ánh xạ `recipenlg-<id>` về bảng `recipes` trong PostgreSQL.
 
 ## 2. Cấu trúc thư mục
 
@@ -110,9 +110,7 @@ node prisma/seed.cjs
 cd ../..
 ```
 
-Script `seed.cjs` tạo sẵn 2 tài khoản demo:
-- Tài khoản người dùng: `tuan@bepviet.local` / `User123456` (có sẵn 6 nguyên liệu trong `Bếp của tôi`: `egg`, `flour`, `milk`, `sugar`, `butter`, `onion`)
-- Tài khoản quản trị: `admin@bepviet.local` / `Admin123456`
+Script `seed.cjs` không lưu cứng mật khẩu và không công bố thông tin đăng nhập mặc định. Khi chạy cục bộ lần đầu, khai báo `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD` (và tùy chọn `SEED_USER_EMAIL`, `SEED_USER_PASSWORD` để tạo kèm 6 nguyên liệu mẫu trong bếp) trong `apps/api/.env`.
 
 ### 3.3 Khởi chạy 3 dịch vụ (3 terminal riêng biệt)
 
@@ -218,7 +216,7 @@ SHA-256 các tệp cốt lõi:
 |---|---|
 | Corpus `recipenlg_canonical.json` | `196ee9ba05bc07c728d5fc00af25bd8524432adee6c2d1a3d29822ce8cc572d8` |
 | Bộ truy vấn `queries_50.json` | `42758e8531c24bf070dcaea7db7d7410dd45f5ae8a072dd628f5d9be1caeb549` |
-| Bộ nhãn `label_sheet_AI.csv` | `1155714a250cd55fa1fe223b5e1326c89d9e9b71c61d4026b6e5f5a57eb1f3b4` |
+| Bộ nhãn `label_sheet_AI.csv` | `1155714a250cd55f6d77d72c39f450d0b300d39ff302edd80d52791f022f0aa4` |
 
 ## 8. Hạn chế hiện tại
 

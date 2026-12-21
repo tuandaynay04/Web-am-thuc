@@ -15,6 +15,26 @@ import {
   JwtPayload,
 } from '../types/jwt-payload.type';
 
+import type { Request } from 'express';
+
+function extractJwtFromHeaderOrCookie(req: Request): string | null {
+  const fromHeader = ExtractJwt.fromAuthHeaderAsBearerToken()(req);
+  if (fromHeader) {
+    return fromHeader;
+  }
+  const cookieHeader = req?.headers?.cookie;
+  if (!cookieHeader) {
+    return null;
+  }
+  for (const part of cookieHeader.split(';')) {
+    const [rawName, ...rest] = part.trim().split('=');
+    if (rawName === 'web_am_thuc_access_token') {
+      return decodeURIComponent(rest.join('='));
+    }
+  }
+  return null;
+}
+
 @Injectable()
 export class JwtStrategy extends PassportStrategy(
   Strategy,
@@ -25,8 +45,7 @@ export class JwtStrategy extends PassportStrategy(
     private readonly prisma: PrismaService,
   ) {
     super({
-      jwtFromRequest:
-        ExtractJwt.fromAuthHeaderAsBearerToken(),
+      jwtFromRequest: extractJwtFromHeaderOrCookie,
 
       ignoreExpiration: false,
 

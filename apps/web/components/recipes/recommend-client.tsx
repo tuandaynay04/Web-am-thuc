@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { FormEvent, useEffect, useState } from 'react';
 
-import { apiFetch, authApiFetch } from '@/lib/api';
+import { authApiFetch } from '@/lib/api';
 import { AUTH_CHANGED_EVENT, getAccessToken } from '@/lib/auth/token';
 import type { Category, Recipe } from '@/types/recipe';
 
@@ -68,10 +68,15 @@ export function RecommendClient() {
       return;
     }
 
+    if (!hasToken) {
+      setError('Vui lòng đăng nhập để sử dụng tính năng gợi ý công thức AI.');
+      return;
+    }
+
     setLoading(true);
     setError(null);
     try {
-      const response = await apiFetch<HybridRecommendationResponse>(
+      const response = await authApiFetch<HybridRecommendationResponse>(
         '/recipes/recommendations/retrieve',
         {
           method: 'POST',

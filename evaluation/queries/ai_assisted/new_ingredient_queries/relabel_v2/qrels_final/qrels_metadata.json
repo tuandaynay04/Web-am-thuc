@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-12-21T06:15:45.162923+00:00",
+  "status": "FROZEN_TWO_ANNOTATOR",
+  "pool_sha256": "e3f1166306fbf19533768d429275592c9c8505cfa7104b3ee1774ecf9380b4ee",
+  "sheet_A_sha256": "1155714a250cd55f6d77d72c39f450d0b300d39ff302edd80d52791f022f0aa4",
+  "sheet_B_sha256": "948fc4e956ee90da3916c41c3dc4432f01ee7e18d5ad81686b7147e1524a386e",
+  "resolved_sha256": "5b4afcc83eefa5c589dac822e8ecc7f5ec4d3637233efe3256d0589ad7709b5d",
+  "judged_pairs": 1224,
+  "relevant_pairs": 338,
+  "queries_with_relevant": 48,
+  "qrels_sha256": "7a7dc916657f5eb955a199f34a59d49e87a940757dd80cb3131e14f96b34565b"
+}

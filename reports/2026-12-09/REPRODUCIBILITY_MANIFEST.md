@@ -1,8 +1,8 @@
 # Gói Tái Lập Hệ Thống & Thực Nghiệm (Reproducibility Manifest)
 
-- **Ngày cập nhật:** `10/12/2026`
-- **Commit / Tag cố định đã đẩy lên `origin/main`:** `ac1c749` (tag `v1.0-final`)
-- **Bản cập nhật bổ sung (chờ gắn tag `v1.1-final`):** Đã hoàn thiện thêm 2 trang quản trị `/admin/categories` và `/admin/users`, gỡ liên kết `404` `/admin/reviews` khỏi `AdminShell`, cập nhật `Hình 2.1`, thêm `Hình 3.6–3.7` và đồng bộ [DATN_Nguyen_Anh_Tuan.docx](../../Tuan-DATN/DATN_Nguyen_Anh_Tuan.docx).
+- **Ngày cập nhật:** `21/12/2026`
+- **Tag cố định:** `v1.2-final`
+- **Phạm vi cập nhật:** Hoàn tất xử lý bảo mật (gỡ credentials seed cứng, khóa retrieval bằng `JwtAuthGuard` + `RateLimitGuard`, giới hạn body/nguyên liệu/thread, chuẩn hóa lỗi, `httpOnly` cookie), tích hợp Matching V2 vào `retrieval_service.py`, hoàn tất 1 bên xác thực nhãn (`kappa = 0,7377`, khóa `qrels_final/qrels.json`, đánh giá `verified_test` trên 30 truy vấn), mở rộng test RBAC/N004/N050/Playwright và đồng bộ [DATN_Nguyen_Anh_Tuan.docx](../../Tuan-DATN/DATN_Nguyen_Anh_Tuan.docx).
 - **Cam kết bảo mật & dữ liệu:** Không commit và không đăng tải công khai `data/raw/`, `data/processed/`, tệp `.env*`, mật khẩu hoặc khóa bí mật (`git ls-files` đã kiểm tra sạch).
 
 ---
@@ -40,9 +40,9 @@
 | Ứng viên | `evaluation/queries/ai_assisted/new_ingredient_queries/relabel_v2/candidate_pool.json` | `e3f1166306fbf19533768d429275592c9c8505cfa7104b3ee1774ecf9380b4ee` |
 | Nhãn AI | `evaluation/queries/ai_assisted/new_ingredient_queries/relabel_v2/label_sheet_AI.csv` | `1155714a250cd55f6d77d72c39f450d0b300d39ff302edd80d52791f022f0aa4` |
 | Kết quả thực nghiệm | `reports/2026-12-03/rerun_without_labels/rerun_results.json` | `2e2f37915ac109d98c1751ce3d03acc4e9eb7d3ba8e48e337a3c3eb4b8a2a05f` |
-| Dịch vụ Python | `evaluation/scripts/retrieval_service.py` | `9d2a80ab43ad468d9c988bb89aeacf6e4f3af0c17a5ef5c3b9768c804e51d426` |
+| Dịch vụ Python | `evaluation/scripts/retrieval_service.py` | `02d81ede5d2fbc7840595857a7fa669b4d7ef392bc4ce1c71d1d7269cbeac40e` |
 | Đánh giá V2 | `evaluation/scripts/evaluate_matching_v2.py` | `d164fc22a514e0ec57b18b721abe7483fa1a79daf9a1c02b5e3b29ab1dd67d00` |
-| Seed PostgreSQL | `apps/api/prisma/seed.cjs` | `cc36715e5bb21dd47a58ac0827e06e17ea857091c6ccb72a69333d57e8f2a031` |
+| Seed PostgreSQL | `apps/api/prisma/seed.cjs` | `611dfff0a0d8f55815cad42b3bed56dd378c1afc12ff5c53d2b6c31bb873a0bb` |
 
 ---
 

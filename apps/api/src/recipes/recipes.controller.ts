@@ -22,6 +22,7 @@ import { CurrentUser } from '../auth/decorators/current-user.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
+import { RateLimitGuard } from '../common/guards/rate-limit.guard';
 import type { AuthenticatedUser } from '../auth/types/jwt-payload.type';
 
 import { CreateRecipeDto } from './dto/create-recipe.dto';
@@ -80,8 +81,10 @@ export class RecipesController {
   }
 
   @Post('recommendations/retrieve')
+  @UseGuards(JwtAuthGuard, RateLimitGuard)
+  @ApiBearerAuth()
   @ApiOperation({
-    summary: 'Gợi ý Top-K món ăn qua pipeline truy hồi lai Python (BM25 + Semantic + RRF + Coverage)',
+    summary: 'Gợi ý Top-K món ăn qua pipeline truy hồi lai Python (BM25 + Semantic + RRF + Matching V2)',
   })
   recommendHybrid(
     @Body() dto: RecommendByIngredientsDto,
@@ -90,7 +93,7 @@ export class RecipesController {
   }
 
   @Get('recommendations/by-pantry/me/hybrid')
-  @UseGuards(JwtAuthGuard)
+  @UseGuards(JwtAuthGuard, RateLimitGuard)
   @ApiBearerAuth()
   @ApiOperation({
     summary: 'Gợi ý món ăn từ Bếp của tôi bằng pipeline truy hồi lai Python',

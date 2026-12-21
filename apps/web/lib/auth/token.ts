@@ -1,19 +1,24 @@
-const ACCESS_TOKEN_KEY =
-  'web_am_thuc_access_token';
+const AUTH_SESSION_FLAG_KEY =
+  'web_am_thuc_authenticated';
 
 export const AUTH_CHANGED_EVENT =
   'web-am-thuc-auth-changed';
 
+let inMemoryAccessToken: string | null = null;
+
 export function saveAccessToken(
   token: string,
 ) {
+  inMemoryAccessToken = token;
+
   if (typeof window === 'undefined') {
     return;
   }
 
-  localStorage.setItem(
-    ACCESS_TOKEN_KEY,
-    token,
+  // Keep only a non-secret session flag; the JWT itself lives in an httpOnly cookie.
+  sessionStorage.setItem(
+    AUTH_SESSION_FLAG_KEY,
+    '1',
   );
 
   window.dispatchEvent(
@@ -26,18 +31,27 @@ export function getAccessToken() {
     return null;
   }
 
-  return localStorage.getItem(
-    ACCESS_TOKEN_KEY,
+  return (
+    inMemoryAccessToken ??
+    (sessionStorage.getItem(AUTH_SESSION_FLAG_KEY)
+      ? 'cookie-session'
+      : null)
   );
 }
 
+export function getBearerToken() {
+  return inMemoryAccessToken;
+}
+
 export function removeAccessToken() {
+  inMemoryAccessToken = null;
+
   if (typeof window === 'undefined') {
     return;
   }
 
-  localStorage.removeItem(
-    ACCESS_TOKEN_KEY,
+  sessionStorage.removeItem(
+    AUTH_SESSION_FLAG_KEY,
   );
 
   window.dispatchEvent(

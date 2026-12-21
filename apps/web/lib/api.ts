@@ -1,4 +1,4 @@
-import { getAccessToken } from '@/lib/auth/token';
+import { getAccessToken, getBearerToken } from '@/lib/auth/token';
 
 const API_URL =
   process.env.NEXT_PUBLIC_API_URL ??
@@ -12,6 +12,7 @@ export async function apiFetch<T>(
     `${API_URL}${path}`,
     {
       ...options,
+      credentials: 'include',
       headers: {
         'Content-Type': 'application/json',
         ...options.headers,
@@ -37,20 +38,24 @@ export async function authApiFetch<T>(
   path: string,
   options: RequestInit = {},
 ): Promise<T> {
-  const token = getAccessToken();
+  const session = getAccessToken();
 
-  if (!token) {
+  if (!session) {
     throw new Error(
       'Bạn chưa đăng nhập',
     );
   }
+
+  const bearer = getBearerToken();
 
   return apiFetch<T>(
     path,
     {
       ...options,
       headers: {
-        Authorization: `Bearer ${token}`,
+        ...(bearer
+          ? { Authorization: `Bearer ${bearer}` }
+          : {}),
         ...options.headers,
       },
     },

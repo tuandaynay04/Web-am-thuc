@@ -38,30 +38,53 @@ async function main() {
   const prisma = new PrismaClient({ adapter });
 
   try {
-    const adminHash = await bcrypt.hash('Admin123456', 12);
-    const userHash = await bcrypt.hash('User123456', 12);
+    const adminEmail = process.env.SEED_ADMIN_EMAIL?.trim();
+    const adminPassword = process.env.SEED_ADMIN_PASSWORD;
+    const userEmail = process.env.SEED_USER_EMAIL?.trim();
+    const userPassword = process.env.SEED_USER_PASSWORD;
 
-    const admin = await prisma.user.upsert({
-      where: { email: 'admin@bepviet.local' },
-      update: {},
-      create: {
-        email: 'admin@bepviet.local',
-        passwordHash: adminHash,
-        fullName: 'Quản trị viên',
-        role: 'ADMIN',
-      },
-    });
+    let admin = null;
+    if (adminEmail && adminPassword) {
+      const adminHash = await bcrypt.hash(adminPassword, 12);
+      admin = await prisma.user.upsert({
+        where: { email: adminEmail },
+        update: {},
+        create: {
+          email: adminEmail,
+          passwordHash: adminHash,
+          fullName: 'Quản trị viên',
+          role: 'ADMIN',
+        },
+      });
+    } else {
+      admin = await prisma.user.findFirst({
+        where: { role: 'ADMIN' },
+        select: { id: true },
+      });
+      if (!admin) {
+        throw new Error(
+          'No ADMIN user found. Set SEED_ADMIN_EMAIL and SEED_ADMIN_PASSWORD in apps/api/.env before seeding.',
+        );
+      }
+      console.log('SEED_ADMIN_EMAIL/SEED_ADMIN_PASSWORD not set; using existing ADMIN user.');
+    }
 
-    const demoUser = await prisma.user.upsert({
-      where: { email: 'tuan@bepviet.local' },
-      update: {},
-      create: {
-        email: 'tuan@bepviet.local',
-        passwordHash: userHash,
-        fullName: 'Nguyễn Anh Tuấn',
-        role: 'USER',
-      },
-    });
+    let demoUser = null;
+    if (userEmail && userPassword) {
+      const userHash = await bcrypt.hash(userPassword, 12);
+      demoUser = await prisma.user.upsert({
+        where: { email: userEmail },
+        update: {},
+        create: {
+          email: userEmail,
+          passwordHash: userHash,
+          fullName: 'Người dùng thử nghiệm',
+          role: 'USER',
+        },
+      });
+    } else {
+      console.log('SEED_USER_EMAIL/SEED_USER_PASSWORD not set; skipping demo user creation.');
+    }
 
     const category = await prisma.category.upsert({
       where: { slug: 'recipenlg' },
@@ -168,30 +191,32 @@ async function main() {
       inserted += 1;
     }
 
-    // 3. Seed sample pantry items for demoUser if empty
-    const currentPantryCount = await prisma.pantryItem.count({
-      where: { userId: demoUser.id },
-    });
-    if (currentPantryCount === 0) {
-      const starterNames = ['egg', 'flour', 'milk', 'sugar', 'butter', 'onion'];
-      for (const name of starterNames) {
-        const ingredientId = ingIdByName.get(name);
-        if (!ingredientId) continue;
-        await prisma.pantryItem.upsert({
-          where: {
-            userId_ingredientId: {
+    // 3. Seed sample pantry items for demoUser if configured and empty
+    if (demoUser) {
+      const currentPantryCount = await prisma.pantryItem.count({
+        where: { userId: demoUser.id },
+      });
+      if (currentPantryCount === 0) {
+        const starterNames = ['egg', 'flour', 'milk', 'sugar', 'butter', 'onion'];
+        for (const name of starterNames) {
+          const ingredientId = ingIdByName.get(name);
+          if (!ingredientId) continue;
+          await prisma.pantryItem.upsert({
+            where: {
+              userId_ingredientId: {
+                userId: demoUser.id,
+                ingredientId,
+              },
+            },
+            update: {},
+            create: {
               userId: demoUser.id,
               ingredientId,
+              quantity: 2,
+              unit: 'unit',
             },
-          },
-          update: {},
-          create: {
-            userId: demoUser.id,
-            ingredientId,
-            quantity: 2,
-            unit: 'unit',
-          },
-        });
+          });
+        }
       }
     }
 

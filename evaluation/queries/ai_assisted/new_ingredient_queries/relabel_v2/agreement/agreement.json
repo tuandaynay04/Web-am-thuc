@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-12-21T06:10:28.958435+00:00",
+  "sheets": {
+    "A": {
+      "path": "evaluation/queries/ai_assisted/new_ingredient_queries/relabel_v2/label_sheet_AI.csv",
+      "sha256": "1155714a250cd55f6d77d72c39f450d0b300d39ff302edd80d52791f022f0aa4"
+    },
+    "B": {
+      "path": "evaluation/queries/ai_assisted/new_ingredient_queries/relabel_v2/label_sheet_A.csv",
+      "sha256": "948fc4e956ee90da3916c41c3dc4432f01ee7e18d5ad81686b7147e1524a386e"
+    }
+  },
+  "pairs": 1224,
+  "relevant_A": 323,
+  "relevant_B": 406,
+  "observed_agreement": 0.8897058823529411,
+  "cohen_kappa": 0.7377226119805719,
+  "disagreements": 135
+}

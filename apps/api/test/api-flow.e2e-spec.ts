@@ -30,20 +30,40 @@ describe('Web-am-thuc API Integration (e2e)', () => {
     await app.close();
   });
 
-  it('POST /api/v1/auth/login rejects wrong password and accepts seeded user', async () => {
+  it('POST /api/v1/auth/register & login works without hardcoded seed credentials', async () => {
+    const uniqueEmail = `e2e-${Date.now()}@example.test`;
+    const password = `E2ePass!${Date.now()}`;
+
+    await request(app.getHttpServer())
+      .post('/api/v1/auth/register')
+      .send({ email: uniqueEmail, password, fullName: 'E2E Test User' })
+      .expect(201);
+
     await request(app.getHttpServer())
       .post('/api/v1/auth/login')
-      .send({ email: 'tuan@bepviet.local', password: 'WrongPassword' })
+      .send({ email: uniqueEmail, password: 'WrongPassword' })
       .expect(401);
 
     const res = await request(app.getHttpServer())
       .post('/api/v1/auth/login')
-      .send({ email: 'tuan@bepviet.local', password: 'User123456' })
+      .send({ email: uniqueEmail, password })
       .expect(201);
 
     expect(res.body.accessToken).toBeTruthy();
-    expect(res.body.user.email).toBe('tuan@bepviet.local');
+    expect(res.body.user.email).toBe(uniqueEmail);
     userToken = res.body.accessToken;
+  });
+
+  it('Admin endpoints reject unauthenticated (401) and non-admin USER (403)', async () => {
+    await request(app.getHttpServer()).get('/api/v1/recipes/admin/all').expect(401);
+    await request(app.getHttpServer())
+      .get('/api/v1/recipes/admin/all')
+      .set('Authorization', `Bearer ${userToken}`)
+      .expect(403);
+    await request(app.getHttpServer())
+      .get('/api/v1/users')
+      .set('Authorization', `Bearer ${userToken}`)
+      .expect(403);
   });
 
   it('GET /api/v1/pantry/me requires JWT and returns seeded pantry items', async () => {
@@ -87,16 +107,30 @@ describe('Web-am-thuc API Integration (e2e)', () => {
     expect(res.body[0]).toHaveProperty('matchPercentage');
   });
 
-  it('POST /api/v1/recipes/recommendations/retrieve validates input and returns Top 5 Hybrid RAG results', async () => {
+  it('POST /api/v1/recipes/recommendations/retrieve requires JWT, validates input, and handles N004/N050', async () => {
     await request(app.getHttpServer())
       .post('/api/v1/recipes/recommendations/retrieve')
+      .send({ ingredients: ['egg'] })
+      .expect(401);
+
+    await request(app.getHttpServer())
+      .post('/api/v1/recipes/recommendations/retrieve')
+      .set('Authorization', `Bearer ${userToken}`)
       .send({ ingredients: [] })
       .expect(400);
 
+    const n004 = await request(app.getHttpServer())
+      .post('/api/v1/recipes/recommendations/retrieve')
+      .set('Authorization', `Bearer ${userToken}`)
+      .send({ ingredients: ['chickpeas'], topK: 5 })
+      .expect(201);
+    expect(n004.body.answerStatus).toBe('NO_SUPPORTED_EVIDENCE');
+
     const res = await request(app.getHttpServer())
       .post('/api/v1/recipes/recommendations/retrieve')
+      .set('Authorization', `Bearer ${userToken}`)
       .send({
-        ingredients: ['egg', 'flour', 'milk', 'sugar', 'butter'],
+        ingredients: ['apple', 'banana', 'orange', 'grapes', 'yogurt', 'honey', 'walnuts'],
         topK: 5,
       })
       .expect(201);
