@@ -1,7 +1,7 @@
 # Gói Tái Lập Hệ Thống & Thực Nghiệm (Reproducibility Manifest)
 
 - **Ngày cập nhật:** `21/12/2026`
-- **Commit tham chiếu & Tag cố định:** `a27d0b1` / tag `v1.2-final` (trạng thái: **Academic Prototype**)
+- **Tag cố định (nguồn chuẩn):** `v1.2-final` (mã nguồn chốt từ commit `73e2493`, trạng thái: **Academic Prototype**)
 - **Phạm vi cập nhật:** Hoàn tất xử lý bảo mật (gỡ credentials seed cứng, khóa retrieval bằng `JwtAuthGuard` + `RateLimitGuard`, giới hạn body/nguyên liệu/thread, chuẩn hóa lỗi, `httpOnly` cookie), tích hợp Matching V2 vào `retrieval_service.py`, hoàn tất 1 bên xác thực nhãn (`kappa = 0,7377`, khóa `qrels_final/qrels.json`, đánh giá `verified_test` trên 30 truy vấn), mở rộng test RBAC/N004/N050/Playwright và đồng bộ [DATN_Nguyen_Anh_Tuan.docx](../../Tuan-DATN/DATN_Nguyen_Anh_Tuan.docx).
 - **Cam kết bảo mật & dữ liệu:** Không commit và không đăng tải công khai `data/raw/`, `data/processed/`, tệp `.env*`, mật khẩu hoặc khóa bí mật (`git ls-files` đã kiểm tra sạch).
 
