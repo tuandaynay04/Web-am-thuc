@@ -220,6 +220,8 @@ SHA-256 các tệp cốt lõi:
 
 ## 8. Hạn chế hiện tại
 
+- Hệ thống hiện ở mức **prototype (nguyên mẫu nghiên cứu học thuật)**: dù đã bổ sung `JwtAuthGuard`, `RateLimitGuard` (bộ nhớ tiến trình đơn), `httpOnly` cookie, giới hạn body/nguyên liệu/luồng và gỡ credentials seed cứng, khi triển khai công khai thực tế vẫn cần reverse proxy TLS, rate-limit phân tán (Redis) và bộ kiểm thử Playwright đầy đủ.
+
 - Corpus thử nghiệm gồm 1.000 công thức tiếng Anh (RecipeNLG), chưa mở rộng sang dữ liệu công thức tiếng Việt bản địa có chuẩn định lượng thống nhất.
 - Bộ nhãn đánh giá hiện sử dụng quy tắc AI hỗ trợ (`label_sheet_AI.csv`, `independent_human_queries = 0`), chưa đạt kiểm định độc lập 2 người chấm (`Cohen's kappa`) và chưa tách tập phát triển/kiểm thử (`dev/test`).
 - Độ phủ trung bình (~18,45%–21,33%) và tỷ lệ khả thi theo tên (`0%`) vẫn bị giới hạn bởi sự khác biệt cách viết định lượng/tên chi tiết nguyên liệu trong công thức gốc (ví dụ `butter or margarine, melted` so với `butter`, hay `'couple of oranges'` so với `'orange'`).
